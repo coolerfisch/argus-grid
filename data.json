@@ -1,41 +1,25 @@
 {
   "ampel_status": "GRAU",
   "ampel_reason_simple": "regelbasiert, ohne KI – keine LLM-Ampelbewertung.",
-  "daily_executive_summary": "Regelbasierter Überblick (ohne KI) vom 28.11.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Argentina's bid to stop Falklands oil drilling rejected – 2 Quellen.\n2. What’s the most tax-efficient way to donate to charity? – 2 Quellen.\n3. Candidate criticized by China concedes Taipei mayoral race in Taiwan’s local elections - AP News – 2 Quellen.\n4. Gaza strike kills two Doctors Without Borders staff Israel links to Hamas – 2 Quellen.\n5. Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions – 1 Quellen.",
-  "daily_executive_summary_simple": "Regelbasierter Überblick (ohne KI) vom 28.11.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Argentina's bid to stop Falklands oil drilling rejected – 2 Quellen.\n2. What’s the most tax-efficient way to donate to charity? – 2 Quellen.\n3. Candidate criticized by China concedes Taipei mayoral race in Taiwan’s local elections - AP News – 2 Quellen.\n4. Gaza strike kills two Doctors Without Borders staff Israel links to Hamas – 2 Quellen.\n5. Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions – 1 Quellen.",
+  "daily_executive_summary": "Regelbasierter Überblick (ohne KI) vom 29.11.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal? – 2 Quellen.\n2. Fuel shortages continue to hit western Russia as Ukraine ramps up its refinery strike campaign. Local outlets report long lines, sharp price increases, and stations out of gas across multiple cities, including St. Petersburg. - X – 2 Quellen.\n3. Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions – 1 Quellen.\n4. CISA Adds Three Known Exploited Vulnerabilities to Catalog – 1 Quellen.\n5. CM Punk, Seth Rollins consumes Team USA as Penta's heroics delivers Mexico win at Survivor Series: WarGames – 1 Quellen.",
+  "daily_executive_summary_simple": "Regelbasierter Überblick (ohne KI) vom 29.11.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal? – 2 Quellen.\n2. Fuel shortages continue to hit western Russia as Ukraine ramps up its refinery strike campaign. Local outlets report long lines, sharp price increases, and stations out of gas across multiple cities, including St. Petersburg. - X – 2 Quellen.\n3. Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions – 1 Quellen.\n4. CISA Adds Three Known Exploited Vulnerabilities to Catalog – 1 Quellen.\n5. CM Punk, Seth Rollins consumes Team USA as Penta's heroics delivers Mexico win at Survivor Series: WarGames – 1 Quellen.",
   "key_takeaways": [
-    "Argentina's bid to stop Falklands oil drilling rejected (2 Quellen: BBC World News, Financial Times)",
-    "What’s the most tax-efficient way to donate to charity? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Candidate criticized by China concedes Taipei mayoral race in Taiwan’s local elections - AP News (2 Quellen: ABC News Australia, Associated Press (Google Search Feed))",
-    "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas (2 Quellen: BBC World News, France 24 English)",
-    "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions (1 Quellen: Federal Reserve Press)"
+    "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Fuel shortages continue to hit western Russia as Ukraine ramps up its refinery strike campaign. Local outlets report long lines, sharp price increases, and stations out of gas across multiple cities, including St. Petersburg. - X (2 Quellen: Associated Press (Google Search Feed), X / Twitter OSINT Live)",
+    "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions (1 Quellen: Federal Reserve Press)",
+    "CISA Adds Three Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)",
+    "CM Punk, Seth Rollins consumes Team USA as Penta's heroics delivers Mexico win at Survivor Series: WarGames (1 Quellen: Fox News Latest)"
   ],
   "simple_key_takeaways": [
-    "Argentina's bid to stop Falklands oil drilling rejected (2 Quellen: BBC World News, Financial Times)",
-    "What’s the most tax-efficient way to donate to charity? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Candidate criticized by China concedes Taipei mayoral race in Taiwan’s local elections - AP News (2 Quellen: ABC News Australia, Associated Press (Google Search Feed))",
-    "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas (2 Quellen: BBC World News, France 24 English)",
-    "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions (1 Quellen: Federal Reserve Press)"
+    "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Fuel shortages continue to hit western Russia as Ukraine ramps up its refinery strike campaign. Local outlets report long lines, sharp price increases, and stations out of gas across multiple cities, including St. Petersburg. - X (2 Quellen: Associated Press (Google Search Feed), X / Twitter OSINT Live)",
+    "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions (1 Quellen: Federal Reserve Press)",
+    "CISA Adds Three Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)",
+    "CM Punk, Seth Rollins consumes Team USA as Penta's heroics delivers Mexico win at Survivor Series: WarGames (1 Quellen: Fox News Latest)"
   ],
   "top5": [
     {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World News",
-        "Financial Times"
-      ],
-      "categories": [
-        "UK/Medien",
-        "UK/Finanzen"
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 1
-    },
-    {
-      "title": "What’s the most tax-efficient way to donate to charity?",
+      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -46,41 +30,25 @@
         "US/Finanzen",
         "Bond Stress"
       ],
-      "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 1
+    },
+    {
+      "title": "Fuel shortages continue to hit western Russia as Ukraine ramps up its refinery strike campaign. Local outlets report long lines, sharp price increases, and stations out of gas across multiple cities, including St. Petersburg. - X",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Associated Press (Google Search Feed)",
+        "X / Twitter OSINT Live"
+      ],
+      "categories": [
+        "Agentur",
+        "OSINT / X"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5",
       "methode": "regelbasiert, ohne KI",
       "rank": 2
-    },
-    {
-      "title": "Candidate criticized by China concedes Taipei mayoral race in Taiwan’s local elections - AP News",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "ABC News Australia",
-        "Associated Press (Google Search Feed)"
-      ],
-      "categories": [
-        "AU/Medien",
-        "Agentur"
-      ],
-      "link": "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 3
-    },
-    {
-      "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World News",
-        "France 24 English"
-      ],
-      "categories": [
-        "UK/Medien",
-        "FR/Medien"
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 4
     },
     {
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -93,6 +61,34 @@
         "Zentralbank"
       ],
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 3
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "CISA Cyber Alerts"
+      ],
+      "categories": [
+        "Cyber / Infrastruktur"
+      ],
+      "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 4
+    },
+    {
+      "title": "CM Punk, Seth Rollins consumes Team USA as Penta's heroics delivers Mexico win at Survivor Series: WarGames",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "Fox News Latest"
+      ],
+      "categories": [
+        "US/Politik"
+      ],
+      "link": "https://www.foxnews.com/outkick-sports/rock-hints-in-ring-career-over-intriguing-appearance-wwe-survivor-series-wargames",
       "methode": "regelbasiert, ohne KI",
       "rank": 5
     }
@@ -109,69 +105,80 @@
   },
   "conflict_hotspots": [
     {
-      "name": "Flug PGT75BF",
+      "name": "Flug PGT53MF",
       "region": "Schwarzes Meer / Osteuropa",
-      "lat": 42.7902,
-      "lon": 26.6606,
-      "lng": 26.6606,
+      "lat": 40.687,
+      "lon": 29.0437,
+      "lng": 29.0437,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: PGT75BF | Höhe: 10.4 km | Speed: 777 km/h",
+      "description": "Callsign: PGT53MF | Höhe: 1.6 km | Speed: 386 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug PGT7FQ",
+      "name": "Flug PGT92JL",
       "region": "Schwarzes Meer / Osteuropa",
-      "lat": 42.0649,
-      "lon": 27.2226,
-      "lng": 27.2226,
+      "lat": 41.1167,
+      "lon": 27.9203,
+      "lng": 27.9203,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: PGT7FQ | Höhe: 10.4 km | Speed: 799 km/h",
+      "description": "Callsign: PGT92JL | Höhe: 6.6 km | Speed: 723 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug T7AMA",
+      "name": "Flug TVF45QT",
       "region": "Naher Osten / Rotes Meer",
-      "lat": 23.6539,
-      "lon": 49.4663,
-      "lng": 49.4663,
+      "lat": 32.9357,
+      "lon": 33.4048,
+      "lng": 33.4048,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: T7AMA | Höhe: 8.6 km | Speed: 942 km/h",
+      "description": "Callsign: TVF45QT | Höhe: 9.1 km | Speed: 852 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug AIC27J",
+      "name": "Flug AIC84A",
       "region": "Naher Osten / Rotes Meer",
-      "lat": 35.8291,
-      "lon": 34.2179,
-      "lng": 34.2179,
+      "lat": 27.0765,
+      "lon": 50.8568,
+      "lng": 50.8568,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: AIC27J | Höhe: 11.0 km | Speed: 782 km/h",
+      "description": "Callsign: AIC84A | Höhe: 11.9 km | Speed: 919 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug CXA8333",
+      "name": "Flug RRR9915",
+      "region": "Naher Osten / Rotes Meer",
+      "lat": 33.5119,
+      "lon": 33.0482,
+      "lng": 33.0482,
+      "type": "flight",
+      "intensity": "ROT",
+      "description": "Callsign: RRR9915 | Höhe: 3.9 km | Speed: 608 km/h",
+      "impact": "Militärische Luftraumüberwachung (Naher Osten / Rotes Meer)"
+    },
+    {
+      "name": "Flug CSN381",
       "region": "Taiwan-Straße / Ostasien",
-      "lat": 25.6053,
-      "lon": 118.3618,
-      "lng": 118.3618,
+      "lat": 16.6173,
+      "lon": 119.7509,
+      "lng": 119.7509,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: CXA8333 | Höhe: 6.6 km | Speed: 673 km/h",
+      "description": "Callsign: CSN381 | Höhe: 10.1 km | Speed: 869 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug CSN8646",
+      "name": "Flug CSN3369",
       "region": "Taiwan-Straße / Ostasien",
-      "lat": 25.2232,
-      "lon": 118.1357,
-      "lng": 118.1357,
+      "lat": 23.8535,
+      "lon": 115.071,
+      "lng": 115.071,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: CSN8646 | Höhe: 10.4 km | Speed: 707 km/h",
+      "description": "Callsign: CSN3369 | Höhe: 8.1 km | Speed: 910 km/h",
       "impact": "Strategischer Transponder-Korridor"
     }
   ],
@@ -201,19 +208,19 @@
     "top_5_buys": [],
     "flop_5_sells": []
   },
-  "timestamp": "2026-11-28T14:49:17.325326+00:00",
+  "timestamp": "2026-11-29T14:49:14.461284+00:00",
   "pipeline_health": {
-    "timestamp": "2026-11-28T14:48:42.626578+00:00",
+    "timestamp": "2026-11-29T14:48:40.452472+00:00",
     "feeds_total": 224,
-    "feeds_successful": 117,
-    "feeds_failed": 107,
-    "gdelt_articles": 35,
+    "feeds_successful": 116,
+    "feeds_failed": 108,
+    "gdelt_articles": 0,
     "telegram_posts": 0,
     "bakers_active": [],
     "swarm_debate_status": "DEAKTIVIERT",
     "synthesizer_status": "DEAKTIVIERT",
     "haiku_status": "DEAKTIVIERT",
-    "opensky_status": "SUCCESS (6 Signale)",
+    "opensky_status": "SUCCESS (7 Signale)",
     "graph_merge_status": "SUCCESS (0 Nodes)",
     "llm_enabled": false,
     "llm_status": "DEAKTIVIERT",
@@ -231,7 +238,7 @@
     "defcon_now": null,
     "nodes_prev": 0,
     "nodes_now": 0,
-    "hotspots_now": 6,
+    "hotspots_now": 7,
     "summary": "Keine wesentliche Änderung zur Vortageslage."
   }
 }
