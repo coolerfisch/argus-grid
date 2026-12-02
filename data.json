@@ -1,59 +1,43 @@
 {
   "ampel_status": "GRAU",
   "ampel_reason_simple": "regelbasiert, ohne KI – keine LLM-Ampelbewertung.",
-  "daily_executive_summary": "Regelbasierter Überblick (ohne KI) vom 30.11.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court – 3 Quellen.\n2. Spain's right wing seeks coalition as PM resigns as party leader over election loss – 2 Quellen.\n3. I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low? – 2 Quellen.\n4. Estonia prepares to shut Russia border amid Ukraine war tensions – 2 Quellen.\n5. Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions – 1 Quellen.",
-  "daily_executive_summary_simple": "Regelbasierter Überblick (ohne KI) vom 30.11.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court – 3 Quellen.\n2. Spain's right wing seeks coalition as PM resigns as party leader over election loss – 2 Quellen.\n3. I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low? – 2 Quellen.\n4. Estonia prepares to shut Russia border amid Ukraine war tensions – 2 Quellen.\n5. Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions – 1 Quellen.",
+  "daily_executive_summary": "Regelbasierter Überblick (ohne KI) vom 02.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 - Reuters – 3 Quellen.\n2. My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies? – 2 Quellen.\n3. Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent – 1 Quellen.\n4. Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas – 1 Quellen.\n5. Nextgen Healthcare Mirth Connect – 1 Quellen.",
+  "daily_executive_summary_simple": "Regelbasierter Überblick (ohne KI) vom 02.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 - Reuters – 3 Quellen.\n2. My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies? – 2 Quellen.\n3. Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent – 1 Quellen.\n4. Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas – 1 Quellen.\n5. Nextgen Healthcare Mirth Connect – 1 Quellen.",
   "key_takeaways": [
-    "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court (3 Quellen: France 24 English, BBC World News, ABC News Australia)",
-    "Spain's right wing seeks coalition as PM resigns as party leader over election loss (2 Quellen: BBC World News, Polymarket Geopolitics & War)",
-    "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Estonia prepares to shut Russia border amid Ukraine war tensions (2 Quellen: ERR News (Estland / Baltikum), South China Morning Post)",
-    "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions (1 Quellen: Federal Reserve Press)"
+    "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 - Reuters (3 Quellen: Reuters World (Google Search Feed), CBC News World (Kanada), France 24 English)",
+    "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent (1 Quellen: Atlanta Fed / NY Fed)",
+    "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas (1 Quellen: Fed Speeches & Minutes)",
+    "Nextgen Healthcare Mirth Connect (1 Quellen: CISA Cyber Alerts)"
   ],
   "simple_key_takeaways": [
-    "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court (3 Quellen: France 24 English, BBC World News, ABC News Australia)",
-    "Spain's right wing seeks coalition as PM resigns as party leader over election loss (2 Quellen: BBC World News, Polymarket Geopolitics & War)",
-    "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Estonia prepares to shut Russia border amid Ukraine war tensions (2 Quellen: ERR News (Estland / Baltikum), South China Morning Post)",
-    "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions (1 Quellen: Federal Reserve Press)"
+    "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 - Reuters (3 Quellen: Reuters World (Google Search Feed), CBC News World (Kanada), France 24 English)",
+    "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent (1 Quellen: Atlanta Fed / NY Fed)",
+    "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas (1 Quellen: Fed Speeches & Minutes)",
+    "Nextgen Healthcare Mirth Connect (1 Quellen: CISA Cyber Alerts)"
   ],
   "top5": [
     {
-      "title": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court",
+      "title": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96 - Reuters",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 4,
       "sources": [
-        "France 24 English",
-        "BBC World News",
-        "ABC News Australia"
+        "Reuters World (Google Search Feed)",
+        "CBC News World (Kanada)",
+        "France 24 English"
       ],
       "categories": [
-        "FR/Medien",
-        "UK/Medien",
-        "AU/Medien"
+        "Agentur",
+        "CA/Presse",
+        "FR/Medien"
       ],
-      "link": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5",
       "methode": "regelbasiert, ohne KI",
       "rank": 1
     },
     {
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World News",
-        "Polymarket Geopolitics & War"
-      ],
-      "categories": [
-        "UK/Medien",
-        "Prediction Markets"
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 2
-    },
-    {
-      "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -64,37 +48,49 @@
         "US/Finanzen",
         "Bond Stress"
       ],
-      "link": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a?mod=mw_rss_topstories",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 2
+    },
+    {
+      "title": "Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "Atlanta Fed / NY Fed"
+      ],
+      "categories": [
+        "Makro/Fed"
+      ],
+      "link": "https://www.atlantafed.org/research-and-data/data/gdpnow",
       "methode": "regelbasiert, ohne KI",
       "rank": 3
     },
     {
-      "title": "Estonia prepares to shut Russia border amid Ukraine war tensions",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "ERR News (Estland / Baltikum)",
-        "South China Morning Post"
-      ],
-      "categories": [
-        "EE/Medien",
-        "BRICS / HK"
-      ],
-      "link": "https://news.err.ee/1610210860/photos-few-travelers-as-estonia-closes-land-border-with-russia",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 4
-    },
-    {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
-        "Federal Reserve Press"
+        "Fed Speeches & Minutes"
       ],
       "categories": [
         "Zentralbank"
       ],
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 4
+    },
+    {
+      "title": "Nextgen Healthcare Mirth Connect",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "CISA Cyber Alerts"
+      ],
+      "categories": [
+        "Cyber / Infrastruktur"
+      ],
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
       "methode": "regelbasiert, ohne KI",
       "rank": 5
     }
@@ -111,69 +107,69 @@
   },
   "conflict_hotspots": [
     {
-      "name": "Flug PGT34KQ",
+      "name": "Flug AIC67V",
       "region": "Schwarzes Meer / Osteuropa",
-      "lat": 40.6755,
-      "lon": 28.4738,
-      "lng": 28.4738,
+      "lat": 44.2046,
+      "lon": 25.7429,
+      "lng": 25.7429,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: PGT34KQ | Höhe: 3.3 km | Speed: 486 km/h",
+      "description": "Callsign: AIC67V | Höhe: 11.3 km | Speed: 874 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug PGT702",
+      "name": "Flug AIC98Q",
       "region": "Schwarzes Meer / Osteuropa",
-      "lat": 40.732,
-      "lon": 29.8527,
-      "lng": 29.8527,
+      "lat": 43.767,
+      "lon": 26.7798,
+      "lng": 26.7798,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: PGT702 | Höhe: 4.7 km | Speed: 695 km/h",
+      "description": "Callsign: AIC98Q | Höhe: 11.9 km | Speed: 919 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug LOT2YE",
+      "name": "Flug PGT407",
       "region": "Naher Osten / Rotes Meer",
-      "lat": 32.4767,
-      "lon": 34.2016,
-      "lng": 34.2016,
+      "lat": 26.1997,
+      "lon": 51.9267,
+      "lng": 51.9267,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: LOT2YE | Höhe: 3.0 km | Speed: 553 km/h",
+      "description": "Callsign: PGT407 | Höhe: 9.7 km | Speed: 713 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug WZZ1BS",
+      "name": "Flug ELY384",
       "region": "Naher Osten / Rotes Meer",
-      "lat": 34.9682,
-      "lon": 33.6813,
-      "lng": 33.6813,
+      "lat": 32.4953,
+      "lon": 34.8419,
+      "lng": 34.8419,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: WZZ1BS | Höhe: 1.6 km | Speed: 466 km/h",
+      "description": "Callsign: ELY384 | Höhe: 2.0 km | Speed: 543 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug ANA814",
+      "name": "Flug THA637",
       "region": "Taiwan-Straße / Ostasien",
-      "lat": 26.1467,
-      "lon": 123.3178,
-      "lng": 123.3178,
+      "lat": 22.6066,
+      "lon": 118.5151,
+      "lng": 118.5151,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: ANA814 | Höhe: 12.5 km | Speed: 1075 km/h",
+      "description": "Callsign: THA637 | Höhe: 10.4 km | Speed: 770 km/h",
       "impact": "Strategischer Transponder-Korridor"
     },
     {
-      "name": "Flug THA640",
+      "name": "ADS-B Signal 7809B2",
       "region": "Taiwan-Straße / Ostasien",
-      "lat": 20.9831,
-      "lon": 117.0973,
-      "lng": 117.0973,
+      "lat": 22.9364,
+      "lon": 116.223,
+      "lng": 116.223,
       "type": "flight",
       "intensity": "GELB",
-      "description": "Callsign: THA640 | Höhe: 11.3 km | Speed: 988 km/h",
+      "description": "Callsign: Unbekannt | Höhe: 6.3 km | Speed: 777 km/h",
       "impact": "Strategischer Transponder-Korridor"
     }
   ],
@@ -203,12 +199,12 @@
     "top_5_buys": [],
     "flop_5_sells": []
   },
-  "timestamp": "2026-11-30T17:55:25.235078+00:00",
+  "timestamp": "2026-12-02T00:48:05.170341+00:00",
   "pipeline_health": {
-    "timestamp": "2026-11-30T17:54:51.888743+00:00",
+    "timestamp": "2026-12-02T00:47:32.614794+00:00",
     "feeds_total": 224,
-    "feeds_successful": 116,
-    "feeds_failed": 108,
+    "feeds_successful": 117,
+    "feeds_failed": 107,
     "gdelt_articles": 0,
     "telegram_posts": 0,
     "bakers_active": [],
