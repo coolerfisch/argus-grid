@@ -1,6 +1,6 @@
-# 📡 ARGUS GRID // Vollständiges Quellverzeichnis (140+ Feeds)
+# 📡 ARGUS GRID // Vollständiges Quellverzeichnis (162 Feeds, Stand 02.12.2026)
 
-Um eine lückenlose, neutrale und unvoreingenommene Lagebeurteilung (**No-Bias Policy**) zu gewährleisten, speist sich die Pipeline aus einem ausbalancierten Netzwerk aus **140+ internationalen Primärquellen**.
+Um eine lückenlose, neutrale und unvoreingenommene Lagebeurteilung (**No-Bias Policy**) zu gewährleisten, speist sich die Pipeline aus einem ausbalancierten Netzwerk aus **162 internationalen Primärquellen**. Die verbindliche Feed-Liste steht in `sources.py`. Am 02.12.2026 wurden 62 dauerhaft tote Quellen entfernt (HTTP 404 sowie SSL-Fehler und leere Feeds, jeweils zweimal geprüft); die Einträge zum Wiederaufnehmen stehen in `sources_entfernt.py`.
 
 Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizielle Regierungs- und Zentralbankdaten, OSINT-Satellitenanalysen, Migrations-Tracking sowie alternative Medien.
 
@@ -9,7 +9,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 ## 🇺🇸 1. USA: Politisches Spektrum & Finanzen
 | Quelle / Portal | Kategorie | Politische Ausrichtung / Fokus | RSS-Endpoint |
 | :--- | :--- | :--- | :--- |
-| **CNN World** | US/Politik | US-Left-Liberal | `http://rss.cnn.com/rss/edition.rss` |
 | **MSNBC / NBC News** | US/Politik | US-Left-Liberal | `https://feeds.nbcnews.com/nbcnews/public/news` |
 | **New York Times World** | US/Presse | US-Left-Liberal | `https://rss.nytimes.com/services/xml/rss/nyt/World.xml` |
 | **Fox News Latest** | US/Politik | US-Conservative | `https://moxie.foxnews.com/google-publisher/latest.xml` |
@@ -17,7 +16,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | **The Washington Times** | US/Politik | US-Conservative | `https://www.washingtontimes.com/rss/headlines/news/` |
 | **Wall Street Journal** | US/Finanzen | US-Conservative / Business | `https://news.google.com/rss/search?q=when:24h+site:wsj.com` |
 | **Reason Magazine** | US/Debatte | US-Libertarian | `https://reason.com/feed/` |
-| **Bloomberg Markets** | US/Finanzen | Center-Liberal / Financial | `https://news.google.com/rss/search?q=when:24h+site:bloomberg.com` |
 
 ---
 
@@ -40,7 +38,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | :--- | :--- | :--- | :--- |
 | **The Guardian World** | UK/Presse | UK-Left-Liberal | `https://www.theguardian.com/world/rss` |
 | **The Telegraph** | UK/Presse | UK-Conservative | `https://news.google.com/rss/search?q=when:24h+site:telegraph.co.uk` |
-| **The Spectator** | UK/Debatte | UK-Conservative | `https://www.spectator.co.uk/feed/` |
 | **BBC World News** | UK/Medien | Mainstream-Center | `http://feeds.bbci.co.uk/news/world/rss.xml` |
 | **Financial Times** | UK/Finanzen | Center-Liberal / Markets | `https://news.google.com/rss/search?q=when:24h+site:ft.com` |
 
@@ -49,20 +46,14 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 ## 🏛️ 4. Zentralbanken, Regierungen & Staatliche Stellen
 | Quelle / Portal | Kategorie | Fokus | RSS-Endpoint |
 | :--- | :--- | :--- | :--- |
-| **Federal Reserve Press** | Zentralbank | Offizielle US-Geldpolitik | `https://www.federalreserve.gov/feeds/press_all.xml` |
 | **Fed Speeches & Minutes** | Zentralbank | Reden & Sitzungsprotokolle | `https://www.federalreserve.gov/feeds/speeches.xml` |
 | **EZB (Europ. Zentralbank)** | Zentralbank | Offizielle EU-Geldpolitik | `https://www.ecb.europa.eu/rss/press.html` |
 | **Bank of England (BoE)** | Zentralbank | UK Geldpolitik | `https://www.bankofengland.co.uk/rss/news` |
-| **People's Bank of China** | Zentralbank | China Geldpolitik / BRICS | `https://news.google.com/rss/search?q=when:7d+PBOC` |
-| **Bank of Japan (BoJ)** | Zentralbank | Japan Geldpolitik | `https://news.google.com/rss/search?q=when:7d+Bank+of+Japan` |
 | **Atlanta Fed / NY Fed** | Makro/Fed | GDPNow Prognosen | `https://news.google.com/rss/search?q=when:7d+GDPNow` |
-| **BIS (Bank f. Intl. Zahl.)** | Zentralbank | Globale Finanzstabilität | `https://www.bis.org/doclist/all.rss` |
 | **IWF (IMF News)** | Intl. Org | Weltwirtschaft & Kredite | `https://www.imf.org/en/News/rss` |
-| **Weltbank News** | Intl. Org | Entwicklungsökonomie | `https://www.worldbank.org/en/news/rss` |
 | **OECD Newsroom** | Intl. Org | Industrienationen Makro | `https://www.oecd.org/newsroom/index.xml` |
 | **EU-Kommission Press** | Regierung/EU | EU-Gesetzgebung & Sanktionen | `https://ec.europa.eu/commission/presscorner/api/rss` |
 | **Europäischer Rat** | Regierung/EU | EU-Gipfelergebnisse | `https://www.consilium.europa.eu/en/rss/` |
-| **White House Briefing** | Regierung | US-Exekutive Statements | `https://www.whitehouse.gov/briefing-room/feed/` |
 | **US Dept of State** | Diplomatie | US-Außenpolitik | `https://www.state.gov/rss-feed/press-releases/feed/` |
 | **Schweizer Bundesrat** | Regierung | CH-Regierungsmeldungen | `https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.rss.html` |
 
@@ -74,15 +65,12 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | **UNHCR Press Releases** | UNHCR | Globale Flüchtlingszahlen | `https://news.google.com/rss/search?q=when:7d+site:unhcr.org` |
 | **IOM DTM Tracking** | IOM | Migration Tracking Matrix | `https://news.google.com/rss/search?q=when:7d+site:iom.int` |
 | **ReliefWeb UN OCHA** | Humanitär | Akute Krisen & Vertreibung | `https://reliefweb.int/updates/rss.xml` |
-| **Frontex Alerts** | Grenzen | EU-Außengrenzen Routen | `https://news.google.com/rss/search?q=when:7d+Frontex` |
 
 ---
 
 ## 📊 6. Energie, Rohstoffe, Logistik & Anleihestress
 | Quelle / Portal | Kategorie | Fokus | RSS-Endpoint |
 | :--- | :--- | :--- | :--- |
-| **EIA Petroleum Report** | Energie | US-Öllagerbestände | `https://news.google.com/rss/search?q=when:7d+site:eia.gov` |
-| **IEA Oil Reports** | Energie | Internationale Energieagentur | `https://news.google.com/rss/search?q=when:7d+site:iea.org` |
 | **OPEC Monthly Report** | Energie | Förderquoten & Ölmarkt | `https://news.google.com/rss/search?q=when:7d+OPEC` |
 | **Baker Hughes Rig Count** | Energie | Aktive Ölbohrinseln | `https://news.google.com/rss/search?q=when:7d+Baker+Hughes` |
 | **AGSI+ Gas Storage** | Energie | Europäische Gasspeicher | `https://news.google.com/rss/search?q=when:7d+Gas+Infrastructure+Europe` |
@@ -98,12 +86,7 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | Quelle / Portal | Kategorie | Fokus | RSS-Endpoint |
 | :--- | :--- | :--- | :--- |
 | **Oryx Blog** | OSINT / Militär | Verifizierte Materialverluste | `https://www.oryxspioenkop.com/feeds/posts/default` |
-| **Perun / Covert Cabal** | OSINT / Analyse | Rüstungs- & Depot-Analysen | `https://news.google.com/rss/search?q=when:7d+Perun+defense` |
 | **Lloyd's List** | Schifffahrt | Maritime Risiken & Kaskoversicherung | `https://news.google.com/rss/search?q=when:7d+Lloyds+List` |
-| **MarineTraffic Blog** | Marine OSINT | AIS Schiffsbewegungen | `https://www.marinetraffic.com/blog/feed/` |
-| **NASA FIRMS Hazards** | Satellit | Satelliten-Brand- & Wärmebilder | `https://earthobservatory.nasa.gov/feeder/natural_hazards.rss` |
-| **USGS Earthquakes** | Seismik | Erdbeben-Frühwarnung (M5.5+) | `https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/5.5_day.atom` |
-| **GDACS Disaster Alerts** | Warnsystem | UN Disaster Coordination | `https://www.gdacs.org/xml/rss.xml` |
 | **ISW (Study of War)** | Militäranalyse | Tägliche Frontlagenberichte | `https://www.understandingwar.org/rss.xml` |
 | **US Naval Institute** | Marine OSINT | US-Flottenbewegungen | `https://news.usni.org/feed` |
 | **Naval News** | Schifffahrt | Marine- & U-Boot-Strategien | `https://www.navalnews.com/feed/` |
@@ -111,14 +94,12 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | **Bellingcat** | OSINT / Satellit | Verifizierte Geolocation-OSINT | `https://www.bellingcat.com/feed/` |
 | **Critical Threats** | Militäranalyse | Bedrohungsanalysen Nahost/Afrika | `https://news.google.com/rss/search?q=when:7d+Critical+Threats` |
 | **CISA Cyber Alerts** | Cyber / Infrastruktur | US Cybersecurity Warnings | `https://www.cisa.gov/cybersecurity-advisories/all.xml` |
-| **CERT-EU** | Cyber / Infrastruktur | EU Cyber-Bedrohungslage | `https://cert.europa.eu/publications/warnings/feed.xml` |
 | **Dark Reading** | Cyber | IT-Sicherheitsvorfälle | `https://www.darkreading.com/rss.xml` |
 | **Submarine Telecoms** | Infrastruktur | Seekabel-Sicherheit & Schäden | `https://subtelforum.com/feed/` |
 | **Offshore Energy** | Infrastruktur | Off-Shore Energieanlagen | `https://www.offshore-energy.biz/feed/` |
 | **UKMTO Operations** | Schifffahrt | Vorfälle im Roten Meer / Hormus | `https://news.google.com/rss/search?q=when:24h+UKMTO` |
 | **gCaptain Maritime** | Schifffahrt | Handelsmarine & Havarien | `https://gcaptain.com/feed/` |
 | **Splash247 Shipping** | Schifffahrt | Reeder- & Containerdaten | `https://splash247.com/feed/` |
-| **Maritime Executive** | Schifffahrt | Maritime Wirtschaft | `https://maritime-executive.com/rss` |
 | **Flightradar24 Blog** | Luftfahrt OSINT | Flugumleitungen & Luftraumschließungen | `https://www.flightradar24.com/blog/feed/` |
 | **Aviation Safety Net** | Luftfahrt | NOTAMs & Flugsicherheit | `https://news.google.com/rss/search?q=when:7d+Aviation+Safety+Network` |
 | **GPSJam / EW Alerts** | EW / Luftfahrt | Elektronische Kampfführung & Jamming | `https://news.google.com/rss/search?q=when:24h+GPS+jamming` |
@@ -133,14 +114,11 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | **Agence France-Presse** | Agentur | Globale Nachrichten (AFP) | `https://news.google.com/rss/search?q=when:24h+source:AFP` |
 | **Xinhua / Global Times** | BRICS | Offizielle Sichtweise Chinas | `https://news.google.com/rss/search?q=when:24h+site:xinhuanet.com` |
 | **IRNA / Anadolu Agency** | BRICS | Nahost- & Türkei-Perspektive | `https://news.google.com/rss/search?q=when:24h+site:irna.ir` |
-| **Kyodo News** | Agentur | Asien-Pazifik Perspektive | `https://english.kyodonews.net/rss/news.xml` |
 | **Kremlin News** | BRICS / RU | Offizielle Verlautbarungen Moskau | `http://en.kremlin.ru/rss/news` |
-| **Russ. Aussenministerium** | Diplomatie | Russische Diplomatie (MID) | `https://news.google.com/rss/search?q=when:7d+MID+Russia` |
 | **Chin. Aussenministerium** | Diplomatie | Chinesische Diplomatie (FMPRC) | `https://www.fmprc.gov.cn/eng/zxmz/rss.xml` |
 | **Indisches Außenmin.** | BRICS / IN | Indische Außenpolitik (MEA) | `https://news.google.com/rss/search?q=when:7d+site:mea.gov.in` |
 | **CGTN World** | BRICS | Chinesisches Auslandsfernsehen | `https://www.cgtn.com/xml/rss/news.xml` |
 | **TASS World** | BRICS | Russische Staatsagentur | `https://tass.com/rss/v2.xml` |
-| **Economic Times India** | BRICS / IN | Indiens Wirtschaft & Rüstung | `https://economictimes.indiatimes.com/rssfeeds/12216583.cms` |
 | **Al Jazeera** | BRICS / Arabisch | Arabische & Globale Perspektive | `https://www.aljazeera.com/xml/rss/all.xml` |
 | **South China Morning Post**| BRICS / HK | Geopolitik Asien | `https://www.scmp.com/rss/91/feed` |
 | **The Cradle** | Alternative | Nahost Geopolitik | `https://thecradle.co/feed` |
@@ -152,7 +130,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | Quelle / Portal | Kategorie | Fokus | RSS-Endpoint |
 | :--- | :--- | :--- | :--- |
 | **Quincy Institute** | Think Tank | Realistische Außenpolitik | `https://quincyinst.org/feed/` |
-| **Carnegie Endowment** | Think Tank | Geopolitische Studien | `https://carnegieendowment.org/rss/solr.xml` |
 | **Chatham House** | Think Tank | Royal Institute of Intl Affairs | `https://www.chathamhouse.org/rss.xml` |
 | **Bruegel** | Think Tank/EU | EU Wirtschaftspolitik | `https://www.bruegel.org/rss.xml` |
 | **CSIS Org** | Think Tank | Center for Strat. & Intl Studies | `https://www.csis.org/nerve/rss` |
@@ -170,7 +147,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 ## 💬 10. Reddit Community OSINT Feeds
 | Quelle / Portal | Kategorie | Fokus | RSS-Endpoint |
 | :--- | :--- | :--- | :--- |
-| **r/geopolitics** | Community | Geopolitische Debatten | `https://www.reddit.com/r/geopolitics/.rss` |
 | **r/OSINT** | Community | OSINT Methoden & Funde | `https://www.reddit.com/r/OSINT/.rss` |
 | **r/CredibleDefense** | Community | Militärstrategie & Analyse | `https://www.reddit.com/r/CredibleDefense/.rss` |
 | **r/LessCredibleDefence**| Community | Rüstungs- & Verteidigungstalk | `https://www.reddit.com/r/LessCredibleDefence/.rss` |
@@ -192,7 +168,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | **ZeroHedge** | Alternativ | Konträre Finanz- & Geopolitik | `http://feeds.feedburner.com/zerohedge/feed` |
 | **The Intercept** | Investigativ | US-Enthüllungsjournalismus | `https://theintercept.com/feed/` |
 | **The Grayzone** | Investigativ | Anti-Hegemoniale Perspektive | `https://thegrayzone.com/feed/` |
-| **Republik (Schweiz)** | Investigativ | Unabhängiger Schweizer Journalismus | `https://www.republik.ch/feed` |
 | **MintPress News** | Alternativ | Kritische Auslandsberichterstattung | `https://www.mintpressnews.com/feed/` |
 | **UnHerd** | Debatte | Konträre Debatten aus UK | `https://unherd.com/feed/` |
 | **Antiwar.com** | Friedenspolitik | Non-Interventionistische Perspektive | `https://www.antiwar.com/blog/feed/` |
@@ -202,9 +177,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | **Telepolis** | Magazin DE | Digitalisierung & Geopolitik | `https://www.telepolis.de/news-atom.xml` |
 | **Tichys Einblick** | Debatte DE | Konservative Debatte DE | `https://www.tichyseinblick.de/feed/` |
 | **Overton Magazin** | Geopolitik DE | Unabhängige Analysen DE | `https://overton-magazin.de/feed/` |
-| **Multipolar Magazin** | Geopolitik DE | Multipolare Weltordnung DE | `https://multipolar-magazin.de/feed` |
 | **Manova / Rubikon** | Alternativ DE | Gesellschafts- & Medienkritik | `https://www.manova.news/artikel.rss` |
-| **Berliner Tageszeitung**| Medien DE | Unabhängige Nachrichten DE | `https://www.berlinertageszeitung.de/feed` |
 | **Hintergrund Magazin** | Geopolitik DE | Internationale Politik DE | `https://www.hintergrund.de/feed/` |
-| **Moon of Alabama** | Militär-Blog | Detaillierte Frontanalysen | `https://www.moonofalabama.org/index.rdf` |
 | **Caitlin Johnstone** | Kolumne | Unabhängige Geopolitik-Analysen | `https://caitlinjohnstone.com.au/feed/` |
