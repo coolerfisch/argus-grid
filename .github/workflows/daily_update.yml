@@ -2,7 +2,8 @@ name: ARGUS GRID Daily Update
 
 on:
   schedule:
-    - cron: '0 6 * * *'   # Läuft 1x täglich um 06:00 UTC
+    - cron: '17 3 * * *'   # 03:17 UTC (04:17 MEZ): GitHub verzögert Läufe zur vollen Stunde oft um Stunden
+    - cron: '47 4 * * *'   # 04:47 UTC: zweiter Versuch, falls der erste ausfällt (Lauf ist idempotent)
   workflow_dispatch:       # Manueller Start-Button bleibt aktiv
 
 jobs:
