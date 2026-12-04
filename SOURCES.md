@@ -1,6 +1,6 @@
-# 📡 ARGUS GRID // Vollständiges Quellverzeichnis (162 Feeds, Stand 02.12.2026)
+# 📡 ARGUS GRID // Vollständiges Quellverzeichnis (164 Feeds, Stand 04.12.2026)
 
-Um eine lückenlose, neutrale und unvoreingenommene Lagebeurteilung (**No-Bias Policy**) zu gewährleisten, speist sich die Pipeline aus einem ausbalancierten Netzwerk aus **162 internationalen Primärquellen**. Die verbindliche Feed-Liste steht in `sources.py`. Am 02.12.2026 wurden 62 dauerhaft tote Quellen entfernt (HTTP 404 sowie SSL-Fehler und leere Feeds, jeweils zweimal geprüft); die Einträge zum Wiederaufnehmen stehen in `sources_entfernt.py`.
+Um eine lückenlose, neutrale und unvoreingenommene Lagebeurteilung (**No-Bias Policy**) zu gewährleisten, speist sich die Pipeline aus einem ausbalancierten Netzwerk aus **162 internationalen Primärquellen**. Die verbindliche Feed-Liste steht in `sources.py`. Am 02.12.2026 wurden 62 dauerhaft tote Quellen entfernt (HTTP 404 sowie SSL-Fehler und leere Feeds, jeweils zweimal geprüft). Am 04.12.2026 wurden „Federal Reserve Press“ und „Economic Times India“ wieder aufgenommen (Martin, Entscheidungsliste 18:35), weil beide wieder einen Feed liefern. Damit sind 60 Quellen entfernt; die Einträge zum Wiederaufnehmen stehen in `sources_entfernt.py`.
 
 Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizielle Regierungs- und Zentralbankdaten, OSINT-Satellitenanalysen, Migrations-Tracking sowie alternative Medien.
 
@@ -46,6 +46,7 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 ## 🏛️ 4. Zentralbanken, Regierungen & Staatliche Stellen
 | Quelle / Portal | Kategorie | Fokus | RSS-Endpoint |
 | :--- | :--- | :--- | :--- |
+| **Federal Reserve Press** | Zentralbank | Offizielle US-Geldpolitik | `https://www.federalreserve.gov/feeds/press_all.xml` |
 | **Fed Speeches & Minutes** | Zentralbank | Reden & Sitzungsprotokolle | `https://www.federalreserve.gov/feeds/speeches.xml` |
 | **EZB (Europ. Zentralbank)** | Zentralbank | Offizielle EU-Geldpolitik | `https://www.ecb.europa.eu/rss/press.html` |
 | **Bank of England (BoE)** | Zentralbank | UK Geldpolitik | `https://www.bankofengland.co.uk/rss/news` |
@@ -119,6 +120,7 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | **Indisches Außenmin.** | BRICS / IN | Indische Außenpolitik (MEA) | `https://news.google.com/rss/search?q=when:7d+site:mea.gov.in` |
 | **CGTN World** | BRICS | Chinesisches Auslandsfernsehen | `https://www.cgtn.com/xml/rss/news.xml` |
 | **TASS World** | BRICS | Russische Staatsagentur | `https://tass.com/rss/v2.xml` |
+| **Economic Times India** | BRICS / IN | Indiens Wirtschaft & Rüstung | `https://economictimes.indiatimes.com/rssfeeds/12216583.cms` |
 | **Al Jazeera** | BRICS / Arabisch | Arabische & Globale Perspektive | `https://www.aljazeera.com/xml/rss/all.xml` |
 | **South China Morning Post**| BRICS / HK | Geopolitik Asien | `https://www.scmp.com/rss/91/feed` |
 | **The Cradle** | Alternative | Nahost Geopolitik | `https://thecradle.co/feed` |

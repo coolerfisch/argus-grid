@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Quellen, die am 02.12.2026 als dauerhaft tot aus sources.py genommen wurden.
 
+Nachtrag 04.12.2026 (Martin, Entscheidungsliste 18:35): „Federal Reserve Press“ und
+„Economic Times India“ sind wieder in sources.py; hier stehen noch 60 Einträge.
+
 Kriterium: HTTP 404, oder SSL-Fehler bzw. leerer Feed bei zwei aufeinanderfolgenden Abrufen.
 Feeds mit HTTP 403, Reddit-429 und HTTP 500 bleiben in sources.py (meist vorübergehend).
 
@@ -25,7 +28,6 @@ ENTFERNT = [
     {"name": "El Universal (Mexiko)", "url": "https://www.eluniversal.com.mx/rss/mundo.xml", "cat": "MX/Presse", "weight": 0.8, "bias": "MX-CENTER", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
     {"name": "Eurasianet (Zentralasien/Kaukasus)", "url": "https://eurasianet.org/feed", "cat": "Zentralasien", "weight": 0.85, "bias": "INDEPENDENT-ANALYTICAL", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
     {"name": "FAO News & Press Releases", "url": "https://www.fao.org/news/rss-feed/en/", "cat": "Agrar", "weight": 0.95, "bias": "OFFIZIELL", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
-    {"name": "Federal Reserve Press", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "cat": "Zentralbank", "weight": 1.0, "bias": "OFFIZIELL", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
     {"name": "Focus Taiwan (CNA)", "url": "https://focustaiwan.tw/rss/news.xml", "cat": "TW/Presse", "weight": 0.9, "bias": "TW-CENTER", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
     {"name": "Frontex Alerts", "url": "https://www.frontex.europa.eu/news/rss/", "cat": "Grenzen", "weight": 0.9, "bias": "OFFIZIELL", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
     {"name": "IEA Oil Reports", "url": "https://www.iea.org/rss/news", "cat": "Energie", "weight": 0.95, "bias": "OFFIZIELL", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
@@ -59,7 +61,6 @@ ENTFERNT = [
     {"name": "Severe Weather Europe", "url": "https://www.severeweather.eu/feed/", "cat": "Wetter/OSINT", "weight": 0.9, "bias": "METEO-ANALYSIS", "grund": "SSLError", "entfernt_am": "2026-12-02"},
     {"name": "VRT NWS (Belgien)", "url": "https://rss.vrt.be/vrtnws_buitenland.xml", "cat": "BE/Medien", "weight": 0.85, "bias": "BE-CENTER", "grund": "SSLError", "entfernt_am": "2026-12-02"},
     {"name": "Bloomberg Markets (CNBC Alt)", "url": "https://search.cnbc.com/rs/search/combinedAsset/rss.xml?partnerId=wrss01&id=10000664", "cat": "US/Finanzen", "weight": 0.95, "bias": "CENTER-LIBERAL", "grund": "leer/kein Feed", "entfernt_am": "2026-12-02"},
-    {"name": "Economic Times India", "url": "https://economictimes.indiatimes.com/rssfeeds/12216583.cms", "cat": "BRICS / IN", "weight": 0.85, "bias": "BRICS-INDIA", "grund": "leer/kein Feed", "entfernt_am": "2026-12-02"},
     {"name": "GDACS Disaster Alerts", "url": "https://www.gdacs.org/xml/rss.xml", "cat": "Warnsystem", "weight": 0.95, "bias": "OFFIZIELL", "grund": "leer/kein Feed", "entfernt_am": "2026-12-02"},
     {"name": "ISS Africa (Security Studies)", "url": "https://issafrica.org/rss/all", "cat": "AF/ThinkTank", "weight": 0.9, "bias": "VERIFIED-ANALYSIS", "grund": "leer/kein Feed", "entfernt_am": "2026-12-02"},
     {"name": "MarineTraffic Blog", "url": "https://www.marinetraffic.com/blog/feed/", "cat": "Marine OSINT", "weight": 0.85, "bias": "MARITIME", "grund": "leer/kein Feed", "entfernt_am": "2026-12-02"},

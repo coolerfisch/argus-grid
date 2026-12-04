@@ -222,6 +222,7 @@ SOURCES = [
     # ==========================================
     # 🏛️ 26. ZENTRALBANKEN, REGIERUNGEN & STAATLICHE STELLEN
     # ==========================================
+    {"name": "Federal Reserve Press", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "cat": "Zentralbank", "weight": 1.00, "bias": "OFFIZIELL"},
     {"name": "Fed Speeches & Minutes", "url": "https://www.federalreserve.gov/feeds/speeches.xml", "cat": "Zentralbank", "weight": 1.00, "bias": "OFFIZIELL"},
     {"name": "Atlanta Fed / NY Fed", "url": "https://www.atlantafed.org/rss/gdpnow", "cat": "Makro/Fed", "weight": 0.95, "bias": "OFFIZIELL"},
     {"name": "EZB (Europ. Zentralbank)", "url": "https://www.ecb.europa.eu/rss/press.html", "cat": "Zentralbank", "weight": 1.00, "bias": "OFFIZIELL"},
@@ -291,6 +292,7 @@ SOURCES = [
     {"name": "Kremlin News", "url": "http://en.kremlin.ru/rss/news", "cat": "BRICS / RU", "weight": 0.85, "bias": "BRICS-RUSSIA"},
     {"name": "CGTN World", "url": "https://www.cgtn.com/xml/rss/news.xml", "cat": "BRICS", "weight": 0.80, "bias": "BRICS-CHINA"},
     {"name": "TASS World", "url": "https://tass.com/rss/v2.xml", "cat": "BRICS", "weight": 0.80, "bias": "BRICS-RUSSIA"},
+    {"name": "Economic Times India", "url": "https://economictimes.indiatimes.com/rssfeeds/12216583.cms", "cat": "BRICS / IN", "weight": 0.85, "bias": "BRICS-INDIA"},
     {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "cat": "BRICS / Arabisch", "weight": 0.85, "bias": "MIDDLEEAST-GLOBAL"},
     {"name": "South China Morning Post", "url": "https://www.scmp.com/rss/91/feed", "cat": "BRICS / HK", "weight": 0.85, "bias": "BRICS-ASIA"},
     {"name": "The Cradle", "url": "https://thecradle.co/feed", "cat": "Alternative", "weight": 0.80, "bias": "MIDDLEEAST-ALTERNATIVE"},
