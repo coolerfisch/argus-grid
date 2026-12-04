@@ -718,11 +718,11 @@
     </div>
 
     <div class="section">
-      <div class="section-label">Schwarm-Debatte</div>
+      <div class="section-label">Analyse-Text</div>
       <div class="debate-wrap">
         <div class="debate-header">
-          <span class="label">Kreuzprüfung · Fingerklopfen</span>
-          <span class="models" id="debate-models">Multi-LLM</span>
+          <span class="label">Methode</span>
+          <span class="models" id="debate-models">regelbasiert, ohne KI</span>
         </div>
         <div id="swarm-visual-box" class="debate-body">…</div>
       </div>
@@ -916,7 +916,7 @@ function exportBriefing() {
     lines.push(`${i + 1}. ${cleanText(t)}`);
   });
   lines.push('', `## Geoscore: ${d.overall_geoscore || '—'} | DEFCON ${d.defcon_level || '—'}`);
-  lines.push('', '## Schwarm-Debatte', '', cleanText(d.game_theory_analysis || '—'));
+  lines.push('', '## Analyse-Text', '', cleanText(d.game_theory_analysis || '—'));
   if (d.delta && d.delta.has_previous) {
     lines.push('', '## Delta zur Vortageslage', d.delta.summary);
   }

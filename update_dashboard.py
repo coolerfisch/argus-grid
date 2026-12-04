@@ -6,7 +6,8 @@ Multi-Source Data Ingestion Engine:
 2. GDELT Project DOC 2.0 Real-Time Event Stream
 3. Telegram Public OSINT Channel Stream (t.me/s/ Scraping)
 4. OpenSky Network Live ADS-B Military Tracking
-5. Multi-LLM Swarm (Groq, DeepSeek, Qwen/Grok, Mistral, Haiku) – standardmäßig deaktiviert (LLM_ENABLED=false)
+5. Optional: ein lokales Open-Source-LLM über Ollama (OLLAMA_MODEL, Standard qwen2.5:3b) –
+   standardmäßig deaktiviert (LLM_ENABLED=false), keine Cloud- oder Bezahl-API
 6. Regelbasiertes Top 5 aus Feed-Titeln (Häufung über Quellen), ohne KI
 7. Robust Deep Object Normalization & Delta Snapshot Tracking
 """
@@ -17,7 +18,7 @@ import json
 import re
 import logging
 import time
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 import feedparser
@@ -48,19 +49,24 @@ FEED_HEADERS = {
 }
 
 CURRENT_DATE_STR = datetime.now(timezone.utc).strftime("%d.%m.%Y")
-CURRENT_YEAR = datetime.now(timezone.utc).year
 
-# API Keys
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
-DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY")
-MISTRAL_API_KEY = os.environ.get("MISTRAL_API_KEY")
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY")
-XAI_API_KEY = os.environ.get("XAI_API_KEY")
-PERPLEXITY_API_KEY = os.environ.get("PERPLEXITY_API_KEY")
-OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
-QWEN_API_KEY = os.environ.get("QWEN_API_KEY")
-NEMOTRON_API_KEY = os.environ.get("NEMOTRON_API_KEY")
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+# Optionales lokales Open-Source-LLM über Ollama (kostenlos, läuft lokal, kein API-Schlüssel).
+# Es gibt bewusst keine Cloud-LLM-Anbieter und keine API-Schlüssel mehr.
+OLLAMA_HOST = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434").rstrip("/")
+OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "qwen2.5:3b")
+
+
+def _env_int(name: str, default: int) -> int:
+    try:
+        return int(str(os.environ.get(name, "")).strip() or default)
+    except ValueError:
+        logging.warning(f"{name} ist keine ganze Zahl, verwende {default}.")
+        return default
+
+
+OLLAMA_TIMEOUT = _env_int("OLLAMA_TIMEOUT", 300)          # Sekunden je Anfrage (CPU-Inferenz ist langsam)
+OLLAMA_NUM_CTX = _env_int("OLLAMA_NUM_CTX", 8192)         # Kontextfenster in Tokens
+OLLAMA_MAX_ARTICLES = _env_int("OLLAMA_MAX_ARTICLES", 40) # Titel, die das Modell zu sehen bekommt
 
 
 def _env_flag(name: str, default: bool = False) -> bool:
@@ -70,7 +76,7 @@ def _env_flag(name: str, default: bool = False) -> bool:
     return str(raw).strip().lower() in {"1", "true", "yes", "on", "ja"}
 
 
-# Standard: keine LLM-Aufrufe. Reaktivierung nur über LLM_ENABLED=true.
+# Standard: keine LLM-Aufrufe. Nur mit LLM_ENABLED=true und laufendem Ollama (lokal).
 LLM_ENABLED = _env_flag("LLM_ENABLED", default=False)
 
 OPENSKY_USER = os.environ.get("OPENSKY_USER")
@@ -88,7 +94,7 @@ pipeline_health = {
     "bakers_active": [],
     "swarm_debate_status": "PENDING",
     "synthesizer_status": "PENDING",
-    "haiku_status": "PENDING",
+    "llm_backend": None,
     "opensky_status": "PENDING",
     "graph_merge_status": "PENDING",
     "llm_enabled": LLM_ENABLED,
@@ -104,7 +110,6 @@ def mark_llm_disabled() -> None:
     pipeline_health["bakers_active"] = []
     pipeline_health["swarm_debate_status"] = "DEAKTIVIERT"
     pipeline_health["synthesizer_status"] = "DEAKTIVIERT"
-    pipeline_health["haiku_status"] = "DEAKTIVIERT"
 
 
 TITLE_STOPWORDS = {
@@ -279,12 +284,11 @@ def build_rule_based_briefing(articles: list) -> dict:
         "market_regime": "keine KI-Bewertung",
         "top_risk": "keine KI-Bewertung",
         "game_theory_analysis": (
-            "Keine Spieltheorie-Debatte: LLM deaktiviert. "
-            "Überblick ist regelbasiert, ohne KI."
+            "Keine Spieltheorie-Debatte: Der Überblick ist regelbasiert, ohne KI."
         ),
         "predictive_horizon": {
             "base_case_probability_pct": None,
-            "base_case_summary": "keine KI-Prognose (LLM deaktiviert).",
+            "base_case_summary": "keine KI-Prognose (regelbasiert, ohne KI).",
             "leading_indicators_to_watch": [],
         },
         "conflict_hotspots": [],
@@ -320,57 +324,6 @@ def to_str(val, default="") -> str:
     return str(val).strip()
 
 
-def clean_expert_input(raw_text: str) -> str:
-    if not raw_text:
-        return ""
-    error_patterns = [
-        r"Error 4\d\d", r"Error 5\d\d", r"Rate limit exceeded",
-        r"Unauthorized", r"Invalid API Key", r"Internal Server Error",
-        r"Traceback \(most recent call last\):", r"HTTPError"
-    ]
-    for pattern in error_patterns:
-        if re.search(pattern, raw_text, re.IGNORECASE):
-            return ""
-    return raw_text.strip()
-
-
-def repair_and_parse_json(raw_text: str) -> dict:
-    if not raw_text:
-        raise ValueError("Leerer Antworttext erhalten.")
-
-    text = re.sub(r"^```(?:json)?\s*", "", raw_text.strip(), flags=re.MULTILINE)
-    text = re.sub(r"\s*```$", "", text, flags=re.MULTILINE).strip()
-
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError:
-        pass
-
-    match = re.search(r"\{.*\}", text, re.DOTALL)
-    if match:
-        extracted = match.group(0)
-        try:
-            return json.loads(extracted)
-        except json.JSONDecodeError:
-            text = extracted
-
-    repaired = re.sub(r",\s*([\]}])", r"\1", text)
-    try:
-        return json.loads(repaired)
-    except json.JSONDecodeError:
-        pass
-
-    open_braces = text.count('{') - text.count('}')
-    open_brackets = text.count('[') - text.count(']')
-    text_patched = text + (']' * max(0, open_brackets)) + ('}' * max(0, open_braces))
-    
-    try:
-        return json.loads(text_patched)
-    except json.JSONDecodeError as e:
-        pipeline_health["errors"].append(f"JSON Repair gescheitert: {str(e)}")
-        raise ValueError(f"JSON konnte nicht repariert werden: {e}")
-
-
 # ============================================================
 # PIPELINE 1: GDELT PROJECT DOC 2.0 API
 # ============================================================
@@ -387,8 +340,11 @@ def fetch_gdelt_data() -> list:
             res = requests.get(url, headers=FEED_HEADERS, timeout=12)
             if res.status_code != 429:
                 break
-            logging.warning(f"[GDELT] HTTP 429 (Versuch {versuch + 1}/3), warte 7 s")
-            time.sleep(7)
+            if versuch < 2:
+                logging.warning(f"[GDELT] HTTP 429 (Versuch {versuch + 1}/3), warte 7 s")
+                time.sleep(7)
+            else:
+                logging.warning("[GDELT] HTTP 429 (Versuch 3/3)")
         if res.status_code != 200:
             logging.warning(f"[GDELT] Abfrage ohne Erfolg: HTTP {res.status_code}")
         if res.status_code == 200:
@@ -730,12 +686,9 @@ def harmonize_and_validate_schema(data: dict, debate_summary: str, live_flights:
         data = {}
 
     # 1. AMPEL & TEXTE ABSICHERN
-    default_ampel = "GRAU" if not LLM_ENABLED else "GELB"
-    default_reason = (
-        "regelbasiert, ohne KI – keine LLM-Ampelbewertung."
-        if not LLM_ENABLED else
-        "Erhöhte allgemeine Volatilität im geopolitischen Raum."
-    )
+    # Weder die Regeln noch das optionale lokale LLM bewerten die Ampel: ohne Wert bleibt sie GRAU.
+    default_ampel = "GRAU"
+    default_reason = "regelbasiert, ohne KI – keine LLM-Ampelbewertung."
     data["ampel_status"] = to_str(data.get("ampel_status"), default_ampel).upper()
     data["ampel_reason_simple"] = to_str(data.get("ampel_reason_simple"), default_reason)
     
@@ -757,38 +710,35 @@ def harmonize_and_validate_schema(data: dict, debate_summary: str, live_flights:
     data["key_takeaways"] = clean_takeaways
     data["simple_key_takeaways"] = clean_takeaways
 
-    # 3. GEOSCORE & DEFCON
-    if not LLM_ENABLED:
+    # 3. GEOSCORE & DEFCON: fehlende Werte bleiben leer, es werden keine Kennzahlen erfunden.
+    geoscore_val = data.get("overall_geoscore")
+    if geoscore_val is None:
+        geoscore_val = data.get("geoscore")
+    geoscore_num = _optional_int(geoscore_val)
+    if geoscore_num is None:
         data["overall_geoscore"] = None
-        data["geoscore"] = {"current_score": None, "status": "nicht bewertet (LLM deaktiviert)"}
+        data["geoscore"] = {"current_score": None, "status": "nicht bewertet (keine KI-Bewertung)"}
+    else:
+        data["overall_geoscore"] = geoscore_num
+        data["geoscore"] = {"current_score": geoscore_num, "status": "bewertet"}
+
+    defcon_val = data.get("defcon_level")
+    if defcon_val is None:
+        defcon_val = data.get("defcon")
+    defcon_num = _optional_int(defcon_val)
+    if defcon_num is None:
         data["defcon_level"] = None
         data["defcon"] = None
-        data["defcon_status"] = {"level": None, "label": "nicht bewertet (LLM deaktiviert)"}
-        data["market_regime"] = to_str(data.get("market_regime"), "keine KI-Bewertung")
-        data["top_risk"] = to_str(data.get("top_risk"), "keine KI-Bewertung")
+        data["defcon_status"] = {"level": None, "label": "nicht bewertet (keine KI-Bewertung)"}
     else:
-        geoscore_val = data.get("overall_geoscore") or data.get("geoscore") or 75
-        if isinstance(geoscore_val, dict):
-            geoscore_num = int(geoscore_val.get("current_score", 75))
-        else:
-            try: geoscore_num = int(geoscore_val)
-            except: geoscore_num = 75
-
-        data["overall_geoscore"] = geoscore_num
-        data["geoscore"] = {"current_score": geoscore_num, "status": "Erhöht"}
-
-        defcon_val = data.get("defcon_level") or data.get("defcon") or 3
-        try: defcon_num = int(defcon_val)
-        except: defcon_num = 3
-
         data["defcon_level"] = defcon_num
         data["defcon"] = defcon_num
         data["defcon_status"] = {"level": defcon_num, "label": f"DEFCON {defcon_num}"}
 
-        data["market_regime"] = to_str(data.get("market_regime"), "Geopolitische Segmentierung")
-        data["top_risk"] = to_str(data.get("top_risk"), "Lieferketten & Chokepoints")
+    data["market_regime"] = to_str(data.get("market_regime"), "keine KI-Bewertung")
+    data["top_risk"] = to_str(data.get("top_risk"), "keine KI-Bewertung")
 
-    # 4. SCHWARM-DEBATTE
+    # 4. ANALYSE-TEXT (früher "Schwarm-Debatte")
     ds_clean = to_str(debate_summary)
     data["game_theory_analysis"] = to_str(data.get("game_theory_analysis"), ds_clean if ds_clean else "Keine Spieltheorie-Debatte erfasst.")
 
@@ -844,18 +794,8 @@ def harmonize_and_validate_schema(data: dict, debate_summary: str, live_flights:
     # 7. PREDICTIVE HORIZON (Zukunfts-Prognose Matrix)
     ph = data.get("predictive_horizon", [])
     if isinstance(ph, dict):
-        raw_prob = ph.get("base_case_probability_pct")
-        if raw_prob is None and not LLM_ENABLED:
-            prob = None
-        else:
-            try:
-                prob = int(raw_prob if raw_prob is not None else 65)
-            except (TypeError, ValueError):
-                prob = 65
-        summary = to_str(
-            ph.get("base_case_summary"),
-            "keine KI-Prognose (LLM deaktiviert)." if not LLM_ENABLED else "Stabile Trendfortsetzung.",
-        )
+        prob = _optional_int(ph.get("base_case_probability_pct"))
+        summary = to_str(ph.get("base_case_summary"), "keine KI-Prognose (regelbasiert, ohne KI).")
         inds = ph.get("leading_indicators_to_watch", [])
         clean_inds = [to_str(x) for x in inds if to_str(x)]
         data["predictive_horizon"] = {
@@ -870,15 +810,15 @@ def harmonize_and_validate_schema(data: dict, debate_summary: str, live_flights:
         clean_inds = [to_str(ind) for ind in indicators if to_str(ind)]
         summary = to_str(first_item.get("forecast"), "Stabile Trendfortsetzung.") if isinstance(first_item, dict) else to_str(first_item)
         data["predictive_horizon"] = {
-            "base_case_probability_pct": 65,
+            "base_case_probability_pct": None,
             "base_case_summary": summary,
             "leading_indicators_to_watch": clean_inds,
             "horizon_list": ph
         }
     else:
         data["predictive_horizon"] = {
-            "base_case_probability_pct": 60,
-            "base_case_summary": "Lagedaten werden ausgewertet.",
+            "base_case_probability_pct": None,
+            "base_case_summary": "keine KI-Prognose (regelbasiert, ohne KI).",
             "leading_indicators_to_watch": [],
             "horizon_list": []
         }
@@ -1010,323 +950,152 @@ def fetch_all_feeds(sources_list: list) -> list:
     return all_articles
 
 
-def baker_groq(payload: str) -> str:
-    if not LLM_ENABLED or not GROQ_API_KEY: return ""
+# ============================================================
+# OPTIONALES LOKALES OPEN-SOURCE-LLM (OLLAMA)
+# ============================================================
+def ollama_model_available() -> tuple:
+    """Prüft, ob unter OLLAMA_HOST ein Ollama läuft und OLLAMA_MODEL geladen ist."""
+    try:
+        res = requests.get(f"{OLLAMA_HOST}/api/tags", timeout=5)
+    except requests.RequestException as e:
+        return False, f"Ollama unter {OLLAMA_HOST} nicht erreichbar ({type(e).__name__})"
+    if res.status_code != 200:
+        return False, f"Ollama antwortet mit HTTP {res.status_code}"
+    try:
+        names = [to_str(m.get("name")) for m in (res.json().get("models") or []) if isinstance(m, dict)]
+    except ValueError:
+        return False, "Ollama lieferte keine gültige Modellliste"
+    wanted = OLLAMA_MODEL if ":" in OLLAMA_MODEL else f"{OLLAMA_MODEL}:latest"
+    if wanted in names or OLLAMA_MODEL in names:
+        return True, "ok"
+    return False, f"Modell {OLLAMA_MODEL} ist nicht geladen (vorhanden: {', '.join(names) or 'keine'})"
+
+
+def ollama_chat(system_prompt: str, user_prompt: str, temperature: float = 0.2, num_predict: int = 900) -> str:
+    """Ein Aufruf an die lokale Ollama-Chat-API (/api/chat). Gibt den Antworttext oder '' zurück."""
     try:
         res = requests.post(
-            "https://api.groq.com/openai/v1/chat/completions",
-            headers={"Authorization": f"Bearer {GROQ_API_KEY}", "Content-Type": "application/json"},
+            f"{OLLAMA_HOST}/api/chat",
             json={
-                "model": "llama-3.3-70b-versatile",
-                "messages": [{"role": "user", "content": f"DATUM: {CURRENT_DATE_STR} ({CURRENT_YEAR}). FEEDS:\n{payload}"}],
-                "max_tokens": 1800
+                "model": OLLAMA_MODEL,
+                "messages": [
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt},
+                ],
+                "stream": False,
+                "options": {
+                    "temperature": temperature,
+                    "num_ctx": OLLAMA_NUM_CTX,
+                    "num_predict": num_predict,
+                },
             },
-            timeout=35
+            timeout=OLLAMA_TIMEOUT,
         )
-        if res.status_code == 200:
-            pipeline_health["bakers_active"].append("Groq (Llama-3.3)")
-            return res.json()["choices"][0]["message"]["content"]
-    except Exception as e: logging.warning(f"Groq Fehler: {e}")
-    return ""
-
-
-def baker_deepseek(payload: str) -> str:
-    if not LLM_ENABLED or not DEEPSEEK_API_KEY: return ""
-    try:
-        res = requests.post(
-            "https://api.deepseek.com/chat/completions",
-            headers={"Authorization": f"Bearer {DEEPSEEK_API_KEY}", "Content-Type": "application/json"},
-            json={
-                "model": "deepseek-chat",
-                "messages": [{"role": "user", "content": f"DATUM: {CURRENT_DATE_STR} ({CURRENT_YEAR}). FEEDS:\n{payload[:2500]}"}],
-                "max_tokens": 1800
-            },
-            timeout=45
-        )
-        if res.status_code == 200:
-            pipeline_health["bakers_active"].append("DeepSeek")
-            return clean_expert_input(res.json()["choices"][0]["message"]["content"])
-    except Exception as e: logging.warning(f"DeepSeek Fehler: {e}")
-    return ""
-
-
-def baker_qwen_or_grok(payload: str) -> str:
-    if not LLM_ENABLED:
+    except requests.RequestException as e:
+        pipeline_health["errors"].append(f"Ollama nicht erreichbar: {type(e).__name__}")
+        logging.warning(f"[OLLAMA] Anfrage fehlgeschlagen: {e}")
         return ""
-    api_key = OPENROUTER_API_KEY or XAI_API_KEY or QWEN_API_KEY
-    if not api_key: return ""
-    endpoint = "https://openrouter.ai/api/v1/chat/completions" if OPENROUTER_API_KEY else "https://api.x.ai/v1/chat/completions"
-    model = "qwen/qwen-2.5-72b-instruct" if OPENROUTER_API_KEY else "grok-2-latest"
-
-    try:
-        res = requests.post(
-            endpoint,
-            headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json={"model": model, "messages": [{"role": "user", "content": f"DATUM: {CURRENT_DATE_STR} ({CURRENT_YEAR}). FEEDS:\n{payload[:3000]}"}], "max_tokens": 1800},
-            timeout=35
-        )
-        if res.status_code == 200:
-            pipeline_health["bakers_active"].append(model.split('/')[-1])
-            return res.json()["choices"][0]["message"]["content"]
-    except Exception as e: logging.warning(f"Qwen/Grok Fehler: {e}")
-    return ""
-
-
-def run_swarm_debate(draft_groq: str, draft_deepseek: str, draft_macro: str) -> str:
-    if not LLM_ENABLED:
-        pipeline_health["swarm_debate_status"] = "DEAKTIVIERT"
+    if res.status_code != 200:
+        pipeline_health["errors"].append(f"Ollama HTTP {res.status_code}")
+        logging.warning(f"[OLLAMA] HTTP {res.status_code}")
         return ""
-    combined = f"GROQ:\n{draft_groq}\n\nDEEPSEEK:\n{draft_deepseek}\n\nMACRO:\n{draft_macro}".strip()
-    api_key = MISTRAL_API_KEY or OPENROUTER_API_KEY or GROQ_API_KEY
-    if not api_key or not combined: return combined
-
-    endpoint = "https://api.mistral.ai/v1/chat/completions" if MISTRAL_API_KEY else "https://api.groq.com/openai/v1/chat/completions"
-    model = "mistral-large-latest" if MISTRAL_API_KEY else "llama-3.3-70b-versatile"
-
-    prompt = f"DATUM: {CURRENT_DATE_STR} ({CURRENT_YEAR}). Führe Kreuzprüfung durch ('Fingerklopfen'):\n\n{combined[:3000]}"
     try:
-        res = requests.post(
-            endpoint,
-            headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json={"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.1, "max_tokens": 1800},
-            timeout=35
-        )
-        if res.status_code == 200:
-            pipeline_health["swarm_debate_status"] = "SUCCESS"
-            return res.json()["choices"][0]["message"]["content"]
-    except Exception as e:
-        pipeline_health["swarm_debate_status"] = f"ERROR ({e})"
-    return combined
+        return to_str((res.json().get("message") or {}).get("content"))
+    except (ValueError, AttributeError):
+        pipeline_health["errors"].append("Ollama lieferte keine gültige Antwort")
+        return ""
 
 
-def call_synthesizer(debate_result: str, raw_payload: str) -> dict:
-    if not LLM_ENABLED:
-        pipeline_health["synthesizer_status"] = "DEAKTIVIERT"
-        return {}
-    api_key = MISTRAL_API_KEY or OPENROUTER_API_KEY or GROQ_API_KEY
-    if not api_key:
-        pipeline_health["synthesizer_status"] = "NO_API_KEY"
-        return {}
-
-    endpoint = "https://api.mistral.ai/v1/chat/completions" if MISTRAL_API_KEY else (
-        "https://openrouter.ai/api/v1/chat/completions" if OPENROUTER_API_KEY else
-        "https://api.groq.com/openai/v1/chat/completions"
-    )
-    model = "mistral-large-latest" if MISTRAL_API_KEY else (
-        "qwen/qwen-2.5-72b-instruct" if OPENROUTER_API_KEY else "llama-3.3-70b-versatile"
-    )
-
-    prompt = f"""HEUTIGES DATUM: {CURRENT_DATE_STR} (Jahr {CURRENT_YEAR}).
-
-Du bist der finale Synthesizer eines Multi-LLM-Intelligence-Systems.
-Erzeuge AUSSCHLIESSLICH ein valides JSON-Objekt. Kein Markdown, kein Text davor oder danach.
-
-Nutze die Schwarm-Debatte und die Feeds. Sei konkret, aktuell und faktenbasiert.
-Fülle ALLE Felder. Leere Arrays sind nur erlaubt, wenn wirklich keine Daten vorhanden sind.
-
-SCHWARM-DEBATTE:
-{debate_result[:3200]}
-
-FEEDS (Auszug):
-{raw_payload[:2200]}
-
-ERFORDERLICHE JSON-STRUKTUR (exakt so verwenden):
-{{
-  "overall_geoscore": 75,
-  "defcon_level": 3,
-  "ampel_status": "GELB",
-  "ampel_reason_simple": "Kurze Begründung der Ampelfarbe in 1-2 Sätzen",
-  "daily_executive_summary": "Ausführliches Briefing (4-8 Sätze) zur aktuellen Weltlage",
-  "daily_executive_summary_simple": "Einfache Version für Laien (3-5 Sätze)",
-  "key_takeaways": ["Punkt 1", "Punkt 2", "Punkt 3", "Punkt 4", "Punkt 5"],
-  "market_regime": "Fragmentiert / Volatil",
-  "top_risk": "Lieferketten & Energie",
-  "equity_rotation": {{
-    "top5_buys": [
-      {{"ticker": "XLE", "name": "Energy Select Sector", "asset": "Energie", "reason": "Begründung"}}
-    ],
-    "flop5_sells": [
-      {{"ticker": "EEM", "name": "Emerging Markets", "asset": "Schwellenländer", "reason": "Begründung"}}
-    ]
-  }},
-  "domestic_policy_matrix": [
-    {{"region": "USA", "stability": "GELB", "dynamics": "Kurze Lagebeschreibung"}}
-  ],
-  "historical_precedents": [
-    {{
-      "event": "Aktuelles Ereignis",
-      "current_event": "Aktuelles Ereignis",
-      "historical_analog": "Historische Parallele",
-      "similarity": "Warum ähnlich",
-      "takeaway": "Erkenntnis für heute"
-    }}
-  ],
-  "predictive_horizon": [
-    {{
-      "timeframe": "30 Tage",
-      "forecast": "Was wahrscheinlich passiert",
-      "probability": "Mittel",
-      "early_warning_indicators": ["Indikator 1", "Indikator 2"]
-    }}
-  ],
-  "conflict_hotspots": [
-    {{
-      "name": "Persischer Golf",
-      "region": "Persischer Golf",
-      "lat": 26.5,
-      "lon": 53.5,
-      "type": "chokepoint",
-      "intensity": "ROT",
-      "description": "Beschreibung",
-      "impact": "Auswirkung"
-    }}
-  ],
-  "graph_network": {{
-    "nodes": [
-      {{"id": "usa", "label": "USA", "name": "USA", "group": "staat", "val": 8}}
-    ],
-    "edges": [
-      {{"from": "usa", "to": "iran", "label": "Konflikt"}}
-    ]
-  }}
-}}
-
-Wichtige Regeln:
-- ampel_status nur "GRÜN", "GELB" oder "ROT"
-- lat/lon müssen realistische Zahlen sein
-- type bei Hotspots: conflict | flight | ship | refugee | chokepoint
-- group bei Nodes: staat | miliz | organisation | risiko | tech | actor
-- Schreibe auf Deutsch (außer Ticker und Eigennamen)
-"""
-
-    try:
-        payload = {
-            "model": model,
-            "messages": [{"role": "user", "content": prompt}],
-            "temperature": 0.15,
-            "max_tokens": 3500
-        }
-        if "mistral" in endpoint or "openrouter" in endpoint:
-            payload["response_format"] = {"type": "json_object"}
-
-        res = requests.post(
-            endpoint,
-            headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json=payload,
-            timeout=70
-        )
-        if res.status_code == 200:
-            content = res.json()["choices"][0]["message"]["content"]
-            parsed = repair_and_parse_json(content)
-            if parsed and isinstance(parsed, dict) and len(parsed) > 3:
-                pipeline_health["synthesizer_status"] = "SUCCESS"
-                return parsed
-            else:
-                pipeline_health["synthesizer_status"] = "EMPTY_OR_INVALID"
-                pipeline_health["errors"].append("Synthesizer lieferte leeres/ungültiges JSON")
-        else:
-            pipeline_health["synthesizer_status"] = f"HTTP_{res.status_code}"
-            pipeline_health["errors"].append(f"Synthesizer HTTP {res.status_code}")
-    except Exception as e:
-        pipeline_health["synthesizer_status"] = f"ERROR ({type(e).__name__})"
-        pipeline_health["errors"].append(f"Synthesizer Exception: {e}")
-        logging.warning(f"Synthesizer Exception: {e}")
-
-    return {}
-
-
-def build_fallback_from_debate(debate_summary: str) -> dict:
-    """Wenn der Synthesizer scheitert, bauen wir aus der Debatte ein minimales, aber nutzbares JSON."""
-    debate = to_str(debate_summary)
-    if not debate or len(debate) < 80:
-        return {}
-
-    takeaways = []
-    for line in debate.split("\n"):
-        line = line.strip()
-        if line.startswith(("- ", "* ", "• ")) and len(line) > 15:
-            takeaways.append(line.lstrip("-*• ").strip())
-        if len(takeaways) >= 5:
+def build_llm_article_list(selected: list, briefing: dict) -> str:
+    """Nummerierte Titelliste für das Modell: zuerst das regelbasierte Top 5, dann weitere ausgewogene Titel."""
+    lines = []
+    seen = set()
+    ordered = [{"title": t.get("title"), "source": ", ".join(t.get("sources", [])[:3]),
+                "category": ", ".join(t.get("categories", [])[:2])} for t in briefing.get("top5", [])]
+    ordered += selected or []
+    for art in ordered:
+        title = to_str(art.get("title"))
+        key = title.lower()
+        if not title or key in seen:
+            continue
+        seen.add(key)
+        lines.append(f"{len(lines) + 1}. [{to_str(art.get('category'), 'General')}] {to_str(art.get('source'), 'unbekannt')}: {title}")
+        if len(lines) >= OLLAMA_MAX_ARTICLES:
             break
-
-    if not takeaways:
-        sentences = re.split(r'[.!?]\s+', debate)
-        takeaways = [s.strip() for s in sentences if 40 < len(s.strip()) < 180][:5]
-
-    summary = debate[:600].strip()
-    if len(debate) > 600:
-        summary += "..."
-
-    return {
-        "ampel_status": "GELB",
-        "ampel_reason_simple": "Lage wird aus Multi-LLM-Kreuzprüfung abgeleitet. Synthesizer lieferte kein vollständiges JSON.",
-        "daily_executive_summary": summary,
-        "daily_executive_summary_simple": summary[:350] + ("..." if len(summary) > 350 else ""),
-        "key_takeaways": takeaways or ["Kreuzprüfung abgeschlossen – Details in der Schwarm-Debatte."],
-        "overall_geoscore": 72,
-        "defcon_level": 3,
-        "market_regime": "Unsicher / Fragmentiert",
-        "top_risk": "Geopolitische Volatilität",
-        "game_theory_analysis": debate,
-        "predictive_horizon": {
-            "base_case_probability_pct": 55,
-            "base_case_summary": "Prognose aus Debatten-Konsens abgeleitet. Details in der Tiefenanalyse.",
-            "leading_indicators_to_watch": ["Weitere Eskalationssignale in den Feeds", "Zentralbank-Kommunikation", "Militärische Bewegungen"]
-        },
-        "conflict_hotspots": [],
-        "historical_precedents": [],
-        "domestic_policy_matrix": [],
-        "equity_rotation": {"top5_buys": [], "flop5_sells": []},
-        "graph_network": {"nodes": [], "edges": []}
-    }
+    return "\n".join(lines)
 
 
-def call_haiku_refine(data_dict: dict) -> dict:
-    if not LLM_ENABLED:
-        pipeline_health["haiku_status"] = "DEAKTIVIERT"
-        return data_dict
-    if not ANTHROPIC_API_KEY or not data_dict:
-        return data_dict
+LLM_SYSTEM_PROMPT = (
+    "Du bist ein nüchterner Nachrichtenanalyst. Du fasst ausschließlich die vorgelegten Schlagzeilen zusammen. "
+    "Erfinde keine Ereignisse, Zahlen oder Bewertungen. Gib keine Anlageempfehlungen. Schreibe auf Deutsch."
+)
 
-    exec_summary = to_str(data_dict.get("daily_executive_summary"))
-    ampel_reason = to_str(data_dict.get("ampel_reason_simple"))
 
-    if not exec_summary or "kein vollständiges Briefing" in exec_summary.lower():
-        return data_dict
+def run_local_llm_briefing(selected: list, briefing: dict) -> dict:
+    """Ergänzt das regelbasierte Briefing um eine Zusammenfassung eines lokalen Ollama-Modells.
 
-    prompt = (
-        f"DATUM: {CURRENT_DATE_STR} ({CURRENT_YEAR}). Formuliere für Laien verständlich auf Deutsch:\n\n"
-        f"1. Executive Summary:\n{exec_summary}\n\n2. Ampel Begründung:\n{ampel_reason}\n\n"
-        'Antworte NUR mit JSON: {"daily_executive_summary_simple": "...", "ampel_reason_simple": "..."}'
+    Bewusst klein gehalten: Das Modell schreibt nur ein Lagebild und bis zu fünf Kernpunkte.
+    Ampel, Geoscore, DEFCON und Prognosen bleiben regelbasiert bzw. 'nicht bewertet',
+    damit ein kleines lokales Modell keine Kennzahlen erfindet.
+    Bei jedem Fehler bleibt das regelbasierte Briefing unverändert.
+    """
+    label = f"Ollama ({OLLAMA_MODEL}, lokal)"
+    pipeline_health["llm_backend"] = f"Ollama @ {OLLAMA_HOST}"
+    pipeline_health["swarm_debate_status"] = "NICHT VERWENDET (ein lokales Modell)"
+    ok, reason = ollama_model_available()
+    if not ok:
+        pipeline_health["llm_status"] = "NICHT VERFÜGBAR"
+        pipeline_health["synthesizer_status"] = "NICHT VERFÜGBAR"
+        pipeline_health["errors"].append(reason)
+        logging.warning(f"[OLLAMA] {reason} – regelbasiertes Briefing bleibt bestehen.")
+        return briefing
+
+    article_list = build_llm_article_list(selected, briefing)
+    if not article_list:
+        pipeline_health["synthesizer_status"] = "KEINE EINGABE"
+        return briefing
+
+    user_prompt = (
+        f"Datum: {CURRENT_DATE_STR}.\n"
+        "Hier sind die heutigen Schlagzeilen aus verschiedenen Quellen:\n\n"
+        f"{article_list}\n\n"
+        "Aufgabe:\n"
+        "1. Schreibe ein kurzes Lagebild von 3 bis 5 Sätzen: Welche Themen häufen sich, wo gibt es Spannungen?\n"
+        "2. Nenne bis zu fünf Kernpunkte, jeweils ein Satz, mit Bezug auf die Nummern der Schlagzeilen.\n"
+        "Antworte nur mit dem Lagebild und den Kernpunkten als Liste mit '- '."
     )
+    started = time.time()
+    text = ollama_chat(LLM_SYSTEM_PROMPT, user_prompt)
+    dauer = round(time.time() - started, 1)
+    if len(text) < 80:
+        pipeline_health["synthesizer_status"] = "LEER_ODER_ZU_KURZ"
+        logging.warning(f"[OLLAMA] Keine verwertbare Antwort ({dauer} s) – regelbasiertes Briefing bleibt bestehen.")
+        return briefing
 
-    try:
-        res = requests.post(
-            "https://api.anthropic.com/v1/messages",
-            headers={
-                "x-api-key": ANTHROPIC_API_KEY,
-                "anthropic-version": "2023-06-01",
-                "Content-Type": "application/json"
-            },
-            json={
-                "model": "claude-3-5-haiku-20241022",
-                "max_tokens": 1000,
-                "messages": [{"role": "user", "content": prompt}]
-            },
-            timeout=25
-        )
-        if res.status_code == 200:
-            pipeline_health["haiku_status"] = "SUCCESS"
-            refined = repair_and_parse_json(res.json()["content"][0]["text"])
-            if isinstance(refined, dict):
-                data_dict.update(refined)
-        else:
-            pipeline_health["haiku_status"] = f"HTTP_{res.status_code}"
-    except Exception as e:
-        pipeline_health["haiku_status"] = f"ERROR ({type(e).__name__})"
-        logging.warning(f"Haiku Exception: {e}")
+    lagebild, kernpunkte = [], []
+    for line in text.splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        if re.match(r"^([-*•]|\d+[.)])\s+", stripped):
+            point = re.sub(r"^([-*•]|\d+[.)])\s+", "", stripped).strip()
+            if point and len(kernpunkte) < 5:
+                kernpunkte.append(point)
+        elif not kernpunkte:
+            lagebild.append(stripped)
+    summary = " ".join(lagebild).strip() or text.strip()
 
-    return data_dict
+    result = dict(briefing)
+    result["daily_executive_summary"] = f"Lagebild vom lokalen Modell {label}:\n{summary}"
+    result["daily_executive_summary_simple"] = summary
+    if kernpunkte:
+        result["llm_kernpunkte"] = kernpunkte
+    result["synthesis_method"] = f"regelbasiertes Top 5 + lokales Open-Source-LLM {label}"
+    pipeline_health["llm_status"] = "AKTIV"
+    pipeline_health["synthesizer_status"] = "SUCCESS"
+    pipeline_health["bakers_active"] = [label]
+    logging.info(f"[OLLAMA] Lagebild von {label} übernommen ({dauer} s).")
+    return result
 
 
 # ============================================================
@@ -1350,7 +1119,7 @@ def build_delta_snapshot(old_data: dict, new_data: dict) -> dict:
         return {
             "has_previous": False,
             "ampel_prev": None,
-            "ampel_now": new_data.get("ampel_status", "GRAU" if not LLM_ENABLED else "GELB"),
+            "ampel_now": new_data.get("ampel_status", "GRAU"),
             "ampel_changed": False,
             "geoscore_prev": None,
             "geoscore_now": _optional_int(new_data.get("overall_geoscore")),
@@ -1364,7 +1133,7 @@ def build_delta_snapshot(old_data: dict, new_data: dict) -> dict:
         }
 
     prev_ampel = to_str(old_data.get("ampel_status"), "GELB").upper()
-    now_ampel = to_str(new_data.get("ampel_status"), "GRAU" if not LLM_ENABLED else "GELB").upper()
+    now_ampel = to_str(new_data.get("ampel_status"), "GRAU").upper()
 
     prev_geo = _optional_int(
         old_data.get("overall_geoscore")
@@ -1391,11 +1160,11 @@ def build_delta_snapshot(old_data: dict, new_data: dict) -> dict:
     if geo_d is not None and geo_d != 0:
         parts.append(f"Geoscore {prev_geo} → {now_geo} ({'+' if geo_d > 0 else ''}{geo_d})")
     elif now_geo is None and prev_geo is not None:
-        parts.append("Geoscore nicht bewertet (LLM deaktiviert)")
+        parts.append("Geoscore nicht bewertet (keine KI-Bewertung)")
     if now_def is not None and prev_def is not None and prev_def != now_def:
         parts.append(f"DEFCON {prev_def} → {now_def}")
     elif now_def is None and prev_def is not None:
-        parts.append("DEFCON nicht bewertet (LLM deaktiviert)")
+        parts.append("DEFCON nicht bewertet (keine KI-Bewertung)")
     if nodes_now != nodes_prev:
         parts.append(f"Graph-Knoten {nodes_prev} → {nodes_now}")
 
@@ -1438,40 +1207,21 @@ def main():
     final_data = {}
     debate_summary = ""
 
+    # Basis ist immer das regelbasierte Top 5 (ohne KI).
+    selected = select_balanced_articles(articles, max_count=120) if articles else []
+    final_data = build_rule_based_briefing(selected)
+
     if not LLM_ENABLED:
         mark_llm_disabled()
-        logging.info("LLM_ENABLED=false – Synthese entfällt, regelbasiertes Top 5 aus Feed-Titeln.")
-        selected = select_balanced_articles(articles, max_count=120) if articles else []
-        final_data = build_rule_based_briefing(selected)
-    elif articles:
+        logging.info("LLM_ENABLED=false – kein LLM, regelbasiertes Top 5 aus Feed-Titeln.")
+    else:
+        # Optional: lokales Open-Source-Modell über Ollama. Bei Fehlern bleibt die regelbasierte Basis.
         try:
-            selected = select_balanced_articles(articles, max_count=120)
-            raw_payload = "\n".join([
-                f"[{a['category']}] {a['source']}: {a['title']} - {a['summary']}"
-                for a in selected
-            ])
-            with ThreadPoolExecutor(max_workers=3) as executor:
-                f_groq = executor.submit(baker_groq, raw_payload)
-                f_ds = executor.submit(baker_deepseek, raw_payload)
-                f_macro = executor.submit(baker_qwen_or_grok, raw_payload)
-                draft_groq, draft_ds, draft_macro = f_groq.result(), f_ds.result(), f_macro.result()
-
-            debate_summary = run_swarm_debate(draft_groq, draft_ds, draft_macro)
-            synthesized_data = call_synthesizer(debate_summary, raw_payload)
-
-            if not synthesized_data or len(synthesized_data) < 4:
-                logging.warning("Synthesizer schwach → baue Fallback aus Debatte")
-                if "build_fallback_from_debate" in globals():
-                    synthesized_data = build_fallback_from_debate(debate_summary)
-                if pipeline_health.get("synthesizer_status") == "PENDING":
-                    pipeline_health["synthesizer_status"] = "FALLBACK_USED"
-
-            final_data = call_haiku_refine(synthesized_data)
+            final_data = run_local_llm_briefing(selected, final_data)
         except Exception as e:
-            logging.error(f"Fehler im Schwarm: {e}")
-            pipeline_health["errors"].append(f"Schwarm-Fehler: {e}")
-            if "build_fallback_from_debate" in globals():
-                final_data = build_fallback_from_debate(debate_summary)
+            pipeline_health["errors"].append(f"Lokales LLM: {type(e).__name__}")
+            pipeline_health["synthesizer_status"] = f"ERROR ({type(e).__name__})"
+            logging.warning(f"[OLLAMA] Unerwarteter Fehler: {e} – regelbasiertes Briefing bleibt bestehen.")
 
     final_data = harmonize_and_validate_schema(
         final_data, debate_summary, live_flights=live_flights, old_graph=old_graph

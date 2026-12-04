@@ -1,34 +1,35 @@
-# 🌐 ARGUS GRID // Systemic Intelligence Engine (v3.0)
+# 🌐 ARGUS GRID // OSINT-Datensammler & Dashboard
 
-![Architecture](https://img.shields.io/badge/Architecture-Multi--LLM%20Ensemble-38bdf8?style=for-the-badge)
+![Typ](https://img.shields.io/badge/Typ-OSINT--Datensammler%20%2B%20Dashboard-38bdf8?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active%20OSINT%20Pipeline-22c55e?style=for-the-badge)
-![Feeds](https://img.shields.io/badge/Feeds-140%2B%20Global%20Sources-a855f7?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-optional%2C%20lokal%20via%20Ollama-a855f7?style=for-the-badge)
 ![ADS-B](https://img.shields.io/badge/Tracking-OpenSky%20Live%20ADS--B-eab308?style=for-the-badge)
 
-**ARGUS GRID** ist eine hochgradig automatisierte, unvoreingenommene **Systemic Intelligence Engine**, die globale Geopolitik, Makroökonomie, Konfliktherde, Fluchtbewegungen und Militäroperationen in Echtzeit analysiert.
+**ARGUS GRID** sammelt einmal täglich Meldungen aus internationalen Nachrichten-, Behörden- und OSINT-Quellen und stellt sie in einem statischen Dashboard (`index.html`) dar. Die Pipeline läuft kostenlos in GitHub Actions und schreibt das Ergebnis als `data.json` ins Repository.
 
-Das System kombiniert ein ausbalanciertes Netzwerk aus über 140 weltweiten Primärquellen mit Live-Finanzdaten, OpenSky ADS-B Flugtracking und einem orchestrierten **Multi-LLM-Komitee** (DeepSeek V4 Pro, Claude Sonnet 5, Gemini 3.6 Flash, Llama 3.3 70B via Groq).
+## Was das Projekt heute tut
 
+1. **Sammeln:** RSS-Feeds aus [`sources.py`](./sources.py) (derzeit 224 Einträge), die GDELT DOC 2.0 API, öffentliche Telegram-OSINT-Kanäle und OpenSky ADS-B (Militär- und Aufklärungsflüge).
+2. **Auswerten, regelbasiert und ohne KI:** Aus den Überschriften wird ein **Top 5** gebildet: Meldungen, die sich über möglichst viele unabhängige Quellen häufen (Wortüberschneidung der Titel). Das ist deterministisch und nachvollziehbar.
+3. **Speichern:** `data.json` enthält das Top 5, die Pipeline-Statistik (`pipeline_health`) und den Vergleich zum letzten Lauf (`delta`).
+4. **Anzeigen:** Das Dashboard liest `data.json` und zeigt Lagebild, Top 5, Karte (Leaflet) und Flugsignale.
 
-📡 Abgedecktes Quellenspektrum & Data Ingestion
-ARGUS GRID aggregiert über 140 weltweite Primärquellen inklusive Live-𝕏/Twitter-Gegenprüfungen. Um eine lückenlose und unvoreingenommene Lagebeurteilung (No-Bias Policy) zu gewährleisten, ist der Quellenpool ausgewogen über Geografien, politische Ausrichtungen (Dem/GOP/Left/Right/BRICS) und Fachthemen verteilt.
+**Kein KI-Modell ist im Regelbetrieb aktiv.** Ampel, Geoscore, DEFCON und Prognosen werden deshalb nicht bewertet und im Dashboard als „GRAU“ bzw. „nicht bewertet“ angezeigt, statt Werte zu erfinden.
 
-📋 Hier geht es zur vollständigen Liste aller 140+ Feeds und Endpunkte (SOURCES.md)
+### Optionales lokales Open-Source-LLM (Ollama)
 
-♟️ Spieltheoretisches Gutachten (DeepSeek Engine)
-Das Dashboard beinhaltet eine wissenschaftlich fundierte, spieltheoretische Deep-Dive-Analyse akuter Krisenherde über 6 methodische Säulen:
+Wer lokal ein Open-Source-Modell laufen lassen möchte, kann mit `LLM_ENABLED=true` ein Lagebild von [Ollama](https://ollama.com) ergänzen lassen:
 
-Akteur-Granularität: Zerlegung von Nationalstaaten in interne Fraktionen (Exekutive, Militärführung, Parteiflügel, Lobbies).
+- Standardmodell: **Qwen2.5 3B Instruct** (`qwen2.5:3b`, Apache-2.0-Lizenz). Alternativen per Umgebungsvariable, z. B. `llama3.2:3b` oder `mistral`.
+- Das Modell bekommt nur die gesammelten Überschriften (regelbasiertes Top 5 zuerst) und schreibt ein kurzes Lagebild plus bis zu fünf Kernpunkte. Es vergibt keine Ampel, keine Scores und keine Prognosen.
+- Läuft Ollama nicht oder ist das Modell nicht geladen, bleibt das regelbasierte Briefing unverändert; der Grund steht in `pipeline_health.errors`.
+- Es gibt **keine Cloud-LLM-Anbieter und keine bezahlten APIs** mehr im Code.
 
-Zeithorizont-Konflikt: Getrennte Evaluierung von Kurzfrist-Anreizen (4–8 Wochen) vs. Langfrist-Anreizen (Schatten der Zukunft).
+Im GitHub-Actions-Workflow ist `LLM_ENABLED` fest auf `"false"` gesetzt (Begründung siehe unten).
 
-Quantifizierte Payoff-Matrix: Bipolare Nutzenbewertung auf einer Skala von -3 bis +3 mit visueller Balkendiagramm-Darstellung.
+## 📡 Quellenspektrum
 
-Signaltheorie & Information: Trennung von Cheap Talk (Rhetorik, Bluffs) und Costly Signals (reale Kosten-Handlungen).
-
-Gleichgewicht & Bindung: Identifikation von Nash-Gleichgewichten und Offenlegung des Commitment-Problems.
-
-Falsifikations-Gegenmodell: Konstruktion einer alternativen Lesart zur aktiven Vermeidung von Confirmation Bias.
+ARGUS GRID aggregiert Quellen aus verschiedenen Regionen und politischen Ausrichtungen, dazu Behörden-, Zentralbank- und OSINT-Quellen.
 
 | Kategorie | Enthaltene Akteure / Portale | Fokus & Nutzen |
 | :--- | :--- | :--- |
@@ -41,146 +42,80 @@ Falsifikations-Gegenmodell: Konstruktion einer alternativen Lesart zur aktiven V
 | 🌍 **BRICS & Diplomatisch** | Xinhua, Global Times, TASS, Kremlin, IRNA, SCMP, Al Jazeera | Erfassung der geopolitischen Perspektive von Nicht-NATO-Staaten |
 | 🔍 **Investigativ & Konträr** | The Intercept, Scheerpost, UnHerd, Telepolis, ZeroHedge, Substack-Analysten | Falsifikations-Gegenmodelle & Erkennung alternativer Narrative |
 
-> **Vollständige Transparenz:** Die exakte, tagesaktuelle Liste aller eingebundenen RSS-Endpoints befindet sich direkt im Quellcode unter [`update_dashboard.py`](./update_dashboard.py).
+> **Vollständige Transparenz:** Die exakte, tagesaktuelle Liste aller eingebundenen RSS-Endpoints befindet sich in [`sources.py`](./sources.py) und [`SOURCES.md`](./SOURCES.md).
 
 ---
 
-┌─────────────────────────────────────────────────────────────────────────────┐
-│ 📡 INGESTION: 140+ RSS Feeds • yFinance Live-Märkte • OpenSky ADS-B        │
-└──────────────────────────────────────┬──────────────────────────────────────┘
-                                       │  (Parallel Fetching via ThreadPool)
-                                       ▼
-┌─────────────────────────────────────────────────────────────────────────────┐
-│ ⚡ STUFE 1: Groq LPU (Llama 3.3 70B)                                        │
-│    Extreme Datenkomprimierung & Entrauschung (~90.000 Zeichen ➔ ~3.000 W.)   │
-└──────────────────────────────────────┬──────────────────────────────────────┘
-                                       │
-                 ┌─────────────────────┴─────────────────────┐
-                 ▼                                           ▼
-┌───────────────────────────────────┐     ┌───────────────────────────────────┐
-│ ♟️ STUFE 2a: DeepSeek V4 Pro       │     │ 🌐 STUFE 2b: Gemini 3.6 Flash     │
-│    Spieltheoretisches Gutachten   │     │    Makro-Schocks, Rohstoffe,      │
-│    (6-Säulen-Konfliktanalyse)    │     │    Vertreibung & Souveränität     │
-└─────────────────┬─────────────────┘     └─────────────────┬─────────────────┘
-                  │                                         │
-                  └────────────────────┬────────────────────┘
-                                       ▼
-┌─────────────────────────────────────────────────────────────────────────────┐
-│ 🧠 STUFE 3: Claude Sonnet 5 (Chef-Synthesizer)                              │
-│    Validierung, Balancierung aller Narrative (Dem/GOP/BRICS) & JSON-Bau    │
-└──────────────────────────────────────┬──────────────────────────────────────┘
-                                       │
-                                       ▼
-                        📄 data.json ➔ 🌐 Frontend (Leaflet.js)
+## Ablauf der Pipeline
 
+```
+📡 Quellen: RSS (sources.py) • GDELT DOC 2.0 • Telegram-OSINT • OpenSky ADS-B
+        │  (paralleles Abrufen per ThreadPool)
+        ▼
+🧮 Regelbasiert, ohne KI: Top 5 nach Häufung über unabhängige Quellen
+        │
+        ├── optional, nur lokal: Lagebild von Ollama (z. B. qwen2.5:3b)
+        ▼
+📄 data.json ➔ 🌐 Dashboard (index.html, Leaflet)
+```
+
+## 🗺️ Dashboard
+
+* **Karte (Leaflet):** zeigt die OpenSky-ADS-B-Signale von Militär- und Aufklärungsflugzeugen. Konflikt-Hotspots erscheinen nur, wenn Daten dafür vorliegen.
+* **Top 5 und Lagebild:** regelbasiert aus den Überschriften; mit lokalem Ollama zusätzlich ein kurzes Lagebild des Modells.
+* **Pipeline-Status:** Anzahl erfolgreicher und fehlgeschlagener Feeds, GDELT- und Telegram-Treffer, LLM-Status und Fehlergründe.
+* **Quellenvielfalt:** Der Quellenpool in [`sources.py`](./sources.py) ist über Regionen und politische Ausrichtungen verteilt; die Übersicht steht in [`SOURCES.md`](./SOURCES.md).
 
 ---
 
-## ♟️ Spieltheoretisches Gutachten (DeepSeek Engine)
+## 🔑 Umgebungsvariablen
 
-Das Dashboard beinhaltet eine wissenschaftlich fundierte, spieltheoretische Deep-Dive-Analyse akuter Krisenherde, die über 6 methodische Säulen aufgebaut ist:
+| Variable | Pflicht? | Beschreibung |
+| :--- | :--- | :--- |
+| `OPENSKY_USER` / `OPENSKY_PASSWORD` | optional | OpenSky-Zugang für höhere ADS-B-Limits |
+| `LLM_ENABLED` | optional | `true` schaltet das lokale Ollama-Modell zu. Standard: `false` |
+| `OLLAMA_HOST` | optional | Adresse von Ollama, Standard `http://127.0.0.1:11434` |
+| `OLLAMA_MODEL` | optional | Modellname, Standard `qwen2.5:3b` (Alternativen: `llama3.2:3b`, `mistral`) |
+| `OLLAMA_TIMEOUT` | optional | Zeitlimit je Anfrage in Sekunden, Standard `300` |
+| `OLLAMA_NUM_CTX` | optional | Kontextfenster in Tokens, Standard `8192` |
+| `OLLAMA_MAX_ARTICLES` | optional | Anzahl Überschriften für das Modell, Standard `40` |
 
-1. **Akteur-Granularität:** Zerlegung von Nationalstaaten in interne Fraktionen (Exekutive, Militärführung, Parteiflügel, Lobbies), um monolitische Fehlannahmen zu vermeiden.
-2. **Zeithorizont-Konflikt:** Strikt getrennte Evaluierung von Kurzfrist-Anreizen (4–8 Wochen / Ein-Runden-Spiel) versus Langfrist-Anreizen (*Schatten der Zukunft*).
-3. **Quantifizierte Payoff-Matrix:** Bipolare Nutzenbewertung auf einer Skala von **-3** *(existenzieller Verlust)* bis **+3** *(maximaler Gewinn)* mit visueller Balkendiagramm-Darstellung.
-4. **Signaltheorie & Information:** Beseitigung von Informationsasymmetrien durch die Trennung von **Cheap Talk** *(Rhetorik, Bluffs)* und **Costly Signals** *(reale Kosten-Handlungen wie Truppenverlegungen oder Sanktionen)*.
-5. **Gleichgewicht & Bindung:** Identifikation von **Nash-Gleichgewichten** und Offenlegung des **Commitment-Problems** (warum Parteien trotz gegenseitigen Schadens nicht deeskalieren können).
-6. **Falsifikations-Gegenmodell:** Pflichtmäßige Konstruktion einer alternativen Lesart zur aktiven Vermeidung von Confirmation Bias.
-
----
-
-## ⚡ Weitere Kernfunktionen & Features
-
-* 🗺️ **Taktische Live-Radar-Karte:**
-  * **Pulsierende Kriegszonen:** Automatische visuelle Hervorhebung aktiver Konflikt- und Fluchtherde.
-  * **Animierte Fluchtkorridore:** Dynamische Vektoren zur Kartierung weltweiter Migration (UNHCR/IOM DTM).
-  * **Live OpenSky ADS-B Tracking:** Echtzeit-Positionsdaten und Kursausrichtung aktiver Aufklärungs- und Militärmaschinen (FORTE, NATO AWACS, Strategic Airlift).
-* 🏛️ **Innenpolitik & Regimestabilität:**
-  * Erfassung von Wahlzyklen, Parteienkämpfen und Gesetzgebungsdruck in den USA, der EU, Großbritannien, den BRICS-Staaten, Nahost und Afrika.
-* ⚖️ **No-Bias Quellenspektrum:**
-  * Ausgewogene Gegenüberstellung von **Links/Progressiv**, **Konservativ/Rechts** und **Liberal/Mitte** bei allen Großmächten.
-* 📈 **Dynamische Aktien-Rotation:**
-  * Lageabhängige Sektor-Gewichtung (Shipping, Defense, Rohstoffe, Tech, Energie).
+Für den Datensammler ist kein LLM-Schlüssel nötig.
 
 ---
 
-## 🔑 Required Environment Variables (GitHub Secrets)
+## ⚙️ GitHub Actions (`.github/workflows/daily_update.yml`)
 
-| Secret Name | Beschreibung |
-| :--- | :--- |
-| `GROQ_API_KEY` | Fast Filtering & Summarization (Llama 3.3 70B) |
-| `ANTHROPIC_API_KEY` | Final Synthesis & JSON Generation (Claude Sonnet 5) |
-| `GEMINI_API_KEY` | Macro & Migration Intelligence (Gemini 3.6 Flash) |
-| `DEEPSEEK_API_KEY` | Game Theory Deep Dive (DeepSeek V4 Pro) |
-| `OPENSKY_USER` | *(Optional)* Account für höhere ADS-B Rate-Limits |
-| `OPENSKY_PASSWORD` | *(Optional)* OpenSky Passwort |
+Der Workflow läuft zweimal am frühen Morgen (03:17 UTC und 04:47 UTC als zweiter Versuch, weil GitHub geplante Läufe zur vollen Stunde oft stark verzögert) sowie per Hand über „Run workflow“. Er installiert `requests` und `feedparser`, führt `python update_dashboard.py` aus und committet die geänderten JSON-Dateien.
+
+**Warum `LLM_ENABLED: "false"` im Workflow:** Die Standard-Runner von GitHub Actions haben keine GPU. Ein lokales Modell müsste bei jedem Lauf installiert und heruntergeladen werden (mehrere GB) und würde auf der CPU für ein Lagebild mehrere Minuten brauchen. Kostenlose Cloud-Inferenz ohne Anmeldung oder Kontingentgrenzen gibt es nicht verlässlich. Deshalb bleibt der tägliche Lauf ein reiner, kostenloser Datensammler mit regelbasiertem Top 5. Das lokale Modell ist für den eigenen Rechner gedacht.
 
 ---
 
-## ⚙️ GitHub Actions Automation (`.github/workflows/update.yml`)
+## 💻 Lokale Entwicklung & Start
 
-```yaml
-name: Update Argus Grid Dashboard
-
-on:
-  schedule:
-    - cron: '0 */4 * * *' # Alle 4 Stunden
-  workflow_dispatch:
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Repo
-        uses: actions/checkout@v3
-
-      - name: Setup Python
-        uses: actions/setup-python@v4
-        with:
-          python-version: '3.11'
-
-      - name: Install Dependencies
-        run: |
-          pip install requests feedparser yfinance anthropic groq openai
-
-      - name: Run Dashboard Pipeline
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          OPENSKY_USER: ${{ secrets.OPENSKY_USER }}
-          OPENSKY_PASSWORD: ${{ secrets.OPENSKY_PASSWORD }}
-        run: python update_dashboard.py
-
-      - name: Commit and Push Data
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          git commit -m "auto: Sync Argus Grid Live Intelligence Data [skip ci]" || exit 0
-          git push
-💻 Lokale Entwicklung & Start
-Repository klonen:
-
-Bash
-git clone [https://github.com/coolerfisch/argus-grid.git](https://github.com/coolerfisch/argus-grid.git)
+```bash
+git clone https://github.com/coolerfisch/argus-grid.git
 cd argus-grid
-Pip-Pakete installieren:
+pip install requests feedparser
 
-Bash
-pip install requests feedparser yfinance anthropic groq openai
-Pipeline manuell ausführen:
-
-Bash
+# Regelbetrieb (ohne KI)
 python update_dashboard.py
-Lokalen Webserver starten (um CORS-Restriktionen im Browser zu vermeiden):
 
-Bash
+# Optional mit lokalem Open-Source-LLM
+#   ollama serve
+#   ollama pull qwen2.5:3b
+LLM_ENABLED=true OLLAMA_MODEL=qwen2.5:3b python update_dashboard.py
+
+# Dashboard ansehen (lokaler Webserver wegen CORS)
 python -m http.server 8000
-Dashboard im Browser unter http://localhost:8000 öffnen.
+# → http://localhost:8000
+```
 
-⚠️ System- & Haftungsausschluss (Disclaimer)
-Keine Finanz- oder Anlageberatung: Sämtliche auf ARGUS GRID dargestellten Inhalte, Aktien-Rotationen, Stress-Test-Szenarien und Kennzahlen dienen ausschließlich akademischen, strategischen und Forschungszwecken im Rahmen automatisierter OSINT-Analysen (Open Source Intelligence).
+---
 
-Automatisierte Verarbeitung: Die Auswertungen basieren auf Algorithmen und LLM-Synthesen. Es wird keine Haftung für die Richtigkeit, Vollständigkeit oder Aktualität der Primärdaten übernommen.
+## ⚠️ System- & Haftungsausschluss (Disclaimer)
+
+Keine Finanz- oder Anlageberatung: Sämtliche auf ARGUS GRID dargestellten Inhalte dienen ausschließlich akademischen, strategischen und Forschungszwecken im Rahmen automatisierter OSINT-Auswertungen (Open Source Intelligence).
+
+Automatisierte Verarbeitung: Die Auswertungen entstehen regelbasiert aus den Überschriften der Quellen (optional ergänzt um ein lokales Open-Source-Sprachmodell). Es wird keine Haftung für die Richtigkeit, Vollständigkeit oder Aktualität der Primärdaten übernommen.
