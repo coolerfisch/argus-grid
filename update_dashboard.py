@@ -381,7 +381,16 @@ def fetch_gdelt_data() -> list:
     
     articles = []
     try:
-        res = requests.get(url, headers=FEED_HEADERS, timeout=12)
+        # GDELT erlaubt höchstens eine Anfrage je 5 Sekunden (sonst HTTP 429): bis zu 3 Versuche mit Pause.
+        res = None
+        for versuch in range(3):
+            res = requests.get(url, headers=FEED_HEADERS, timeout=12)
+            if res.status_code != 429:
+                break
+            logging.warning(f"[GDELT] HTTP 429 (Versuch {versuch + 1}/3), warte 7 s")
+            time.sleep(7)
+        if res.status_code != 200:
+            logging.warning(f"[GDELT] Abfrage ohne Erfolg: HTTP {res.status_code}")
         if res.status_code == 200:
             data = res.json()
             raw_arts = data.get("articles", [])
@@ -949,7 +958,9 @@ def fetch_single_feed(source: dict) -> list:
     articles = []
     try:
         response = requests.get(url, headers=FEED_HEADERS, timeout=FEED_TIMEOUT, allow_redirects=True)
-        if response.status_code != 200: return []
+        if response.status_code != 200:
+            feed_fehler[name] = f"HTTP {response.status_code}"
+            return []
 
         parsed = feedparser.parse(response.content)
         for entry in parsed.entries[:8]:
@@ -964,8 +975,12 @@ def fetch_single_feed(source: dict) -> list:
                     "source": name, "category": category, "bias": bias, "weight": weight
                 })
         return articles
-    except Exception:
+    except Exception as e:
+        feed_fehler[name] = type(e).__name__
         return []
+
+
+feed_fehler: dict = {}
 
 
 def fetch_all_feeds(sources_list: list) -> list:
@@ -987,6 +1002,11 @@ def fetch_all_feeds(sources_list: list) -> list:
 
     pipeline_health["feeds_successful"] = successful
     pipeline_health["feeds_failed"] = failed
+    if feed_fehler:
+        from collections import Counter
+        gruende = Counter(feed_fehler.values())
+        logging.warning("[FEEDS] Fehlgeschlagen nach Grund: " + ", ".join(f"{g}: {n}" for g, n in gruende.most_common()))
+        logging.info("[FEEDS] Fehlerliste: " + "; ".join(f"{k} ({v})" for k, v in sorted(feed_fehler.items())))
     return all_articles
 
 
