@@ -670,7 +670,7 @@
   <div class="lite">
     <div class="section">
       <div class="section-label">Lagebild</div>
-      <p class="lede" id="simple-summary-text"></p>
+      <p class="lede" id="simple-summary-text" style="white-space:pre-line"></p>
       <div id="takeaways-container" class="keypoints"></div>
     </div>
 
@@ -695,12 +695,12 @@
   <div class="deep">
     <div class="section">
       <div class="section-label">Executive Briefing</div>
-      <p class="lede" id="exec-summary"></p>
+      <p class="lede" id="exec-summary" style="white-space:pre-line"></p>
     </div>
 
     <div class="metrics">
       <div class="metric">
-        <div class="lbl">Geoscore</div>
+        <div class="lbl">Lage-Index</div>
         <div class="val" id="kpi-geoscore">—</div>
       </div>
       <div class="metric">
@@ -715,6 +715,21 @@
         <div class="lbl">Hauptrisiko</div>
         <div class="val sm" id="kpi-risk" style="color:var(--red)">—</div>
       </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Lage (regelbasiert, ohne KI)</div>
+      <div id="lage-einordnung" class="lede" style="font-size:15px"></div>
+      <div id="lage-signale"></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Brennpunkt (GDELT)</th><th>Ereignisse 24 h</th><th>7-Tage-Mittel</th><th>Faktor</th><th>z</th><th>Ton 24 h / 7 T</th></tr></thead>
+        <tbody id="lage-brennpunkte"></tbody>
+      </table></div>
+      <div class="table-wrap" style="margin-top:12px"><table>
+        <thead><tr><th>Markt</th><th>Wert</th><th>1 Tag</th><th>5 Tage</th><th>Stand</th></tr></thead>
+        <tbody id="lage-maerkte"></tbody>
+      </table></div>
+      <div id="lage-status" style="font-size:12px;color:var(--ink-3);margin-top:8px"></div>
     </div>
 
     <div class="section">
@@ -974,7 +989,7 @@ async function loadDashboard(){
     const llmLabel = ph.llm_status || (ph.llm_enabled===false ? 'DEAKTIVIERT' : null);
     document.getElementById('health-badge').innerHTML=
       `<span style="color:${c};font-weight:700">●</span> <b>Feeds</b> ${s}/${t}`+
-      ` · <b>GDELT</b> ${ph.gdelt_articles||0}`+
+      ` · <b>GDELT</b> ${ph.gdelt_events_24h?ph.gdelt_events_24h+' Ereignisse (Rohexport)':(ph.gdelt_articles||0)}`+
       ` · <b>TG</b> ${ph.telegram_posts||0}`+
       ` · <b>ADS-B</b> ${ph.opensky_status||'—'}`+
       ` · <b>LLM</b> ${llmLabel||ph.synthesizer_status||'—'}`+
@@ -1000,7 +1015,7 @@ async function loadDashboard(){
   const tit=document.getElementById('ampel-title');
   if(st==='ROT'){tit.textContent='ROT — Höchste Warnstufe';tit.style.color='var(--red)'}
   else if(st==='GRÜN'){tit.textContent='GRÜN — Stabil';tit.style.color='var(--green)'}
-  else if(st==='GRAU'){tit.textContent='GRAU — keine KI-Bewertung';tit.style.color='var(--ink-2)'}
+  else if(st==='GRAU'){tit.textContent='GRAU — keine Bewertung (Daten fehlen)';tit.style.color='var(--ink-2)'}
   else{tit.textContent='GELB — Spannungen & Konflikte';tit.style.color='var(--amber)'}
   document.getElementById('ampel-reason').textContent=cleanText(globalData.ampel_reason_simple);
 
@@ -1023,7 +1038,7 @@ async function loadDashboard(){
 
   const ph2=globalData.predictive_horizon;
   if(ph2&&typeof ph2==='object'){
-    document.getElementById('forecast-prob-badge').textContent=(ph2.base_case_probability_pct||60)+'%';
+    document.getElementById('forecast-prob-badge').textContent=(ph2.base_case_probability_pct===null||ph2.base_case_probability_pct===undefined)?'—':(ph2.base_case_probability_pct+'%');
     const ft=cleanText(ph2.base_case_summary);
     document.getElementById('forecast-simple-text').textContent=ft&&!ft.includes('Lagedaten werden ausgewertet')?ft:'Prognose wird aus aktuellen Signalen abgeleitet.';
     const inds=ph2.leading_indicators_to_watch;
@@ -1085,6 +1100,29 @@ async function loadDashboard(){
   document.getElementById('kpi-defcon').textContent=defLabel||((defVal===null||defVal===undefined)?'nicht bewertet':`DEFCON ${defVal}`);
   document.getElementById('kpi-regime').textContent=cleanText(globalData.market_regime||'Volatil');
   document.getElementById('kpi-risk').textContent=cleanText(globalData.top_risk||'Lieferketten');
+
+  const lg=globalData.lage;
+  const de=(x,n=2)=>(x===null||x===undefined)?'–':Number(x).toFixed(n).replace('.',',');
+  if(lg){
+    const e=lg.einordnung||{};
+    document.getElementById('lage-einordnung').innerHTML=e.text
+      ?`<div style="font-size:12px;color:var(--ink-3)">${cleanText(e.label||'Einordnung (automatisch)')}</div>${cleanText(e.text)}`
+      :`<span class="empty">Keine Modell-Einordnung (${cleanText(e.status||'nicht vorhanden')}).</span>`;
+    const sig=lg.signale||[];
+    document.getElementById('lage-signale').innerHTML=sig.length
+      ?'<ul>'+sig.map(s=>`<li><b>${cleanText(s.stufe)}</b>: ${cleanText(s.text)}</li>`).join('')+'</ul>'
+      :'<div class="empty">Keine Regel-Signale.</div>';
+    document.getElementById('lage-brennpunkte').innerHTML=(lg.brennpunkte||[]).map(l=>
+      `<tr><td>${cleanText(l.land)}</td><td>${l.ereignisse_24h}</td><td>${de(l.mittel_7t,1)}</td><td>${de(l.faktor)}</td><td>${de(l.z)}</td><td>${de(l.ton_24h)} / ${de(l.ton_7t)}</td></tr>`).join('')
+      ||`<tr><td colspan="6" class="empty">${cleanText(lg.gdelt?.status||'Keine GDELT-Daten')}</td></tr>`;
+    const m=lg.maerkte||{};
+    document.getElementById('lage-maerkte').innerHTML=['brent','gold','vix','eurusd','us10y','us3m','ezb_eurusd'].map(k=>{
+      const x=m[k]; if(!x) return '';
+      if(x.status!=='OK') return `<tr><td>${cleanText(x.name)}</td><td colspan="4" class="empty">${cleanText(x.status)}</td></tr>`;
+      return `<tr><td>${cleanText(x.name)}</td><td>${de(x.wert,x.wert<10?4:2)}</td><td>${de(x.aenderung_1t_pct,1)} %</td><td>${x.aenderung_5t_pct===undefined?'–':de(x.aenderung_5t_pct,1)+' %'}</td><td>${cleanText(x.stand||'')}</td></tr>`;
+    }).join('');
+    document.getElementById('lage-status').textContent=`${cleanText(lg.index?.regel||'')} Quellenstatus: ${cleanText(globalData.pipeline_health?.lage_status||'')}`;
+  }
 
   const sd=globalData.equity_rotation||globalData.stock_picks||{};
   const buys=sd.top5_buys||sd.top_5_buys||[];

@@ -19,9 +19,12 @@ import re
 import logging
 import time
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 import feedparser
+
+import lage
 
 try:
     from sources import SOURCES
@@ -66,7 +69,11 @@ def _env_int(name: str, default: int) -> int:
 
 OLLAMA_TIMEOUT = _env_int("OLLAMA_TIMEOUT", 300)          # Sekunden je Anfrage (CPU-Inferenz ist langsam)
 OLLAMA_NUM_CTX = _env_int("OLLAMA_NUM_CTX", 8192)         # Kontextfenster in Tokens
-OLLAMA_MAX_ARTICLES = _env_int("OLLAMA_MAX_ARTICLES", 40) # Titel, die das Modell zu sehen bekommt
+OLLAMA_NUM_PREDICT = _env_int("OLLAMA_NUM_PREDICT", 1500)  # höchstens so viele Tokens für die Einordnung
+OLLAMA_NUM_THREAD = _env_int("OLLAMA_NUM_THREAD", 0)     # 0 = Ollama entscheidet; im Runner 4
+# Denkmodus für Modelle, die ihn kennen: "false" (z. B. Qwen3), "low"/"medium"/"high" (gpt-oss), leer = nicht senden.
+_think = os.environ.get("OLLAMA_THINK", "").strip().lower()
+OLLAMA_THINK_WERT = None if not _think else (False if _think in ("false", "0", "nein") else (True if _think in ("true", "1") else _think))
 
 
 def _env_flag(name: str, default: bool = False) -> bool:
@@ -463,7 +470,8 @@ def fetch_opensky_flights() -> list:
 
                     is_mil = any(kw in callsign.upper() for kw in mil_keywords)
 
-                    if is_mil or region_count < 2:
+                    # Nur militärisch erkennbare Callsigns; zivile Flüge sind kein Brennpunkt.
+                    if is_mil:
                         alt_km = round((altitude or 0) / 1000, 1)
                         speed_kmh = round((velocity or 0) * 3.6)
                         display_name = f"Flug {callsign}" if callsign else f"ADS-B Signal {st[0][:6].upper()}"
@@ -475,9 +483,9 @@ def fetch_opensky_flights() -> list:
                             "lon": float(longitude),
                             "lng": float(longitude),
                             "type": "flight",
-                            "intensity": "ROT" if is_mil else "GELB",
+                            "intensity": "INFO",
                             "description": f"Callsign: {callsign or 'Unbekannt'} | Höhe: {alt_km} km | Speed: {speed_kmh} km/h",
-                            "impact": f"Militärische Luftraumüberwachung ({reg['name']})" if is_mil else "Strategischer Transponder-Korridor"
+                            "impact": f"Militärisch erkennbares Callsign, OpenSky ({reg['name']}); Flugbewegung, kein Lagebefund"
                         })
                         region_count += 1
                         total_found += 1
@@ -959,10 +967,12 @@ def ollama_chat(system_prompt: str, user_prompt: str, temperature: float = 0.2, 
                     {"role": "user", "content": user_prompt},
                 ],
                 "stream": False,
+                **({"think": OLLAMA_THINK_WERT} if OLLAMA_THINK_WERT is not None else {}),
                 "options": {
                     "temperature": temperature,
                     "num_ctx": OLLAMA_NUM_CTX,
                     "num_predict": num_predict,
+                    **({"num_thread": OLLAMA_NUM_THREAD} if OLLAMA_NUM_THREAD else {}),
                 },
             },
             timeout=OLLAMA_TIMEOUT,
@@ -982,96 +992,152 @@ def ollama_chat(system_prompt: str, user_prompt: str, temperature: float = 0.2, 
         return ""
 
 
-def build_llm_article_list(selected: list, briefing: dict) -> str:
-    """Nummerierte Titelliste für das Modell: zuerst das regelbasierte Top 5, dann weitere ausgewogene Titel."""
-    lines = []
-    seen = set()
-    ordered = [{"title": t.get("title"), "source": ", ".join(t.get("sources", [])[:3]),
-                "category": ", ".join(t.get("categories", [])[:2])} for t in briefing.get("top5", [])]
-    ordered += selected or []
-    for art in ordered:
-        title = to_str(art.get("title"))
-        key = title.lower()
-        if not title or key in seen:
-            continue
-        seen.add(key)
-        lines.append(f"{len(lines) + 1}. [{to_str(art.get('category'), 'General')}] {to_str(art.get('source'), 'unbekannt')}: {title}")
-        if len(lines) >= OLLAMA_MAX_ARTICLES:
-            break
-    return "\n".join(lines)
-
-
-LLM_SYSTEM_PROMPT = (
-    "Du bist ein nüchterner Nachrichtenanalyst. Du fasst ausschließlich die vorgelegten Schlagzeilen zusammen. "
-    "Erfinde keine Ereignisse, Zahlen oder Bewertungen. Gib keine Anlageempfehlungen. Schreibe auf Deutsch."
+EINORDNUNG_SYSTEM = (
+    "Du bist ein nüchterner Lageanalyst. Du erhältst ausschließlich regelbasiert berechnete Kennzahlen. "
+    "Schreibe auf Deutsch eine Einordnung von 150 bis 250 Wörtern in ganzen Sätzen, ohne Überschriften und ohne Listen. "
+    "Verwende nur Länder, Zahlen und Sachverhalte, die in den Kennzahlen stehen. Erfinde keine Ereignisse, Ursachen, "
+    "Namen oder Zahlen, und nenne keine Nachrichten, die nicht in den Kennzahlen stehen. Wenn etwas unklar ist, sag das. "
+    "Gib keine Anlageempfehlungen."
 )
 
 
-def run_local_llm_briefing(selected: list, briefing: dict) -> dict:
-    """Ergänzt das regelbasierte Briefing um eine Zusammenfassung eines lokalen Ollama-Modells.
+def kennzahlen_text(lg: dict) -> str:
+    """Kompakte, deterministische Textfassung der Kennzahlen für das Modell."""
+    de = lage.de
+    z = []
+    g = lg.get("gdelt", {})
+    if g.get("status") == "OK":
+        z.append(f"GDELT-Konfliktereignisse (CAMEO 18–20), letzte 24 Stunden, Stichprobe 24 Stundendateien: "
+                 f"Anteil an allen Ereignissen {de(g.get('konfliktanteil_24h_pct'))} % gegenüber {de(g.get('konfliktanteil_7t_pct'))} % im 7-Tage-Mittel (z {de(g.get('konfliktanteil_z'))}).")
+        z.append("Brennpunkte (Land: Ereignisse 24 h; 7-Tage-Mittel; Faktor; z; mittlerer Ton 24 h gegenüber 7 Tagen):")
+        for l in lg.get("brennpunkte", []):
+            z.append(f"- {l['land']}: {l['ereignisse_24h']}; {de(l['mittel_7t'], 1)}; {de(l['faktor'])}; {de(l['z'])}; Ton {de(l['ton_24h'])} gegenüber {de(l['ton_7t'])}")
+    else:
+        z.append(f"GDELT: {g.get('status')}")
+    m = lg.get("maerkte", {})
+    teile = []
+    for key in ("brent", "gold", "vix", "eurusd", "us10y"):
+        e = m.get(key, {})
+        if e.get("status") == "OK":
+            teile.append(f"{e['name']} {de(e['wert'])} (1 Tag {de(e['aenderung_1t_pct'], 1, True)} %, 5 Tage {de(e['aenderung_5t_pct'], 1, True)} %)")
+    if teile:
+        z.append("Märkte (Schlusskurse " + (m.get("vix", {}).get("stand") or "") + "): " + "; ".join(teile) + ".")
+    if isinstance(m.get("zinskurve_10j_3m_pp"), (int, float)):
+        z.append(f"Zinskurve 10 Jahre minus 3 Monate: {de(m['zinskurve_10j_3m_pp'], 2, True)} Prozentpunkte.")
+    f = lg.get("militaerfluege", {})
+    if f.get("regionen"):
+        z.append("Militärisch markierte Luftfahrzeuge (Momentaufnahme adsb.lol): " +
+                 "; ".join(f"{k} {v}" for k, v in f["regionen"].items()) + ".")
+    sig = lg.get("signale", [])
+    z.append("Regel-Signale: " + ("; ".join(f"[{s['stufe']}] {s['text']}" for s in sig) if sig else "keine") + ".")
+    idx = lg.get("index", {})
+    z.append(f"Lage-Index (Regel): {idx.get('wert')} von 100, Ampel {lg.get('ampel')}. Markt-Regime: {lg.get('markt_regime')}.")
+    return "\n".join(z)
 
-    Bewusst klein gehalten: Das Modell schreibt nur ein Lagebild und bis zu fünf Kernpunkte.
-    Ampel, Geoscore, DEFCON und Prognosen bleiben regelbasiert bzw. 'nicht bewertet',
-    damit ein kleines lokales Modell keine Kennzahlen erfindet.
-    Bei jedem Fehler bleibt das regelbasierte Briefing unverändert.
-    """
-    label = f"Ollama ({OLLAMA_MODEL}, lokal)"
-    pipeline_health["llm_backend"] = f"Ollama @ {OLLAMA_HOST}"
-    pipeline_health["swarm_debate_status"] = "NICHT VERWENDET (ein lokales Modell)"
+
+def _pruefe_einordnung(text: str, eingabe: str) -> str:
+    """Gibt einen Ablehnungsgrund zurück oder '' wenn der Text die Prüfungen besteht."""
+    woerter = len(text.split())
+    if woerter < 100 or woerter > 330:
+        return f"Länge {woerter} Wörter"
+    def zahlen(s):
+        return {x.replace(",", ".").rstrip(".") for x in re.findall(r"\d+(?:[.,]\d+)?", s)}
+    erlaubt = zahlen(eingabe) | {str(i) for i in range(0, 11)} | {"24", "100", "150", "250"}
+    fremd = sorted(zahlen(text) - erlaubt)
+    if len(fremd) > 2:
+        return "Zahlen ohne Grundlage: " + ", ".join(fremd[:6])
+    fremde_laender = [n for n in set(lage.FIPS.values()) if n in text and n not in eingabe]
+    if fremde_laender:
+        return "Länder ohne Grundlage: " + ", ".join(sorted(fremde_laender)[:5])
+    return ""
+
+
+def einordnung_lokal(lg: dict) -> dict:
+    """Kurze Einordnung eines lokalen Open-Source-Modells, nur aus den Kennzahlen. Bei Fehlern leer."""
+    leer = {"text": "", "modell": OLLAMA_MODEL}
     ok, reason = ollama_model_available()
     if not ok:
         pipeline_health["llm_status"] = "NICHT VERFÜGBAR"
-        pipeline_health["synthesizer_status"] = "NICHT VERFÜGBAR"
         pipeline_health["errors"].append(reason)
-        logging.warning(f"[OLLAMA] {reason} – regelbasiertes Briefing bleibt bestehen.")
-        return briefing
-
-    article_list = build_llm_article_list(selected, briefing)
-    if not article_list:
-        pipeline_health["synthesizer_status"] = "KEINE EINGABE"
-        return briefing
-
-    user_prompt = (
-        f"Datum: {CURRENT_DATE_STR}.\n"
-        "Hier sind die heutigen Schlagzeilen aus verschiedenen Quellen:\n\n"
-        f"{article_list}\n\n"
-        "Aufgabe:\n"
-        "1. Schreibe ein kurzes Lagebild von 3 bis 5 Sätzen: Welche Themen häufen sich, wo gibt es Spannungen?\n"
-        "2. Nenne bis zu fünf Kernpunkte, jeweils ein Satz, mit Bezug auf die Nummern der Schlagzeilen.\n"
-        "Antworte nur mit dem Lagebild und den Kernpunkten als Liste mit '- '."
-    )
-    started = time.time()
-    text = ollama_chat(LLM_SYSTEM_PROMPT, user_prompt)
-    dauer = round(time.time() - started, 1)
-    if len(text) < 80:
-        pipeline_health["synthesizer_status"] = "LEER_ODER_ZU_KURZ"
-        logging.warning(f"[OLLAMA] Keine verwertbare Antwort ({dauer} s) – regelbasiertes Briefing bleibt bestehen.")
-        return briefing
-
-    lagebild, kernpunkte = [], []
-    for line in text.splitlines():
-        stripped = line.strip()
-        if not stripped or stripped.startswith("#"):
-            continue
-        if re.match(r"^([-*•]|\d+[.)])\s+", stripped):
-            point = re.sub(r"^([-*•]|\d+[.)])\s+", "", stripped).strip()
-            if point and len(kernpunkte) < 5:
-                kernpunkte.append(point)
-        elif not kernpunkte:
-            lagebild.append(stripped)
-    summary = " ".join(lagebild).strip() or text.strip()
-
-    result = dict(briefing)
-    result["daily_executive_summary"] = f"Lagebild vom lokalen Modell {label}:\n{summary}"
-    result["daily_executive_summary_simple"] = summary
-    if kernpunkte:
-        result["llm_kernpunkte"] = kernpunkte
-    result["synthesis_method"] = f"regelbasiertes Top 5 + lokales Open-Source-LLM {label}"
+        return {**leer, "status": f"NICHT VERFÜGBAR ({reason})"}
+    eingabe = kennzahlen_text(lg)
+    prompt = ("Kennzahlen des heutigen Laufs:\n\n" + eingabe +
+              "\n\nAufgabe: Ordne diese Kennzahlen in 150 bis 250 Wörtern ein. Was ist auffällig gegenüber dem Normalniveau, "
+              "was ist unauffällig, und was sollte man im Blick behalten? Nur auf Basis der Kennzahlen.")
+    start = time.time()
+    text = ollama_chat(EINORDNUNG_SYSTEM, prompt, temperature=0.2, num_predict=OLLAMA_NUM_PREDICT).strip()
+    dauer = round(time.time() - start, 1)
+    pipeline_health["llm_dauer_s"] = dauer
+    if not text:
+        pipeline_health["llm_status"] = "KEINE AUSGABE"
+        return {**leer, "status": f"KEINE AUSGABE ({dauer} s)"}
+    grund = _pruefe_einordnung(text, eingabe)
+    if grund:
+        pipeline_health["llm_status"] = "VERWORFEN"
+        logging.warning(f"[OLLAMA] Einordnung verworfen: {grund}")
+        return {**leer, "status": f"VERWORFEN ({grund})", "dauer_s": dauer}
     pipeline_health["llm_status"] = "AKTIV"
-    pipeline_health["synthesizer_status"] = "SUCCESS"
-    pipeline_health["bakers_active"] = [label]
-    logging.info(f"[OLLAMA] Lagebild von {label} übernommen ({dauer} s).")
-    return result
+    pipeline_health["synthesizer_status"] = "EINORDNUNG"
+    logging.info(f"[OLLAMA] Einordnung von {OLLAMA_MODEL} übernommen ({dauer} s, {len(text.split())} Wörter).")
+    return {"text": text, "modell": OLLAMA_MODEL, "label": f"Einordnung (Modell {OLLAMA_MODEL}, automatisch)",
+            "status": "OK", "dauer_s": dauer, "woerter": len(text.split())}
+
+
+def lage_in_briefing(data: dict, lg: dict, live_flights: list) -> dict:
+    """Überträgt die regelbasierte Lage in die Dashboard-Felder (Ampel, Geoscore, Regime, Hotspots, Überblick)."""
+    de = lage.de
+    data = dict(data)
+    data["lage"] = lg
+    data["ampel_status"] = lg["ampel"]
+    data["ampel_reason_simple"] = lg["ampel_grund"]
+    data["overall_geoscore"] = lg["index"]["wert"]
+    data["geoscore"] = lg["index"]["wert"]
+    data["market_regime"] = lg["markt_regime"]
+    sig = [s for s in lg.get("signale", []) if s["stufe"] in ("hoch", "erhöht")]
+    sig.sort(key=lambda s: 0 if s["stufe"] == "hoch" else 1)
+    data["top_risk"] = sig[0]["text"] if sig else "keine Regel-Signale"
+    data["predictive_horizon"] = {
+        "base_case_probability_pct": None,
+        "base_case_summary": "keine Prognose (regelbasiert, ohne KI).",
+        "leading_indicators_to_watch": [s["text"] for s in lg.get("signale", [])][:8],
+    }
+    hotspots = []
+    for l in lg.get("brennpunkte", []):
+        if l.get("lat") is None or l.get("lon") is None:
+            continue
+        stufe = next((s["stufe"] for s in lg.get("signale", []) if s["text"].startswith(l["land"] + ":")), None)
+        hotspots.append({
+            "name": l["land"], "region": l["land"], "lat": l["lat"], "lon": l["lon"], "lng": l["lon"],
+            "type": "conflict",
+            "intensity": "ROT" if stufe == "hoch" else ("GELB" if stufe else "GRAU"),
+            "description": f"{l['ereignisse_24h']} Konfliktereignisse in 24 h (7-Tage-Mittel {de(l['mittel_7t'], 1)}, Faktor {de(l['faktor'])}, z {de(l['z'])})",
+            "impact": f"GDELT, regelbasiert; Ton {de(l['ton_24h'])} gegenüber {de(l['ton_7t'])}",
+        })
+    for fl in (lg.get("militaerfluege") or {}).get("fluege", []):
+        hotspots.append({
+            "name": f"Flug {fl['callsign']}" if fl.get("callsign") else f"Militärflug {fl.get('typ') or ''}".strip(),
+            "region": fl["region"], "lat": fl["lat"], "lon": fl["lon"], "lng": fl["lon"], "type": "flight",
+            "intensity": "INFO",
+            "description": f"Callsign: {fl.get('callsign') or 'unbekannt'} | Typ: {fl.get('typ') or '–'} | Höhe: {fl.get('hoehe_ft') or '–'} ft",
+            "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund",
+        })
+    bekannte = {(round(h["lat"], 1), round(h["lon"], 1)) for h in hotspots if h["type"] == "flight"}
+    for fl in live_flights or []:
+        if (round(fl["lat"], 1), round(fl["lon"], 1)) not in bekannte:
+            hotspots.append(fl)
+    data["conflict_hotspots"] = hotspots
+
+    # Überblick: zuerst die Lage, dann das Top 5 der Schlagzeilen
+    zeilen = [f"Lage {CURRENT_DATE_STR} (regelbasiert, ohne KI): Lage-Index {lg['index']['wert'] if lg['index']['wert'] is not None else '–'}/100, Ampel {lg['ampel']}."]
+    if lg.get("brennpunkte"):
+        zeilen.append("Brennpunkte nach GDELT: " + ", ".join(
+            f"{l['land']} ({l['ereignisse_24h']}, Faktor {de(l['faktor'])})" for l in lg["brennpunkte"][:5]) + ".")
+    if sig:
+        zeilen.append("Signale: " + "; ".join(s["text"] for s in sig[:4]) + ".")
+    data["daily_executive_summary"] = "\n".join(zeilen) + "\n\n" + to_str(data.get("daily_executive_summary"))
+    data["daily_executive_summary_simple"] = data["daily_executive_summary"]
+    data["synthesis_method"] = "regelbasiert, ohne KI (lage.py + Top 5 der Schlagzeilen)"
+    return data
 
 
 # ============================================================
@@ -1189,20 +1255,63 @@ def main():
 
     if not LLM_ENABLED:
         mark_llm_disabled()
-        logging.info("LLM_ENABLED=false – kein LLM, regelbasiertes Top 5 aus Feed-Titeln.")
+        logging.info("LLM_ENABLED=false – kein LLM, nur regelbasierte Auswertung.")
     else:
-        # Optional: lokales Open-Source-Modell über Ollama. Bei Fehlern bleibt die regelbasierte Basis.
+        pipeline_health["llm_backend"] = f"Ollama @ {OLLAMA_HOST} ({OLLAMA_MODEL})"
+        pipeline_health["swarm_debate_status"] = "NICHT VERWENDET"
+
+    # Deterministische Lageanalyse (lage.py): GDELT-Rohexporte, Märkte, Militärflüge, feste Regeln.
+    history = []
+    if os.path.exists("history.json"):
         try:
-            final_data = run_local_llm_briefing(selected, final_data)
+            with open("history.json", "r", encoding="utf-8") as f:
+                history = json.load(f) or []
+        except Exception:
+            history = []
+    lage_daten = None
+    try:
+        lage_daten = lage.baue_lage(history)
+        pipeline_health["lage_status"] = (
+            f"GDELT: {lage_daten['gdelt'].get('status')} | "
+            f"Märkte: {sum(1 for v in lage_daten['maerkte'].values() if isinstance(v, dict) and v.get('status') == 'OK')} OK | "
+            f"adsb.lol: {lage_daten['militaerfluege'].get('status')}"
+        )
+        pipeline_health["gdelt_events_24h"] = lage_daten["gdelt"].get("ereignisse_24h_gesamt", 0)
+    except Exception as e:
+        pipeline_health["errors"].append(f"Lageanalyse: {type(e).__name__}")
+        pipeline_health["lage_status"] = f"FEHLER ({type(e).__name__})"
+        logging.warning(f"[LAGE] Fehler: {e}")
+    if lage_daten:
+        final_data = lage_in_briefing(final_data, lage_daten, live_flights)
+        live_flights = []  # schon in conflict_hotspots enthalten
+
+    # Optionale Einordnung durch ein lokales Modell, nur aus den Kennzahlen
+    if lage_daten and LLM_ENABLED:
+        try:
+            final_data["lage"]["einordnung"] = einordnung_lokal(lage_daten)
         except Exception as e:
-            pipeline_health["errors"].append(f"Lokales LLM: {type(e).__name__}")
-            pipeline_health["synthesizer_status"] = f"ERROR ({type(e).__name__})"
-            logging.warning(f"[OLLAMA] Unerwarteter Fehler: {e} – regelbasiertes Briefing bleibt bestehen.")
+            pipeline_health["errors"].append(f"Einordnung: {type(e).__name__}")
+            logging.warning(f"[OLLAMA] Einordnung fehlgeschlagen: {e}")
+    if lage_daten:
+        final_data["lage"].setdefault("einordnung", {"text": "", "modell": None,
+                                                     "status": "DEAKTIVIERT" if not LLM_ENABLED else "KEINE AUSGABE"})
 
     final_data = harmonize_and_validate_schema(
         final_data, debate_summary, live_flights=live_flights, old_graph=old_graph
     )
+    if lage_daten:
+        final_data["geoscore"]["status"] = "regelbasiert (lage.py)"
+        final_data["defcon_status"] = {"level": None, "label": "nicht verwendet"}
     final_data["delta"] = build_delta_snapshot(old_full, final_data)
+
+    if lage_daten and lage_daten["index"]["wert"] is not None:
+        datum_berlin = datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()
+        history = lage.history_fortschreiben(history, lage.history_eintrag(lage_daten, datum_berlin))
+        try:
+            with open("history.json", "w", encoding="utf-8") as f:
+                json.dump(history, f, ensure_ascii=False, indent=2)
+        except Exception as e:
+            logging.warning(f"[HISTORY] Schreibfehler: {e}")
 
     try:
         with open("data.json", "w", encoding="utf-8") as f:

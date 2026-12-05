@@ -16,9 +16,15 @@ concurrency:
   group: argus-daily-update
   cancel-in-progress: false
 
+env:
+  # Lokales Open-Source-Modell für die Einordnung (nur Kennzahlen als Eingabe), siehe README.
+  OLLAMA_MODEL: "qwen3:14b"       # Qwen3 14B (Apache-2.0), Q4_K_M, ca. 9,3 GB; Auswahl und Messwerte im README
+  OLLAMA_VERSION: "v0.40.21"
+
 jobs:
   build-and-update:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
 
     steps:
       - name: Repository auschecken
@@ -54,12 +60,50 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests feedparser
 
+      - name: Modell-Cache (Ollama) wiederherstellen
+        if: steps.guard.outputs.run == 'true'
+        id: modellcache
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: /mnt/ollama-models
+          key: ollama-${{ env.OLLAMA_MODEL }}
+
+      - name: Lokales Modell starten (Ollama, nur CPU)
+        if: steps.guard.outputs.run == 'true'
+        id: ollama
+        continue-on-error: true   # ohne Modell läuft die Pipeline regelbasiert weiter, die Einordnung bleibt leer
+        timeout-minutes: 12
+        run: |
+          sudo mkdir -p /mnt/ollama /mnt/ollama-models && sudo chown -R "$USER" /mnt/ollama /mnt/ollama-models
+          curl -fsSL -o /mnt/ollama/ollama.tar.zst "https://github.com/ollama/ollama/releases/download/${OLLAMA_VERSION}/ollama-linux-amd64.tar.zst"
+          tar --use-compress-program=unzstd -xf /mnt/ollama/ollama.tar.zst -C /mnt/ollama --exclude='*cuda*' --exclude='*rocm*' --exclude='*mlx*'
+          rm -f /mnt/ollama/ollama.tar.zst
+          export OLLAMA_MODELS=/mnt/ollama-models
+          nohup /mnt/ollama/bin/ollama serve > /mnt/ollama/serve.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:11434/api/tags >/dev/null && break; sleep 1; done
+          /mnt/ollama/bin/ollama pull "$OLLAMA_MODEL"
+          /mnt/ollama/bin/ollama list
+          free -g; df -h /mnt | tail -1
+
+      - name: Modell-Cache speichern
+        if: steps.guard.outputs.run == 'true' && steps.ollama.outcome == 'success' && steps.modellcache.outputs.cache-hit != 'true'
+        continue-on-error: true   # Modelle über 10 GB passen nicht in den Actions-Cache, dann wird jedes Mal geladen
+        uses: actions/cache/save@v4
+        with:
+          path: /mnt/ollama-models
+          key: ollama-${{ env.OLLAMA_MODEL }}
+
       - name: ARGUS GRID Intelligence Pipeline ausführen
         if: steps.guard.outputs.run == 'true'
+        timeout-minutes: 25
         env:
-          # Kein Cloud-LLM, keine LLM-Schlüssel. Das optionale lokale Modell (Ollama) läuft im
-          # GitHub-Actions-Runner nicht, deshalb bleibt LLM_ENABLED hier fest auf "false".
-          LLM_ENABLED: "false"
+          # Kein Cloud-LLM, keine LLM-Schlüssel. Das lokale Modell läuft im Runner (CPU);
+          # ist es nicht gestartet, bleibt die Einordnung leer und alles andere läuft regelbasiert.
+          LLM_ENABLED: ${{ steps.ollama.outcome == 'success' && 'true' || 'false' }}
+          OLLAMA_TIMEOUT: "900"
+          OLLAMA_THINK: "false"
+          OLLAMA_NUM_THREAD: "4"
           OPENSKY_USER: ${{ secrets.OPENSKY_USER }}
           OPENSKY_PASSWORD: ${{ secrets.OPENSKY_PASSWORD }}
         run: |
