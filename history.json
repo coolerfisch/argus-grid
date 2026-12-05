@@ -8,5 +8,42 @@
     "date": "23.07",
     "score": 82,
     "defcon": 3
+  },
+  {
+    "datum": "2026-12-05",
+    "date": "05.12",
+    "score": 47,
+    "ampel": "GELB",
+    "lage": {
+      "konfliktanteil_pct": 7.34,
+      "laender": {
+        "US": 688,
+        "RS": 105,
+        "PK": 94,
+        "IN": 82,
+        "IS": 73,
+        "UP": 71,
+        "UK": 70,
+        "NI": 65,
+        "IR": 54,
+        "AS": 42,
+        "CA": 41,
+        "SY": 33,
+        "BG": 26,
+        "GM": 21,
+        "SA": 21
+      },
+      "vix": 21.67,
+      "brent": 91.63,
+      "gold": 3783.3,
+      "militaerfluege": {
+        "Schwarzes Meer / Osteuropa": 1,
+        "Ostsee / Baltikum": 3,
+        "Naher Osten / Rotes Meer / Golf": 1,
+        "Taiwan-Straße / Südchinesisches Meer": 0,
+        "Koreanische Halbinsel / Japan": 2
+      },
+      "signale": 3
+    }
   }
 ]

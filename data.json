@@ -1,25 +1,25 @@
 {
-  "ampel_status": "GRAU",
-  "ampel_reason_simple": "regelbasiert, ohne KI – keine LLM-Ampelbewertung.",
-  "daily_executive_summary": "Regelbasierter Überblick (ohne KI) vom 04.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut – 2 Quellen.\n2. Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home – 2 Quellen.\n3. Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent – 1 Quellen.\n4. Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council – 1 Quellen.\n5. South Africa: Supersized El Niño to Persist Into 2027, Prolonging Extreme Weather Risk, Wmo Says - allAfrica.com – 1 Quellen.",
-  "daily_executive_summary_simple": "Regelbasierter Überblick (ohne KI) vom 04.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut – 2 Quellen.\n2. Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home – 2 Quellen.\n3. Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent – 1 Quellen.\n4. Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council – 1 Quellen.\n5. South Africa: Supersized El Niño to Persist Into 2027, Prolonging Extreme Weather Risk, Wmo Says - allAfrica.com – 1 Quellen.",
+  "ampel_status": "GELB",
+  "ampel_reason_simple": "Regelbasiert: Lage-Index 47/100, 1 Signal(e) 'hoch', 2 'erhöht'.",
+  "daily_executive_summary": "Lage 05.12.2026 (regelbasiert, ohne KI): Lage-Index 47/100, Ampel GELB.\nBrennpunkte nach GDELT: USA (688, Faktor 1,36), Pakistan (94, Faktor 2,74), Russland (105, Faktor 1,41), Nigeria (65, Faktor 1,51), Indien (82, Faktor 1,23).\nSignale: Pakistan: 94 Konfliktereignisse in 24 h, 2,74-fach über dem 7-Tage-Mittel (34,3), z 3,60; Nigeria: 65 Konfliktereignisse in 24 h, 1,51-fach über dem 7-Tage-Mittel (43,1), z 1,68; Kanada: Ton -5,51 gegenüber -3,89 im 7-Tage-Mittel.\n\nRegelbasierter Überblick (ohne KI) vom 05.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony – 2 Quellen.\n2. US F-16 aircraft downed near Hormuz: What happened and how? – 2 Quellen.\n3. CISA Adds Three Known Exploited Vulnerabilities to Catalog – 1 Quellen.\n4. Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent – 1 Quellen.\n5. Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas – 1 Quellen.",
+  "daily_executive_summary_simple": "Lage 05.12.2026 (regelbasiert, ohne KI): Lage-Index 47/100, Ampel GELB.\nBrennpunkte nach GDELT: USA (688, Faktor 1,36), Pakistan (94, Faktor 2,74), Russland (105, Faktor 1,41), Nigeria (65, Faktor 1,51), Indien (82, Faktor 1,23).\nSignale: Pakistan: 94 Konfliktereignisse in 24 h, 2,74-fach über dem 7-Tage-Mittel (34,3), z 3,60; Nigeria: 65 Konfliktereignisse in 24 h, 1,51-fach über dem 7-Tage-Mittel (43,1), z 1,68; Kanada: Ton -5,51 gegenüber -3,89 im 7-Tage-Mittel.\n\nRegelbasierter Überblick (ohne KI) vom 05.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony – 2 Quellen.\n2. US F-16 aircraft downed near Hormuz: What happened and how? – 2 Quellen.\n3. CISA Adds Three Known Exploited Vulnerabilities to Catalog – 1 Quellen.\n4. Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent – 1 Quellen.\n5. Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas – 1 Quellen.",
   "key_takeaways": [
-    "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home (2 Quellen: France 24 English, New York Times World)",
+    "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "US F-16 aircraft downed near Hormuz: What happened and how? (2 Quellen: Financial Times, Al Jazeera)",
+    "CISA Adds Three Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)",
     "Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent (1 Quellen: Atlanta Fed / NY Fed)",
-    "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council (1 Quellen: EU-Kommission Press)",
-    "South Africa: Supersized El Niño to Persist Into 2027, Prolonging Extreme Weather Risk, Wmo Says - allAfrica.com (1 Quellen: AllAfrica (Google News Aggregator))"
+    "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas (1 Quellen: Fed Speeches & Minutes)"
   ],
   "simple_key_takeaways": [
-    "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home (2 Quellen: France 24 English, New York Times World)",
+    "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "US F-16 aircraft downed near Hormuz: What happened and how? (2 Quellen: Financial Times, Al Jazeera)",
+    "CISA Adds Three Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)",
     "Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent (1 Quellen: Atlanta Fed / NY Fed)",
-    "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council (1 Quellen: EU-Kommission Press)",
-    "South Africa: Supersized El Niño to Persist Into 2027, Prolonging Extreme Weather Risk, Wmo Says - allAfrica.com (1 Quellen: AllAfrica (Google News Aggregator))"
+    "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas (1 Quellen: Fed Speeches & Minutes)"
   ],
   "top5": [
     {
-      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -30,25 +30,39 @@
         "US/Finanzen",
         "Bond Stress"
       ],
-      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
       "methode": "regelbasiert, ohne KI",
       "rank": 1
     },
     {
-      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
       "source_count": 2,
       "article_count": 2,
       "sources": [
-        "France 24 English",
-        "New York Times World"
+        "Financial Times",
+        "Al Jazeera"
       ],
       "categories": [
-        "FR/Medien",
-        "US/Presse"
+        "UK/Finanzen",
+        "BRICS / Arabisch"
       ],
-      "link": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+      "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
       "methode": "regelbasiert, ohne KI",
       "rank": 2
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "CISA Cyber Alerts"
+      ],
+      "categories": [
+        "Cyber / Infrastruktur"
+      ],
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 3
     },
     {
       "title": "Latest Fourth-Quarter GDP Growth Estimate 3.1 Percent",
@@ -62,124 +76,202 @@
       ],
       "link": "https://www.atlantafed.org/research-and-data/data/gdpnow",
       "methode": "regelbasiert, ohne KI",
-      "rank": 3
-    },
-    {
-      "title": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "EU-Kommission Press"
-      ],
-      "categories": [
-        "Regierung/EU"
-      ],
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694",
-      "methode": "regelbasiert, ohne KI",
       "rank": 4
     },
     {
-      "title": "South Africa: Supersized El Niño to Persist Into 2027, Prolonging Extreme Weather Risk, Wmo Says - allAfrica.com",
+      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
-        "AllAfrica (Google News Aggregator)"
+        "Fed Speeches & Minutes"
       ],
       "categories": [
-        "AF/Aggregator"
+        "Zentralbank"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HOThubjRSM1pjRUg4UDVZUHQ0ZlRzWFphVWlMTnRYU0VCVXpGejUtR2ItaVptUktyOTk3MzZGSEtjdjBLQTZNd2lraEVTcU9aeXFIOGtVa3dXYUE?oc=5",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
       "methode": "regelbasiert, ohne KI",
       "rank": 5
     }
   ],
-  "synthesis_method": "regelbasiert, ohne KI",
-  "market_regime": "keine KI-Bewertung",
-  "top_risk": "keine KI-Bewertung",
-  "game_theory_analysis": "Keine Spieltheorie-Debatte: LLM deaktiviert. Überblick ist regelbasiert, ohne KI.",
+  "synthesis_method": "regelbasiert, ohne KI (lage.py + Top 5 der Schlagzeilen)",
+  "market_regime": "normal (regelbasiert: VIX 21,7)",
+  "top_risk": "Pakistan: 94 Konfliktereignisse in 24 h, 2,74-fach über dem 7-Tage-Mittel (34,3), z 3,60",
+  "game_theory_analysis": "Keine Spieltheorie-Debatte: Der Überblick ist regelbasiert, ohne KI.",
   "predictive_horizon": {
     "base_case_probability_pct": null,
-    "base_case_summary": "keine KI-Prognose (LLM deaktiviert).",
-    "leading_indicators_to_watch": [],
+    "base_case_summary": "keine Prognose (regelbasiert, ohne KI).",
+    "leading_indicators_to_watch": [
+      "Pakistan: 94 Konfliktereignisse in 24 h, 2,74-fach über dem 7-Tage-Mittel (34,3), z 3,60",
+      "Nigeria: 65 Konfliktereignisse in 24 h, 1,51-fach über dem 7-Tage-Mittel (43,1), z 1,68",
+      "Kanada: Ton -5,51 gegenüber -3,89 im 7-Tage-Mittel"
+    ],
     "horizon_list": []
   },
   "conflict_hotspots": [
     {
-      "name": "Flug PGT1099",
-      "region": "Schwarzes Meer / Osteuropa",
-      "lat": 40.7898,
-      "lon": 28.4631,
-      "lng": 28.4631,
-      "type": "flight",
-      "intensity": "GELB",
-      "description": "Callsign: PGT1099 | Höhe: 6.9 km | Speed: 790 km/h",
-      "impact": "Strategischer Transponder-Korridor"
+      "name": "USA",
+      "region": "USA",
+      "lat": 38.892,
+      "lon": -93.327,
+      "lng": -93.327,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "688 Konfliktereignisse in 24 h (7-Tage-Mittel 505,0, Faktor 1,36, z 0,89)",
+      "impact": "GDELT, regelbasiert; Ton -5,64 gegenüber -5,00"
     },
     {
-      "name": "Flug PGT1251",
-      "region": "Schwarzes Meer / Osteuropa",
-      "lat": 41.7982,
-      "lon": 28.4063,
-      "lng": 28.4063,
-      "type": "flight",
-      "intensity": "GELB",
-      "description": "Callsign: PGT1251 | Höhe: 9.0 km | Speed: 787 km/h",
-      "impact": "Strategischer Transponder-Korridor"
-    },
-    {
-      "name": "Flug JAKE27",
-      "region": "Schwarzes Meer / Osteuropa",
-      "lat": 47.1235,
-      "lon": 25.1763,
-      "lng": 25.1763,
-      "type": "flight",
+      "name": "Pakistan",
+      "region": "Pakistan",
+      "lat": 28.895,
+      "lon": 65.644,
+      "lng": 65.644,
+      "type": "conflict",
       "intensity": "ROT",
-      "description": "Callsign: JAKE27 | Höhe: 8.6 km | Speed: 827 km/h",
-      "impact": "Militärische Luftraumüberwachung (Schwarzes Meer / Osteuropa)"
+      "description": "94 Konfliktereignisse in 24 h (7-Tage-Mittel 34,3, Faktor 2,74, z 3,60)",
+      "impact": "GDELT, regelbasiert; Ton -5,47 gegenüber -6,99"
     },
     {
-      "name": "Flug WZZ2SQ",
-      "region": "Naher Osten / Rotes Meer",
-      "lat": 34.7492,
-      "lon": 32.0139,
-      "lng": 32.0139,
-      "type": "flight",
-      "intensity": "GELB",
-      "description": "Callsign: WZZ2SQ | Höhe: 10.1 km | Speed: 847 km/h",
-      "impact": "Strategischer Transponder-Korridor"
+      "name": "Russland",
+      "region": "Russland",
+      "lat": 55.752,
+      "lon": 37.616,
+      "lng": 37.616,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "105 Konfliktereignisse in 24 h (7-Tage-Mittel 74,7, Faktor 1,41, z 1,30)",
+      "impact": "GDELT, regelbasiert; Ton -5,84 gegenüber -5,58"
     },
     {
-      "name": "Flug WZZ80YH",
-      "region": "Naher Osten / Rotes Meer",
-      "lat": 33.3132,
-      "lon": 34.2842,
-      "lng": 34.2842,
-      "type": "flight",
+      "name": "Nigeria",
+      "region": "Nigeria",
+      "lat": 9.3,
+      "lon": 8.0,
+      "lng": 8.0,
+      "type": "conflict",
       "intensity": "GELB",
-      "description": "Callsign: WZZ80YH | Höhe: 7.9 km | Speed: 724 km/h",
-      "impact": "Strategischer Transponder-Korridor"
+      "description": "65 Konfliktereignisse in 24 h (7-Tage-Mittel 43,1, Faktor 1,51, z 1,68)",
+      "impact": "GDELT, regelbasiert; Ton -5,00 gegenüber -5,03"
     },
     {
-      "name": "Flug CSN3893",
-      "region": "Taiwan-Straße / Ostasien",
-      "lat": 23.1866,
-      "lon": 115.4041,
-      "lng": 115.4041,
-      "type": "flight",
-      "intensity": "GELB",
-      "description": "Callsign: CSN3893 | Höhe: 3.6 km | Speed: 632 km/h",
-      "impact": "Strategischer Transponder-Korridor"
+      "name": "Indien",
+      "region": "Indien",
+      "lat": 25.75,
+      "lon": 77.217,
+      "lng": 77.217,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "82 Konfliktereignisse in 24 h (7-Tage-Mittel 66,9, Faktor 1,23, z 0,63)",
+      "impact": "GDELT, regelbasiert; Ton -6,34 gegenüber -5,59"
     },
     {
-      "name": "Flug RTAF210",
-      "region": "Taiwan-Straße / Ostasien",
-      "lat": 23.8339,
-      "lon": 117.3592,
-      "lng": 117.3592,
-      "type": "flight",
+      "name": "Ukraine",
+      "region": "Ukraine",
+      "lat": 49.0,
+      "lon": 32.057,
+      "lng": 32.057,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "71 Konfliktereignisse in 24 h (7-Tage-Mittel 56,4, Faktor 1,26, z 0,59)",
+      "impact": "GDELT, regelbasiert; Ton -5,39 gegenüber -5,42"
+    },
+    {
+      "name": "Syrien",
+      "region": "Syrien",
+      "lat": 35.0,
+      "lon": 38.0,
+      "lng": 38.0,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "33 Konfliktereignisse in 24 h (7-Tage-Mittel 16,9, Faktor 1,96, z 1,33)",
+      "impact": "GDELT, regelbasiert; Ton -3,44 gegenüber -6,39"
+    },
+    {
+      "name": "Kanada",
+      "region": "Kanada",
+      "lat": 49.25,
+      "lon": -100.05,
+      "lng": -100.05,
+      "type": "conflict",
       "intensity": "GELB",
-      "description": "Callsign: RTAF210 | Höhe: 8.4 km | Speed: 711 km/h",
-      "impact": "Strategischer Transponder-Korridor"
+      "description": "41 Konfliktereignisse in 24 h (7-Tage-Mittel 26,6, Faktor 1,54, z 1,09)",
+      "impact": "GDELT, regelbasiert; Ton -5,51 gegenüber -3,89"
+    },
+    {
+      "name": "Flug SVF826",
+      "region": "Ostsee / Baltikum",
+      "lat": 56.294,
+      "lon": 13.554,
+      "lng": 13.554,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: SVF826 | Typ: C130 | Höhe: 15200 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug MMF48",
+      "region": "Ostsee / Baltikum",
+      "lat": 53.91,
+      "lon": 21.54,
+      "lng": 21.54,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: MMF48 | Typ: A332 | Höhe: 41000 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug BRIO66",
+      "region": "Ostsee / Baltikum",
+      "lat": 59.363,
+      "lon": 26.149,
+      "lng": 26.149,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: BRIO66 | Typ: CL60 | Höhe: 34000 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug IAM4617",
+      "region": "Schwarzes Meer / Osteuropa",
+      "lat": 42.501,
+      "lon": 26.234,
+      "lng": 26.234,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: IAM4617 | Typ: C130 | Höhe: 18250 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug POKER42",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 31.478,
+      "lon": 35.833,
+      "lng": 35.833,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: POKER42 | Typ: C560 | Höhe: 15000 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug MOJO67",
+      "region": "Koreanische Halbinsel / Japan",
+      "lat": 34.246,
+      "lon": 128.476,
+      "lng": 128.476,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: MOJO67 | Typ: B190 | Höhe: 24000 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Militärflug C30J",
+      "region": "Koreanische Halbinsel / Japan",
+      "lat": 35.761,
+      "lon": 139.34,
+      "lng": 139.34,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: unbekannt | Typ: C30J | Höhe: 1000 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     }
   ],
   "historical_precedents": [],
@@ -193,52 +285,755 @@
     "edges": [],
     "links": []
   },
-  "overall_geoscore": null,
+  "lage": {
+    "methode": "regelbasiert, ohne KI (lage.py)",
+    "stand_utc": "2026-12-05T11:47:52.391958+00:00",
+    "regeln": {
+      "konflikt_hoch": "Land mit ≥ 30 Konfliktereignissen (CAMEO 18–20) in den letzten 24 h, mindestens 2,0-fach über dem 7-Tage-Mittel und z ≥ 2,0",
+      "konflikt_erhoeht": "Land mit ≥ 30 Konfliktereignissen, mindestens 1,5-fach über dem 7-Tage-Mittel und z ≥ 1,5",
+      "ton_einbruch": "Land mit ≥ 30 Konfliktereignissen und mittlerem Ton mindestens 1,5 Punkte unter dem 7-Tage-Mittel",
+      "massengewalt": "Land mit ≥ 10 Ereignissen der Kategorie 20 (Massengewalt) in den letzten 24 h",
+      "vix": "VIX ≥ 25 (erhöht) bzw. ≥ 30 (hoch) oder Tagesanstieg ≥ 20 %",
+      "oel": "Brent Tagesänderung ≥ ±5 % oder 5-Tage-Änderung ≥ ±10 %",
+      "gold": "Gold Tagesanstieg ≥ 2,5 %",
+      "zinsen": "US-Rendite 10 J. Tagesbewegung ≥ 0,15 Prozentpunkte; Zinskurve 10 J. minus 3 M. negativ (Hinweis)",
+      "militaerflug": "Militärisch markierte Luftfahrzeuge in einer Beobachtungsregion ≥ 2-fach über dem Mittel der letzten 7 Tage (ab 3 Tagen Verlauf)"
+    },
+    "gdelt": {
+      "status": "OK",
+      "stichprobe": "24 von 96 Viertelstunden-Exporten je Tag (jeweils zur vollen Stunde), Werte auf diese Stichprobe bezogen",
+      "zeitraum_ende_utc": "2026-12-05T11:00:00+00:00",
+      "dateien_je_tag": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "ereignisse_24h_gesamt": 24789,
+      "konfliktanteil_24h_pct": 7.34,
+      "konfliktanteil_7t_pct": 6.59,
+      "konfliktanteil_z": 1.26,
+      "laender": [
+        {
+          "code": "US",
+          "land": "USA",
+          "ereignisse_24h": 688,
+          "mittel_7t": 505.0,
+          "faktor": 1.36,
+          "z": 0.89,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.64,
+          "ton_7t": -5.0,
+          "goldstein_24h": -9.78,
+          "lat": 38.892,
+          "lon": -93.327
+        },
+        {
+          "code": "RS",
+          "land": "Russland",
+          "ereignisse_24h": 105,
+          "mittel_7t": 74.7,
+          "faktor": 1.41,
+          "z": 1.3,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.84,
+          "ton_7t": -5.58,
+          "goldstein_24h": -9.93,
+          "lat": 55.752,
+          "lon": 37.616
+        },
+        {
+          "code": "PK",
+          "land": "Pakistan",
+          "ereignisse_24h": 94,
+          "mittel_7t": 34.3,
+          "faktor": 2.74,
+          "z": 3.6,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.47,
+          "ton_7t": -6.99,
+          "goldstein_24h": -9.62,
+          "lat": 28.895,
+          "lon": 65.644
+        },
+        {
+          "code": "IN",
+          "land": "Indien",
+          "ereignisse_24h": 82,
+          "mittel_7t": 66.9,
+          "faktor": 1.23,
+          "z": 0.63,
+          "massengewalt_24h": 0,
+          "ton_24h": -6.34,
+          "ton_7t": -5.59,
+          "goldstein_24h": -9.58,
+          "lat": 25.75,
+          "lon": 77.217
+        },
+        {
+          "code": "IS",
+          "land": "Israel",
+          "ereignisse_24h": 73,
+          "mittel_7t": 113.1,
+          "faktor": 0.65,
+          "z": -1.25,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.47,
+          "ton_7t": -6.08,
+          "goldstein_24h": -9.73,
+          "lat": 31.5,
+          "lon": 34.75
+        },
+        {
+          "code": "UP",
+          "land": "Ukraine",
+          "ereignisse_24h": 71,
+          "mittel_7t": 56.4,
+          "faktor": 1.26,
+          "z": 0.59,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.39,
+          "ton_7t": -5.42,
+          "goldstein_24h": -9.78,
+          "lat": 49.0,
+          "lon": 32.057
+        },
+        {
+          "code": "UK",
+          "land": "Vereinigtes Königreich",
+          "ereignisse_24h": 70,
+          "mittel_7t": 77.7,
+          "faktor": 0.9,
+          "z": -0.3,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.6,
+          "ton_7t": -3.96,
+          "goldstein_24h": -9.75,
+          "lat": 54.0,
+          "lon": -3.683
+        },
+        {
+          "code": "NI",
+          "land": "Nigeria",
+          "ereignisse_24h": 65,
+          "mittel_7t": 43.1,
+          "faktor": 1.51,
+          "z": 1.68,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.0,
+          "ton_7t": -5.03,
+          "goldstein_24h": -9.57,
+          "lat": 9.3,
+          "lon": 8.0
+        },
+        {
+          "code": "IR",
+          "land": "Iran",
+          "ereignisse_24h": 54,
+          "mittel_7t": 46.3,
+          "faktor": 1.17,
+          "z": 0.6,
+          "massengewalt_24h": 0,
+          "ton_24h": -2.24,
+          "ton_7t": -5.28,
+          "goldstein_24h": -9.94,
+          "lat": 32.0,
+          "lon": 53.0
+        },
+        {
+          "code": "AS",
+          "land": "Australien",
+          "ereignisse_24h": 42,
+          "mittel_7t": 39.3,
+          "faktor": 1.07,
+          "z": 0.18,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.49,
+          "ton_7t": -3.96,
+          "goldstein_24h": -9.73,
+          "lat": -32.0,
+          "lon": 135.0
+        },
+        {
+          "code": "CA",
+          "land": "Kanada",
+          "ereignisse_24h": 41,
+          "mittel_7t": 26.6,
+          "faktor": 1.54,
+          "z": 1.09,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.51,
+          "ton_7t": -3.89,
+          "goldstein_24h": -9.8,
+          "lat": 49.25,
+          "lon": -100.05
+        },
+        {
+          "code": "SY",
+          "land": "Syrien",
+          "ereignisse_24h": 33,
+          "mittel_7t": 16.9,
+          "faktor": 1.96,
+          "z": 1.33,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.44,
+          "ton_7t": -6.39,
+          "goldstein_24h": -9.86,
+          "lat": 35.0,
+          "lon": 38.0
+        },
+        {
+          "code": "BG",
+          "land": "Bangladesch",
+          "ereignisse_24h": 26,
+          "mittel_7t": 17.4,
+          "faktor": 1.49,
+          "z": 1.23,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.36,
+          "ton_7t": -6.27,
+          "goldstein_24h": -9.88,
+          "lat": 22.471,
+          "lon": 90.05
+        },
+        {
+          "code": "GM",
+          "land": "Deutschland",
+          "ereignisse_24h": 21,
+          "mittel_7t": 11.9,
+          "faktor": 1.77,
+          "z": 1.38,
+          "massengewalt_24h": 0,
+          "ton_24h": -6.75,
+          "ton_7t": -4.04,
+          "goldstein_24h": -9.55,
+          "lat": 51.5,
+          "lon": 10.5
+        },
+        {
+          "code": "SA",
+          "land": "Saudi-Arabien",
+          "ereignisse_24h": 21,
+          "mittel_7t": 22.0,
+          "faktor": 0.95,
+          "z": -0.14,
+          "massengewalt_24h": 0,
+          "ton_24h": -2.91,
+          "ton_7t": -5.38,
+          "goldstein_24h": -9.79,
+          "lat": 25.0,
+          "lon": 45.0
+        },
+        {
+          "code": "CU",
+          "land": "Kuba",
+          "ereignisse_24h": 17,
+          "mittel_7t": 2.9,
+          "faktor": 5.95,
+          "z": 8.19,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.38,
+          "ton_7t": -6.16,
+          "goldstein_24h": -9.71,
+          "lat": 23.132,
+          "lon": -82.364
+        },
+        {
+          "code": "CH",
+          "land": "China",
+          "ereignisse_24h": 16,
+          "mittel_7t": 18.1,
+          "faktor": 0.88,
+          "z": -0.45,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.2,
+          "ton_7t": -1.4,
+          "goldstein_24h": -9.75,
+          "lat": 35.0,
+          "lon": 116.221
+        },
+        {
+          "code": "YM",
+          "land": "Jemen",
+          "ereignisse_24h": 15,
+          "mittel_7t": 16.0,
+          "faktor": 0.94,
+          "z": -0.18,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.56,
+          "ton_7t": -5.45,
+          "goldstein_24h": -9.93,
+          "lat": 15.355,
+          "lon": 44.207
+        },
+        {
+          "code": "WE",
+          "land": "Westjordanland",
+          "ereignisse_24h": 14,
+          "mittel_7t": 19.7,
+          "faktor": 0.71,
+          "z": -0.29,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.79,
+          "ton_7t": -7.02,
+          "goldstein_24h": -9.57,
+          "lat": 31.667,
+          "lon": 35.25
+        },
+        {
+          "code": "LE",
+          "land": "Libanon",
+          "ereignisse_24h": 12,
+          "mittel_7t": 13.3,
+          "faktor": 0.9,
+          "z": -0.15,
+          "massengewalt_24h": 0,
+          "ton_24h": -6.98,
+          "ton_7t": -6.05,
+          "goldstein_24h": -9.88,
+          "lat": 33.872,
+          "lon": 35.51
+        },
+        {
+          "code": "FR",
+          "land": "Frankreich",
+          "ereignisse_24h": 12,
+          "mittel_7t": 14.4,
+          "faktor": 0.83,
+          "z": -0.46,
+          "massengewalt_24h": 0,
+          "ton_24h": -2.92,
+          "ton_7t": -4.46,
+          "goldstein_24h": -9.83,
+          "lat": 46.0,
+          "lon": 2.333
+        },
+        {
+          "code": "MX",
+          "land": "Mexiko",
+          "ereignisse_24h": 12,
+          "mittel_7t": 9.0,
+          "faktor": 1.33,
+          "z": 0.47,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.75,
+          "ton_7t": -4.95,
+          "goldstein_24h": -9.83,
+          "lat": 20.617,
+          "lon": -103.625
+        },
+        {
+          "code": "PL",
+          "land": "Polen",
+          "ereignisse_24h": 12,
+          "mittel_7t": 7.6,
+          "faktor": 1.58,
+          "z": 0.92,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.51,
+          "ton_7t": -4.48,
+          "goldstein_24h": -10.0,
+          "lat": 52.25,
+          "lon": 21.0
+        },
+        {
+          "code": "ET",
+          "land": "Äthiopien",
+          "ereignisse_24h": 11,
+          "mittel_7t": 0.6,
+          "faktor": null,
+          "z": 10.43,
+          "massengewalt_24h": 0,
+          "ton_24h": -1.79,
+          "ton_7t": -2.67,
+          "goldstein_24h": -9.91,
+          "lat": 13.5,
+          "lon": 39.5
+        },
+        {
+          "code": "CE",
+          "land": "Sri Lanka",
+          "ereignisse_24h": 11,
+          "mittel_7t": 4.6,
+          "faktor": 2.41,
+          "z": 1.84,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.5,
+          "ton_7t": -6.7,
+          "goldstein_24h": -9.91,
+          "lat": 7.0,
+          "lon": 79.993
+        }
+      ]
+    },
+    "maerkte": {
+      "brent": {
+        "name": "Brent (Rohöl, USD/Barrel)",
+        "symbol": "BZ=F",
+        "einheit": "USD",
+        "status": "OK",
+        "stand": "2026-12-04",
+        "wert": 91.63,
+        "aenderung_1t_pct": -1.41,
+        "aenderung_5t_pct": -3.99,
+        "z_1t": -0.48
+      },
+      "gold": {
+        "name": "Gold (USD/Unze)",
+        "symbol": "GC=F",
+        "einheit": "USD",
+        "status": "OK",
+        "stand": "2026-12-04",
+        "wert": 3783.3,
+        "aenderung_1t_pct": 0.33,
+        "aenderung_5t_pct": 3.95,
+        "z_1t": 0.21
+      },
+      "vix": {
+        "name": "VIX (Volatilität S&P 500)",
+        "symbol": "^VIX",
+        "einheit": "Punkte",
+        "status": "OK",
+        "stand": "2026-12-04",
+        "wert": 21.67,
+        "aenderung_1t_pct": 17.39,
+        "aenderung_5t_pct": -8.99,
+        "z_1t": 1.36
+      },
+      "eurusd": {
+        "name": "EUR/USD",
+        "symbol": "EURUSD=X",
+        "einheit": "USD",
+        "status": "OK",
+        "stand": "2026-12-04",
+        "wert": 1.0813,
+        "aenderung_1t_pct": -0.29,
+        "aenderung_5t_pct": -1.45,
+        "z_1t": -0.99
+      },
+      "us10y": {
+        "name": "US-Rendite 10 Jahre",
+        "symbol": "^TNX",
+        "einheit": "%",
+        "status": "OK",
+        "stand": "2026-12-04",
+        "wert": 5.022,
+        "aenderung_1t_pct": -1.06,
+        "aenderung_5t_pct": 1.74,
+        "z_1t": -0.91,
+        "aenderung_1t_pp": -0.054
+      },
+      "us3m": {
+        "name": "US-Rendite 3 Monate",
+        "symbol": "^IRX",
+        "einheit": "%",
+        "status": "OK",
+        "stand": "2026-12-04",
+        "wert": 4.218,
+        "aenderung_1t_pct": 0.12,
+        "aenderung_5t_pct": 1.57,
+        "z_1t": 0.2,
+        "aenderung_1t_pp": 0.005
+      },
+      "ezb_eurusd": {
+        "name": "EZB-Referenzkurs EUR/USD",
+        "status": "OK",
+        "stand": "2026-12-04",
+        "wert": 1.0801,
+        "aenderung_1t_pct": -0.24
+      },
+      "zinskurve_10j_3m_pp": 0.804
+    },
+    "militaerfluege": {
+      "status": "OK (77 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+      "weltweit": 77,
+      "regionen": {
+        "Schwarzes Meer / Osteuropa": 1,
+        "Ostsee / Baltikum": 3,
+        "Naher Osten / Rotes Meer / Golf": 1,
+        "Taiwan-Straße / Südchinesisches Meer": 0,
+        "Koreanische Halbinsel / Japan": 2
+      },
+      "fluege": [
+        {
+          "callsign": "SVF826",
+          "typ": "C130",
+          "kennzeichen": "84006",
+          "region": "Ostsee / Baltikum",
+          "lat": 56.294,
+          "lon": 13.554,
+          "hoehe_ft": 15200
+        },
+        {
+          "callsign": "MMF48",
+          "typ": "A332",
+          "kennzeichen": "T-057",
+          "region": "Ostsee / Baltikum",
+          "lat": 53.91,
+          "lon": 21.54,
+          "hoehe_ft": 41000
+        },
+        {
+          "callsign": "BRIO66",
+          "typ": "CL60",
+          "kennzeichen": "N159L",
+          "region": "Ostsee / Baltikum",
+          "lat": 59.363,
+          "lon": 26.149,
+          "hoehe_ft": 34000
+        },
+        {
+          "callsign": "IAM4617",
+          "typ": "C130",
+          "kennzeichen": "MM62186",
+          "region": "Schwarzes Meer / Osteuropa",
+          "lat": 42.501,
+          "lon": 26.234,
+          "hoehe_ft": 18250
+        },
+        {
+          "callsign": "POKER42",
+          "typ": "C560",
+          "kennzeichen": "99-00101",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 31.478,
+          "lon": 35.833,
+          "hoehe_ft": 15000
+        },
+        {
+          "callsign": "MOJO67",
+          "typ": "B190",
+          "kennzeichen": "86-0081",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 34.246,
+          "lon": 128.476,
+          "hoehe_ft": 24000
+        },
+        {
+          "callsign": null,
+          "typ": "C30J",
+          "kennzeichen": "168075",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 35.761,
+          "lon": 139.34,
+          "hoehe_ft": 1000
+        }
+      ]
+    },
+    "signale": [
+      {
+        "regel": "konflikt_hoch",
+        "stufe": "hoch",
+        "text": "Pakistan: 94 Konfliktereignisse in 24 h, 2,74-fach über dem 7-Tage-Mittel (34,3), z 3,60"
+      },
+      {
+        "regel": "konflikt_erhoeht",
+        "stufe": "erhöht",
+        "text": "Nigeria: 65 Konfliktereignisse in 24 h, 1,51-fach über dem 7-Tage-Mittel (43,1), z 1,68"
+      },
+      {
+        "regel": "ton_einbruch",
+        "stufe": "erhöht",
+        "text": "Kanada: Ton -5,51 gegenüber -3,89 im 7-Tage-Mittel"
+      }
+    ],
+    "brennpunkte": [
+      {
+        "code": "US",
+        "land": "USA",
+        "ereignisse_24h": 688,
+        "mittel_7t": 505.0,
+        "faktor": 1.36,
+        "z": 0.89,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.64,
+        "ton_7t": -5.0,
+        "goldstein_24h": -9.78,
+        "lat": 38.892,
+        "lon": -93.327
+      },
+      {
+        "code": "PK",
+        "land": "Pakistan",
+        "ereignisse_24h": 94,
+        "mittel_7t": 34.3,
+        "faktor": 2.74,
+        "z": 3.6,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.47,
+        "ton_7t": -6.99,
+        "goldstein_24h": -9.62,
+        "lat": 28.895,
+        "lon": 65.644
+      },
+      {
+        "code": "RS",
+        "land": "Russland",
+        "ereignisse_24h": 105,
+        "mittel_7t": 74.7,
+        "faktor": 1.41,
+        "z": 1.3,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.84,
+        "ton_7t": -5.58,
+        "goldstein_24h": -9.93,
+        "lat": 55.752,
+        "lon": 37.616
+      },
+      {
+        "code": "NI",
+        "land": "Nigeria",
+        "ereignisse_24h": 65,
+        "mittel_7t": 43.1,
+        "faktor": 1.51,
+        "z": 1.68,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.0,
+        "ton_7t": -5.03,
+        "goldstein_24h": -9.57,
+        "lat": 9.3,
+        "lon": 8.0
+      },
+      {
+        "code": "IN",
+        "land": "Indien",
+        "ereignisse_24h": 82,
+        "mittel_7t": 66.9,
+        "faktor": 1.23,
+        "z": 0.63,
+        "massengewalt_24h": 0,
+        "ton_24h": -6.34,
+        "ton_7t": -5.59,
+        "goldstein_24h": -9.58,
+        "lat": 25.75,
+        "lon": 77.217
+      },
+      {
+        "code": "UP",
+        "land": "Ukraine",
+        "ereignisse_24h": 71,
+        "mittel_7t": 56.4,
+        "faktor": 1.26,
+        "z": 0.59,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.39,
+        "ton_7t": -5.42,
+        "goldstein_24h": -9.78,
+        "lat": 49.0,
+        "lon": 32.057
+      },
+      {
+        "code": "SY",
+        "land": "Syrien",
+        "ereignisse_24h": 33,
+        "mittel_7t": 16.9,
+        "faktor": 1.96,
+        "z": 1.33,
+        "massengewalt_24h": 0,
+        "ton_24h": -3.44,
+        "ton_7t": -6.39,
+        "goldstein_24h": -9.86,
+        "lat": 35.0,
+        "lon": 38.0
+      },
+      {
+        "code": "CA",
+        "land": "Kanada",
+        "ereignisse_24h": 41,
+        "mittel_7t": 26.6,
+        "faktor": 1.54,
+        "z": 1.09,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.51,
+        "ton_7t": -3.89,
+        "goldstein_24h": -9.8,
+        "lat": 49.25,
+        "lon": -100.05
+      }
+    ],
+    "index": {
+      "wert": 47,
+      "komponenten": {
+        "konflikt": {
+          "punkte": 22.6,
+          "max": 40
+        },
+        "brennpunkte": {
+          "punkte": 12,
+          "max": 20
+        },
+        "vix": {
+          "punkte": 8.6,
+          "max": 25
+        },
+        "brent": {
+          "punkte": 4.0,
+          "max": 15
+        }
+      },
+      "regel": "Lage-Index 0–100 (höher = angespannter), Summe aus: Konfliktanteil weltweit gegenüber 7 Tagen (0–40 Punkte: 10 + 10 × z, begrenzt), Konflikt-Signale (je 'hoch' 8, je 'erhöht' 4, max. 20), VIX (0–25 Punkte: linear von 12 bis 40), Brent-5-Tage-Änderung (0–15 Punkte: |Änderung| / 15 % × 15). Fehlt eine Komponente, wird auf die vorhandenen hochgerechnet; ohne GDELT kein Index. Ampel: GRÜN < 40, GELB 40–64, ROT ≥ 65; mindestens GELB bei einem 'hoch'-Signal, ROT ab zwei."
+    },
+    "ampel": "GELB",
+    "ampel_grund": "Regelbasiert: Lage-Index 47/100, 1 Signal(e) 'hoch', 2 'erhöht'.",
+    "markt_regime": "normal (regelbasiert: VIX 21,7)",
+    "einordnung": {
+      "text": "",
+      "modell": null,
+      "status": "DEAKTIVIERT"
+    }
+  },
+  "overall_geoscore": 47,
   "geoscore": {
-    "current_score": null,
-    "status": "nicht bewertet (LLM deaktiviert)"
+    "current_score": 47,
+    "status": "regelbasiert (lage.py)"
   },
   "defcon_level": null,
   "defcon": null,
   "defcon_status": {
     "level": null,
-    "label": "nicht bewertet (LLM deaktiviert)"
+    "label": "nicht verwendet"
   },
   "stock_picks": {
     "top_5_buys": [],
     "flop_5_sells": []
   },
-  "timestamp": "2026-12-04T06:38:51.200423+00:00",
+  "timestamp": "2026-12-05T11:47:52.392290+00:00",
   "pipeline_health": {
-    "timestamp": "2026-12-04T06:38:20.420461+00:00",
-    "feeds_total": 224,
-    "feeds_successful": 116,
-    "feeds_failed": 108,
+    "timestamp": "2026-12-05T11:46:17.053794+00:00",
+    "feeds_total": 161,
+    "feeds_successful": 114,
+    "feeds_failed": 47,
     "gdelt_articles": 0,
     "telegram_posts": 0,
     "bakers_active": [],
     "swarm_debate_status": "DEAKTIVIERT",
     "synthesizer_status": "DEAKTIVIERT",
-    "haiku_status": "DEAKTIVIERT",
-    "opensky_status": "SUCCESS (7 Signale)",
+    "llm_backend": null,
+    "opensky_status": "KEINE DATEN (OpenSky nicht erreichbar oder leer)",
     "graph_merge_status": "SUCCESS (0 Nodes)",
     "llm_enabled": false,
     "llm_status": "DEAKTIVIERT",
-    "errors": []
+    "errors": [],
+    "lage_status": "GDELT: OK | Märkte: 7 OK | adsb.lol: OK (77 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+    "gdelt_events_24h": 24789
   },
   "delta": {
     "has_previous": true,
     "ampel_prev": "GRAU",
-    "ampel_now": "GRAU",
-    "ampel_changed": false,
+    "ampel_now": "GELB",
+    "ampel_changed": true,
     "geoscore_prev": null,
-    "geoscore_now": null,
+    "geoscore_now": 47,
     "geoscore_delta": null,
     "defcon_prev": null,
     "defcon_now": null,
     "nodes_prev": 0,
     "nodes_now": 0,
-    "hotspots_now": 7,
-    "summary": "Keine wesentliche Änderung zur Vortageslage."
+    "hotspots_now": 15,
+    "summary": "Ampel GRAU → GELB"
   }
 }
