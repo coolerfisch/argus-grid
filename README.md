@@ -22,6 +22,18 @@
 
 **Nichts wird erfunden:** Fehlen Daten, bleibt das Feld leer und der Status sagt es (z. B. „KEINE DATEN“). Ohne GDELT gibt es keinen Lage-Index, die Ampel bleibt GRAU.
 
+### Frühwarnung: „Was sich anbahnt“ (Stufen 1–4, Konzept in [`docs/konzept-fruehwarnung.md`](./docs/konzept-fruehwarnung.md))
+
+Ziel ist nicht der Mainstream-Überblick, sondern das, was sich in Nischenquellen anbahnt, bevor es breit berichtet wird.
+
+1. **Quellen** ([`sources.py`](./sources.py)): Jeder Feed hat `klasse` (mainstream, offiziell, alternativ, investigativ, osint, fach, community, thinktank, staatsnah), `region` (Weltregion), `land` und `sprache`. Staatsnahe und alternative Quellen zählen als Frühsignal, werden aber als **einseitig** gekennzeichnet. Alle Einträge eines Feeds werden eingelesen (früher 8). Abruf zuerst mit ehrlichem RSS-Leser-User-Agent, bei Fehler einmal mit Browser-Kennung; gesperrte Feeds (403/429) werden nicht umgangen, sondern im Status gezählt.
+2. **Archiv** ([`archiv.py`](./archiv.py)): `archiv/JJJJ-MM-TT.jsonl.gz`, nur Titel, Link, Quelle, Klasse, Region, Sprache und Zeit; 30 Tage rollierend.
+3. **Frühsignale ohne KI** ([`signale.py`](./signale.py)): Meldungen werden über gemeinsame seltene Wörter zu Geschichten gebündelt (mindestens 2 unabhängige Quellen). Punkte gibt es für **Neuheit** (gegen die Vortage im Archiv, solange es kürzer als 3 Tage ist zusätzlich gegen den 7-Tage-Rückblick der Feeds), **steigende Tendenz**, **Nischenvorsprung** (≥ 2 Nischenquellen aus ≥ 2 Klassen, Mainstream ≤ 1), **Konvergenz** (≥ 3 Klassen oder ≥ 2 Weltregionen), **GDELT** (Konfliktereignisse im genannten Land z ≥ 2) und **Markt** (passendes Instrument |z| ≥ 2); Abzug für einseitige Quellen. Jede Punktvergabe steht als Grund im Ergebnis. `signale_verlauf.json` hält 90 Tage Verlauf und misst den **Vorlauf**: wann der Mainstream ein Nischensignal einholt, und welche Quellen dabei früh waren.
+4. **Szenarien (lokales Modell)** ([`szenarien.py`](./szenarien.py)): 3–5 Szenarien mit Auslösern, Indikatoren, qualitativer Wahrscheinlichkeit (niedrig/mittel/hoch, **keine Prozentzahlen**), Zeithorizont und „widerlegt, wenn …“. Ein deterministischer Prüfer verwirft jedes Szenario mit weniger als 2 gültigen Signal-IDs, ohne Nischenquelle, mit unbelegten Ländern, Namen oder Zahlen oder mit Prozentangaben. Links stammen nur aus den Signalen, nie vom Modell.
+5. **Szenario-Gedächtnis** ([`gedaechtnis.py`](./gedaechtnis.py), `szenarien.json`): Status `vorgeschlagen`, `stärker`, `schwächer` (7 Tage ohne Stütze), `verworfen` (21 Tage). **„Eingetreten“ setzt nur Martin** (`"eingetreten_bestaetigt": "JJJJ-MM-TT"` beim Szenario); die Maschine meldet nur „zur Bestätigung“.
+
+Ergebnis in `data.json` unter `fruehwarnung` (Felder für die Seite: [`docs/seite-fruehwarnung.md`](./docs/seite-fruehwarnung.md)). Tests: `python -m unittest discover tests`.
+
 ### Lokales Open-Source-Modell (Ollama)
 
 - Modell im Workflow: siehe `OLLAMA_MODEL` in [`.github/workflows/daily_update.yml`](./.github/workflows/daily_update.yml); es läuft auf der CPU des GitHub-Runners (4 vCPU, 16 GB), ohne Cloud-API und ohne Kosten.
@@ -91,6 +103,10 @@ ARGUS GRID aggregiert Quellen aus verschiedenen Regionen und politischen Ausrich
 | `OLLAMA_NUM_PREDICT` | optional | höchstens so viele Tokens für die Einordnung, Standard `1500` |
 | `OLLAMA_TIMEOUT` | optional | Zeitlimit je Anfrage in Sekunden, Standard `300` (Workflow: `900`) |
 | `OLLAMA_NUM_CTX` | optional | Kontextfenster in Tokens, Standard `8192` |
+| `SZENARIEN_ENABLED` | optional | Szenarien mit dem lokalen Modell (nur wenn auch `LLM_ENABLED`), Standard `true` |
+| `SZENARIEN_TIMEOUT` | optional | Zeitlimit für die Szenarien in Sekunden, Standard `1200` (Workflow: `1500`) |
+| `SZENARIEN_NUM_CTX` | optional | Kontextfenster für die Szenarien, Standard `12288` |
+| `ARGUS_ARCHIV_DIR` | optional | Ordner des 30-Tage-Archivs, Standard `archiv` |
 
 Für den Datensammler ist kein LLM-Schlüssel nötig.
 

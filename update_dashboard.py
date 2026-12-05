@@ -16,6 +16,7 @@ import os
 import sys
 import json
 import re
+import html
 import logging
 import time
 from datetime import datetime, timezone
@@ -25,6 +26,10 @@ import requests
 import feedparser
 
 import lage
+import archiv
+import signale
+import szenarien
+import gedaechtnis
 
 try:
     from sources import SOURCES
@@ -49,6 +54,14 @@ FEED_HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9,de;q=0.8",
     "Cache-Control": "no-cache",
+}
+
+# Zuerst ein ehrlicher RSS-Leser-User-Agent (viele Seiten sperren getarnte Browser-Kennungen ohne Browser);
+# nur wenn das nicht klappt, ein zweiter Versuch mit der Browser-Kennung. Keine Umgehung von Sperren.
+RSS_HEADERS = {
+    "User-Agent": "ARGUS-GRID/3.0 RSS reader (+https://github.com/coolerfisch/argus-grid)",
+    "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5",
+    "Accept-Language": "en-US,en;q=0.9,de;q=0.8",
 }
 
 CURRENT_DATE_STR = datetime.now(timezone.utc).strftime("%d.%m.%Y")
@@ -306,11 +319,11 @@ def build_rule_based_briefing(articles: list) -> dict:
     }
 
 TELEGRAM_OSINT_CHANNELS = [
-    {"name": "UKMTO Alerts", "channel": "ukmto_official", "cat": "Schifffahrt"},
+    {"name": "UKMTO Alerts", "channel": "ukmto_official", "cat": "Schifffahrt", "klasse": "offiziell"},
     {"name": "Intel Slava World", "channel": "intelSlava", "cat": "OSINT/Militär"},
-    {"name": "War Monitor", "channel": "warmonitor", "cat": "OSINT/Militär"},
+    {"name": "War Monitor", "channel": "warmonitor", "cat": "OSINT/Militär", "sprache": "ru"},
     {"name": "Clash Report", "channel": "clashreport", "cat": "OSINT/Militär"},
-    {"name": "BNO News", "channel": "bnonews", "cat": "Eilmeldungen"}
+    {"name": "BNO News", "channel": "bnonews", "cat": "Eilmeldungen", "klasse": "community"}
 ]
 
 
@@ -371,7 +384,10 @@ def fetch_gdelt_data() -> list:
                         "source": f"GDELT ({domain})",
                         "category": "GDELT/OSINT",
                         "bias": "RAW-SIGNAL",
-                        "weight": 1.1
+                        "weight": 1.1,
+                        # GDELT DOC erfasst vor allem Web-Nachrichten, zählt deshalb als Mainstream
+                        "klasse": "mainstream", "region": "Global", "land": None, "sprache": None,
+                        "published": None,
                     })
             pipeline_health["gdelt_articles"] = len(articles)
             logging.info(f"[GDELT] {len(articles)} Signale erfolgreich geladen.")
@@ -384,7 +400,15 @@ def fetch_gdelt_data() -> list:
 # ============================================================
 # PIPELINE 2: TELEGRAM OSINT CHANNEL STREAM
 # ============================================================
+_TG_NACHRICHT = re.compile(
+    r'data-post="(?P<post>[^"]+)".*?<div class="tgme_widget_message_text[^"]*"[^>]*>(?P<text>.*?)</div>'
+    r'(?:.*?<time[^>]*datetime="(?P<zeit>[^"]+)")?',
+    re.DOTALL,
+)
+
+
 def fetch_single_telegram_channel(item: dict) -> list:
+    """Öffentliche Web-Vorschau t.me/s/<kanal> (ohne Konto). Kanäle ohne Vorschau liefern nichts."""
     channel = item["channel"]
     source_name = item["name"]
     category = item["cat"]
@@ -393,23 +417,34 @@ def fetch_single_telegram_channel(item: dict) -> list:
     posts = []
     try:
         res = requests.get(url, headers=FEED_HEADERS, timeout=10)
-        if res.status_code == 200:
-            raw_texts = re.findall(r'<div class="tgme_widget_message_text[^">]*>(.*?)</div>', res.text, re.DOTALL)
-            for raw_html in raw_texts[-5:]:
-                clean_msg = re.sub(r'<[^>]+>', '', raw_html).strip()
-                clean_msg = re.sub(r'\s+', ' ', clean_msg)
-                
-                if len(clean_msg) > 20:
-                    posts.append({
-                        "title": f"[{source_name}] {clean_msg[:80]}...",
-                        "summary": clean_msg[:300],
-                        "link": url,
-                        "source": f"Telegram: @{channel}",
-                        "category": category,
-                        "bias": "TELEGRAM-RAW-OSINT",
-                        "weight": 1.0
-                    })
+        if res.status_code != 200 or "/s/" not in res.url:
+            feed_fehler[f"Telegram @{channel}"] = f"HTTP {res.status_code}" if res.status_code != 200 else "keine öffentliche Vorschau"
+            return []
+        bloecke = res.text.split('class="tgme_widget_message_wrap')[1:]
+        for block in bloecke[-20:]:
+            m = _TG_NACHRICHT.search(block)
+            if not m:
+                continue
+            clean_msg = re.sub(r"<br\s*/?>", " ", m.group("text"))
+            clean_msg = re.sub(r"<[^>]+>", "", clean_msg)
+            clean_msg = re.sub(r"\s+", " ", html.unescape(clean_msg)).strip()
+            if len(clean_msg) > 20:
+                posts.append({
+                    "title": clean_msg[:160],
+                    "summary": clean_msg[:300],
+                    "link": f"https://t.me/{m.group('post')}",
+                    "source": f"Telegram: @{channel}",
+                    "category": category,
+                    "bias": "TELEGRAM-RAW-OSINT",
+                    "weight": 1.0,
+                    "klasse": item.get("klasse", "osint"), "region": item.get("region", "Global"),
+                    "land": None, "sprache": item.get("sprache", "en"),
+                    "published": m.group("zeit"),
+                })
+        if not posts:
+            feed_fehler[f"Telegram @{channel}"] = "keine Beiträge erkannt"
     except Exception as e:
+        feed_fehler[f"Telegram @{channel}"] = type(e).__name__
         logging.debug(f"[TELEGRAM] Fehler bei @{channel}: {e}")
 
     return posts
@@ -866,6 +901,16 @@ def harmonize_and_validate_schema(data: dict, debate_summary: str, live_flights:
     return data
 
 
+def _feed_zeit(entry) -> str | None:
+    t = entry.get("published_parsed") or entry.get("updated_parsed")
+    if not t:
+        return None
+    try:
+        return datetime(*t[:6], tzinfo=timezone.utc).isoformat()
+    except Exception:
+        return None
+
+
 def fetch_single_feed(source: dict) -> list:
     url = source.get("url")
     name = source.get("name", "Unknown")
@@ -881,22 +926,37 @@ def fetch_single_feed(source: dict) -> list:
 
     articles = []
     try:
-        response = requests.get(url, headers=FEED_HEADERS, timeout=FEED_TIMEOUT, allow_redirects=True)
-        if response.status_code != 200:
-            feed_fehler[name] = f"HTTP {response.status_code}"
+        parsed, status = None, None
+        for headers in (RSS_HEADERS, FEED_HEADERS):
+            response = requests.get(url, headers=headers, timeout=FEED_TIMEOUT, allow_redirects=True)
+            status = response.status_code
+            if status == 200:
+                parsed = feedparser.parse(response.content)
+                if parsed.entries:
+                    break
+            if status in (404, 410, 429):
+                break  # anderer User-Agent ändert daran nichts; 429 nicht erneut anfragen
+        if status != 200:
+            feed_fehler[name] = f"HTTP {status}"
+            return []
+        if not parsed or not parsed.entries:
+            feed_fehler[name] = "leer"
             return []
 
-        parsed = feedparser.parse(response.content)
-        for entry in parsed.entries[:8]:
-            title = to_str(entry.get("title"))
+        # Alle Einträge einlesen (früher nur 8); die Gewichtung je Quelle passiert in signale.py.
+        for entry in parsed.entries:
+            title = html.unescape(to_str(entry.get("title")))
             summary = to_str(entry.get("summary") or entry.get("description"))
             link = to_str(entry.get("link"))
-            summary_clean = re.sub(r"<[^>]+>", "", summary)[:300]
+            summary_clean = html.unescape(re.sub(r"<[^>]+>", "", summary))[:300]
 
             if title:
                 articles.append({
                     "title": title, "summary": summary_clean, "link": link,
-                    "source": name, "category": category, "bias": bias, "weight": weight
+                    "source": name, "category": category, "bias": bias, "weight": weight,
+                    "klasse": source.get("klasse", "mainstream"), "region": source.get("region", "Global"),
+                    "land": source.get("land"), "sprache": source.get("sprache"),
+                    "published": _feed_zeit(entry),
                 })
         return articles
     except Exception as e:
@@ -1227,6 +1287,64 @@ def build_delta_snapshot(old_data: dict, new_data: dict) -> dict:
     }
 
 
+def _lade_json(pfad: str, standard):
+    if os.path.exists(pfad):
+        try:
+            with open(pfad, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return standard
+    return standard
+
+
+def _schreibe_json(pfad: str, daten) -> None:
+    with open(pfad, "w", encoding="utf-8") as f:
+        json.dump(daten, f, ensure_ascii=False, indent=2)
+
+
+def fruehwarnung_lauf(articles: list, lage_daten) -> dict:
+    jetzt = datetime.now(timezone.utc)
+    heute = jetzt.astimezone(ZoneInfo("Europe/Berlin")).date()
+    vergangen = archiv.lese_vergangene(heute)
+    a_info = archiv.schreibe(articles, jetzt)
+    logging.info(f"[ARCHIV] {a_info['tag']}: {a_info['eintraege']} Einträge ({a_info['neu']} neu), "
+                 f"Vortage im Archiv: {len(vergangen)}, entfernt: {a_info['entfernt']}")
+    verlauf = _lade_json("signale_verlauf.json", {})
+    block, verlauf_neu = signale.berechne(articles, vergangen, lage_daten, verlauf, jetzt)
+    _schreibe_json("signale_verlauf.json", verlauf_neu)
+    block["quellenlage"].update({
+        "feedsGesamt": pipeline_health.get("feeds_total"),
+        "feedsOk": pipeline_health.get("feeds_successful"),
+        "telegramBeitraege": pipeline_health.get("telegram_posts"),
+        "archiv": a_info,
+    })
+    logging.info(f"[SIGNALE] {len(block['fruehsignale'])} Frühsignale, eingeholt: {len(block['eingeholt'])}")
+
+    # Stufe 3: Szenarien nur mit lokalem Modell und nur, wenn eingeschaltet
+    sz = szenarien.erzeuge(block, _lade_json("szenarien.json", {}),
+                           enabled=LLM_ENABLED and _env_flag("SZENARIEN_ENABLED", default=True),
+                           host=OLLAMA_HOST, modell=OLLAMA_MODEL, timeout=_env_int("SZENARIEN_TIMEOUT", 1200),
+                           num_ctx=_env_int("SZENARIEN_NUM_CTX", 12288), num_thread=OLLAMA_NUM_THREAD,
+                           lex=szenarien.lexikon(articles))
+    pipeline_health["szenarien_status"] = sz["status"]
+    pipeline_health["szenarien_verworfen"] = sz.get("verworfen", [])
+    # Stufe 4: Gedächtnis fortschreiben (auch ohne neue Szenarien: stärker/schwächer/verworfen nach Regel)
+    gd = gedaechtnis.fortschreiben(_lade_json("szenarien.json", {}), sz.get("szenarien", []), block, lage_daten, jetzt)
+    _schreibe_json("szenarien.json", gd["datei"])
+    block.update({
+        "modelle": [sz["modell"]] if sz.get("modell") and sz.get("szenarien") else [],
+        "szenarien_status": sz["status"],
+        "szenarien": gd["seite_szenarien"],
+        "gedaechtnis": gd["aenderungen"],
+        "zurBestaetigung": gd["zur_bestaetigung"],
+    })
+    pipeline_health["fruehwarnung_status"] = (
+        f"{len(block['fruehsignale'])} Frühsignale | Szenarien: {sz['status']} | Gedächtnis: "
+        f"{len(gd['datei'].get('szenarien', []))} gesamt, {len(gd['aenderungen'])} Änderungen"
+    )
+    return block
+
+
 def main():
     logging.info(f"=== ARGUS GRID v3.0 Multi-Source Pipeline ({CURRENT_DATE_STR}) ===")
     old_graph = load_existing_graph("data.json")
@@ -1249,8 +1367,16 @@ def main():
     final_data = {}
     debate_summary = ""
 
-    # Basis ist immer das regelbasierte Top 5 (ohne KI).
-    selected = select_balanced_articles(articles, max_count=120) if articles else []
+    # Basis ist immer das regelbasierte Top 5 (ohne KI). Es dient nur noch als Mainstream-Abgleich;
+    # dafür wie bisher höchstens 8 Einträge je Feed, damit Massenfeeds nicht alles überdecken.
+    je_feed = {}
+    gekappt = []
+    for a in articles:
+        n = je_feed.get(a.get("source"), 0)
+        if n < 8:
+            gekappt.append(a)
+            je_feed[a.get("source")] = n + 1
+    selected = select_balanced_articles(gekappt, max_count=120) if gekappt else []
     final_data = build_rule_based_briefing(selected)
 
     if not LLM_ENABLED:
@@ -1295,6 +1421,14 @@ def main():
     if lage_daten:
         final_data["lage"].setdefault("einordnung", {"text": "", "modell": None,
                                                      "status": "DEAKTIVIERT" if not LLM_ENABLED else "KEINE AUSGABE"})
+
+    # Frühwarnung (Stufe 1–4): Archiv, Frühsignale ohne KI, optional Szenarien (lokales Modell), Gedächtnis
+    try:
+        final_data["fruehwarnung"] = fruehwarnung_lauf(articles, lage_daten)
+    except Exception as e:
+        pipeline_health["errors"].append(f"Frühwarnung: {type(e).__name__}")
+        pipeline_health["fruehwarnung_status"] = f"FEHLER ({type(e).__name__})"
+        logging.warning(f"[FRÜHWARNUNG] Fehler: {e}")
 
     final_data = harmonize_and_validate_schema(
         final_data, debate_summary, live_flights=live_flights, old_graph=old_graph

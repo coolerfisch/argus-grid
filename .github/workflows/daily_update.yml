@@ -24,7 +24,7 @@ env:
 jobs:
   build-and-update:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
 
     steps:
       - name: Repository auschecken
@@ -98,7 +98,7 @@ jobs:
 
       - name: ARGUS GRID Intelligence Pipeline ausführen
         if: steps.guard.outputs.run == 'true'
-        timeout-minutes: 25
+        timeout-minutes: 50
         env:
           # Kein Cloud-LLM, keine LLM-Schlüssel. Das lokale Modell läuft im Runner (CPU);
           # ist es nicht gestartet, bleibt die Einordnung leer und alles andere läuft regelbasiert.
@@ -106,9 +106,14 @@ jobs:
           OLLAMA_TIMEOUT: "900"
           OLLAMA_THINK: "false"
           OLLAMA_NUM_THREAD: "4"
+          # Szenarien aus Frühsignalen (Stufe 3): gleiches lokales Modell, nur mit Quellenbelegen, Prüfer verwirft Erfundenes
+          SZENARIEN_ENABLED: "true"
+          SZENARIEN_TIMEOUT: "1500"
+          SZENARIEN_NUM_CTX: "12288"
           OPENSKY_USER: ${{ secrets.OPENSKY_USER }}
           OPENSKY_PASSWORD: ${{ secrets.OPENSKY_PASSWORD }}
         run: |
+          python -m unittest discover tests || echo "::warning::Tests fehlgeschlagen, Pipeline läuft trotzdem"
           python update_dashboard.py
 
       - name: Ergebnisse (JSON-Dateien) committen und pushen
@@ -117,6 +122,9 @@ jobs:
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git add *.json
+          # 30-Tage-Archiv: neue Tagesdatei und das Entfernen von Dateien älter als 30 Tage
+          git add archiv/
+          git add -u archiv/
           git status
           git diff-index --quiet HEAD || git commit -m "auto: update ARGUS GRID intelligence briefing [skip ci]"
           git push
