@@ -320,7 +320,6 @@ def build_rule_based_briefing(articles: list) -> dict:
 
 TELEGRAM_OSINT_CHANNELS = [
     {"name": "UKMTO Alerts", "channel": "ukmto_official", "cat": "Schifffahrt", "klasse": "offiziell"},
-    {"name": "Intel Slava World", "channel": "intelSlava", "cat": "OSINT/Militär"},
     # War Monitor (@WarMonitors) entfernt 05.12.2026: Sponsoring durch den Wett-/Casino-Anbieter rainbet.
     {"name": "Liveuamap", "channel": "liveuamap", "cat": "OSINT/Militär", "klasse": "osint", "sprache": "en"},
     {"name": "Clash Report", "channel": "clashreport", "cat": "OSINT/Militär"},
