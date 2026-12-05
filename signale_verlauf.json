@@ -1,0 +1,189 @@
+{
+  "tage": [
+    {
+      "datum": "2026-12-05",
+      "signale": [
+        {
+          "id": "S-1205-01",
+          "begriffe": [
+            "baltic",
+            "estonia",
+            "access",
+            "warns"
+          ],
+          "titel": "Estonia warns NATO would block Russia’s access to the Baltic Sea if Moscow attacks an EU or NATO member",
+          "score": 10,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "SouthFront (Militär OSINT)",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1205-02",
+          "begriffe": [
+            "port",
+            "saudi",
+            "houthi",
+            "farasan"
+          ],
+          "titel": "Houthis launch missile strike on Saudi port of Farasan",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "TASS World",
+            "Telegram: @intelSlava"
+          ]
+        },
+        {
+          "id": "S-1205-03",
+          "begriffe": [
+            "consultation",
+            "statement",
+            "ukraine",
+            "peace"
+          ],
+          "titel": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "EU-Kommission Press",
+            "Europäischer Rat",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1205-04",
+          "begriffe": [
+            "social",
+            "media"
+          ],
+          "titel": "Media advisory - Employment and Social Policy Council of 7 December 2026",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Europäischer Rat",
+            "South China Morning Post",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1205-05",
+          "begriffe": [
+            "unity",
+            "netanyahu",
+            "offer"
+          ],
+          "titel": "Eisenkot rejects Netanyahu's last-minute unity offer",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "CGTN World",
+            "TASS World",
+            "The Cradle"
+          ]
+        },
+        {
+          "id": "S-1205-06",
+          "begriffe": [
+            "shadow",
+            "fleet"
+          ],
+          "titel": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 3,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "France 24 English",
+            "GDELT (theepochtimes.com)",
+            "Naval News",
+            "TASS World",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1205-07",
+          "begriffe": [
+            "deploy",
+            "gaza"
+          ],
+          "titel": "Up to 500 US troops could deploy to Gaza within 60 days",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "CGTN World",
+            "Consortium News"
+          ]
+        },
+        {
+          "id": "S-1205-08",
+          "begriffe": [
+            "appeal",
+            "court"
+          ],
+          "titel": "Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 2,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "Reason Magazine",
+            "Reuters World (Google Search Feed)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1205-09",
+          "begriffe": [
+            "violation",
+            "cuba"
+          ],
+          "titel": "Violation of Cuba's air borders endangers its security — president",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1205-10",
+          "begriffe": [
+            "journalist",
+            "become"
+          ],
+          "titel": "Italian journalist Lorusso takes oath to become Russian citizen",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "TASS World"
+          ]
+        }
+      ]
+    }
+  ],
+  "eingeholt": [],
+  "quellenbilanz": {}
+}
