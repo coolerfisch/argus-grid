@@ -28,6 +28,15 @@
 - Lokal: `ollama serve`, `ollama pull <modell>`, dann `LLM_ENABLED=true OLLAMA_MODEL=<modell> python update_dashboard.py`.
 - Es gibt **keine Cloud-LLM-Anbieter und keine bezahlten APIs** im Code.
 
+**Modellwahl (05.12.2026):** Qwen3 14B (`qwen3:14b`, Apache-2.0, Q4_K_M, 9,3 GB). Gemessen auf 4 CPU-Kernen mit den echten Kennzahlen dieses Tages:
+
+| Modell | Größe | RAM | Laufzeit Einordnung | Tokens/s | Prüfung |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Qwen3 14B (dicht), Denkmodus aus | 9,3 GB | 10,9 GB | 158–200 s | 2,8 | bestanden; Zahlen korrekt wiedergegeben |
+| gpt-oss 20B (MoE, 3,6B aktiv), Denkmodus „low“ | 12,1 GB | 12,5 GB | 93 s | 8,9 | bestanden, aber Fehldeutungen (z. B. z = 1,26 als „deutlich über Normalniveau“, Zinskurve „steigt“) |
+
+Größere offene Modelle (z. B. Mistral Small 3.2 24B, 14,3 GB, oder Qwen3 30B-A3B, ca. 18 GB) passen nicht verlässlich in die 16 GB des Runners. Qwen3 14B passt zudem in die 10-GB-Grenze des Actions-Caches.
+
 ## 📡 Quellenspektrum
 
 ARGUS GRID aggregiert Quellen aus verschiedenen Regionen und politischen Ausrichtungen, dazu Behörden-, Zentralbank- und OSINT-Quellen.
