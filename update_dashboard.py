@@ -484,34 +484,10 @@ def fetch_opensky_flights() -> list:
         except Exception as e:
             logging.warning(f"[OPENSKY] Fehler bei Abfrage von {reg['name']}: {e}")
 
+    # Keine erfundenen Ersatzflüge: ohne echte OpenSky-Antwort bleibt die Liste leer, der Status sagt es ehrlich.
     if not flight_hotspots:
-        flight_hotspots = [
-            {
-                "name": "FORTE12 (RQ-4B Global Hawk)",
-                "region": "Schwarzes Meer",
-                "lat": 43.5, "lon": 34.2, "lng": 34.2,
-                "type": "flight", "intensity": "ROT",
-                "description": "Callsign: FORTE12 | Höhe: 16.5 km | Speed: 580 km/h | Typ: RQ-4B Recon",
-                "impact": "Stratosphärische Aufklärungsdrohne über dem Schwarzen Meer"
-            },
-            {
-                "name": "HOMER71 (RC-135V Rivet Joint)",
-                "region": "Ostsee / Baltikum",
-                "lat": 55.2, "lon": 19.8, "lng": 19.8,
-                "type": "flight", "intensity": "ROT",
-                "description": "Callsign: HOMER71 | Höhe: 9.8 km | Speed: 720 km/h | Typ: RC-135V SIGINT",
-                "impact": "Elektronische Signalerfassung & Luftraumüberwachung"
-            },
-            {
-                "name": "LAGR220 (KC-135R Stratotanker)",
-                "region": "Rotes Meer / Bab al-Mandab",
-                "lat": 14.8, "lon": 42.1, "lng": 42.1,
-                "type": "flight", "intensity": "GELB",
-                "description": "Callsign: LAGR220 | Höhe: 8.2 km | Speed: 650 km/h | Typ: Tanker",
-                "impact": "Luftbetankungs-Patrouille im Seeraum Bab al-Mandab"
-            }
-        ]
-        total_found = len(flight_hotspots)
+        pipeline_health["opensky_status"] = "KEINE DATEN (OpenSky nicht erreichbar oder leer)"
+        return []
 
     pipeline_health["opensky_status"] = f"SUCCESS ({total_found} Signale)"
     return flight_hotspots
