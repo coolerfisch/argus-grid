@@ -4,6 +4,9 @@
 Nachtrag 04.12.2026 (Martin, Entscheidungsliste 18:35): „Federal Reserve Press“ und
 „Economic Times India“ sind wieder in sources.py; hier stehen noch 60 Einträge.
 
+Nachtrag 05.12.2026 (Martin, t847u): ISW, IAEA und IWF/IMF wegen dauerhaft HTTP 403
+(aus dem Actions-Runner und von der Box) aus der aktiven Liste genommen; jetzt 63 Einträge.
+
 Kriterium: HTTP 404, oder SSL-Fehler bzw. leerer Feed bei zwei aufeinanderfolgenden Abrufen.
 Feeds mit HTTP 403, Reddit-429 und HTTP 500 bleiben in sources.py (meist vorübergehend).
 
@@ -11,6 +14,9 @@ Zum Wiederaufnehmen den Eintrag nach sources.py zurückkopieren (Felder grund un
 """
 
 ENTFERNT = [
+    {"name": "IAEA Press Releases (IAEO)", "url": "https://www.iaea.org/rss/press.xml", "cat": "Nuklear", "weight": 1.00, "bias": "OFFIZIELL", "grund": "HTTP 403 dauerhaft (Actions-Runner und Box)", "entfernt_am": "2026-12-05"},
+    {"name": "IWF (IMF News)", "url": "https://www.imf.org/en/News/rss", "cat": "Intl. Org", "weight": 0.95, "bias": "OFFIZIELL", "grund": "HTTP 403 dauerhaft (Actions-Runner und Box)", "entfernt_am": "2026-12-05"},
+    {"name": "ISW (Institute for the Study of War)", "url": "https://www.understandingwar.org/rss.xml", "cat": "Militäranalyse", "weight": 0.85, "bias": "WESTERN", "grund": "HTTP 403 dauerhaft (Actions-Runner und Box)", "entfernt_am": "2026-12-05"},
     {"name": "ACLED (Armed Conflict Location Data)", "url": "https://acleddata.com/feed/", "cat": "Konfliktdaten", "weight": 1.0, "bias": "RAW-DATA-VERIFIED", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
     {"name": "Asahi Shimbun AJW (Japan)", "url": "https://www.asahi.com/ajw/rss/", "cat": "JP/Presse", "weight": 0.85, "bias": "JP-CENTER-LEFT", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},
     {"name": "Auf1", "url": "https://auf1.tv/rss", "cat": "Alternativ AT/DE", "weight": 0.7, "bias": "AT-ALTERNATIVE", "grund": "HTTP 404", "entfernt_am": "2026-12-02"},

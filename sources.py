@@ -156,7 +156,6 @@ SOURCES = [
     # ==========================================
     # ☢️ 20. NUKLEARE PROLIFERATION & RÜSTUNGSKONTROLLE
     # ==========================================
-    {"name": "IAEA Press Releases (IAEO)", "url": "https://www.iaea.org/rss/press.xml", "cat": "Nuklear", "weight": 1.00, "bias": "OFFIZIELL"},
     {"name": "Arms Control Association", "url": "https://www.armscontrol.org/rss.xml", "cat": "Rüstungskontrolle", "weight": 0.90, "bias": "ANALYTICAL"},
     {"name": "CTBTO (Atomtest-Überwachung)", "url": "https://www.ctbto.org/rss.xml", "cat": "Nuklear", "weight": 0.95, "bias": "OFFIZIELL"},
 
@@ -238,7 +237,6 @@ SOURCES = [
     {"name": "Bank of Korea (BoK)", "url": "https://www.bok.or.kr/eng/bbs/B0000008/rss.do?menuNo=400030", "cat": "Zentralbank", "weight": 0.90, "bias": "OFFIZIELL"},
 
     # --- Supranationale Finanzorganisationen & Regierungen ---
-    {"name": "IWF (IMF News)", "url": "https://www.imf.org/en/News/rss", "cat": "Intl. Org", "weight": 0.95, "bias": "OFFIZIELL"},
     {"name": "OECD Newsroom", "url": "https://www.oecd.org/newsroom/index.xml", "cat": "Intl. Org", "weight": 0.90, "bias": "OFFIZIELL"},
     {"name": "EU-Kommission Press", "url": "https://ec.europa.eu/commission/presscorner/api/rss", "cat": "Regierung/EU", "weight": 0.95, "bias": "OFFIZIELL"},
     {"name": "Europäischer Rat", "url": "https://www.consilium.europa.eu/en/rss/", "cat": "Regierung/EU", "weight": 0.95, "bias": "OFFIZIELL"},
@@ -267,7 +265,6 @@ SOURCES = [
     # ==========================================
     {"name": "Oryx OSINT (Google Search)", "url": "https://news.google.com/rss/search?q=when:24h+site:oryxspioenkop.com", "cat": "OSINT / Militär", "weight": 0.90, "bias": "ALTERNATIVE"},
     {"name": "Lloyd's List", "url": "https://lloydslist.maritimeintelligence.informa.com/rss", "cat": "Schifffahrt", "weight": 0.90, "bias": "MARITIME"},
-    {"name": "ISW (Institute for the Study of War)", "url": "https://www.understandingwar.org/rss.xml", "cat": "Militäranalyse", "weight": 0.85, "bias": "WESTERN"},
     {"name": "US Naval Institute", "url": "https://news.usni.org/feed", "cat": "Marine OSINT", "weight": 0.90, "bias": "WESTERN-DEFENSE"},
     {"name": "Naval News", "url": "https://www.navalnews.com/feed/", "cat": "Schifffahrt", "weight": 0.90, "bias": "WESTERN-DEFENSE"},
     {"name": "War on the Rocks", "url": "https://warontherocks.com/feed/", "cat": "Militäranalyse", "weight": 0.90, "bias": "WESTERN-DEFENSE"},

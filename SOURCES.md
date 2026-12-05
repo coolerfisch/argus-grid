@@ -1,6 +1,6 @@
-# 📡 ARGUS GRID // Vollständiges Quellverzeichnis (164 Feeds, Stand 04.12.2026)
+# 📡 ARGUS GRID // Vollständiges Quellverzeichnis (161 Feeds, Stand 05.12.2026)
 
-Um eine lückenlose, neutrale und unvoreingenommene Lagebeurteilung (**No-Bias Policy**) zu gewährleisten, speist sich die Pipeline aus einem ausbalancierten Netzwerk aus **162 internationalen Primärquellen**. Die verbindliche Feed-Liste steht in `sources.py`. Am 02.12.2026 wurden 62 dauerhaft tote Quellen entfernt (HTTP 404 sowie SSL-Fehler und leere Feeds, jeweils zweimal geprüft). Am 04.12.2026 wurden „Federal Reserve Press“ und „Economic Times India“ wieder aufgenommen (Martin, Entscheidungsliste 18:35), weil beide wieder einen Feed liefern. Damit sind 60 Quellen entfernt; die Einträge zum Wiederaufnehmen stehen in `sources_entfernt.py`.
+Um eine lückenlose, neutrale und unvoreingenommene Lagebeurteilung (**No-Bias Policy**) zu gewährleisten, speist sich die Pipeline aus einem ausbalancierten Netzwerk aus **161 internationalen Primärquellen**. Die verbindliche Feed-Liste steht in `sources.py`. Am 02.12.2026 wurden 62 dauerhaft tote Quellen entfernt (HTTP 404 sowie SSL-Fehler und leere Feeds, jeweils zweimal geprüft). Am 04.12.2026 wurden „Federal Reserve Press“ und „Economic Times India“ wieder aufgenommen (Martin, Entscheidungsliste 18:35), weil beide wieder einen Feed liefern. Damit sind 60 Quellen entfernt; die Einträge zum Wiederaufnehmen stehen in `sources_entfernt.py`. Am 05.12.2026 wurden ISW, IAEA und IWF (IMF News) aus der aktiven Liste genommen (Martin, t847u), weil sie aus dem Actions-Runner und von der Box dauerhaft HTTP 403 liefern; damit sind 63 Quellen entfernt.
 
 Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizielle Regierungs- und Zentralbankdaten, OSINT-Satellitenanalysen, Migrations-Tracking sowie alternative Medien.
 
@@ -51,7 +51,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | **EZB (Europ. Zentralbank)** | Zentralbank | Offizielle EU-Geldpolitik | `https://www.ecb.europa.eu/rss/press.html` |
 | **Bank of England (BoE)** | Zentralbank | UK Geldpolitik | `https://www.bankofengland.co.uk/rss/news` |
 | **Atlanta Fed / NY Fed** | Makro/Fed | GDPNow Prognosen | `https://news.google.com/rss/search?q=when:7d+GDPNow` |
-| **IWF (IMF News)** | Intl. Org | Weltwirtschaft & Kredite | `https://www.imf.org/en/News/rss` |
 | **OECD Newsroom** | Intl. Org | Industrienationen Makro | `https://www.oecd.org/newsroom/index.xml` |
 | **EU-Kommission Press** | Regierung/EU | EU-Gesetzgebung & Sanktionen | `https://ec.europa.eu/commission/presscorner/api/rss` |
 | **Europäischer Rat** | Regierung/EU | EU-Gipfelergebnisse | `https://www.consilium.europa.eu/en/rss/` |
@@ -88,7 +87,6 @@ Das Spektrum umfasst das gesamte politische Spektrum (Left/Right/Center), offizi
 | :--- | :--- | :--- | :--- |
 | **Oryx Blog** | OSINT / Militär | Verifizierte Materialverluste | `https://www.oryxspioenkop.com/feeds/posts/default` |
 | **Lloyd's List** | Schifffahrt | Maritime Risiken & Kaskoversicherung | `https://news.google.com/rss/search?q=when:7d+Lloyds+List` |
-| **ISW (Study of War)** | Militäranalyse | Tägliche Frontlagenberichte | `https://www.understandingwar.org/rss.xml` |
 | **US Naval Institute** | Marine OSINT | US-Flottenbewegungen | `https://news.usni.org/feed` |
 | **Naval News** | Schifffahrt | Marine- & U-Boot-Strategien | `https://www.navalnews.com/feed/` |
 | **War on the Rocks** | Militäranalyse | Strategische Verteidigungsdebatten | `https://warontherocks.com/feed/` |
