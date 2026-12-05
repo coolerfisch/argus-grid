@@ -12,6 +12,8 @@
 #   ARGUS_LOG_DIR      Logverzeichnis (Standard: /workspace/argus-box-logs)
 #   ARGUS_FORCE=1      Same-Day-Skip umgehen
 #   ARGUS_SKIP_COMMIT=1 / ARGUS_SKIP_PUSH=1   für Testläufe
+#   ARGUS_PUSH_BRANCH  Ziel-Branch auf GitHub (Standard: main); vorher Fast-Forward der Arbeitskopie darauf
+#   ARGUS_SKIP_SYNC=1  Fetch/Fast-Forward vor dem Lauf überspringen
 #   ARGUS_KEEP_OLLAMA=1  von uns gestarteten Ollama-Server nach dem Lauf nicht stoppen
 set -euo pipefail
 
@@ -121,6 +123,21 @@ else
   fi
 fi
 
+if [ "${ARGUS_SKIP_SYNC:-}" != "1" ]; then
+  unset GH_TOKEN || true
+  if [ -n "${GITHUB_TOKEN:-}" ]; then
+    timeout 60 git -c credential.helper= fetch "https://x-access-token:${GITHUB_TOKEN}@github.com/coolerfisch/argus-grid.git" \
+      "+refs/heads/${ARGUS_PUSH_BRANCH:-main}:refs/remotes/origin/${ARGUS_PUSH_BRANCH:-main}" 2>&1 | sed "s/${GITHUB_TOKEN}/***/g" || true
+  else
+    timeout 60 git fetch origin "${ARGUS_PUSH_BRANCH:-main}" || true
+  fi
+  if ! git merge --ff-only "origin/${ARGUS_PUSH_BRANCH:-main}" >/dev/null 2>&1; then
+    git merge-base --is-ancestor "origin/${ARGUS_PUSH_BRANCH:-main}" HEAD 2>/dev/null \
+      || { log "ABBRUCH: Arbeitskopie lässt sich nicht per Fast-Forward auf origin/${ARGUS_PUSH_BRANCH:-main} bringen."; exit 1; }
+  fi
+  log "Arbeitskopie auf $(git rev-parse --short HEAD) (origin/${ARGUS_PUSH_BRANCH:-main})."
+fi
+
 log "Tests …"
 if ! "$PYTHON" -m unittest discover -s tests; then
   log "HINWEIS: Tests fehlgeschlagen, Pipeline läuft trotzdem."
@@ -148,13 +165,15 @@ else
     if [ "${ARGUS_SKIP_PUSH:-}" = "1" ]; then
       log "ARGUS_SKIP_PUSH=1: kein Push."
     else
-      BRANCH="$(git rev-parse --abbrev-ref HEAD)"
+      # Ziel-Branch auf GitHub: Standard main (die Arbeitskopie darf auf einem lokalen Branch stehen);
+      # ARGUS_PUSH_BRANCH überschreibt das. Nur Fast-Forward.
+      BRANCH="${ARGUS_PUSH_BRANCH:-main}"
       unset GH_TOKEN || true
       # Fast-Forward-Push, kein Force-Push. Token nie ausgeben.
       if [ -n "${GITHUB_TOKEN:-}" ]; then
         if ! timeout 60 git -c credential.helper= push \
           "https://x-access-token:${GITHUB_TOKEN}@github.com/coolerfisch/argus-grid.git" \
-          "${BRANCH}:refs/heads/${BRANCH}" 2>&1 | sed "s/${GITHUB_TOKEN}/***/g"; then
+          "HEAD:refs/heads/${BRANCH}" 2>&1 | sed "s/${GITHUB_TOKEN}/***/g"; then
           log "FEHLER: Push fehlgeschlagen (kein Fast-Forward?). Nichts erzwungen."
           exit 1
         fi
