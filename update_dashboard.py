@@ -1321,8 +1321,14 @@ def fruehwarnung_lauf(articles: list, lage_daten) -> dict:
     logging.info(f"[SIGNALE] {len(block['fruehsignale'])} Frühsignale, eingeholt: {len(block['eingeholt'])}")
 
     # Stufe 3: Szenarien nur mit lokalem Modell und nur, wenn eingeschaltet
+    sz_an = LLM_ENABLED and _env_flag("SZENARIEN_ENABLED", default=True)
+    if sz_an:
+        verfuegbar, grund = ollama_model_available()
+        if not verfuegbar:
+            sz_an = False
+            logging.warning(f"[SZENARIEN] Modell nicht verfügbar: {grund}")
     sz = szenarien.erzeuge(block, _lade_json("szenarien.json", {}),
-                           enabled=LLM_ENABLED and _env_flag("SZENARIEN_ENABLED", default=True),
+                           enabled=sz_an,
                            host=OLLAMA_HOST, modell=OLLAMA_MODEL, timeout=_env_int("SZENARIEN_TIMEOUT", 1200),
                            num_ctx=_env_int("SZENARIEN_NUM_CTX", 12288), num_thread=OLLAMA_NUM_THREAD,
                            lex=szenarien.lexikon(articles))
