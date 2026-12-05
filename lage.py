@@ -66,6 +66,10 @@ MAERKTE = [
     ("eurusd", "EURUSD=X", "EUR/USD", "USD"),
     ("us10y", "^TNX", "US-Rendite 10 Jahre", "%"),
     ("us3m", "^IRX", "US-Rendite 3 Monate", "%"),
+    # Zusätzlich für den Markt-Abgleich der Frühsignale (signale.py), nicht im Lage-Index
+    ("weizen", "ZW=F", "Weizen (CBOT, US-Cent/Bushel)", "US-Cent"),
+    ("erdgas", "NG=F", "Erdgas Henry Hub (USD/MMBtu)", "USD"),
+    ("kupfer", "HG=F", "Kupfer (USD/lb)", "USD"),
 ]
 
 FLUG_REGIONEN = [
@@ -239,6 +243,9 @@ def gdelt_analyse() -> dict:
         "konfliktanteil_7t_pct": round(statistics.mean(basis_anteile) * 100, 2) if basis_anteile else None,
         "konfliktanteil_z": global_z,
         "laender": laender[:25],
+        # Kompakt für alle Länder mit mindestens 5 Konfliktereignissen (für signale.py: GDELT-Abgleich je Land)
+        "laender_kompakt": {l["code"]: {"n": l["ereignisse_24h"], "mittel": l["mittel_7t"], "z": l["z"]}
+                            for l in laender if l["ereignisse_24h"] >= 5},
     }
 
 
