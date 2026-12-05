@@ -64,6 +64,7 @@ jobs:
         if: steps.guard.outputs.run == 'true'
         id: modellcache
         continue-on-error: true
+        timeout-minutes: 10
         uses: actions/cache/restore@v4
         with:
           path: /mnt/ollama-models
@@ -76,9 +77,9 @@ jobs:
         timeout-minutes: 12
         run: |
           sudo mkdir -p /mnt/ollama /mnt/ollama-models && sudo chown -R "$USER" /mnt/ollama /mnt/ollama-models
-          curl -fsSL -o /mnt/ollama/ollama.tar.zst "https://github.com/ollama/ollama/releases/download/${OLLAMA_VERSION}/ollama-linux-amd64.tar.zst"
-          tar --use-compress-program=unzstd -xf /mnt/ollama/ollama.tar.zst -C /mnt/ollama --exclude='*cuda*' --exclude='*rocm*' --exclude='*mlx*'
-          rm -f /mnt/ollama/ollama.tar.zst
+          # Archiv direkt entpacken (kein Zwischenspeichern, spart Platz auf /mnt)
+          curl -fsSL "https://github.com/ollama/ollama/releases/download/${OLLAMA_VERSION}/ollama-linux-amd64.tar.zst" \
+            | tar --use-compress-program=unzstd -x -C /mnt/ollama --exclude='*cuda*' --exclude='*rocm*' --exclude='*mlx*'
           export OLLAMA_MODELS=/mnt/ollama-models
           nohup /mnt/ollama/bin/ollama serve > /mnt/ollama/serve.log 2>&1 &
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:11434/api/tags >/dev/null && break; sleep 1; done
@@ -89,6 +90,7 @@ jobs:
       - name: Modell-Cache speichern
         if: steps.guard.outputs.run == 'true' && steps.ollama.outcome == 'success' && steps.modellcache.outputs.cache-hit != 'true'
         continue-on-error: true   # Modelle über 10 GB passen nicht in den Actions-Cache, dann wird jedes Mal geladen
+        timeout-minutes: 10
         uses: actions/cache/save@v4
         with:
           path: /mnt/ollama-models
