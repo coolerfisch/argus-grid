@@ -54,6 +54,18 @@ SCHEMA = {
 }
 
 
+def _meldung(b: dict) -> str:
+    name = signale.KLASSEN_NAME.get(b.get("klasse"), b.get("klasse"))
+    zusatz = ""
+    if b.get("vertrauen") == "eingeschraenkt":
+        zusatz = ", eingeschränkt vertrauenswürdig"
+        if b.get("vertrauen_grund"):
+            zusatz += f" ({b['vertrauen_grund']})"
+    elif b.get("vertrauen") == "hinweis" and b.get("vertrauen_grund"):
+        zusatz = f", Hinweis: {b['vertrauen_grund']}"
+    return f"{b['titel']} ({b['quelle']}, {name}{zusatz})"
+
+
 def paket(block: dict, offene: list) -> dict:
     """Signalpaket für das Modell: nur Fakten aus signale.py, keine Links."""
     sig = []
@@ -61,10 +73,10 @@ def paket(block: dict, offene: list) -> dict:
         sig.append({
             "id": s["id"], "titel": s["titel"], "begriffe": s.get("begriffe", []),
             "mainstream": s.get("mainstream"), "einseitig": s.get("einseitig"),
+            "vertrauen_eingeschraenkt": s.get("vertrauen_eingeschraenkt"),
             "klassen": s.get("klassen_name") or s.get("klassen"), "regionen": s.get("regionen"),
             "grund": s.get("grund"),
-            "meldungen": [f"{b['titel']} ({b['quelle']}, {signale.KLASSEN_NAME.get(b['klasse'], b['klasse'])})"
-                          for b in s.get("belege", [])],
+            "meldungen": [_meldung(b) for b in s.get("belege", [])],
         })
     off = [{"id": z["id"], "titel": z["titel"], "indikatoren": [i["text"] for i in z.get("indikatoren", [])]}
            for z in offene]
@@ -82,6 +94,7 @@ Strenge Regeln:
 - "indikatoren": 2 bis 5 beobachtbare Dinge, an denen man erkennt, dass das Szenario eintritt.
 - "widerlegtWenn": was beobachtet werden müsste, damit das Szenario nicht mehr gilt.
 - Signale mit "einseitig": true stammen nur aus staatsnahen oder alternativen Quellen; stütze ein Szenario nicht allein darauf.
+- Belege mit "eingeschränkt vertrauenswürdig" (ukrainebezogen oder israelisch geprägt u. a.) sind nicht unbedingt vertrauenswürdig; stütze ein Szenario nicht allein auf solche Quellen.
 - Passt ein Szenario zu einem offenen Szenario, trage dessen ID in "bezug" ein, sonst "neu".
 - Sind die Signale zu dünn, gib weniger Szenarien aus. Lieber keines als ein schwaches.
 - Schreibe auf Deutsch, sachlich, je Feld kurz (Kurzbeschreibung höchstens 2 Sätze).
@@ -162,6 +175,9 @@ def pruefe(sz: dict, block: dict, offene_ids: set, lex: set | None = None) -> tu
         return False, "keine Nischenquelle unter den Belegen", None
     if all(s.get("einseitig") for s in zitiert):
         return False, "nur einseitige Signale", None
+    belege_alle = [bl for s in zitiert for bl in s.get("belege", [])]
+    if belege_alle and all(bl.get("vertrauen") == "eingeschraenkt" for bl in belege_alle):
+        return False, "nur eingeschränkt vertrauenswürdige Quellen", None
     beleg_text = " ".join([s["titel"] for s in zitiert] + [bl["titel"] for s in zitiert for bl in s.get("belege", [])]
                           + [" ".join(s.get("begriffe", [])) for s in zitiert])
     beleg_norm = signale._norm(beleg_text)
@@ -194,7 +210,8 @@ def pruefe(sz: dict, block: dict, offene_ids: set, lex: set | None = None) -> tu
     for s in zitiert:
         for bl in s.get("belege", [])[:3]:
             if bl.get("url"):
-                belege_out.append({k: bl.get(k) for k in ("titel", "quelle", "klasse", "url")})
+                belege_out.append({k: bl[k] for k in ("titel", "quelle", "klasse", "url", "vertrauen", "vertrauen_grund")
+                                   if bl.get(k)})
     return True, "", {
         "titel": str(sz["titel"]).strip()[:140], "kurz": str(sz["kurz"]).strip()[:400],
         "ausloeser": aus[:4], "indikatoren": ind[:5], "wahrscheinlichkeit": w, "horizont": h,

@@ -37,6 +37,31 @@ class AbrufTests(unittest.TestCase):
         self.assertEqual(p["published"], "2026-12-05T10:00:00+00:00")
         self.assertIn("more soon", p["title"])
         self.assertEqual(p["klasse"], "community")
+        self.assertNotIn("vertrauen", p)
+
+    def test_telegram_vertrauen_wird_uebernommen(self):
+        item = {"name": "WarTranslated", "channel": "wartranslated", "cat": "OSINT/Militär",
+                "klasse": "osint", "sprache": "en", "vertrauen": "eingeschraenkt",
+                "vertrauen_grund": "ukrainebezogen, Quellen unregelmäßig"}
+        html = TG_HTML.replace("bnonews", "wartranslated")
+        with mock.patch.object(ud.requests, "get", return_value=Antwort(200, html, url="https://t.me/s/wartranslated")):
+            posts = ud.fetch_single_telegram_channel(item)
+        self.assertEqual(len(posts), 1)
+        self.assertEqual(posts[0]["vertrauen"], "eingeschraenkt")
+        self.assertEqual(posts[0]["vertrauen_grund"], "ukrainebezogen, Quellen unregelmäßig")
+        self.assertEqual(posts[0]["klasse"], "osint")
+        self.assertEqual(posts[0]["sprache"], "en")
+
+    def test_telegram_kanaele_vertrauen_gesetzt(self):
+        by_ch = {c["channel"]: c for c in ud.TELEGRAM_OSINT_CHANNELS}
+        self.assertNotIn("intelSlava", by_ch)
+        self.assertNotIn("WarMonitors", by_ch)
+        self.assertEqual(by_ch["wartranslated"]["vertrauen"], "eingeschraenkt")
+        self.assertEqual(by_ch["osint613"]["vertrauen"], "eingeschraenkt")
+        self.assertEqual(by_ch["liveuamap"]["vertrauen"], "hinweis")
+        self.assertEqual(by_ch["liveuamap"]["vertrauen_grund"], "ukrainischer Ursprung")
+        self.assertEqual(by_ch["wartranslated"]["klasse"], "osint")
+        self.assertEqual(by_ch["osint613"]["sprache"], "en")
 
     def test_telegram_ohne_vorschau(self):
         with mock.patch.object(ud.requests, "get", return_value=Antwort(200, "<html></html>", url="https://t.me/ukmto_official")):

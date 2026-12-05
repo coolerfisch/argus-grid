@@ -17,10 +17,16 @@ import sources  # noqa: E402
 JETZT = datetime(2026, 12, 5, 11, 0, tzinfo=timezone.utc)
 
 
-def art(titel, quelle, klasse="mainstream", region="Europa", sprache="en", stunden=2, link=None):
-    return {"title": titel, "source": quelle, "klasse": klasse, "region": region, "sprache": sprache,
-            "link": link or f"https://example.org/{abs(hash((titel, quelle)))}",
-            "published": (JETZT - timedelta(hours=stunden)).isoformat()}
+def art(titel, quelle, klasse="mainstream", region="Europa", sprache="en", stunden=2, link=None,
+        vertrauen=None, vertrauen_grund=None):
+    d = {"title": titel, "source": quelle, "klasse": klasse, "region": region, "sprache": sprache,
+         "link": link or f"https://example.org/{abs(hash((titel, quelle)))}",
+         "published": (JETZT - timedelta(hours=stunden)).isoformat()}
+    if vertrauen:
+        d["vertrauen"] = vertrauen
+    if vertrauen_grund:
+        d["vertrauen_grund"] = vertrauen_grund
+    return d
 
 
 def lage(z_land=None, markt=None):
@@ -57,6 +63,13 @@ class ArchivTests(unittest.TestCase):
             self.assertEqual((r1["eintraege"], r2["eintraege"], r2["neu"]), (2, 3, 1))
             e = archiv.lese_tag(JETZT.date(), d)
             self.assertNotIn("summary", e[0])
+            marked = art("Trusted title", "Telegram: @osint613", "osint", vertrauen="eingeschraenkt",
+                         vertrauen_grund="israelisch geprägt")
+            archiv.schreibe([marked], JETZT, basis=d)
+            gefunden = [x for x in archiv.lese_tag(JETZT.date(), d) if x["source"] == "Telegram: @osint613"]
+            self.assertEqual(gefunden[0]["vertrauen"], "eingeschraenkt")
+            self.assertEqual(gefunden[0]["vertrauen_grund"], "israelisch geprägt")
+            self.assertNotIn("vertrauen", e[0])
             alt = os.path.join(d, "2026-10-01.jsonl.gz")
             open(alt, "wb").close()
             r3 = archiv.schreibe([], JETZT, basis=d)
@@ -103,6 +116,51 @@ class SignalTests(unittest.TestCase):
         s = block["fruehsignale"][0]
         self.assertTrue(s["einseitig"])
         self.assertIn("einseitig", s["grund"])
+
+    def _vortage(self):
+        return {f"2026-12-0{i}": [art(f"Budget vote {i}", f"Q{i}")] for i in (1, 2, 3, 4)}
+
+    def test_kein_signal_allein_aus_eingeschraenkten_quellen(self):
+        a = [
+            art("Secret convoy near Strait of Hormuz observed at night", "Telegram: @wartranslated", "osint", "Global",
+                vertrauen="eingeschraenkt", vertrauen_grund="ukrainebezogen, Quellen unregelmäßig"),
+            art("Hormuz secret convoy observed near the strait at night", "Telegram: @osint613", "osint", "Global",
+                vertrauen="eingeschraenkt", vertrauen_grund="israelisch geprägt"),
+        ]
+        ohne = [art(x["title"], x["source"], x["klasse"], x["region"]) for x in a]
+        block_ohne, _ = signale.berechne(ohne, self._vortage(), lage(), {}, JETZT)
+        self.assertTrue(block_ohne["fruehsignale"], "Vergleichsfall ohne Kennzeichen muss ein Signal ergeben")
+        block, _ = signale.berechne(a, self._vortage(), lage(), {}, JETZT)
+        self.assertEqual(block["fruehsignale"], [])
+
+    def test_eingeschraenkt_abzug_und_vermerk_am_beleg(self):
+        a = nische_fall() + [
+            art("Unidentified boats seize tanker near Strait of Hormuz, crew held", "Telegram: @wartranslated", "osint",
+                "Global", vertrauen="eingeschraenkt", vertrauen_grund="ukrainebezogen, Quellen unregelmäßig"),
+        ]
+        block, _ = signale.berechne(a, self._vortage(), lage(), {}, JETZT)
+        s = block["fruehsignale"][0]
+        self.assertTrue(s["vertrauen_eingeschraenkt"])
+        self.assertIn("eingeschränkt vertrauenswürdige Quellen", s["grund"])
+        wt = [b for b in s["belege"] if b["quelle"] == "Telegram: @wartranslated"]
+        self.assertTrue(wt)
+        self.assertEqual(wt[0]["vertrauen"], "eingeschraenkt")
+        self.assertEqual(wt[0]["vertrauen_grund"], "ukrainebezogen, Quellen unregelmäßig")
+
+    def test_hinweis_ohne_abzug(self):
+        a = [
+            art("Tanker seized near Strait of Hormuz by unidentified boats", "gCaptain", "fach", "Nordamerika"),
+            art("Unidentified boats seize tanker near Strait of Hormuz", "Liveuamap", "osint", "Global",
+                vertrauen="hinweis", vertrauen_grund="ukrainischer Ursprung"),
+            art("Hormuz tanker seized: boats unidentified, crew detained", "Bellingcat", "osint", "Global"),
+        ]
+        block, _ = signale.berechne(a, self._vortage(), lage(), {}, JETZT)
+        s = block["fruehsignale"][0]
+        self.assertFalse(s["vertrauen_eingeschraenkt"])
+        self.assertNotIn("eingeschränkt vertrauenswürdige Quellen", s["grund"])
+        lum = [b for b in s["belege"] if b["quelle"] == "Liveuamap"][0]
+        self.assertEqual(lum["vertrauen"], "hinweis")
+        self.assertEqual(lum["vertrauen_grund"], "ukrainischer Ursprung")
 
     def test_gdelt_und_markt(self):
         a = nische_fall()
@@ -200,6 +258,18 @@ class PrueferTests(unittest.TestCase):
     def test_ohne_modell_deaktiviert(self):
         r = szenarien.erzeuge(self.block, {}, False, "", "test")
         self.assertTrue(r["status"].startswith("DEAKTIVIERT"))
+
+    def test_verwirft_nur_eingeschraenkte_quellen(self):
+        block = {"fruehsignale": []}
+        for s in self.block["fruehsignale"][:2]:
+            k = dict(s)
+            k["belege"] = [{**b, "vertrauen": "eingeschraenkt", "vertrauen_grund": "test"} for b in s["belege"]]
+            k["vertrauen_eingeschraenkt"] = True
+            block["fruehsignale"].append(k)
+        ids = [s["id"] for s in block["fruehsignale"]]
+        r = szenarien.erzeuge(block, {}, True, "", "test", antwort=self.antwort(gutes_szenario(ids)), lex=self.lex)
+        self.assertEqual(r["szenarien"], [])
+        self.assertTrue(any("eingeschränkt vertrauenswürdig" in v["grund"] for v in r["verworfen"]), r["verworfen"])
 
 
 class GedaechtnisTests(unittest.TestCase):

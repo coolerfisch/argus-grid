@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 BERLIN = ZoneInfo("Europe/Berlin")
 ARCHIV_DIR = os.environ.get("ARGUS_ARCHIV_DIR", "archiv")
 ARCHIV_TAGE = 30
-FELDER = ("title", "link", "source", "klasse", "region", "land", "sprache", "published", "seen")
+FELDER = ("title", "link", "source", "klasse", "region", "land", "sprache", "published", "seen", "vertrauen", "vertrauen_grund")
 _DATEI = re.compile(r"^(\d{4}-\d{2}-\d{2})\.jsonl\.gz$")
 
 
@@ -32,7 +32,7 @@ def _schluessel(a: dict) -> str:
 
 
 def kompakt(a: dict, seen_iso: str) -> dict:
-    out = {k: a.get(k) for k in FELDER if k not in ("seen",)}
+    out = {k: a.get(k) for k in FELDER if k not in ("seen",) and a.get(k) not in (None, "")}
     out["title"] = (out.get("title") or "").strip()[:300]
     out["seen"] = a.get("seen") or seen_iso
     return out

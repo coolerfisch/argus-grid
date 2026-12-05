@@ -1,16 +1,18 @@
 name: ARGUS GRID Daily Update
 
+# Der tägliche Lauf läuft auf der Box (scripts/box_lauf.sh), nicht mehr per Zeitplan:
+# ein privates Repo hat im Gratis-Konto nur 2000 Actions-Minuten im Monat.
+# workflow_dispatch bleibt als Notfall (manueller Start, ohne Tagesprüfung).
+# Alter Zeitplan (absichtlich auskommentiert, nicht löschen):
+# on.schedule:
+#   - cron: '17 2 * * *'   # 03:17 MEZ
+#   - cron: '17 3 * * *'   # 04:17 MEZ
+#   - cron: '7 4 * * *'    # 05:07 MEZ
+#   - cron: '47 4 * * *'   # 05:47 MEZ
+#   - cron: '37 9 * * *'   # 10:37 MEZ, Absicherung
+#   - cron: '37 15 * * *'  # 16:37 MEZ, Absicherung
 on:
-  schedule:
-    # GitHub startet geplante Läufe oft stark verspätet oder lässt sie aus. Deshalb mehrere Slots;
-    # der Schritt "Doppelte Arbeit vermeiden" bricht ab, sobald es für den Berliner Tag schon Daten gibt.
-    - cron: '17 2 * * *'   # 03:17 MEZ
-    - cron: '17 3 * * *'   # 04:17 MEZ
-    - cron: '7 4 * * *'    # 05:07 MEZ
-    - cron: '47 4 * * *'   # 05:47 MEZ
-    - cron: '37 9 * * *'   # 10:37 MEZ, Absicherung
-    - cron: '37 15 * * *'  # 16:37 MEZ, Absicherung
-  workflow_dispatch:       # Manueller Start läuft immer, ohne Tagesprüfung
+  workflow_dispatch:
 
 concurrency:
   group: argus-daily-update

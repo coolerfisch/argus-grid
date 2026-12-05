@@ -320,8 +320,13 @@ def build_rule_based_briefing(articles: list) -> dict:
 
 TELEGRAM_OSINT_CHANNELS = [
     {"name": "UKMTO Alerts", "channel": "ukmto_official", "cat": "Schifffahrt", "klasse": "offiziell"},
-    # War Monitor (@WarMonitors) entfernt 05.12.2026: Sponsoring durch den Wett-/Casino-Anbieter rainbet.
-    {"name": "Liveuamap", "channel": "liveuamap", "cat": "OSINT/Militär", "klasse": "osint", "sprache": "en"},
+    # War Monitor (@WarMonitors) und Intel Slava (@intelSlava) entfernt 05.12.2026: rainbet-Sponsoring.
+    {"name": "Liveuamap", "channel": "liveuamap", "cat": "OSINT/Militär", "klasse": "osint", "sprache": "en",
+     "vertrauen": "hinweis", "vertrauen_grund": "ukrainischer Ursprung"},
+    {"name": "WarTranslated", "channel": "wartranslated", "cat": "OSINT/Militär", "klasse": "osint", "sprache": "en",
+     "vertrauen": "eingeschraenkt", "vertrauen_grund": "ukrainebezogen, Quellen unregelmäßig"},
+    {"name": "OSINT613", "channel": "osint613", "cat": "OSINT/Militär", "klasse": "osint", "sprache": "en",
+     "vertrauen": "eingeschraenkt", "vertrauen_grund": "israelisch geprägt"},
     {"name": "Clash Report", "channel": "clashreport", "cat": "OSINT/Militär"},
     {"name": "BNO News", "channel": "bnonews", "cat": "Eilmeldungen", "klasse": "community"}
 ]
@@ -429,7 +434,7 @@ def fetch_single_telegram_channel(item: dict) -> list:
             clean_msg = re.sub(r"<[^>]+>", "", clean_msg)
             clean_msg = re.sub(r"\s+", " ", html.unescape(clean_msg)).strip()
             if len(clean_msg) > 20:
-                posts.append({
+                post = {
                     "title": clean_msg[:160],
                     "summary": clean_msg[:300],
                     "link": f"https://t.me/{m.group('post')}",
@@ -440,7 +445,12 @@ def fetch_single_telegram_channel(item: dict) -> list:
                     "klasse": item.get("klasse", "osint"), "region": item.get("region", "Global"),
                     "land": None, "sprache": item.get("sprache", "en"),
                     "published": m.group("zeit"),
-                })
+                }
+                if item.get("vertrauen"):
+                    post["vertrauen"] = item["vertrauen"]
+                if item.get("vertrauen_grund"):
+                    post["vertrauen_grund"] = item["vertrauen_grund"]
+                posts.append(post)
         if not posts:
             feed_fehler[f"Telegram @{channel}"] = "keine Beiträge erkannt"
     except Exception as e:

@@ -48,7 +48,12 @@ DAUERTHEMA_QUELLEN = 30      # Begriff in so vielen Quellen: kein Frühsignal me
 VERLAUF_TAGE = 90
 SELTEN_DF = 6                # Wort in höchstens so vielen Meldungen des Tages gilt als selten
 
-PUNKTE = {"neuheit": 3, "steigt": 2, "luecke": 3, "konvergenz": 2, "gdelt": 2, "markt": 1, "einseitig": -3}
+PUNKTE = {"neuheit": 3, "steigt": 2, "luecke": 3, "konvergenz": 2, "gdelt": 2, "markt": 1, "einseitig": -3, "vertrauen": -3}
+
+
+def _ist_eingeschraenkt(a: dict) -> bool:
+    return (a.get("vertrauen") or "") == "eingeschraenkt"
+
 
 STOPWORDS = set("""
 der die das und oder ein eine einer einem einen eines im in am an auf aus von mit für fur des dem den ist sind war
@@ -318,6 +323,8 @@ def _bewerte(kern: list, arts: list, basis_tage: dict, lage_daten: dict) -> dict
     regionen = {a.get("region") for a in quellen.values() if a.get("region") and a.get("region") != "Global"}
     sprachen = {a.get("sprache") for a in quellen.values() if a.get("sprache")}
     einseitig = all((a.get("klasse") or "mainstream") in EINSEITIG for a in quellen.values())
+    nur_eingeschraenkt = bool(quellen) and all(_ist_eingeschraenkt(a) for a in quellen.values())
+    hat_eingeschraenkt = any(_ist_eingeschraenkt(a) for a in quellen.values())
 
     gruende, punkte = [], 0
     reihe = [len({q for q, wm in basis_tage[t] if _treffer(kern, wm)}) for t in basis_tage]
@@ -373,12 +380,16 @@ def _bewerte(kern: list, arts: list, basis_tage: dict, lage_daten: dict) -> dict
     if einseitig:
         punkte += PUNKTE["einseitig"]
         gruende.append("einseitig (nur staatsnahe/alternative Quellen)")
+    if hat_eingeschraenkt:
+        punkte += PUNKTE["vertrauen"]
+        gruende.append("eingeschränkt vertrauenswürdige Quellen")
 
     mainstream = "ja" if n_main >= MAINSTREAM_JA else ("teilweise" if n_main >= 1 else "nein")
     return {
         "punkte": punkte, "gruende": gruende, "n_quellen": n_q, "n_main": n_main, "n_nische": n_nische,
         "klassen": sorted(klassen), "regionen": sorted(regionen), "sprachen": sorted(sprachen),
-        "einseitig": einseitig, "luecke": luecke, "konvergenz": konv, "neuheit_faktor": faktor,
+        "einseitig": einseitig, "vertrauen_eingeschraenkt": hat_eingeschraenkt,
+        "nur_eingeschraenkt": nur_eingeschraenkt, "luecke": luecke, "konvergenz": konv, "neuheit_faktor": faktor,
         "mainstream": mainstream, "gdelt": gdelt_info, "markt": markt_info, "laender": laender,
         "quellen": sorted(quellen), "basis_reihe": reihe,
     }
@@ -394,9 +405,14 @@ def _belege(arts: list, kern: list, n: int = 6) -> list:
         if a.get("source") in gesehen:
             continue
         gesehen.add(a.get("source"))
-        out.append({"titel": (a.get("title") or "")[:200], "quelle": a.get("source"),
-                    "klasse": a.get("klasse") or "mainstream", "url": a.get("link") or "",
-                    "zeit": a.get("published") or a.get("seen")})
+        ein = {"titel": (a.get("title") or "")[:200], "quelle": a.get("source"),
+               "klasse": a.get("klasse") or "mainstream", "url": a.get("link") or "",
+               "zeit": a.get("published") or a.get("seen")}
+        if a.get("vertrauen"):
+            ein["vertrauen"] = a["vertrauen"]
+        if a.get("vertrauen_grund"):
+            ein["vertrauen_grund"] = a["vertrauen_grund"]
+        out.append(ein)
         if len(out) >= n:
             break
     return out
@@ -427,6 +443,8 @@ def berechne(artikel: list, vergangen: dict, lage_daten: dict | None, verlauf: d
         if len({a.get("source") for a in g["artikel"]}) > DAUERTHEMA_QUELLEN:
             continue
         r = _bewerte(g["kern"], g["artikel"], basis_tage, lage_daten)
+        if r.get("nur_eingeschraenkt"):
+            continue  # kein Signal allein auf eingeschränkt vertrauenswürdigen Quellen
         kandidaten.append((r["punkte"], r["n_nische"], -r["n_main"], " ".join(g["kern"]), g, r))
     kandidaten.sort(key=lambda x: (x[0], x[1], x[2], x[3]), reverse=True)
 
@@ -442,8 +460,8 @@ def berechne(artikel: list, vergangen: dict, lage_daten: dict | None, verlauf: d
             "score": punkte,
             "grund": "; ".join(r["gruende"]),
             **{k: r[k] for k in ("n_quellen", "n_main", "n_nische", "klassen", "regionen", "sprachen", "einseitig",
-                                 "luecke", "konvergenz", "neuheit_faktor", "mainstream", "gdelt", "markt", "laender",
-                                 "quellen")},
+                                 "vertrauen_eingeschraenkt", "luecke", "konvergenz", "neuheit_faktor", "mainstream",
+                                 "gdelt", "markt", "laender", "quellen")},
             "klassen_name": [KLASSEN_NAME.get(k, k) for k in r["klassen"]],
             "belege": belege,
         })
@@ -475,6 +493,7 @@ def berechne(artikel: list, vergangen: dict, lage_daten: dict | None, verlauf: d
             "gdelt": f"+{PUNKTE['gdelt']}: GDELT-Konfliktereignisse im genannten Land z ≥ {GDELT_Z:g}",
             "markt": f"+{PUNKTE['markt']}: passendes Marktinstrument mit |z| ≥ {MARKT_Z:g} am Vortag",
             "einseitig": f"{PUNKTE['einseitig']}: nur staatsnahe/alternative Quellen (bleibt sichtbar, gekennzeichnet)",
+            "vertrauen": f"{PUNKTE['vertrauen']}: mindestens eine eingeschränkt vertrauenswürdige Quelle (gekennzeichnet); allein auf solchen Quellen entsteht kein Signal",
             "mainstream": f"ja: ≥ {MAINSTREAM_JA} Mainstream-Quellen, teilweise: 1–2, nein: 0",
         },
         "fruehsignale": signale,

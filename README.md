@@ -5,7 +5,7 @@
 ![LLM](https://img.shields.io/badge/LLM-optional%2C%20lokal%20via%20Ollama-a855f7?style=for-the-badge)
 ![Lage](https://img.shields.io/badge/Lage-regelbasiert%20(GDELT%2C%20M%C3%A4rkte)-eab308?style=for-the-badge)
 
-**ARGUS GRID** sammelt einmal täglich Meldungen aus internationalen Nachrichten-, Behörden- und OSINT-Quellen und stellt sie in einem statischen Dashboard (`index.html`) dar. Die Pipeline läuft kostenlos in GitHub Actions und schreibt das Ergebnis als `data.json` ins Repository.
+**ARGUS GRID** sammelt einmal täglich Meldungen aus internationalen Nachrichten-, Behörden- und OSINT-Quellen. Die Auswertung läuft auf der Box ([`scripts/box_lauf.sh`](./scripts/box_lauf.sh)) und schreibt das Ergebnis als `data.json` ins Repository. Das öffentliche GitHub-Pages-Dashboard (`index.html`) entfällt, sobald das Repository privat ist (Gratis-Konto ohne Pages); der Morgenbericht ersetzt es.
 
 ## Was das Projekt heute tut
 
@@ -17,7 +17,7 @@
    - **Eskalationssignale nach festen Regeln** (`lage.REGELN`), **Lage-Index 0–100** und **Ampel** nach dokumentierter Formel (`lage.INDEX_REGELN`). DEFCON wird nicht verwendet.
    - **Verlauf:** `history.json` wird täglich fortgeschrieben (ein Eintrag je Berliner Datum, idempotent).
 3. **Top 5 der Schlagzeilen:** Meldungen, die sich über möglichst viele unabhängige Quellen häufen (Wortüberschneidung der Titel).
-4. **Einordnung durch ein lokales Open-Source-Modell (optional, im Workflow aktiv):** Das Modell bekommt **nur die Kennzahlen** und schreibt 150–250 Wörter. Die Ausgabe ist als „Einordnung (Modell …, automatisch)“ gekennzeichnet und wird verworfen, wenn sie Zahlen oder Länder enthält, die nicht in den Kennzahlen stehen. Bei Fehler oder Zeitüberschreitung bleibt sie leer, der Rest läuft.
+4. **Einordnung durch ein lokales Open-Source-Modell (optional, auf der Box aktiv):** Das Modell bekommt **nur die Kennzahlen** und schreibt 150–250 Wörter. Die Ausgabe ist als „Einordnung (Modell …, automatisch)“ gekennzeichnet und wird verworfen, wenn sie Zahlen oder Länder enthält, die nicht in den Kennzahlen stehen. Bei Fehler oder Zeitüberschreitung bleibt sie leer, der Rest läuft.
 5. **Speichern und Anzeigen:** `data.json` (Block `lage`, Top 5, `pipeline_health`, `delta`) und das Dashboard `index.html`.
 
 **Nichts wird erfunden:** Fehlen Daten, bleibt das Feld leer und der Status sagt es (z. B. „KEINE DATEN“). Ohne GDELT gibt es keinen Lage-Index, die Ampel bleibt GRAU.
@@ -26,18 +26,18 @@
 
 Ziel ist nicht der Mainstream-Überblick, sondern das, was sich in Nischenquellen anbahnt, bevor es breit berichtet wird.
 
-1. **Quellen** ([`sources.py`](./sources.py)): Jeder Feed hat `klasse` (mainstream, offiziell, alternativ, investigativ, osint, fach, community, thinktank, staatsnah), `region` (Weltregion), `land` und `sprache`. Staatsnahe und alternative Quellen zählen als Frühsignal, werden aber als **einseitig** gekennzeichnet. Alle Einträge eines Feeds werden eingelesen (früher 8). Abruf zuerst mit ehrlichem RSS-Leser-User-Agent, bei Fehler einmal mit Browser-Kennung; gesperrte Feeds (403/429) werden nicht umgangen, sondern im Status gezählt.
+1. **Quellen** ([`sources.py`](./sources.py)): Jeder Feed hat `klasse` (mainstream, offiziell, alternativ, investigativ, osint, fach, community, thinktank, staatsnah), `region` (Weltregion), `land` und `sprache`. Staatsnahe und alternative Quellen zählen als Frühsignal, werden aber als **einseitig** gekennzeichnet. Einzelne Telegram-Kanäle tragen `vertrauen: eingeschraenkt` (mit Grund, z. B. ukrainebezogen oder israelisch geprägt): sie bekommen einen Punktabzug wie bei „einseitig“, allein daraus entsteht kein Signal, und im Morgenbericht steht neben dem Beleg **„eingeschränkt vertrauenswürdig“**. Liveuamap trägt den Hinweis „ukrainischer Ursprung“, ohne diesen Abzug. Alle Einträge eines Feeds werden eingelesen (früher 8). Abruf zuerst mit ehrlichem RSS-Leser-User-Agent, bei Fehler einmal mit Browser-Kennung; gesperrte Feeds (403/429) werden nicht umgangen, sondern im Status gezählt.
 2. **Archiv** ([`archiv.py`](./archiv.py)): `archiv/JJJJ-MM-TT.jsonl.gz`, nur Titel, Link, Quelle, Klasse, Region, Sprache und Zeit; 30 Tage rollierend.
 3. **Frühsignale ohne KI** ([`signale.py`](./signale.py)): Meldungen werden über gemeinsame seltene Wörter zu Geschichten gebündelt (mindestens 2 unabhängige Quellen). Punkte gibt es für **Neuheit** (gegen die Vortage im Archiv, solange es kürzer als 3 Tage ist zusätzlich gegen den 7-Tage-Rückblick der Feeds), **steigende Tendenz**, **Nischenvorsprung** (≥ 2 Nischenquellen aus ≥ 2 Klassen, Mainstream ≤ 1), **Konvergenz** (≥ 3 Klassen oder ≥ 2 Weltregionen), **GDELT** (Konfliktereignisse im genannten Land z ≥ 2) und **Markt** (passendes Instrument |z| ≥ 2); Abzug für einseitige Quellen. Jede Punktvergabe steht als Grund im Ergebnis. `signale_verlauf.json` hält 90 Tage Verlauf und misst den **Vorlauf**: wann der Mainstream ein Nischensignal einholt, und welche Quellen dabei früh waren.
-4. **Szenarien (lokales Modell)** ([`szenarien.py`](./szenarien.py)): 3–5 Szenarien mit Auslösern, Indikatoren, qualitativer Wahrscheinlichkeit (niedrig/mittel/hoch, **keine Prozentzahlen**), Zeithorizont und „widerlegt, wenn …“. Ein deterministischer Prüfer verwirft jedes Szenario mit weniger als 2 gültigen Signal-IDs, ohne Nischenquelle, mit unbelegten Ländern, Namen oder Zahlen oder mit Prozentangaben. Links stammen nur aus den Signalen, nie vom Modell.
+4. **Szenarien (lokales Modell)** ([`szenarien.py`](./szenarien.py)): 3–5 Szenarien mit Auslösern, Indikatoren, qualitativer Wahrscheinlichkeit (niedrig/mittel/hoch, **keine Prozentzahlen**), Zeithorizont und „widerlegt, wenn …“. Ein deterministischer Prüfer verwirft jedes Szenario mit weniger als 2 gültigen Signal-IDs, ohne Nischenquelle, nur mit eingeschränkt vertrauenswürdigen Quellen, mit unbelegten Ländern, Namen oder Zahlen oder mit Prozentangaben. Links stammen nur aus den Signalen, nie vom Modell.
 5. **Szenario-Gedächtnis** ([`gedaechtnis.py`](./gedaechtnis.py), `szenarien.json`): Status `vorgeschlagen`, `stärker`, `schwächer` (7 Tage ohne Stütze), `verworfen` (21 Tage). **„Eingetreten“ setzt nur Martin** (`"eingetreten_bestaetigt": "JJJJ-MM-TT"` beim Szenario); die Maschine meldet nur „zur Bestätigung“.
 
 Ergebnis in `data.json` unter `fruehwarnung` (Felder für die Seite: [`docs/seite-fruehwarnung.md`](./docs/seite-fruehwarnung.md)). Tests: `python -m unittest discover tests`.
 
 ### Lokales Open-Source-Modell (Ollama)
 
-- Modell im Workflow: siehe `OLLAMA_MODEL` in [`.github/workflows/daily_update.yml`](./.github/workflows/daily_update.yml); es läuft auf der CPU des GitHub-Runners (4 vCPU, 16 GB), ohne Cloud-API und ohne Kosten.
-- Lokal: `ollama serve`, `ollama pull <modell>`, dann `LLM_ENABLED=true OLLAMA_MODEL=<modell> python update_dashboard.py`.
+- Täglicher Lauf auf der Box: [`scripts/box_lauf.sh`](./scripts/box_lauf.sh) startet bei Bedarf das lokale Ollama (`qwen3:14b` unter `/workspace/bra18-ollama`), führt die Pipeline aus und committet die Ergebnisdateien. Ohne Cloud-API und ohne Kosten.
+- Manuell: `ollama serve`, dann `LLM_ENABLED=true OLLAMA_MODEL=qwen3:14b python update_dashboard.py`.
 - Es gibt **keine Cloud-LLM-Anbieter und keine bezahlten APIs** im Code.
 
 **Modellwahl (05.12.2026):** Qwen3 14B (`qwen3:14b`, Apache-2.0, Q4_K_M, 9,3 GB). Gemessen auf 4 CPU-Kernen mit den echten Kennzahlen dieses Tages:
@@ -112,11 +112,11 @@ Für den Datensammler ist kein LLM-Schlüssel nötig.
 
 ---
 
-## ⚙️ GitHub Actions (`.github/workflows/daily_update.yml`)
+## ⚙️ Täglicher Lauf auf der Box
 
-Der Workflow hat sechs Zeitpläne (03:17, 04:17, 05:07 und 05:47 MEZ, Absicherungen 10:37 und 16:37 MEZ), weil GitHub geplante Läufe oft stark verspätet oder gar nicht startet. Ein geplanter Lauf bricht nach dem Auschecken ab, wenn `data.json` schon vom selben Berliner Tag ist (Schutz gegen doppelte Arbeit); `concurrency` verhindert parallele Läufe. Der manuelle Start („Run workflow“) läuft immer.
+Der Regelbetrieb ist [`scripts/box_lauf.sh`](./scripts/box_lauf.sh) (empfohlen gegen 5:30 Europe/Berlin, damit der Morgenbericht um 7:45 frische Szenarien hat). Das Skript sperrt gegen Doppelstart, überspringt den Tag, wenn `data.json` schon vom selben Berliner Datum stammt (`ARGUS_FORCE=1` erzwingt einen Lauf), startet bei Bedarf Ollama, führt Tests und `update_dashboard.py` aus, committet `data.json`, `history.json`, `archiv/`, `signale_verlauf.json` und `szenarien.json` und pusht per Fast-Forward.
 
-Ablauf: Python einrichten, Ollama (CPU) installieren und das Modell laden (Cache über `actions/cache`, sofern das Modell in die 10-GB-Grenze passt), `python update_dashboard.py`, geänderte JSON-Dateien committen. Scheitert der Modellstart, läuft die Pipeline mit `LLM_ENABLED=false` weiter.
+Der GitHub-Workflow [`.github/workflows/daily_update.yml`](./.github/workflows/daily_update.yml) hat **keinen Zeitplan** mehr (private Repos haben im Gratis-Konto nur 2000 Actions-Minuten im Monat). `workflow_dispatch` bleibt als Notfall. GitHub Pages entfällt bei einem privaten Repository im Gratis-Konto; der Morgenbericht ersetzt das Dashboard.
 
 ---
 
