@@ -1,0 +1,288 @@
+{
+  "hinweis": "Status, die die Maschine setzt:  vorgeschlagen · stärker · schwächer · verworfen\n\"eingetreten\" setzt nur Martin: In szenarien.json beim Szenario \"eingetreten_bestaetigt\": \"JJJJ-MM-TT\"\neintragen (oder \"verworfen_bestaetigt\" für manuelles Verwerfen). Die Maschine meldet nur einen\nVorschlag (\"zur Bestätigung\"), wenn der Mainstream breit berichtet und ein Indikator oder GDELT passt.",
+  "szenarien": [
+    {
+      "id": "Z-261206-01",
+      "titel": "Militärische Zwischenfälle im Golf von Hormuz",
+      "kurz": "Zunahme von militärischen Zwischenfällen im Golf von Hormuz, möglicherweise aufgrund von Fehlern im Verbündeten-Koordinationsmechanismus.",
+      "angelegt": "2026-12-06",
+      "ausloeser": [
+        "S-1206-04",
+        "S-1206-06"
+      ],
+      "indikatoren": [
+        {
+          "text": "Zunahme von Zwischenfallsberichten im Golf von Hormuz",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von 'friendly fire'-Vorfällen in der Region",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Keine weiteren Zwischenfälle im Golf von Hormuz und keine offizielle Bestätigung von 'friendly fire'-Vorfällen.",
+      "signale": [
+        "S-1206-04",
+        "S-1206-06"
+      ],
+      "belege": [
+        {
+          "titel": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
+          "quelle": "CGTN World",
+          "klasse": "staatsnah",
+          "url": "https://news.cgtn.com/news/2026-12-05/news-1SCRkbCniAU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+        },
+        {
+          "titel": "Iran says US friendly fire to blame for downed F-16 over Strait of Hormuz",
+          "quelle": "The Cradle",
+          "klasse": "alternativ",
+          "url": "https://thecradle.co/articles-id/41459"
+        },
+        {
+          "titel": "The US believes that the F-16 downed over the Strait of Hormuz last night was hit in a friendly fire incident - Air and Space Forces Magazine Iranian forces issued a similar claim earlier today. - X",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02R1N1WVU5Qlh3dmZ2dHZEd1RUTklvc3dnU3JxUzVYSjhfZmJkMG9McGZrUGFkRUdMNExrRGw2WU1KVkdQQ3dPY1VZZEUxeVVEZnNRbG1PWTlJdGo1TWN0Y25tS0lSZw?oc=5"
+        },
+        {
+          "titel": "UPDATE: TANKER HIT OFF FUJAIRAH, IRAN CLAIMS IT SEIZED A US UNMANNED VESSEL • UKMTO says a projectile hit a tanker 18 nautical miles east of Fujairah on 5 December. The fire was put out and the crew a",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55akNYQ1NWd3BFc0lNZGpRWXRoSndMT2ZOZ2NKZzU2d1VHbkNIeEpISTlQdnVzMm5CRkpXTDczVEFsa0pzckwxTjVDQnhOQzVYOHRRVllTRFFtQUFjaGpKN3E0b04?oc=5"
+        },
+        {
+          "titel": "UKMTO has received a report of an incident 18 nautical miles east of Fujairah, United Arab Emirates. The company's security officer reported that a tanker was s",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12769",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Tanker Struck By Unidentified Projectile Off UAE",
+          "quelle": "gCaptain Maritime",
+          "klasse": "fach",
+          "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
+        }
+      ],
+      "begriffe": [
+        "downed",
+        "f-16",
+        "strait",
+        "friendly",
+        "Land IR",
+        "tanker",
+        "fujairah",
+        "projectile",
+        "ukmto"
+      ],
+      "letzte_stuetze": "2026-12-06",
+      "modell_bestaetigt": "2026-12-06",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-06",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1206-04",
+        "S-1206-06",
+        "S-1206-09"
+      ]
+    },
+    {
+      "id": "Z-261206-02",
+      "titel": "Erhöhte militärische Aktivitäten im Nahen Osten",
+      "kurz": "Erhöhte militärische Aktivitäten im Nahen Osten, möglicherweise als Reaktion auf israelische Aktionen.",
+      "angelegt": "2026-12-06",
+      "ausloeser": [
+        "S-1206-07",
+        "S-1206-08"
+      ],
+      "indikatoren": [
+        {
+          "text": "Mobilisierungsankündigungen von Hezbollah",
+          "stand": "offen"
+        },
+        {
+          "text": "Berichte über militärische Operationen im südlichen syrischen Golanhöhen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Keine weiteren Mobilisierungsankündigungen von Hezbollah und keine militärischen Operationen im südlichen syrischen Golanhöhen.",
+      "signale": [
+        "S-1206-07",
+        "S-1206-08"
+      ],
+      "belege": [
+        {
+          "titel": "Hezbollah chief announces start of mobilization to defend group's 'existence'",
+          "quelle": "The Cradle",
+          "klasse": "alternativ",
+          "url": "https://thecradle.co/articles-id/41458"
+        },
+        {
+          "titel": "Hezbollah Chief Announces Start Of Mobilization To Defend 'Existence' Amid Beirut Clashes",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/hezbollah-chief-announces-start-mobilization-defend-existence-amid-beirut-clashes"
+        },
+        {
+          "titel": "Qassem: We will defend ourselves, our existence, and our rights, and we will not allow the Israeli agenda to succeed. We will confront this aggression by all le",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12774",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Arab media reports: IDF forces are operating at the site of the clash in the southern Syrian Golan in an effort to recover the bodies of the militants killed ye",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12775",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Rare Insight Into Special Forces Valor : Ex Para SF 7 Veteran Col Shivendra Pratap Singh Kanwar reveals details about the Elite Team that conducted a Covert Operation against the Chinese Army followin",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9udlRTT2pXVU1YdXlVbG1kWUNKUVYwVFhCMS04YXBqbmJaV1AwVndscW5YcXlOUzBleDl5elVVTkJzWm15YlJOQzZXeGpiWGRlR2tSM0dwdTFnZmx6cnNEdzdHbDY?oc=5"
+        }
+      ],
+      "begriffe": [
+        "existence",
+        "defend",
+        "hezbollah",
+        "mobilization",
+        "Land LE",
+        "clash",
+        "force",
+        "Land CH",
+        "Land SY"
+      ],
+      "letzte_stuetze": "2026-12-06",
+      "modell_bestaetigt": "2026-12-06",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-06",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1206-07",
+        "S-1206-08"
+      ]
+    },
+    {
+      "id": "Z-261206-03",
+      "titel": "Öffentliche Aufmerksamkeit für chinesische Einflüsse und militärische Aktionen in den USA",
+      "kurz": "Erhöhte öffentliche Aufmerksamkeit für chinesische Einflüsse und militärische Aktionen in den USA.",
+      "angelegt": "2026-12-06",
+      "ausloeser": [
+        "S-1206-01",
+        "S-1206-10"
+      ],
+      "indikatoren": [
+        {
+          "text": "Demonstrationen in New York für einen chinesischen Koch",
+          "stand": "offen"
+        },
+        {
+          "text": "Ausführung eines Soldaten in Fort Hood",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Tage",
+      "widerlegtWenn": "Keine weiteren Demonstrationen in New York und keine weiteren militärischen Aktionen in den USA.",
+      "signale": [
+        "S-1206-01",
+        "S-1206-10"
+      ],
+      "belege": [
+        {
+          "titel": "New Yorkers march to honour Chinese chef killed in subway attack",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
+        },
+        {
+          "titel": "Thousands march in NYC to honor slain Chinese chef",
+          "quelle": "CGTN World",
+          "klasse": "staatsnah",
+          "url": "https://newsus.cgtn.com/news/2026-12-06/Thousands-march-in-NYC-to-honor-slain-Chinese-chef--1SE3hkUf4kg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+        },
+        {
+          "titel": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway",
+          "quelle": "South China Morning Post",
+          "klasse": "mainstream",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway"
+        },
+        {
+          "titel": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss"
+        },
+        {
+          "titel": "The U.S. Army has confirmed that former Army Major Nidal Hasan was executed by firing squad at Fort Hood, Texas. Hasan was pronounced dead at 1:17 p.m. CST. htt",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12776",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Firing Squad Executes Nidal Hassan, The Fort Hood Shooter Who Murdered 13",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/political/hasan-will-be-executed-question-when-fort-hood-killers-final-supreme-court-gambit"
+        }
+      ],
+      "begriffe": [
+        "chef",
+        "chinese",
+        "subway",
+        "march",
+        "Land CH",
+        "squad",
+        "firing",
+        "execute",
+        "army"
+      ],
+      "letzte_stuetze": "2026-12-06",
+      "modell_bestaetigt": "2026-12-06",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-06",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1206-01",
+        "S-1206-02",
+        "S-1206-08",
+        "S-1206-10"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-06",
+        "grund": "Mainstream berichtet breit (S-1206-01, S-1206-10), GDELT auffällig"
+      }
+    }
+  ],
+  "stand": "2026-12-06"
+}

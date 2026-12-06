@@ -182,6 +182,209 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-06",
+      "signale": [
+        {
+          "id": "S-1206-01",
+          "begriffe": [
+            "chef",
+            "chinese",
+            "subway",
+            "march"
+          ],
+          "titel": "New Yorkers march to honour Chinese chef killed in subway attack",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "CGTN World",
+            "South China Morning Post",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-1206-02",
+          "begriffe": [
+            "analyst",
+            "risks"
+          ],
+          "titel": "Beijing's 'North Korea Card' Risks Tougher US-Led Military Pushback, Analyst Says",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "South China Morning Post",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1206-03",
+          "begriffe": [
+            "asteroid",
+            "probe"
+          ],
+          "titel": "Asteroid Kamo’oalewa: China nimmt Probe von einem Quasi-Mond",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "FAZ Politik",
+            "South China Morning Post"
+          ]
+        },
+        {
+          "id": "S-1206-04",
+          "begriffe": [
+            "downed",
+            "f-16",
+            "strait",
+            "friendly"
+          ],
+          "titel": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 4,
+          "quellen": [
+            "CGTN World",
+            "TASS World",
+            "The Cradle",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1206-05",
+          "begriffe": [
+            "hold",
+            "doha",
+            "forum",
+            "iranian"
+          ],
+          "titel": "Iranian, Egyptian foreign ministers hold talks on sidelines of Doha Forum",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1206-06",
+          "begriffe": [
+            "tanker",
+            "fujairah",
+            "projectile",
+            "ukmto"
+          ],
+          "titel": "UPDATE: TANKER HIT OFF FUJAIRAH, IRAN CLAIMS IT SEIZED A US UNMANNED VESSEL • UKMTO says a projectile hit a tanker 18 nautical miles east of Fujairah on 5 December. The fire was put out and the crew a",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "Telegram: @liveuamap",
+            "X / Twitter OSINT Live",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1206-07",
+          "begriffe": [
+            "existence",
+            "defend",
+            "hezbollah",
+            "mobilization"
+          ],
+          "titel": "Hezbollah chief announces start of mobilization to defend group's 'existence'",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "BBC World News",
+            "Telegram: @liveuamap",
+            "The Cradle",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1206-08",
+          "begriffe": [
+            "clash",
+            "force"
+          ],
+          "titel": "Arab media reports: IDF forces are operating at the site of the clash in the southern Syrian Golan in an effort to recover the bodies of the militants killed ye",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @liveuamap",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1206-09",
+          "begriffe": [
+            "irgc",
+            "strait",
+            "navy"
+          ],
+          "titel": "IRGC Navy says ‘violating’ tanker suffers explosion east of Strait of Hormuz",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 4,
+          "quellen": [
+            "CGTN World",
+            "IRNA / Anadolu Agency",
+            "Telegram: @osint613",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1206-10",
+          "begriffe": [
+            "squad",
+            "firing",
+            "execute",
+            "army"
+          ],
+          "titel": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 12,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "BBC World News",
+            "CBC News World (Kanada)",
+            "Economic Times India",
+            "Financial Times",
+            "MSNBC / NBC News",
+            "Reuters World (Google Search Feed)",
+            "South China Morning Post",
+            "Telegram: @liveuamap",
+            "The Globe and Mail (Kanada)",
+            "The Guardian World",
+            "The Japan Times (Japan)",
+            "Times of Israel",
+            "ZeroHedge"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [],
