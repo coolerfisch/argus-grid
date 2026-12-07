@@ -89,11 +89,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1206-04",
-        "S-1206-06",
-        "S-1206-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261206-02",
@@ -179,10 +175,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1206-07",
-        "S-1206-08"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261206-03",
@@ -272,17 +265,12 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1206-01",
-        "S-1206-02",
-        "S-1206-08",
-        "S-1206-10"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-06",
         "grund": "Mainstream berichtet breit (S-1206-01, S-1206-10), GDELT auffällig"
       }
     }
   ],
-  "stand": "2026-12-06"
+  "stand": "2026-12-07"
 }

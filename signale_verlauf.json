@@ -385,8 +385,225 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-07",
+      "signale": [
+        {
+          "id": "S-1207-01",
+          "begriffe": [
+            "facilitie",
+            "december"
+          ],
+          "titel": "The Capacity of South Sudan’s Health Facilities: Findings from the 2025 State of Health Service Provision Institutions Assessment (December 2026)",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "ReliefWeb UN OCHA",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1207-02",
+          "begriffe": [
+            "alone",
+            "leave"
+          ],
+          "titel": "Lavrov Tells West Russia Won’t Back Down ‘Leave Us Alone’; Putin Hails Russian Zaporozhzhia Advance",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "The Duran",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1207-03",
+          "begriffe": [
+            "airport",
+            "aircraft",
+            "nyala",
+            "sudan"
+          ],
+          "titel": "Massive fires are raging at Nyala Airport in Sudan’s South Darfur 🇸🇩 after the Sudanese Armed Forces (SAF) struck a UAE government-linked Ilyushin Il-76TD cargo aircraft carrying military supplies for",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "Telegram: @liveuamap",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1207-04",
+          "begriffe": [
+            "faisaliah",
+            "tower",
+            "riyadh",
+            "struck"
+          ],
+          "titel": "Riyadh’s landmark Al Faisaliah Tower struck by drone — agency",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 2,
+          "quellen": [
+            "France 24 English",
+            "Reuters World (Google Search Feed)",
+            "TASS World",
+            "The Guardian World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1207-05",
+          "begriffe": [
+            "mh370",
+            "resume",
+            "search",
+            "missing"
+          ],
+          "titel": "Search for missing Malaysia Airlines Flight MH370 resumes",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 4,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "BBC World News",
+            "CBC News World (Kanada)",
+            "CGTN World",
+            "Reuters World (Google Search Feed)",
+            "South China Morning Post"
+          ]
+        },
+        {
+          "id": "S-1207-06",
+          "begriffe": [
+            "sabih",
+            "hamas",
+            "gaza"
+          ],
+          "titel": "Israeli army strikes Hamas military chief Nafez Sabih in Gaza — Netanyahu’s office",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Jerusalem Post",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1207-07",
+          "begriffe": [
+            "incident",
+            "force"
+          ],
+          "titel": "NEW: The Pentagon says it will retire the term “friendly fire” and replace it with “incorrect targeting” to describe incidents in which U.S. or allied forces ar",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1207-08",
+          "begriffe": [
+            "cyber",
+            "encryption"
+          ],
+          "titel": "Anthropic, OpenAI Issue Joint Statement On Encryption Flaws; Here's What The \"Walkback\" Means For Bitcoin, Cyber Stocks, & Gold",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Jerusalem Post",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1207-09",
+          "begriffe": [
+            "open",
+            "higher",
+            "bargain",
+            "jitter"
+          ],
+          "titel": "(LEAD) Seoul stocks open higher on bargain hunting despite AI jitters",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "Yonhap News (Südkorea)"
+          ]
+        },
+        {
+          "id": "S-1207-10",
+          "begriffe": [
+            "hegseth",
+            "defense"
+          ],
+          "titel": "US Defense Secretary Pete Hegseth urges Japan to step up defence budget",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "Economic Times India",
+            "The Washington Times"
+          ]
+        }
+      ]
     }
   ],
-  "eingeholt": [],
-  "quellenbilanz": {}
+  "eingeholt": [
+    {
+      "id": "S-1205-02",
+      "titel": "Houthis launch missile strike on Saudi port of Farasan",
+      "erstmals": "2026-12-05",
+      "eingeholt_am": "2026-12-07",
+      "vorlauf_tage": 2,
+      "quellen": [
+        "Al Jazeera",
+        "TASS World",
+        "Telegram: @intelSlava"
+      ],
+      "mainstream_heute": 7
+    },
+    {
+      "id": "S-1206-04",
+      "titel": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
+      "erstmals": "2026-12-06",
+      "eingeholt_am": "2026-12-07",
+      "vorlauf_tage": 1,
+      "quellen": [
+        "CGTN World",
+        "TASS World",
+        "The Cradle",
+        "X / Twitter OSINT Live"
+      ],
+      "mainstream_heute": 6
+    }
+  ],
+  "quellenbilanz": {
+    "TASS World": 2,
+    "Al Jazeera": 1,
+    "CGTN World": 1,
+    "Telegram: @intelSlava": 1,
+    "The Cradle": 1,
+    "X / Twitter OSINT Live": 1
+  }
 }
