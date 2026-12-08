@@ -78,7 +78,7 @@
         "projectile",
         "ukmto"
       ],
-      "letzte_stuetze": "2026-12-06",
+      "letzte_stuetze": "2026-12-08",
       "modell_bestaetigt": "2026-12-06",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -89,7 +89,9 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1208-03"
+      ]
     },
     {
       "id": "Z-261206-02",
@@ -270,7 +272,90 @@
         "datum": "2026-12-06",
         "grund": "Mainstream berichtet breit (S-1206-01, S-1206-10), GDELT auffällig"
       }
+    },
+    {
+      "id": "Z-261208-01",
+      "titel": "Soziale Unruhen in Mexiko",
+      "kurz": "Soziale Unruhen in Mexiko könnten sich verschärfen, wenn Proteste gegen Wahlen und eine Mindestlohnsteigerung aufeinandertreffen.",
+      "angelegt": "2026-12-08",
+      "ausloeser": [
+        "S-1208-01",
+        "S-1208-07"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erhöhte Proteste in Mexiko gegen Wahlen, die den Regierungsparteien vorteilhaft sind",
+          "stand": "offen"
+        },
+        {
+          "text": "Erhöhte Mindestlohnsteigerung in Mexiko, die soziale Spannungen verstärken könnte",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Die Proteste verlieren an Intensität und die Mindestlohnsteigerung wird als gerechtfertigt anerkannt.",
+      "signale": [
+        "S-1208-01",
+        "S-1208-07"
+      ],
+      "belege": [
+        {
+          "titel": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss"
+        },
+        {
+          "titel": "US temporarily halts avocado inspections in western Mexico over protests - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTk5ZUw2YUhjMlBQZ3Y5c0VScGxUV3F5Y1BRTXhENUlNOERZb3prZ21SWmlwZTBJT3hnV3ZfdVhNS1VOR25NS3dqSnZ2QTRoOXZic0lIM3dNdVd1UnNnOEQtS3FRN2w3MDJtN0tONERwNFpiN0ZtVTI3eDM3ZmxzYXYtanNxdGVHUm1leEJHSWMwc2lPSjhMNmVvYVloOU0?oc=5"
+        },
+        {
+          "titel": "U.S. temporarily halts avocado inspections in western Mexico over protests",
+          "quelle": "The Washington Times",
+          "klasse": "mainstream",
+          "url": "https://www.washingtontimes.com/news/2026/dec/7/us-temporarily-halts-avocado-inspections-western-mexico-protests/"
+        },
+        {
+          "titel": "Mexico raises minimum wage by 10.5 percent for 2027",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027?traffic_source=rss"
+        },
+        {
+          "titel": "Mexico hikes minimum wage for 2027 despite inflation concerns - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjZMdi1adjRkYzJjYkJMYlI5MDRwSUVwQ3JVc0JYcGFUQ2tyUnVRZXNYeEFqdUM5VXNCSTYxVklBb29ia1E3em9QNGxPcm5BajBMZ2U1WWZvcktkSS1FSmIzTl9BRkphbnVqQnM2Qm93VlV4VnZoS28wM2hPVHpnSTB6d0o4QmRJYUotSFI0eHRrV1c2cjBNeS00ZnJKaHBUeWt6Mjc0TXhQZw?oc=5"
+        }
+      ],
+      "begriffe": [
+        "mexico",
+        "protest",
+        "avocado",
+        "halts",
+        "Land MX",
+        "wage",
+        "minimum"
+      ],
+      "letzte_stuetze": "2026-12-08",
+      "modell_bestaetigt": "2026-12-08",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-08",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1208-01",
+        "S-1208-07"
+      ]
     }
   ],
-  "stand": "2026-12-07"
+  "stand": "2026-12-08"
 }

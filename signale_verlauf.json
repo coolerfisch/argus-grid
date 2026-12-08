@@ -567,6 +567,194 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-08",
+      "signale": [
+        {
+          "id": "S-1208-01",
+          "begriffe": [
+            "mexico",
+            "protest",
+            "avocado",
+            "halts"
+          ],
+          "titel": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-1208-02",
+          "begriffe": [
+            "sharing",
+            "intelligence",
+            "official"
+          ],
+          "titel": "NEW: Washington will try to cut off all support to Ukraine if no funding deal is reached, a Pentagon official told The Wall Street Journal. Intelligence sharing",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live",
+            "Yonhap News (Südkorea)"
+          ]
+        },
+        {
+          "id": "S-1208-03",
+          "begriffe": [
+            "blockade",
+            "tanker"
+          ],
+          "titel": "US Strikes Tanker Trying to Breach Blockade Against Iran",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "ZeroHedge",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1208-04",
+          "begriffe": [
+            "assessment",
+            "preliminary"
+          ],
+          "titel": "Nepal — Preliminary Findings: Baseline Site Profiles Assessment — Round 3 (17–21 November 2026)",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "IOM News",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1208-05",
+          "begriffe": [
+            "backing",
+            "secure",
+            "drilling",
+            "norway"
+          ],
+          "titel": "Norway’s Government Limits Future Arctic Oil Drilling to Secure Backing for Budget",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "The Cradle",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1208-06",
+          "begriffe": [
+            "guard",
+            "coast"
+          ],
+          "titel": "China Coast Guard patrols Diaoyu Dao following Japanese boat intrusion",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "CGTN World",
+            "Yonhap News (Südkorea)",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1208-07",
+          "begriffe": [
+            "wage",
+            "mexico",
+            "minimum"
+          ],
+          "titel": "Mexico raises minimum wage by 10.5 percent for 2027",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1208-08",
+          "begriffe": [
+            "sent",
+            "barrack",
+            "package",
+            "police"
+          ],
+          "titel": "UK police probe packages sent to barracks, Ireland links suspected",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1208-09",
+          "begriffe": [
+            "posts",
+            "account",
+            "osint",
+            "pakistan"
+          ],
+          "titel": "#PakFakeClaim | Pakistan's Interior Minister Mohsin Naqvi says India's RAW masterminded the Reko Diq mine attack in Balochistan, but he did not present evidence at the press conference. His case repor",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "X / Twitter OSINT Live",
+            "Yonhap News (Südkorea)"
+          ]
+        },
+        {
+          "id": "S-1208-10",
+          "begriffe": [
+            "spacex",
+            "tesla",
+            "merger",
+            "talks"
+          ],
+          "titel": "What Kalshi Traders Missed About The Tesla Spacex Merger Col - ИФЗ РАН",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 7,
+          "n_nische": 1,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "BBC World News",
+            "CBC News World (Kanada)",
+            "Economic Times India",
+            "Financial Times",
+            "Kalshi Macro Odds",
+            "Reuters World (Google Search Feed)",
+            "Wall Street Journal (MarketWatch Alt)"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
