@@ -755,6 +755,181 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-09",
+      "signale": [
+        {
+          "id": "S-1209-01",
+          "begriffe": [
+            "tuesday",
+            "close"
+          ],
+          "titel": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Dark Reading",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1209-02",
+          "begriffe": [
+            "regulator",
+            "rate"
+          ],
+          "titel": "Nevada Gaming Regulators Push for SCOTUS Review in Kalshi v. Assad - DeFi Rate",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Kalshi Macro Odds",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1209-03",
+          "begriffe": [
+            "nimroz",
+            "pakistani",
+            "afghan",
+            "balochistan"
+          ],
+          "titel": "The Afghan Ministry of Defense: We conducted raids in the Pakistani province of Balochistan in response to Pakistani raids in Nimroz province. https://afghanist",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @liveuamap",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1209-04",
+          "begriffe": [
+            "sailor",
+            "suicide",
+            "navy",
+            "attempt"
+          ],
+          "titel": "US navy confirms 14 suicides, over 120 attempts by sailors since war on Iran started",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 3,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "The Cradle",
+            "The Guardian World",
+            "US Naval Institute",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1209-05",
+          "begriffe": [
+            "tests",
+            "missile"
+          ],
+          "titel": "Iran Claims Successful Tests of 4,500-Kilometer Missiles Capable of Reaching Europe",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Fox News Latest",
+            "SouthFront (Militär OSINT)"
+          ]
+        },
+        {
+          "id": "S-1209-06",
+          "begriffe": [
+            "shuts",
+            "halt"
+          ],
+          "titel": "US to halt intelligence sharing with Ukraine if government shuts down, WSJ reports",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "BBC World News",
+            "Meduza English (Russland Exil)"
+          ]
+        },
+        {
+          "id": "S-1209-07",
+          "begriffe": [
+            "plane",
+            "second",
+            "three"
+          ],
+          "titel": "U.S. government plane lands in Moscow for the second time in three days. The reason for the visits remains unknown.",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "Reuters World (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1209-08",
+          "begriffe": [
+            "declared",
+            "ebola-free",
+            "cases"
+          ],
+          "titel": "Nigeria declared Ebola-free after 42 days without new cases",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "CGTN World"
+          ]
+        },
+        {
+          "id": "S-1209-09",
+          "begriffe": [
+            "anti-corruption",
+            "international"
+          ],
+          "titel": "Statement by Executive Vice-President Virkkunen and Commissioner McGrath ahead of International Anti-Corruption Day",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "EU-Kommission Press"
+          ]
+        },
+        {
+          "id": "S-1209-10",
+          "begriffe": [
+            "executive",
+            "billion",
+            "nvidia"
+          ],
+          "titel": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "BBC World News",
+            "South China Morning Post"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
