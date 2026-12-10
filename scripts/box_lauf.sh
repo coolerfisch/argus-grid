@@ -71,6 +71,11 @@ if [ ! -x "$PYTHON" ]; then
   exit 1
 fi
 
+# Sammler auf sarah: gesammelte Feed-Einträge abholen (Zusatzeingabe, nie fatal; Ziel ARGUS_SARAH_DIR)
+if [ -x "$REPO_DIR/scripts/sarah_abholen.sh" ]; then
+  timeout 240 "$REPO_DIR/scripts/sarah_abholen.sh" || log "HINWEIS: Abholen von sarah ohne Erfolg; Lauf geht ohne Zusatzeingabe weiter."
+fi
+
 export OLLAMA_HOST="$HOST"
 export OLLAMA_MODEL="$MODEL"
 export OLLAMA_MODELS="${OLLAMA_MODELS:-$OLLAMA_DIR/models}"

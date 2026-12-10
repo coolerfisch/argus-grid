@@ -476,6 +476,68 @@ def fetch_all_telegram_osint() -> list:
 
 
 # ============================================================
+# ZUSATZEINGABE: Sammler auf sarah (scripts/sarah_abholen.sh spiegelt die Tagesdateien auf die Box)
+# ============================================================
+SARAH_DIR = os.environ.get("ARGUS_SARAH_DIR", "/workspace/argus-sarah-daten")
+SARAH_MAX_ALTER_STUNDEN = 36
+
+
+def lade_sarah_eintraege(vorhandene: list, verzeichnis: str = None, jetzt: datetime = None) -> list:
+    """Liest die vom Sammler auf sarah gesammelten Einträge der letzten 36 Stunden (JSONL je Tag).
+
+    Nur zusätzliche Eingabe: Einträge, deren Link schon im Live-Abruf steckt, werden übersprungen.
+    Gewicht, Tendenz, Region und Land kommen aus sources.py bzw. TELEGRAM_OSINT_CHANNELS. Fehlt das Verzeichnis
+    oder ist es leer, passiert nichts (Rückgabe: leere Liste).
+    """
+    verzeichnis = os.path.join(verzeichnis or SARAH_DIR, "feeds")
+    if not os.path.isdir(verzeichnis):
+        return []
+    jetzt = jetzt or datetime.now(timezone.utc)
+    grenze = jetzt.timestamp() - SARAH_MAX_ALTER_STUNDEN * 3600
+    bekannte_links = {a.get("link") for a in vorhandene if a.get("link")}
+    stamm = {s.get("name"): s for s in SOURCES}
+    tg = {"Telegram: @" + c["channel"]: c for c in TELEGRAM_OSINT_CHANNELS}
+    neue = []
+    for datei in sorted(os.listdir(verzeichnis))[-3:]:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}\.jsonl", datei):
+            continue
+        try:
+            with open(os.path.join(verzeichnis, datei), encoding="utf-8") as f:
+                zeilen = f.readlines()
+        except OSError:
+            continue
+        for zeile in zeilen:
+            try:
+                e = json.loads(zeile)
+                abruf = datetime.fromisoformat(e["abruf"]).timestamp()
+            except Exception:
+                continue
+            link = e.get("url") or ""
+            if abruf < grenze or not e.get("titel") or link in bekannte_links:
+                continue
+            bekannte_links.add(link)
+            q = stamm.get(e.get("quelle"), {})
+            kanal = tg.get(e.get("quelle"), {})
+            eintrag = {
+                "title": e["titel"], "summary": e.get("zusammenfassung", ""), "link": link,
+                "source": e.get("quelle"), "category": e.get("kategorie") or q.get("cat", "General"),
+                "bias": q.get("bias", "TELEGRAM-RAW-OSINT" if kanal else "NEUTRAL"),
+                "weight": q.get("weight", 1.0 if kanal else 0.8),
+                "klasse": e.get("klasse") or q.get("klasse", "mainstream"),
+                "region": q.get("region", kanal.get("region", "Global")), "land": q.get("land"),
+                "sprache": e.get("sprache") or q.get("sprache"), "published": e.get("veroeffentlicht"),
+            }
+            for feld in ("vertrauen", "vertrauen_grund"):
+                if kanal.get(feld):
+                    eintrag[feld] = kanal[feld]
+            neue.append(eintrag)
+    if neue:
+        logging.info(f"[SARAH] {len(neue)} zusätzliche Einträge aus dem Sammler auf sarah.")
+    return neue
+
+
+
+# ============================================================
 # PIPELINE 3: OPENSKY LIVE ADS-B TRACKER
 # ============================================================
 def fetch_opensky_flights() -> list:
@@ -1378,6 +1440,7 @@ def main():
     articles.extend(gdelt_articles)
     tg_posts = fetch_all_telegram_osint()
     articles.extend(tg_posts)
+    articles.extend(lade_sarah_eintraege(articles))
     live_flights = fetch_opensky_flights()
 
     final_data = {}
