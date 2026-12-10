@@ -8,6 +8,7 @@ HIER="$(cd "$(dirname "$0")" && pwd)"
 LOGDIR="${ARGUS_BOX_LOG_DIR:-/workspace/argus-box-logs}"
 LOG="$LOGDIR/sarah_schleife.log"
 PIDF=/tmp/sarah_schleife.pid
+BRAIN_DASH="${BRAIN_DIR:-/workspace/brain}/toolchain/sarah-dashboard/bruecke_senden.sh"
 mkdir -p "$LOGDIR"
 laeuft() { [ -f "$PIDF" ] && kill -0 "$(cat "$PIDF")" 2>/dev/null && grep -q sarah_box_schleife "/proc/$(cat "$PIDF")/cmdline" 2>/dev/null; }
 case "${1:-status}" in
@@ -24,6 +25,8 @@ case "${1:-status}" in
     i=0
     while true; do
       timeout 60 "$HIER/sarah_herzschlag.sh" 2>&1 | sed "s/^/$(date +%H:%M:%S) HS: /" | tail -n 2
+      # Dashboard: Bridge-Metadaten, Kaninchenbau und ARGUS-Frühwarnung nach sarah (nur Metadaten, keine Inhalte)
+      [ -x "$BRAIN_DASH" ] && timeout 200 "$BRAIN_DASH" 2>&1 | sed "s/^/$(date +%H:%M:%S) DB: /" | tail -n 3
       if [ $((i % 3)) -eq 0 ]; then
         timeout 240 "$HIER/sarah_abholen.sh" 2>&1 | sed "s/^/$(date +%H:%M:%S) AB: /" | tail -n 3
       fi
