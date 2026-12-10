@@ -930,6 +930,178 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-10",
+      "signale": [
+        {
+          "id": "S-1210-01",
+          "begriffe": [
+            "provision",
+            "defense"
+          ],
+          "titel": "Putin addresses winter provisions for Russian army, strikes on Ukraine’s defense industry",
+          "score": 10,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport",
+            "The Cradle"
+          ]
+        },
+        {
+          "id": "S-1210-02",
+          "begriffe": [
+            "govt",
+            "economic"
+          ],
+          "titel": "Nigeria: Govt Admits Nigerians Still Struggle Despite Economic Reforms - allAfrica.com",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "France 24 English"
+          ]
+        },
+        {
+          "id": "S-1210-03",
+          "begriffe": [
+            "iraq",
+            "araghchi"
+          ],
+          "titel": "Iran attaches prime importance to Iraq’s security, stability: Araghchi",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "Telegram: @liveuamap"
+          ]
+        },
+        {
+          "id": "S-1210-04",
+          "begriffe": [
+            "employee",
+            "require"
+          ],
+          "titel": "Russia to require company executives to answer for employees’ patriotic education",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "Reason Magazine"
+          ]
+        },
+        {
+          "id": "S-1210-05",
+          "begriffe": [
+            "effort",
+            "development"
+          ],
+          "titel": "Iran, Egypt FMs discuss regional developments, de-escalation efforts",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1210-06",
+          "begriffe": [
+            "develop",
+            "drone"
+          ],
+          "titel": "Kalashnikov develops software to control Goliath, Karakurt drones",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1210-07",
+          "begriffe": [
+            "commission",
+            "european"
+          ],
+          "titel": "Remarks by Commissioner Várhelyi on the poultry welfare proposal and the Commission's response to the European citizens' initiative 'Fur Free Europe'",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "EU-Kommission Press",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1210-08",
+          "begriffe": [
+            "closer",
+            "bring"
+          ],
+          "titel": "Violence at Albania’s Protests Won’t Bring Change Closer",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Balkan Insight (BIRN)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1210-09",
+          "begriffe": [
+            "eight",
+            "taganrog",
+            "governor",
+            "regional"
+          ],
+          "titel": "Ukrainian strike kills eight, injures nearly 80 in Russia’s Taganrog, regional governor says",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "Reuters World (Google Search Feed)",
+            "Telegram: @liveuamap"
+          ]
+        },
+        {
+          "id": "S-1210-10",
+          "begriffe": [
+            "rich",
+            "mamdani",
+            "rally"
+          ],
+          "titel": "'Tax the Rich To Cut Our Costs': A Dispatch From Mamdani's Rally",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 2,
+          "quellen": [
+            "Economic Times India",
+            "Fox News Latest",
+            "Reason Magazine",
+            "ZeroHedge"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [

@@ -350,7 +350,258 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261210-01",
+      "titel": "Regionale Entspannungsversuche im Nahen Osten",
+      "kurz": "Erhöhte diplomatische Aktivitäten im Nahen Osten, insbesondere zwischen Iran und Ägypten, könnten zu einer regionalen Entspannung führen.",
+      "angelegt": "2026-12-10",
+      "ausloeser": [
+        "S-1210-03",
+        "S-1210-05"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von iranischen Bemühungen, die Sicherheit im Irak zu stabilisieren",
+          "stand": "offen"
+        },
+        {
+          "text": "Diskussionen zwischen Iran und Ägypten über Entspannungsversuche in der Region",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es kommt zu einem militärischen Konflikt zwischen Iran und einem Nachbarstaat.",
+      "signale": [
+        "S-1210-03",
+        "S-1210-05"
+      ],
+      "belege": [
+        {
+          "titel": "Iran attaches prime importance to Iraq’s security, stability: Araghchi",
+          "quelle": "IRNA / Anadolu Agency",
+          "klasse": "staatsnah",
+          "url": "https://en.irna.ir/news/86345125/Iran-attaches-prime-importance-to-Iraq-s-security-stability"
+        },
+        {
+          "titel": "Iranian Foreign Minister Abbas Araghchi arrived in Erbil, where he was welcomed by officials from the Kurdistan Region of Iraq. https://iran.liveuamap.com/en/20",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12795",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Iran, Egypt FMs discuss regional developments, de-escalation efforts",
+          "quelle": "IRNA / Anadolu Agency",
+          "klasse": "staatsnah",
+          "url": "https://en.irna.ir/news/86345126/Iran-Egypt-FMs-discuss-regional-developments-de-escalation"
+        },
+        {
+          "titel": "This is a welcome development. Such an agreement could go a long way in strengthening cooperation between both countries through intelligence sharing, joint operations and coordinated efforts to disma",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRmVNZHBoRlFZbHowMlNQUkdVVmVibTJKbFFnMEV2QVJoa1cyZ2RzUXFFcDZmSHZZZU10YkFoTkpRY0lmUjdnSF9ldUdjU0pIejg4U0k2TXo5Vjc2clR0Q0RTTQ?oc=5"
+        }
+      ],
+      "begriffe": [
+        "iraq",
+        "araghchi",
+        "Land IR",
+        "Land IZ",
+        "effort",
+        "development",
+        "Land EG"
+      ],
+      "letzte_stuetze": "2026-12-10",
+      "modell_bestaetigt": "2026-12-10",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-10",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1210-03",
+        "S-1210-05"
+      ]
+    },
+    {
+      "id": "Z-261210-02",
+      "titel": "Ausbau der russischen militärischen Technologie im Krieg gegen die Ukraine",
+      "kurz": "Russland könnte seine militärische Technologie und Verteidigungsfähigkeiten weiter ausbauen, um den Krieg im Osten zu verlängern.",
+      "angelegt": "2026-12-10",
+      "ausloeser": [
+        "S-1210-01",
+        "S-1210-06"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von militärischen Angriffen auf die ukrainische Verteidigungsindustrie",
+          "stand": "offen"
+        },
+        {
+          "text": "Entwicklung von Software zur Steuerung von Drohnen durch russische Unternehmen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Russland reduziert seine militärischen Angriffe auf die Ukraine oder gibt den Krieg auf.",
+      "signale": [
+        "S-1210-01",
+        "S-1210-06"
+      ],
+      "belege": [
+        {
+          "titel": "Putin addresses winter provisions for Russian army, strikes on Ukraine’s defense industry",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/defense/2231957"
+        },
+        {
+          "titel": "Congress has dropped Trump’s plan to permanently rename the Pentagon the Department of War, omitting the provision from both House and Senate defense bills. The",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/109668"
+        },
+        {
+          "titel": "US–Israel military integration provisions reportedly repackaged and buried within 2027 defense bill",
+          "quelle": "The Cradle",
+          "klasse": "alternativ",
+          "url": "https://thecradle.co/articles-id/41514"
+        },
+        {
+          "titel": "Kalashnikov develops software to control Goliath, Karakurt drones",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/defense/2232001"
+        },
+        {
+          "titel": "My press comments publised by @CNNI's @hcregan @Amro_AlHalabi: “If it wasn’t for Iran, the Houthis will not be able to develop the arsenal” of ballistic missiles and drones, Yemen analyst Mohammed al-",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NcEpjd2ZTeDdWcVdIeEFOY3NtUzlPZU94elBKblN4UlM1R0p4c0dVU3RLYjJBdHlMVVc1Z201ZVBwcEZ5dUs5UzZleFBNaEdPNVhiZEFpNkpxeVpnTkc1WHJ3?oc=5"
+        }
+      ],
+      "begriffe": [
+        "provision",
+        "defense",
+        "Land IS",
+        "Land RS",
+        "Land UP",
+        "Land US",
+        "develop",
+        "drone",
+        "Land IR",
+        "Land YM"
+      ],
+      "letzte_stuetze": "2026-12-10",
+      "modell_bestaetigt": "2026-12-10",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-10",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1210-01",
+        "S-1210-06"
+      ]
+    },
+    {
+      "id": "Z-261210-03",
+      "titel": "Zunehmende Gewalt in Russland und Albanien",
+      "kurz": "Zunehmende Gewalt in Russland und Albanien könnte zu regionalen Unruhen führen.",
+      "angelegt": "2026-12-10",
+      "ausloeser": [
+        "S-1210-09",
+        "S-1210-08"
+      ],
+      "indikatoren": [
+        {
+          "text": "Berichte über ukrainische Angriffe auf russische Städte",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Gewalt bei Protesten in Albanien",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es kommt zu einer friedlichen Lösung der Konflikte in Russland und Albanien.",
+      "signale": [
+        "S-1210-09",
+        "S-1210-08"
+      ],
+      "belege": [
+        {
+          "titel": "Ukrainian strike kills eight, injures nearly 80 in Russia’s Taganrog, regional governor says",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says"
+        },
+        {
+          "titel": "Eight people were killed and 77 wounded in missile strikes on a military industrial facility in Taganrog, Russia's Rostov region. The regional governor has decl",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12796",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Eight killed in Ukrainian attack on Russia's Taganrog, governor says - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjZqMzk1ZW5VRThDLUdscWJLNGoyWW5pR0VLUXpFTEVkdndRVUdUSURDcWs3NWpsd1Q2a2N4d0ptTkU0eDkxa0NOYllqOGtSdno1WkRZTWpncXJGVUJlWmZRVDV0MWVQanQtM0dvenZjamV0bk5kLXYwX1JxZzhEWlpBdFVqaGFSa1ZNUDlQZ244M2lBRmJSUmdqQm9nZy1qLVBNVw?oc=5"
+        },
+        {
+          "titel": "Violence at Albania’s Protests Won’t Bring Change Closer",
+          "quelle": "Balkan Insight (BIRN)",
+          "klasse": "investigativ",
+          "url": "https://balkaninsight.com/2026/12/09/violence-at-albanias-protests-wont-bring-change-closer/bi/"
+        },
+        {
+          "titel": "US seeks to bring positions of Russia, Ukraine closer together — top diplomat",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2232169"
+        }
+      ],
+      "begriffe": [
+        "eight",
+        "taganrog",
+        "governor",
+        "regional",
+        "Land RS",
+        "Land UP",
+        "closer",
+        "bring"
+      ],
+      "letzte_stuetze": "2026-12-10",
+      "modell_bestaetigt": "2026-12-10",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-10",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1210-08",
+        "S-1210-09"
+      ]
     }
   ],
-  "stand": "2026-12-09"
+  "stand": "2026-12-10"
 }
