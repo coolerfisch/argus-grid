@@ -425,10 +425,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1210-03",
-        "S-1210-05"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261210-02",
@@ -500,7 +497,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-10",
+      "letzte_stuetze": "2026-12-11",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -512,8 +509,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1210-01",
-        "S-1210-06"
+        "S-1211-04"
       ]
     },
     {
@@ -586,7 +582,7 @@
         "closer",
         "bring"
       ],
-      "letzte_stuetze": "2026-12-10",
+      "letzte_stuetze": "2026-12-11",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -598,10 +594,99 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1210-08",
-        "S-1210-09"
+        "S-1211-04"
+      ]
+    },
+    {
+      "id": "Z-261211-01",
+      "titel": "Internationale politische Spannungen durch Gaza-Genozid-Bericht und Ukraine-Krieg",
+      "kurz": "Internationale politische Spannungen durch den Gaza-Genozid-Bericht und die Haltung Putins zum Ukraine-Krieg.",
+      "angelegt": "2026-12-11",
+      "ausloeser": [
+        "S-1211-07",
+        "S-1211-10"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von internationalen Reaktionen auf den Gaza-Genozid-Bericht",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Putin, der keine Frist für den Ukraine-Krieg nennt",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Putin nennt eine Frist für den Ukraine-Krieg und der Gaza-Genozid-Bericht wird offiziell zurückgezogen.",
+      "signale": [
+        "S-1211-07",
+        "S-1211-10"
+      ],
+      "belege": [
+        {
+          "titel": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
+        },
+        {
+          "titel": "South Africa's Navanathem Pillay wins 2026 Nobel Peace Prize",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/science/2233147"
+        },
+        {
+          "titel": "Finally, someone's speaking about the person receiving the Nobel Peace Prize rather than the person who went to see her receive it. No one can forget her contribution to raising the Sri Lankan Genocid",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02NTlQZThSUnBrVGNwNnFsaGxPaEdUQkVKdlFBRzFpR1RlQV9UaXlYZXN3NVJlNWhYdUlNR1ZjVm9EUmlWLW1qekgxR0w1U2lQNENxWVlHTFZySkRWaDYydkVZNDJudw?oc=5"
+        },
+        {
+          "titel": "Putin refuses to give timeline for ending Ukraine war",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
+        },
+        {
+          "titel": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+          "quelle": "France 24 English",
+          "klasse": "mainstream",
+          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+        },
+        {
+          "titel": "EXCLUSIVE: Greenland seeks NATO mission as US yet to give timeline for new bases - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVZd0ZxdjBjblQ0cXpycDV1d3RQcTcxbG12RVVYdTJXQklKZUE2aWxJYzZ2V25tcU41MTVqTjBxM1dTWlNPLWM5dWVZcmdUdzJpa2pFdzF6R2owdk1TS3A2N3Fya3VXTS1ITFFiN1ctYUExZk5HR2RhcmVqbnpLNGFROTkyNzZfaDBhMGFQd3RUazZ4UXJ5OHdyMjZTWnpFclVhT1lORXo3TXgwZ3NHa1liRkcweF9wVFVTMkRFZw?oc=5"
+        }
+      ],
+      "begriffe": [
+        "nobel",
+        "prize",
+        "peace",
+        "pillay",
+        "timeline",
+        "give",
+        "Land RS",
+        "Land UP"
+      ],
+      "letzte_stuetze": "2026-12-11",
+      "modell_bestaetigt": "2026-12-11",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-11",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1211-07",
+        "S-1211-10"
       ]
     }
   ],
-  "stand": "2026-12-10"
+  "stand": "2026-12-11"
 }

@@ -1,25 +1,41 @@
 {
-  "ampel_status": "ROT",
-  "ampel_reason_simple": "Regelbasiert: Lage-Index 37/100, 4 Signal(e) 'hoch', 5 'erhöht'.",
-  "daily_executive_summary": "Lage 10.12.2026 (regelbasiert, ohne KI): Lage-Index 37/100, Ampel ROT.\nBrennpunkte nach GDELT: Nigeria (134, Faktor 2,90), Kolumbien (28, Faktor 12,25), Iran (67, Faktor 1,59), Libanon (32, Faktor 2,52), Japan (41, Faktor 3,34).\nSignale: Nigeria: 134 Konfliktereignisse in 24 h, 2,90-fach über dem 7-Tage-Mittel (46,3), z 5,62; Saudi-Arabien: 51 Konfliktereignisse in 24 h, 2,12-fach über dem 7-Tage-Mittel (24,0), z 2,53; Japan: 41 Konfliktereignisse in 24 h, 3,34-fach über dem 7-Tage-Mittel (12,3), z 3,14; Libanon: 32 Konfliktereignisse in 24 h, 2,52-fach über dem 7-Tage-Mittel (12,7), z 3,90.\n\nRegelbasierter Überblick (ohne KI) vom 10.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage? – 2 Quellen.\n2. Latest Fourth-Quarter GDP Growth Estimate 1.5 Percent – 1 Quellen.\n3. Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas – 1 Quellen.\n4. CISA Adds Six Known Exploited Vulnerabilities to Catalog – 1 Quellen.\n5. Russia is calling on the United States and other NATO countries to withdraw their military contingents from Central and Eastern European countries, said Yulia Z – 1 Quellen.",
-  "daily_executive_summary_simple": "Lage 10.12.2026 (regelbasiert, ohne KI): Lage-Index 37/100, Ampel ROT.\nBrennpunkte nach GDELT: Nigeria (134, Faktor 2,90), Kolumbien (28, Faktor 12,25), Iran (67, Faktor 1,59), Libanon (32, Faktor 2,52), Japan (41, Faktor 3,34).\nSignale: Nigeria: 134 Konfliktereignisse in 24 h, 2,90-fach über dem 7-Tage-Mittel (46,3), z 5,62; Saudi-Arabien: 51 Konfliktereignisse in 24 h, 2,12-fach über dem 7-Tage-Mittel (24,0), z 2,53; Japan: 41 Konfliktereignisse in 24 h, 3,34-fach über dem 7-Tage-Mittel (12,3), z 3,14; Libanon: 32 Konfliktereignisse in 24 h, 2,52-fach über dem 7-Tage-Mittel (12,7), z 3,90.\n\nRegelbasierter Überblick (ohne KI) vom 10.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage? – 2 Quellen.\n2. Latest Fourth-Quarter GDP Growth Estimate 1.5 Percent – 1 Quellen.\n3. Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas – 1 Quellen.\n4. CISA Adds Six Known Exploited Vulnerabilities to Catalog – 1 Quellen.\n5. Russia is calling on the United States and other NATO countries to withdraw their military contingents from Central and Eastern European countries, said Yulia Z – 1 Quellen.",
+  "ampel_status": "GRÜN",
+  "ampel_reason_simple": "Regelbasiert: Lage-Index 18/100, 0 Signal(e) 'hoch', 2 'erhöht'.",
+  "daily_executive_summary": "Lage 11.12.2026 (regelbasiert, ohne KI): Lage-Index 18/100, Ampel GRÜN.\nBrennpunkte nach GDELT: USA (639, Faktor 1,05), Israel (151, Faktor 1,58), Indien (89, Faktor 1,20), Kanada (37, Faktor 1,39), Vereinigtes Königreich (88, Faktor 1,18).\nSignale: VIX 26,2, Tagesänderung +26,5 %; Naher Osten / Rotes Meer / Golf: 26 Militärflüge (Mittel 7,3 über 6 Tage).\n\nRegelbasierter Überblick (ohne KI) vom 11.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu – 2 Quellen.\n2. GameStop’s stock drops 13% after the company proposes more than doubling its share count – 2 Quellen.\n3. Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81 - AP News – 2 Quellen.\n4. French President Macron: We are lagging behind in Europe in terms of data centers, but France is number one, and our objective is to accelerate in order to have – 1 Quellen.\n5. Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor – 1 Quellen.",
+  "daily_executive_summary_simple": "Lage 11.12.2026 (regelbasiert, ohne KI): Lage-Index 18/100, Ampel GRÜN.\nBrennpunkte nach GDELT: USA (639, Faktor 1,05), Israel (151, Faktor 1,58), Indien (89, Faktor 1,20), Kanada (37, Faktor 1,39), Vereinigtes Königreich (88, Faktor 1,18).\nSignale: VIX 26,2, Tagesänderung +26,5 %; Naher Osten / Rotes Meer / Golf: 26 Militärflüge (Mittel 7,3 über 6 Tage).\n\nRegelbasierter Überblick (ohne KI) vom 11.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu – 2 Quellen.\n2. GameStop’s stock drops 13% after the company proposes more than doubling its share count – 2 Quellen.\n3. Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81 - AP News – 2 Quellen.\n4. French President Macron: We are lagging behind in Europe in terms of data centers, but France is number one, and our objective is to accelerate in order to have – 1 Quellen.\n5. Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor – 1 Quellen.",
   "key_takeaways": [
-    "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Latest Fourth-Quarter GDP Growth Estimate 1.5 Percent (1 Quellen: Atlanta Fed / NY Fed)",
-    "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas (1 Quellen: Fed Speeches & Minutes)",
-    "CISA Adds Six Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)",
-    "Russia is calling on the United States and other NATO countries to withdraw their military contingents from Central and Eastern European countries, said Yulia Z (1 Quellen: Telegram: @liveuamap)"
+    "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu (2 Quellen: New York Times World, BBC World News)",
+    "GameStop’s stock drops 13% after the company proposes more than doubling its share count (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81 - AP News (2 Quellen: Associated Press (Google Search Feed), Times of Israel)",
+    "French President Macron: We are lagging behind in Europe in terms of data centers, but France is number one, and our objective is to accelerate in order to have (1 Quellen: Telegram: @clashreport)",
+    "Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor (1 Quellen: Fox News Latest)"
   ],
   "simple_key_takeaways": [
-    "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Latest Fourth-Quarter GDP Growth Estimate 1.5 Percent (1 Quellen: Atlanta Fed / NY Fed)",
-    "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas (1 Quellen: Fed Speeches & Minutes)",
-    "CISA Adds Six Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)",
-    "Russia is calling on the United States and other NATO countries to withdraw their military contingents from Central and Eastern European countries, said Yulia Z (1 Quellen: Telegram: @liveuamap)"
+    "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu (2 Quellen: New York Times World, BBC World News)",
+    "GameStop’s stock drops 13% after the company proposes more than doubling its share count (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81 - AP News (2 Quellen: Associated Press (Google Search Feed), Times of Israel)",
+    "French President Macron: We are lagging behind in Europe in terms of data centers, but France is number one, and our objective is to accelerate in order to have (1 Quellen: Telegram: @clashreport)",
+    "Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor (1 Quellen: Fox News Latest)"
   ],
   "top5": [
     {
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "New York Times World",
+        "BBC World News"
+      ],
+      "categories": [
+        "US/Presse",
+        "UK/Medien"
+      ],
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 1
+    },
+    {
+      "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -30,415 +46,573 @@
         "US/Finanzen",
         "Bond Stress"
       ],
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 1
-    },
-    {
-      "title": "Latest Fourth-Quarter GDP Growth Estimate 1.5 Percent",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Atlanta Fed / NY Fed"
-      ],
-      "categories": [
-        "Makro/Fed"
-      ],
-      "link": "https://www.atlantafed.org/research-and-data/data/gdpnow",
+      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
       "methode": "regelbasiert, ohne KI",
       "rank": 2
     },
     {
-      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-      "source_count": 1,
-      "article_count": 1,
+      "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81 - AP News",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "Fed Speeches & Minutes"
+        "Associated Press (Google Search Feed)",
+        "Times of Israel"
       ],
       "categories": [
-        "Zentralbank"
+        "Agentur",
+        "IL/Presse"
       ],
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5",
       "methode": "regelbasiert, ohne KI",
       "rank": 3
     },
     {
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "title": "French President Macron: We are lagging behind in Europe in terms of data centers, but France is number one, and our objective is to accelerate in order to have",
       "source_count": 1,
-      "article_count": 1,
+      "article_count": 2,
       "sources": [
-        "CISA Cyber Alerts"
-      ],
-      "categories": [
-        "Cyber / Infrastruktur"
-      ],
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 4
-    },
-    {
-      "title": "Russia is calling on the United States and other NATO countries to withdraw their military contingents from Central and Eastern European countries, said Yulia Z",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Telegram: @liveuamap"
+        "Telegram: @clashreport"
       ],
       "categories": [
         "OSINT/Militär"
       ],
-      "link": "https://t.me/liveuamap/12779",
+      "link": "https://t.me/ClashReport/109872",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 4
+    },
+    {
+      "title": "Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "Fox News Latest"
+      ],
+      "categories": [
+        "US/Politik"
+      ],
+      "link": "https://www.foxnews.com/politics/marco-rubio-celebrates-americas-love-underdog-patriot-year-speech",
       "methode": "regelbasiert, ohne KI",
       "rank": 5
     }
   ],
   "synthesis_method": "regelbasiert, ohne KI (lage.py + Top 5 der Schlagzeilen)",
-  "market_regime": "normal (regelbasiert: VIX 20,7)",
-  "top_risk": "Nigeria: 134 Konfliktereignisse in 24 h, 2,90-fach über dem 7-Tage-Mittel (46,3), z 5,62",
+  "market_regime": "angespannt (regelbasiert: VIX 26,2)",
+  "top_risk": "VIX 26,2, Tagesänderung +26,5 %",
   "game_theory_analysis": "Keine Spieltheorie-Debatte: Der Überblick ist regelbasiert, ohne KI.",
   "predictive_horizon": {
     "base_case_probability_pct": null,
     "base_case_summary": "keine Prognose (regelbasiert, ohne KI).",
     "leading_indicators_to_watch": [
-      "Nigeria: 134 Konfliktereignisse in 24 h, 2,90-fach über dem 7-Tage-Mittel (46,3), z 5,62",
-      "Vereinigtes Königreich: Ton -5,25 gegenüber -3,73 im 7-Tage-Mittel",
-      "Iran: 67 Konfliktereignisse in 24 h, 1,59-fach über dem 7-Tage-Mittel (42,1), z 3,55",
-      "Saudi-Arabien: 51 Konfliktereignisse in 24 h, 2,12-fach über dem 7-Tage-Mittel (24,0), z 2,53",
-      "Saudi-Arabien: Ton -6,31 gegenüber -4,79 im 7-Tage-Mittel",
-      "Japan: 41 Konfliktereignisse in 24 h, 3,34-fach über dem 7-Tage-Mittel (12,3), z 3,14",
-      "Japan: Ton -5,63 gegenüber -3,05 im 7-Tage-Mittel",
-      "Libanon: 32 Konfliktereignisse in 24 h, 2,52-fach über dem 7-Tage-Mittel (12,7), z 3,90"
+      "VIX 26,2, Tagesänderung +26,5 %",
+      "Naher Osten / Rotes Meer / Golf: 26 Militärflüge (Mittel 7,3 über 6 Tage)"
     ],
     "horizon_list": []
   },
   "conflict_hotspots": [
     {
-      "name": "Nigeria",
-      "region": "Nigeria",
-      "lat": 9.367,
-      "lon": 6.75,
-      "lng": 6.75,
-      "type": "conflict",
-      "intensity": "ROT",
-      "description": "134 Konfliktereignisse in 24 h (7-Tage-Mittel 46,3, Faktor 2,90, z 5,62)",
-      "impact": "GDELT, regelbasiert; Ton -5,84 gegenüber -6,24"
-    },
-    {
-      "name": "Kolumbien",
-      "region": "Kolumbien",
-      "lat": 1.469,
-      "lon": -78.643,
-      "lng": -78.643,
-      "type": "conflict",
-      "intensity": "GRAU",
-      "description": "28 Konfliktereignisse in 24 h (7-Tage-Mittel 2,3, Faktor 12,25, z 11,43)",
-      "impact": "GDELT, regelbasiert; Ton -8,15 gegenüber -5,91"
-    },
-    {
-      "name": "Iran",
-      "region": "Iran",
-      "lat": 32.0,
-      "lon": 53.0,
-      "lng": 53.0,
-      "type": "conflict",
-      "intensity": "GELB",
-      "description": "67 Konfliktereignisse in 24 h (7-Tage-Mittel 42,1, Faktor 1,59, z 3,55)",
-      "impact": "GDELT, regelbasiert; Ton -5,20 gegenüber -4,22"
-    },
-    {
-      "name": "Libanon",
-      "region": "Libanon",
-      "lat": 33.872,
-      "lon": 35.51,
-      "lng": 35.51,
-      "type": "conflict",
-      "intensity": "ROT",
-      "description": "32 Konfliktereignisse in 24 h (7-Tage-Mittel 12,7, Faktor 2,52, z 3,90)",
-      "impact": "GDELT, regelbasiert; Ton -6,34 gegenüber -5,83"
-    },
-    {
-      "name": "Japan",
-      "region": "Japan",
-      "lat": 35.699,
-      "lon": 138.0,
-      "lng": 138.0,
-      "type": "conflict",
-      "intensity": "ROT",
-      "description": "41 Konfliktereignisse in 24 h (7-Tage-Mittel 12,3, Faktor 3,34, z 3,14)",
-      "impact": "GDELT, regelbasiert; Ton -5,63 gegenüber -3,05"
-    },
-    {
-      "name": "Saudi-Arabien",
-      "region": "Saudi-Arabien",
-      "lat": 24.641,
-      "lon": 46.696,
-      "lng": 46.696,
-      "type": "conflict",
-      "intensity": "ROT",
-      "description": "51 Konfliktereignisse in 24 h (7-Tage-Mittel 24,0, Faktor 2,12, z 2,53)",
-      "impact": "GDELT, regelbasiert; Ton -6,31 gegenüber -4,79"
-    },
-    {
       "name": "USA",
       "region": "USA",
-      "lat": 38.895,
-      "lon": -87.85,
-      "lng": -87.85,
+      "lat": 38.522,
+      "lon": -86.26,
+      "lng": -86.26,
       "type": "conflict",
       "intensity": "GRAU",
-      "description": "599 Konfliktereignisse in 24 h (7-Tage-Mittel 628,1, Faktor 0,95, z -0,21)",
-      "impact": "GDELT, regelbasiert; Ton -5,11 gegenüber -5,33"
+      "description": "639 Konfliktereignisse in 24 h (7-Tage-Mittel 610,1, Faktor 1,05, z 0,22)",
+      "impact": "GDELT, regelbasiert; Ton -5,72 gegenüber -5,31"
     },
     {
-      "name": "Irland",
-      "region": "Irland",
-      "lat": 53.949,
-      "lon": -6.926,
-      "lng": -6.926,
+      "name": "Israel",
+      "region": "Israel",
+      "lat": 31.417,
+      "lon": 34.333,
+      "lng": 34.333,
       "type": "conflict",
       "intensity": "GRAU",
-      "description": "27 Konfliktereignisse in 24 h (7-Tage-Mittel 13,9, Faktor 1,95, z 2,35)",
-      "impact": "GDELT, regelbasiert; Ton -3,21 gegenüber -3,78"
+      "description": "151 Konfliktereignisse in 24 h (7-Tage-Mittel 95,6, Faktor 1,58, z 1,42)",
+      "impact": "GDELT, regelbasiert; Ton -4,44 gegenüber -5,76"
     },
     {
-      "name": "Flug T43",
-      "region": "Ostsee / Baltikum",
-      "lat": 62.105,
-      "lon": 25.639,
-      "lng": 25.639,
+      "name": "Indien",
+      "region": "Indien",
+      "lat": 22.717,
+      "lon": 77.2,
+      "lng": 77.2,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "89 Konfliktereignisse in 24 h (7-Tage-Mittel 74,4, Faktor 1,20, z 0,96)",
+      "impact": "GDELT, regelbasiert; Ton -4,70 gegenüber -5,31"
+    },
+    {
+      "name": "Kanada",
+      "region": "Kanada",
+      "lat": 48.55,
+      "lon": -96.0,
+      "lng": -96.0,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "37 Konfliktereignisse in 24 h (7-Tage-Mittel 26,6, Faktor 1,39, z 1,55)",
+      "impact": "GDELT, regelbasiert; Ton -3,31 gegenüber -4,05"
+    },
+    {
+      "name": "Vereinigtes Königreich",
+      "region": "Vereinigtes Königreich",
+      "lat": 52.2,
+      "lon": -1.265,
+      "lng": -1.265,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "88 Konfliktereignisse in 24 h (7-Tage-Mittel 74,4, Faktor 1,18, z 0,63)",
+      "impact": "GDELT, regelbasiert; Ton -4,07 gegenüber -3,90"
+    },
+    {
+      "name": "Nigeria",
+      "region": "Nigeria",
+      "lat": 8.183,
+      "lon": 6.633,
+      "lng": 6.633,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "79 Konfliktereignisse in 24 h (7-Tage-Mittel 58,7, Faktor 1,35, z 0,59)",
+      "impact": "GDELT, regelbasiert; Ton -5,08 gegenüber -6,03"
+    },
+    {
+      "name": "China",
+      "region": "China",
+      "lat": 39.929,
+      "lon": 116.388,
+      "lng": 116.388,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "34 Konfliktereignisse in 24 h (7-Tage-Mittel 26,3, Faktor 1,29, z 0,77)",
+      "impact": "GDELT, regelbasiert; Ton -2,86 gegenüber -4,39"
+    },
+    {
+      "name": "Südafrika",
+      "region": "Südafrika",
+      "lat": -29.85,
+      "lon": 28.059,
+      "lng": 28.059,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "33 Konfliktereignisse in 24 h (7-Tage-Mittel 23,0, Faktor 1,43, z 0,73)",
+      "impact": "GDELT, regelbasiert; Ton -6,84 gegenüber -6,00"
+    },
+    {
+      "name": "Flug TUAF177",
+      "region": "Schwarzes Meer / Osteuropa",
+      "lat": 41.936,
+      "lon": 22.375,
+      "lng": 22.375,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: T43 | Typ: PC12 | Höhe: 16675 ft",
+      "description": "Callsign: TUAF177 | Typ: A400 | Höhe: 32000 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug RFR7331",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 31.824,
-      "lon": 35.516,
-      "lng": 35.516,
+      "name": "Flug RCH202",
+      "region": "Schwarzes Meer / Osteuropa",
+      "lat": 42.38,
+      "lon": 23.57,
+      "lng": 23.57,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: RFR7331 | Typ: Q9 | Höhe: 26000 ft",
+      "description": "Callsign: RCH202 | Typ: B762 | Höhe: 38025 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug NBS24",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.764,
-      "lon": 51.105,
-      "lng": 51.105,
+      "name": "Flug 82475",
+      "region": "Schwarzes Meer / Osteuropa",
+      "lat": 54.896,
+      "lon": 40.328,
+      "lng": 40.328,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: NBS24 | Typ: PC21 | Höhe: 1825 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug NBS22",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.775,
-      "lon": 51.108,
-      "lng": 51.108,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: NBS22 | Typ: PC21 | Höhe: 1825 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug NBS23",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.755,
-      "lon": 51.123,
-      "lng": 51.123,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: NBS23 | Typ: PC21 | Höhe: 1800 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug FRS21",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 23.371,
-      "lon": 54.909,
-      "lng": 54.909,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: FRS21 | Typ: PC21 | Höhe: 13850 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug FRSB1",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 23.355,
-      "lon": 54.925,
-      "lng": 54.925,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: FRSB1 | Typ: PC21 | Höhe: 13825 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug FR139",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 22.978,
-      "lon": 54.932,
-      "lng": 54.932,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: FR139 | Typ: PC21 | Höhe: 13750 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug FRSD1",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 23.687,
-      "lon": 55.145,
-      "lng": 55.145,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: FRSD1 | Typ: PC21 | Höhe: 15025 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug FRS41",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 23.693,
-      "lon": 55.153,
-      "lng": 55.153,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: FRS41 | Typ: PC21 | Höhe: 15025 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug FRS51",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 23.655,
-      "lon": 55.301,
-      "lng": 55.301,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: FRS51 | Typ: PC21 | Höhe: 14325 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug FRSE1",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 23.652,
-      "lon": 55.302,
-      "lng": 55.302,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: FRSE1 | Typ: PC21 | Höhe: 12350 ft",
+      "description": "Callsign: 82475 | Typ: T154 | Höhe: 33225 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
       "name": "Militärflug PC21",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 23.972,
-      "lon": 55.422,
-      "lng": 55.422,
+      "lat": 25.595,
+      "lon": 51.648,
+      "lng": 51.648,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: unbekannt | Typ: PC21 | Höhe: 3775 ft",
+      "description": "Callsign: unbekannt | Typ: PC21 | Höhe: 4275 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug MJN238",
+      "name": "Militärflug PC21",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 24.381,
-      "lon": 57.205,
-      "lng": 57.205,
+      "lat": 25.591,
+      "lon": 51.648,
+      "lng": 51.648,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: MJN238 | Typ: C130 | Höhe: 18025 ft",
+      "description": "Callsign: unbekannt | Typ: PC21 | Höhe: 4325 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug @@@@@@@@",
-      "region": "Koreanische Halbinsel / Japan",
-      "lat": 36.963,
-      "lon": 124.427,
-      "lng": 124.427,
+      "name": "Flug ZAM02",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 25.59,
+      "lon": 51.648,
+      "lng": 51.648,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: @@@@@@@@ | Typ: GLEX | Höhe: 40000 ft",
+      "description": "Callsign: ZAM02 | Typ: PC21 | Höhe: 4325 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug ZAM05",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 25.595,
+      "lon": 51.648,
+      "lng": 51.648,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: ZAM05 | Typ: PC21 | Höhe: 4275 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug ZAM03",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 25.597,
+      "lon": 51.649,
+      "lng": 51.649,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: ZAM03 | Typ: PC21 | Höhe: 4275 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Militärflug PC21",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 25.594,
+      "lon": 51.649,
+      "lng": 51.649,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: unbekannt | Typ: PC21 | Höhe: 4250 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug ZAM06",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 25.597,
+      "lon": 51.65,
+      "lng": 51.65,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: ZAM06 | Typ: PC21 | Höhe: 4225 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRSD1",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.104,
+      "lon": 54.772,
+      "lng": 54.772,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRSD1 | Typ: PC21 | Höhe: 13475 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRS41",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.074,
+      "lon": 54.795,
+      "lng": 54.795,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRS41 | Typ: PC21 | Höhe: 14375 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Militärflug PC21",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.327,
+      "lon": 54.835,
+      "lng": 54.835,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: unbekannt | Typ: PC21 | Höhe: 12500 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRSF1",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.339,
+      "lon": 54.856,
+      "lng": 54.856,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRSF1 | Typ: PC21 | Höhe: 13100 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRSB1",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.979,
+      "lon": 54.905,
+      "lng": 54.905,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRSB1 | Typ: PC21 | Höhe: 12850 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRS21",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.981,
+      "lon": 54.908,
+      "lng": 54.908,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRS21 | Typ: PC21 | Höhe: 12750 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Militärflug PC21",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.002,
+      "lon": 54.958,
+      "lng": 54.958,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: unbekannt | Typ: PC21 | Höhe: 14725 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Militärflug PC21",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 22.993,
+      "lon": 54.962,
+      "lng": 54.962,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: unbekannt | Typ: PC21 | Höhe: 15050 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRSC1",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.697,
+      "lon": 55.171,
+      "lng": 55.171,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRSC1 | Typ: PC21 | Höhe: 13925 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRS31",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.691,
+      "lon": 55.192,
+      "lng": 55.192,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRS31 | Typ: PC21 | Höhe: 13925 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FR144",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 24.903,
+      "lon": 55.245,
+      "lng": 55.245,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FR144 | Typ: PC21 | Höhe: 14450 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FR148",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 24.609,
+      "lon": 55.306,
+      "lng": 55.306,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FR148 | Typ: PC21 | Höhe: 14325 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRS51",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.741,
+      "lon": 55.347,
+      "lng": 55.347,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRS51 | Typ: PC21 | Höhe: 13400 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRSE1",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 23.712,
+      "lon": 55.362,
+      "lng": 55.362,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRSE1 | Typ: PC21 | Höhe: 14225 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FR137",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 24.753,
+      "lon": 55.395,
+      "lng": 55.395,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FR137 | Typ: PC21 | Höhe: 13350 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRS71",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 24.513,
+      "lon": 55.485,
+      "lng": 55.485,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRS71 | Typ: PC21 | Höhe: 13850 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRSG1",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 24.523,
+      "lon": 55.497,
+      "lng": 55.497,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRSG1 | Typ: PC21 | Höhe: 13900 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FR170",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 24.358,
+      "lon": 55.571,
+      "lng": 55.571,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FR170 | Typ: PC21 | Höhe: 2850 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug FRSH1",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 24.729,
+      "lon": 55.604,
+      "lng": 55.604,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: FRSH1 | Typ: PC21 | Höhe: 12475 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
       "name": "Flug AG502",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 37.668,
-      "lon": 127.204,
-      "lng": 127.204,
+      "lat": 36.897,
+      "lon": 126.95,
+      "lng": 126.95,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: AG502 | Typ: E737 | Höhe: 3825 ft",
+      "description": "Callsign: AG502 | Typ: E737 | Höhe: 6725 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug CATS93",
+      "region": "Koreanische Halbinsel / Japan",
+      "lat": 37.066,
+      "lon": 127.078,
+      "lng": 127.078,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: CATS93 | Typ: BE20 | Höhe: 700 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug MOJO66",
+      "region": "Koreanische Halbinsel / Japan",
+      "lat": 35.874,
+      "lon": 128.925,
+      "lng": 128.925,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: MOJO66 | Typ: B190 | Höhe: 23000 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug CATS68",
+      "region": "Koreanische Halbinsel / Japan",
+      "lat": 34.144,
+      "lon": 129.945,
+      "lng": 129.945,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: CATS68 | Typ: B190 | Höhe: 15975 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug MAGIC56",
+      "region": "Koreanische Halbinsel / Japan",
+      "lat": 31.191,
+      "lon": 130.356,
+      "lng": 130.356,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: MAGIC56 | Typ: C560 | Höhe: 38000 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
       "name": "Flug HARGR52",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 32.869,
-      "lon": 130.738,
-      "lng": 130.738,
+      "lat": 35.519,
+      "lon": 134.357,
+      "lng": 134.357,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: HARGR52 | Typ: B762 | Höhe: 24000 ft",
+      "description": "Callsign: HARGR52 | Typ: B762 | Höhe: 20000 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug HARGR51",
+      "name": "Flug TRUSTY62",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 35.34,
-      "lon": 136.322,
-      "lng": 136.322,
+      "lat": 33.497,
+      "lon": 136.701,
+      "lng": 136.701,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: HARGR51 | Typ: B762 | Höhe: 26000 ft",
+      "description": "Callsign: TRUSTY62 | Typ: B762 | Höhe: 11925 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug MATBA08",
+      "name": "Flug JFS91",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 36.139,
-      "lon": 139.042,
-      "lng": 139.042,
+      "lat": 36.753,
+      "lon": 138.746,
+      "lng": 138.746,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: MATBA08 | Typ: KC2 | Höhe: 28000 ft",
+      "description": "Callsign: JFS91 | Typ: KC2 | Höhe: 18450 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Militärflug",
+      "name": "Flug SAINT10",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 36.771,
-      "lon": 139.662,
-      "lng": 139.662,
+      "lat": 36.371,
+      "lon": 139.31,
+      "lng": 139.31,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: unbekannt | Typ: – | Höhe: 27800 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug 3H3333MX",
-      "region": "Koreanische Halbinsel / Japan",
-      "lat": 36.526,
-      "lon": 139.828,
-      "lng": 139.828,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: 3H3333MX | Typ: P1 | Höhe: 19825 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug TRSTY62",
-      "region": "Koreanische Halbinsel / Japan",
-      "lat": 39.358,
-      "lon": 140.673,
-      "lng": 140.673,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: TRSTY62 | Typ: B762 | Höhe: 26150 ft",
+      "description": "Callsign: SAINT10 | Typ: GLF4 | Höhe: 14500 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     }
   ],
@@ -455,7 +629,7 @@
   },
   "lage": {
     "methode": "regelbasiert, ohne KI (lage.py)",
-    "stand_utc": "2026-12-10T04:41:01.945250+00:00",
+    "stand_utc": "2026-12-11T04:46:50.266865+00:00",
     "regeln": {
       "konflikt_hoch": "Land mit ≥ 30 Konfliktereignissen (CAMEO 18–20) in den letzten 24 h, mindestens 2,0-fach über dem 7-Tage-Mittel und z ≥ 2,0",
       "konflikt_erhoeht": "Land mit ≥ 30 Konfliktereignissen, mindestens 1,5-fach über dem 7-Tage-Mittel und z ≥ 1,5",
@@ -470,7 +644,7 @@
     "gdelt": {
       "status": "OK",
       "stichprobe": "24 von 96 Viertelstunden-Exporten je Tag (jeweils zur vollen Stunde), Werte auf diese Stichprobe bezogen",
-      "zeitraum_ende_utc": "2026-12-10T04:00:00+00:00",
+      "zeitraum_ende_utc": "2026-12-11T04:00:00+00:00",
       "dateien_je_tag": [
         24,
         24,
@@ -481,304 +655,206 @@
         24,
         24
       ],
-      "ereignisse_24h_gesamt": 30210,
-      "konfliktanteil_24h_pct": 6.45,
-      "konfliktanteil_7t_pct": 7.17,
-      "konfliktanteil_z": -0.6,
+      "ereignisse_24h_gesamt": 29500,
+      "konfliktanteil_24h_pct": 6.02,
+      "konfliktanteil_7t_pct": 7.12,
+      "konfliktanteil_z": -0.9,
       "laender": [
         {
           "code": "US",
           "land": "USA",
-          "ereignisse_24h": 599,
-          "mittel_7t": 628.1,
-          "faktor": 0.95,
-          "z": -0.21,
+          "ereignisse_24h": 639,
+          "mittel_7t": 610.1,
+          "faktor": 1.05,
+          "z": 0.22,
           "massengewalt_24h": 0,
-          "ton_24h": -5.11,
-          "ton_7t": -5.33,
-          "goldstein_24h": -9.75,
-          "lat": 38.895,
-          "lon": -87.85
-        },
-        {
-          "code": "NI",
-          "land": "Nigeria",
-          "ereignisse_24h": 134,
-          "mittel_7t": 46.3,
-          "faktor": 2.9,
-          "z": 5.62,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.84,
-          "ton_7t": -6.24,
+          "ton_24h": -5.72,
+          "ton_7t": -5.31,
           "goldstein_24h": -9.76,
-          "lat": 9.367,
-          "lon": 6.75
-        },
-        {
-          "code": "UK",
-          "land": "Vereinigtes Königreich",
-          "ereignisse_24h": 93,
-          "mittel_7t": 76.6,
-          "faktor": 1.21,
-          "z": 0.69,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.25,
-          "ton_7t": -3.73,
-          "goldstein_24h": -9.77,
-          "lat": 52.2,
-          "lon": -1.314
+          "lat": 38.522,
+          "lon": -86.26
         },
         {
           "code": "IS",
           "land": "Israel",
-          "ereignisse_24h": 91,
-          "mittel_7t": 101.3,
-          "faktor": 0.9,
-          "z": -0.25,
-          "massengewalt_24h": 3,
-          "ton_24h": -5.2,
-          "ton_7t": -5.75,
-          "goldstein_24h": -9.77,
+          "ereignisse_24h": 151,
+          "mittel_7t": 95.6,
+          "faktor": 1.58,
+          "z": 1.42,
+          "massengewalt_24h": 1,
+          "ton_24h": -4.44,
+          "ton_7t": -5.76,
+          "goldstein_24h": -9.89,
           "lat": 31.417,
           "lon": 34.333
         },
         {
           "code": "IN",
           "land": "Indien",
-          "ereignisse_24h": 77,
-          "mittel_7t": 68.7,
-          "faktor": 1.12,
-          "z": 0.42,
+          "ereignisse_24h": 89,
+          "mittel_7t": 74.4,
+          "faktor": 1.2,
+          "z": 0.96,
           "massengewalt_24h": 0,
-          "ton_24h": -5.13,
-          "ton_7t": -5.25,
-          "goldstein_24h": -9.79,
-          "lat": 20.933,
+          "ton_24h": -4.7,
+          "ton_7t": -5.31,
+          "goldstein_24h": -9.67,
+          "lat": 22.717,
           "lon": 77.2
         },
         {
-          "code": "RS",
-          "land": "Russland",
-          "ereignisse_24h": 72,
-          "mittel_7t": 66.0,
-          "faktor": 1.09,
-          "z": 0.2,
+          "code": "UK",
+          "land": "Vereinigtes Königreich",
+          "ereignisse_24h": 88,
+          "mittel_7t": 74.4,
+          "faktor": 1.18,
+          "z": 0.63,
           "massengewalt_24h": 0,
-          "ton_24h": -4.94,
-          "ton_7t": -5.61,
-          "goldstein_24h": -9.81,
-          "lat": 55.752,
-          "lon": 40.822
+          "ton_24h": -4.07,
+          "ton_7t": -3.9,
+          "goldstein_24h": -9.77,
+          "lat": 52.2,
+          "lon": -1.265
         },
         {
-          "code": "PK",
-          "land": "Pakistan",
-          "ereignisse_24h": 68,
-          "mittel_7t": 79.4,
-          "faktor": 0.86,
-          "z": -0.22,
+          "code": "NI",
+          "land": "Nigeria",
+          "ereignisse_24h": 79,
+          "mittel_7t": 58.7,
+          "faktor": 1.35,
+          "z": 0.59,
           "massengewalt_24h": 0,
-          "ton_24h": -6.78,
-          "ton_7t": -6.53,
-          "goldstein_24h": -9.79,
-          "lat": 28.976,
-          "lon": 65.785
+          "ton_24h": -5.08,
+          "ton_7t": -6.03,
+          "goldstein_24h": -9.56,
+          "lat": 8.183,
+          "lon": 6.633
         },
         {
           "code": "IR",
           "land": "Iran",
-          "ereignisse_24h": 67,
-          "mittel_7t": 42.1,
-          "faktor": 1.59,
-          "z": 3.55,
+          "ereignisse_24h": 42,
+          "mittel_7t": 44.7,
+          "faktor": 0.94,
+          "z": -0.24,
           "massengewalt_24h": 0,
-          "ton_24h": -5.2,
-          "ton_7t": -4.22,
-          "goldstein_24h": -9.88,
+          "ton_24h": -3.99,
+          "ton_7t": -4.15,
+          "goldstein_24h": -9.85,
           "lat": 32.0,
           "lon": 53.0
         },
         {
-          "code": "SA",
-          "land": "Saudi-Arabien",
-          "ereignisse_24h": 51,
-          "mittel_7t": 24.0,
-          "faktor": 2.12,
-          "z": 2.53,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.31,
-          "ton_7t": -4.79,
-          "goldstein_24h": -9.84,
-          "lat": 24.641,
-          "lon": 46.696
-        },
-        {
-          "code": "UP",
-          "land": "Ukraine",
-          "ereignisse_24h": 42,
-          "mittel_7t": 55.0,
-          "faktor": 0.76,
-          "z": -0.55,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.32,
-          "ton_7t": -5.54,
-          "goldstein_24h": -9.89,
-          "lat": 50.123,
-          "lon": 31.285
-        },
-        {
-          "code": "JA",
-          "land": "Japan",
-          "ereignisse_24h": 41,
-          "mittel_7t": 12.3,
-          "faktor": 3.34,
-          "z": 3.14,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.63,
-          "ton_7t": -3.05,
-          "goldstein_24h": -9.83,
-          "lat": 35.699,
-          "lon": 138.0
-        },
-        {
-          "code": "AS",
-          "land": "Australien",
+          "code": "CA",
+          "land": "Kanada",
           "ereignisse_24h": 37,
-          "mittel_7t": 54.0,
-          "faktor": 0.69,
-          "z": -1.18,
+          "mittel_7t": 26.6,
+          "faktor": 1.39,
+          "z": 1.55,
           "massengewalt_24h": 0,
-          "ton_24h": -4.98,
-          "ton_7t": -4.42,
-          "goldstein_24h": -9.73,
-          "lat": -34.099,
-          "lon": 144.967
-        },
-        {
-          "code": "LE",
-          "land": "Libanon",
-          "ereignisse_24h": 32,
-          "mittel_7t": 12.7,
-          "faktor": 2.52,
-          "z": 3.9,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.34,
-          "ton_7t": -5.83,
-          "goldstein_24h": -9.73,
-          "lat": 33.872,
-          "lon": 35.51
-        },
-        {
-          "code": "SF",
-          "land": "Südafrika",
-          "ereignisse_24h": 32,
-          "mittel_7t": 22.1,
-          "faktor": 1.45,
-          "z": 0.74,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.38,
-          "ton_7t": -6.43,
-          "goldstein_24h": -9.66,
-          "lat": -30.0,
-          "lon": 26.0
-        },
-        {
-          "code": "AF",
-          "land": "Afghanistan",
-          "ereignisse_24h": 29,
-          "mittel_7t": 15.7,
-          "faktor": 1.85,
-          "z": 0.85,
-          "massengewalt_24h": 0,
-          "ton_24h": -7.85,
-          "ton_7t": -6.69,
-          "goldstein_24h": -9.86,
-          "lat": 31.76,
-          "lon": 66.0
-        },
-        {
-          "code": "CO",
-          "land": "Kolumbien",
-          "ereignisse_24h": 28,
-          "mittel_7t": 2.3,
-          "faktor": 12.25,
-          "z": 11.43,
-          "massengewalt_24h": 0,
-          "ton_24h": -8.15,
-          "ton_7t": -5.91,
-          "goldstein_24h": -9.71,
-          "lat": 1.469,
-          "lon": -78.643
-        },
-        {
-          "code": "EI",
-          "land": "Irland",
-          "ereignisse_24h": 27,
-          "mittel_7t": 13.9,
-          "faktor": 1.95,
-          "z": 2.35,
-          "massengewalt_24h": 0,
-          "ton_24h": -3.21,
-          "ton_7t": -3.78,
-          "goldstein_24h": -9.5,
-          "lat": 53.949,
-          "lon": -6.926
+          "ton_24h": -3.31,
+          "ton_7t": -4.05,
+          "goldstein_24h": -9.72,
+          "lat": 48.55,
+          "lon": -96.0
         },
         {
           "code": "CH",
           "land": "China",
-          "ereignisse_24h": 24,
-          "mittel_7t": 25.4,
-          "faktor": 0.94,
-          "z": -0.14,
+          "ereignisse_24h": 34,
+          "mittel_7t": 26.3,
+          "faktor": 1.29,
+          "z": 0.77,
           "massengewalt_24h": 0,
-          "ton_24h": -6.11,
-          "ton_7t": -3.97,
-          "goldstein_24h": -9.85,
-          "lat": 35.0,
-          "lon": 115.169
+          "ton_24h": -2.86,
+          "ton_7t": -4.39,
+          "goldstein_24h": -9.88,
+          "lat": 39.929,
+          "lon": 116.388
         },
         {
-          "code": "MX",
-          "land": "Mexiko",
-          "ereignisse_24h": 19,
-          "mittel_7t": 7.1,
-          "faktor": 2.66,
-          "z": 2.5,
+          "code": "RS",
+          "land": "Russland",
+          "ereignisse_24h": 34,
+          "mittel_7t": 59.4,
+          "faktor": 0.57,
+          "z": -1.19,
           "massengewalt_24h": 0,
-          "ton_24h": -6.04,
-          "ton_7t": -5.75,
-          "goldstein_24h": -9.66,
-          "lat": 23.0,
-          "lon": -102.0
+          "ton_24h": -4.61,
+          "ton_7t": -5.25,
+          "goldstein_24h": -9.97,
+          "lat": 55.752,
+          "lon": 37.616
         },
         {
-          "code": "YM",
-          "land": "Jemen",
-          "ereignisse_24h": 19,
-          "mittel_7t": 13.4,
-          "faktor": 1.41,
-          "z": 1.09,
+          "code": "SF",
+          "land": "Südafrika",
+          "ereignisse_24h": 33,
+          "mittel_7t": 23.0,
+          "faktor": 1.43,
+          "z": 0.73,
           "massengewalt_24h": 0,
-          "ton_24h": -5.61,
-          "ton_7t": -5.61,
-          "goldstein_24h": -9.76,
-          "lat": 15.461,
-          "lon": 45.325
+          "ton_24h": -6.84,
+          "ton_7t": -6.0,
+          "goldstein_24h": -9.73,
+          "lat": -29.85,
+          "lon": 28.059
         },
         {
-          "code": "SO",
-          "land": "Somalia",
+          "code": "UP",
+          "land": "Ukraine",
+          "ereignisse_24h": 32,
+          "mittel_7t": 46.6,
+          "faktor": 0.69,
+          "z": -1.03,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.62,
+          "ton_7t": -5.32,
+          "goldstein_24h": -9.91,
+          "lat": 50.433,
+          "lon": 30.517
+        },
+        {
+          "code": "AS",
+          "land": "Australien",
+          "ereignisse_24h": 25,
+          "mittel_7t": 53.7,
+          "faktor": 0.47,
+          "z": -1.95,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.74,
+          "ton_7t": -4.41,
+          "goldstein_24h": -9.96,
+          "lat": -33.883,
+          "lon": 151.217
+        },
+        {
+          "code": "PK",
+          "land": "Pakistan",
+          "ereignisse_24h": 20,
+          "mittel_7t": 84.1,
+          "faktor": 0.24,
+          "z": -1.32,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.79,
+          "ton_7t": -6.4,
+          "goldstein_24h": -9.75,
+          "lat": 28.976,
+          "lon": 66.818
+        },
+        {
+          "code": "CO",
+          "land": "Kolumbien",
           "ereignisse_24h": 18,
-          "mittel_7t": 8.4,
-          "faktor": 2.14,
+          "mittel_7t": 5.7,
+          "faktor": 3.15,
           "z": 1.31,
           "massengewalt_24h": 0,
-          "ton_24h": -9.94,
-          "ton_7t": -5.85,
-          "goldstein_24h": -10.0,
-          "lat": 3.114,
-          "lon": 43.65
+          "ton_24h": -8.41,
+          "ton_7t": -7.24,
+          "goldstein_24h": -9.94,
+          "lat": 1.469,
+          "lon": -78.643
         },
         {
           "code": "RP",
@@ -788,11 +864,39 @@
           "faktor": 1.38,
           "z": 0.72,
           "massengewalt_24h": 0,
-          "ton_24h": -6.87,
+          "ton_24h": -4.94,
           "ton_7t": -5.55,
           "goldstein_24h": -9.71,
           "lat": 14.604,
-          "lon": 120.982
+          "lon": 121.069
+        },
+        {
+          "code": "SY",
+          "land": "Syrien",
+          "ereignisse_24h": 17,
+          "mittel_7t": 15.4,
+          "faktor": 1.1,
+          "z": 0.11,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.45,
+          "ton_7t": -4.0,
+          "goldstein_24h": -10.0,
+          "lat": 32.78,
+          "lon": 35.824
+        },
+        {
+          "code": "WE",
+          "land": "Westjordanland",
+          "ereignisse_24h": 15,
+          "mittel_7t": 9.4,
+          "faktor": 1.59,
+          "z": 0.95,
+          "massengewalt_24h": 1,
+          "ton_24h": -3.55,
+          "ton_7t": -5.51,
+          "goldstein_24h": -9.83,
+          "lat": 31.667,
+          "lon": 35.25
         },
         {
           "code": "FR",
@@ -802,145 +906,180 @@
           "faktor": 0.96,
           "z": -0.12,
           "massengewalt_24h": 0,
-          "ton_24h": -3.55,
-          "ton_7t": -3.88,
+          "ton_24h": -1.86,
+          "ton_7t": -4.02,
           "goldstein_24h": -9.82,
           "lat": 46.0,
-          "lon": 2.0
+          "lon": 2.067
         },
         {
-          "code": "CA",
-          "land": "Kanada",
+          "code": "JA",
+          "land": "Japan",
           "ereignisse_24h": 14,
-          "mittel_7t": 31.7,
-          "faktor": 0.44,
-          "z": -2.05,
+          "mittel_7t": 16.1,
+          "faktor": 0.87,
+          "z": -0.16,
           "massengewalt_24h": 0,
-          "ton_24h": -4.77,
-          "ton_7t": -4.08,
-          "goldstein_24h": -9.61,
-          "lat": 47.267,
-          "lon": -79.417
+          "ton_24h": -2.12,
+          "ton_7t": -3.99,
+          "goldstein_24h": -9.75,
+          "lat": 36.0,
+          "lon": 138.0
         },
         {
-          "code": "WE",
-          "land": "Westjordanland",
+          "code": "GM",
+          "land": "Deutschland",
           "ereignisse_24h": 14,
-          "mittel_7t": 10.7,
-          "faktor": 1.31,
-          "z": 0.44,
+          "mittel_7t": 15.1,
+          "faktor": 0.92,
+          "z": -0.29,
           "massengewalt_24h": 0,
-          "ton_24h": -5.32,
-          "ton_7t": -5.64,
+          "ton_24h": -2.04,
+          "ton_7t": -3.77,
+          "goldstein_24h": -9.86,
+          "lat": 52.517,
+          "lon": 13.4
+        },
+        {
+          "code": "LE",
+          "land": "Libanon",
+          "ereignisse_24h": 13,
+          "mittel_7t": 13.9,
+          "faktor": 0.94,
+          "z": -0.11,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.29,
+          "ton_7t": -5.99,
+          "goldstein_24h": -9.58,
+          "lat": 33.872,
+          "lon": 35.51
+        },
+        {
+          "code": "BE",
+          "land": "Belgien",
+          "ereignisse_24h": 13,
+          "mittel_7t": 2.7,
+          "faktor": 4.79,
+          "z": 2.98,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.3,
+          "ton_7t": -6.05,
           "goldstein_24h": -10.0,
-          "lat": 31.903,
-          "lon": 35.196
+          "lat": 50.833,
+          "lon": 4.333
+        },
+        {
+          "code": "AF",
+          "land": "Afghanistan",
+          "ereignisse_24h": 13,
+          "mittel_7t": 18.6,
+          "faktor": 0.7,
+          "z": -0.35,
+          "massengewalt_24h": 0,
+          "ton_24h": -9.44,
+          "ton_7t": -6.91,
+          "goldstein_24h": -9.77,
+          "lat": 31.76,
+          "lon": 67.515
+        },
+        {
+          "code": "KS",
+          "land": "Südkorea",
+          "ereignisse_24h": 12,
+          "mittel_7t": 3.7,
+          "faktor": 3.23,
+          "z": 2.18,
+          "massengewalt_24h": 0,
+          "ton_24h": -1.57,
+          "ton_7t": -1.87,
+          "goldstein_24h": -9.96,
+          "lat": 37.566,
+          "lon": 127.0
+        },
+        {
+          "code": "SA",
+          "land": "Saudi-Arabien",
+          "ereignisse_24h": 11,
+          "mittel_7t": 29.3,
+          "faktor": 0.38,
+          "z": -1.38,
+          "massengewalt_24h": 0,
+          "ton_24h": -2.31,
+          "ton_7t": -5.11,
+          "goldstein_24h": -10.0,
+          "lat": 24.641,
+          "lon": 46.773
         }
       ],
       "laender_kompakt": {
         "US": {
-          "n": 599,
-          "mittel": 628.1,
-          "z": -0.21
-        },
-        "NI": {
-          "n": 134,
-          "mittel": 46.3,
-          "z": 5.62
-        },
-        "UK": {
-          "n": 93,
-          "mittel": 76.6,
-          "z": 0.69
+          "n": 639,
+          "mittel": 610.1,
+          "z": 0.22
         },
         "IS": {
-          "n": 91,
-          "mittel": 101.3,
-          "z": -0.25
+          "n": 151,
+          "mittel": 95.6,
+          "z": 1.42
         },
         "IN": {
-          "n": 77,
-          "mittel": 68.7,
-          "z": 0.42
+          "n": 89,
+          "mittel": 74.4,
+          "z": 0.96
         },
-        "RS": {
-          "n": 72,
-          "mittel": 66.0,
-          "z": 0.2
+        "UK": {
+          "n": 88,
+          "mittel": 74.4,
+          "z": 0.63
         },
-        "PK": {
-          "n": 68,
-          "mittel": 79.4,
-          "z": -0.22
+        "NI": {
+          "n": 79,
+          "mittel": 58.7,
+          "z": 0.59
         },
         "IR": {
-          "n": 67,
-          "mittel": 42.1,
-          "z": 3.55
-        },
-        "SA": {
-          "n": 51,
-          "mittel": 24.0,
-          "z": 2.53
-        },
-        "UP": {
           "n": 42,
-          "mittel": 55.0,
-          "z": -0.55
+          "mittel": 44.7,
+          "z": -0.24
         },
-        "JA": {
-          "n": 41,
-          "mittel": 12.3,
-          "z": 3.14
-        },
-        "AS": {
+        "CA": {
           "n": 37,
-          "mittel": 54.0,
-          "z": -1.18
-        },
-        "LE": {
-          "n": 32,
-          "mittel": 12.7,
-          "z": 3.9
-        },
-        "SF": {
-          "n": 32,
-          "mittel": 22.1,
-          "z": 0.74
-        },
-        "AF": {
-          "n": 29,
-          "mittel": 15.7,
-          "z": 0.85
-        },
-        "CO": {
-          "n": 28,
-          "mittel": 2.3,
-          "z": 11.43
-        },
-        "EI": {
-          "n": 27,
-          "mittel": 13.9,
-          "z": 2.35
+          "mittel": 26.6,
+          "z": 1.55
         },
         "CH": {
-          "n": 24,
-          "mittel": 25.4,
-          "z": -0.14
+          "n": 34,
+          "mittel": 26.3,
+          "z": 0.77
         },
-        "MX": {
-          "n": 19,
-          "mittel": 7.1,
-          "z": 2.5
+        "RS": {
+          "n": 34,
+          "mittel": 59.4,
+          "z": -1.19
         },
-        "YM": {
-          "n": 19,
-          "mittel": 13.4,
-          "z": 1.09
+        "SF": {
+          "n": 33,
+          "mittel": 23.0,
+          "z": 0.73
         },
-        "SO": {
+        "UP": {
+          "n": 32,
+          "mittel": 46.6,
+          "z": -1.03
+        },
+        "AS": {
+          "n": 25,
+          "mittel": 53.7,
+          "z": -1.95
+        },
+        "PK": {
+          "n": 20,
+          "mittel": 84.1,
+          "z": -1.32
+        },
+        "CO": {
           "n": 18,
-          "mittel": 8.4,
+          "mittel": 5.7,
           "z": 1.31
         },
         "RP": {
@@ -948,140 +1087,205 @@
           "mittel": 12.3,
           "z": 0.72
         },
+        "SY": {
+          "n": 17,
+          "mittel": 15.4,
+          "z": 0.11
+        },
+        "WE": {
+          "n": 15,
+          "mittel": 9.4,
+          "z": 0.95
+        },
         "FR": {
           "n": 14,
           "mittel": 14.6,
           "z": -0.12
         },
-        "CA": {
+        "JA": {
           "n": 14,
-          "mittel": 31.7,
-          "z": -2.05
-        },
-        "WE": {
-          "n": 14,
-          "mittel": 10.7,
-          "z": 0.44
-        },
-        "KE": {
-          "n": 14,
-          "mittel": 6.9,
-          "z": 1.44
-        },
-        "KN": {
-          "n": 12,
-          "mittel": 1.1,
-          "z": 8.72
-        },
-        "EG": {
-          "n": 12,
-          "mittel": 2.9,
-          "z": 4.35
-        },
-        "ID": {
-          "n": 11,
-          "mittel": 9.0,
-          "z": 0.24
-        },
-        "BG": {
-          "n": 10,
           "mittel": 16.1,
-          "z": -0.81
+          "z": -0.16
         },
         "GM": {
-          "n": 10,
-          "mittel": 14.1,
-          "z": -0.81
+          "n": 14,
+          "mittel": 15.1,
+          "z": -0.29
         },
-        "UG": {
-          "n": 9,
-          "mittel": 1.4,
-          "z": 4.51
+        "LE": {
+          "n": 13,
+          "mittel": 13.9,
+          "z": -0.11
         },
-        "GZ": {
-          "n": 9,
+        "BE": {
+          "n": 13,
           "mittel": 2.7,
-          "z": 2.23
+          "z": 2.98
         },
-        "GH": {
-          "n": 8,
-          "mittel": 7.3,
-          "z": 0.17
+        "AF": {
+          "n": 13,
+          "mittel": 18.6,
+          "z": -0.35
         },
-        "AR": {
-          "n": 8,
-          "mittel": 1.4,
-          "z": 5.08
-        },
-        "JO": {
-          "n": 8,
+        "KS": {
+          "n": 12,
           "mittel": 3.7,
-          "z": 1.52
+          "z": 2.18
         },
-        "SY": {
-          "n": 8,
-          "mittel": 16.1,
-          "z": -0.59
+        "SA": {
+          "n": 11,
+          "mittel": 29.3,
+          "z": -1.38
+        },
+        "SU": {
+          "n": 11,
+          "mittel": 3.0,
+          "z": 4.62
+        },
+        "EG": {
+          "n": 9,
+          "mittel": 4.6,
+          "z": 1.27
+        },
+        "ID": {
+          "n": 9,
+          "mittel": 8.7,
+          "z": 0.04
+        },
+        "NO": {
+          "n": 9,
+          "mittel": 1.4,
+          "z": 6.33
+        },
+        "CE": {
+          "n": 9,
+          "mittel": 2.6,
+          "z": 1.61
         },
         "BR": {
-          "n": 7,
-          "mittel": 3.4,
-          "z": 1.02
+          "n": 9,
+          "mittel": 3.9,
+          "z": 1.38
         },
-        "MY": {
-          "n": 6,
+        "MT": {
+          "n": 9,
+          "mittel": 2.9,
+          "z": 2.43
+        },
+        "RW": {
+          "n": 9,
+          "mittel": 1.1,
+          "z": 5.39
+        },
+        "KN": {
+          "n": 8,
+          "mittel": 2.4,
+          "z": 1.38
+        },
+        "NZ": {
+          "n": 8,
+          "mittel": 4.4,
+          "z": 1.29
+        },
+        "VE": {
+          "n": 8,
+          "mittel": 4.7,
+          "z": 0.91
+        },
+        "GR": {
+          "n": 8,
+          "mittel": 3.6,
+          "z": 1.54
+        },
+        "UZ": {
+          "n": 8,
+          "mittel": 0.0,
+          "z": 8.0
+        },
+        "BG": {
+          "n": 7,
+          "mittel": 16.3,
+          "z": -1.24
+        },
+        "OD": {
+          "n": 7,
           "mittel": 1.7,
-          "z": 2.09
+          "z": 3.82
+        },
+        "GZ": {
+          "n": 6,
+          "mittel": 3.0,
+          "z": 0.91
         },
         "SP": {
           "n": 6,
-          "mittel": 8.9,
-          "z": -0.67
+          "mittel": 8.0,
+          "z": -0.48
+        },
+        "EC": {
+          "n": 6,
+          "mittel": 0.0,
+          "z": 6.0
+        },
+        "PL": {
+          "n": 6,
+          "mittel": 5.6,
+          "z": 0.13
+        },
+        "KE": {
+          "n": 6,
+          "mittel": 7.3,
+          "z": -0.24
+        },
+        "NU": {
+          "n": 6,
+          "mittel": 0.4,
+          "z": 5.57
         },
         "AJ": {
           "n": 6,
-          "mittel": 1.7,
-          "z": 1.85
+          "mittel": 1.6,
+          "z": 2.23
         },
-        "TH": {
-          "n": 5,
-          "mittel": 6.3,
-          "z": -0.22
+        "CF": {
+          "n": 6,
+          "mittel": 1.4,
+          "z": 1.92
         },
-        "JM": {
+        "MX": {
           "n": 5,
-          "mittel": 3.3,
-          "z": 0.58
+          "mittel": 9.0,
+          "z": -0.64
         },
-        "IT": {
+        "YM": {
           "n": 5,
-          "mittel": 7.9,
-          "z": -1.02
+          "mittel": 14.6,
+          "z": -1.79
         },
-        "MZ": {
+        "CU": {
           "n": 5,
-          "mittel": 1.1,
-          "z": 1.9
+          "mittel": 5.9,
+          "z": -0.17
         },
-        "VE": {
+        "DJ": {
           "n": 5,
-          "mittel": 5.0,
-          "z": 0.0
-        },
-        "KS": {
-          "n": 5,
-          "mittel": 3.3,
-          "z": 0.45
-        },
-        "GR": {
-          "n": 5,
-          "mittel": 3.3,
-          "z": 0.61
+          "mittel": 1.4,
+          "z": 1.5
         },
         "VM": {
           "n": 5,
-          "mittel": 1.7,
-          "z": 1.42
+          "mittel": 2.4,
+          "z": 1.05
+        },
+        "AU": {
+          "n": 5,
+          "mittel": 0.9,
+          "z": 2.84
+        },
+        "MI": {
+          "n": 5,
+          "mittel": 0.4,
+          "z": 4.57
         }
       }
     },
@@ -1091,524 +1295,633 @@
         "symbol": "BZ=F",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-10",
-        "wert": 87.79,
-        "aenderung_1t_pct": -2.13,
-        "aenderung_5t_pct": -5.54,
-        "z_1t": -0.75
+        "stand": "2026-12-11",
+        "wert": 88.09,
+        "aenderung_1t_pct": -2.32,
+        "aenderung_5t_pct": -3.86,
+        "z_1t": -0.85
       },
       "gold": {
         "name": "Gold (USD/Unze)",
         "symbol": "GC=F",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-10",
-        "wert": 3807.5,
-        "aenderung_1t_pct": 0.15,
-        "aenderung_5t_pct": 0.97,
-        "z_1t": 0.1
+        "stand": "2026-12-11",
+        "wert": 3669.6001,
+        "aenderung_1t_pct": -2.03,
+        "aenderung_5t_pct": -3.01,
+        "z_1t": -1.31
       },
       "vix": {
         "name": "VIX (Volatilität S&P 500)",
         "symbol": "^VIX",
         "einheit": "Punkte",
         "status": "OK",
-        "stand": "2026-12-09",
-        "wert": 20.73,
-        "aenderung_1t_pct": -5.04,
-        "aenderung_5t_pct": 12.79,
-        "z_1t": -0.39
+        "stand": "2026-12-10",
+        "wert": 26.23,
+        "aenderung_1t_pct": 26.53,
+        "aenderung_5t_pct": 42.09,
+        "z_1t": 2.05
       },
       "eurusd": {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-10",
-        "wert": 1.0879,
-        "aenderung_1t_pct": 0.12,
-        "aenderung_5t_pct": 0.32,
-        "z_1t": 0.41
+        "stand": "2026-12-11",
+        "wert": 1.0772,
+        "aenderung_1t_pct": -1.1,
+        "aenderung_5t_pct": -0.38,
+        "z_1t": -3.7
       },
       "us10y": {
         "name": "US-Rendite 10 Jahre",
         "symbol": "^TNX",
         "einheit": "%",
         "status": "OK",
-        "stand": "2026-12-09",
-        "wert": 4.937,
-        "aenderung_1t_pct": -1.34,
-        "aenderung_5t_pct": -2.74,
-        "z_1t": -1.15,
-        "aenderung_1t_pp": -0.067
+        "stand": "2026-12-10",
+        "wert": 4.929,
+        "aenderung_1t_pct": -0.16,
+        "aenderung_5t_pct": -2.9,
+        "z_1t": -0.14,
+        "aenderung_1t_pp": -0.008
       },
       "us3m": {
         "name": "US-Rendite 3 Monate",
         "symbol": "^IRX",
         "einheit": "%",
         "status": "OK",
-        "stand": "2026-12-09",
-        "wert": 4.243,
-        "aenderung_1t_pct": -0.09,
-        "aenderung_5t_pct": 0.66,
-        "z_1t": -0.16,
-        "aenderung_1t_pp": -0.004
+        "stand": "2026-12-10",
+        "wert": 4.24,
+        "aenderung_1t_pct": -0.07,
+        "aenderung_5t_pct": 0.64,
+        "z_1t": -0.12,
+        "aenderung_1t_pp": -0.003
       },
       "weizen": {
         "name": "Weizen (CBOT, US-Cent/Bushel)",
         "symbol": "ZW=F",
         "einheit": "US-Cent",
         "status": "OK",
-        "stand": "2026-12-10",
-        "wert": 571.75,
-        "aenderung_1t_pct": 5.98,
-        "aenderung_5t_pct": 1.83,
-        "z_1t": 4.53
+        "stand": "2026-12-11",
+        "wert": 558.0,
+        "aenderung_1t_pct": 3.14,
+        "aenderung_5t_pct": 0.09,
+        "z_1t": 2.43
       },
       "erdgas": {
         "name": "Erdgas Henry Hub (USD/MMBtu)",
         "symbol": "NG=F",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-10",
-        "wert": 3.677,
-        "aenderung_1t_pct": 0.79,
-        "aenderung_5t_pct": 0.49,
-        "z_1t": 0.24
+        "stand": "2026-12-11",
+        "wert": 4.046,
+        "aenderung_1t_pct": 1.81,
+        "aenderung_5t_pct": 12.89,
+        "z_1t": 0.52
       },
       "kupfer": {
         "name": "Kupfer (USD/lb)",
         "symbol": "HG=F",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-10",
-        "wert": 5.618,
-        "aenderung_1t_pct": 0.71,
-        "aenderung_5t_pct": 0.0,
-        "z_1t": 0.41
+        "stand": "2026-12-11",
+        "wert": 5.485,
+        "aenderung_1t_pct": 0.18,
+        "aenderung_5t_pct": -1.67,
+        "z_1t": 0.11
       },
       "ezb_eurusd": {
         "name": "EZB-Referenzkurs EUR/USD",
         "status": "OK",
-        "stand": "2026-12-09",
-        "wert": 1.088,
-        "aenderung_1t_pct": 0.31
+        "stand": "2026-12-10",
+        "wert": 1.0855,
+        "aenderung_1t_pct": -0.23
       },
-      "zinskurve_10j_3m_pp": 0.694
+      "zinskurve_10j_3m_pp": 0.689
     },
     "militaerfluege": {
-      "status": "OK (158 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
-      "weltweit": 158,
+      "status": "OK (132 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+      "weltweit": 132,
       "regionen": {
-        "Schwarzes Meer / Osteuropa": 0,
-        "Ostsee / Baltikum": 1,
-        "Naher Osten / Rotes Meer / Golf": 13,
+        "Schwarzes Meer / Osteuropa": 3,
+        "Ostsee / Baltikum": 0,
+        "Naher Osten / Rotes Meer / Golf": 26,
         "Taiwan-Straße / Südchinesisches Meer": 0,
-        "Koreanische Halbinsel / Japan": 8
+        "Koreanische Halbinsel / Japan": 9
       },
       "fluege": [
         {
-          "callsign": "T43",
-          "typ": "PC12",
-          "kennzeichen": "PI-03",
-          "region": "Ostsee / Baltikum",
-          "lat": 62.105,
-          "lon": 25.639,
-          "hoehe_ft": 16675
+          "callsign": "TUAF177",
+          "typ": "A400",
+          "kennzeichen": "14-0028",
+          "region": "Schwarzes Meer / Osteuropa",
+          "lat": 41.936,
+          "lon": 22.375,
+          "hoehe_ft": 32000
         },
         {
-          "callsign": "RFR7331",
-          "typ": "Q9",
-          "kennzeichen": "PR011",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 31.824,
-          "lon": 35.516,
-          "hoehe_ft": 26000
+          "callsign": "RCH202",
+          "typ": "B762",
+          "kennzeichen": "17-46037",
+          "region": "Schwarzes Meer / Osteuropa",
+          "lat": 42.38,
+          "lon": 23.57,
+          "hoehe_ft": 38025
         },
         {
-          "callsign": "NBS24",
-          "typ": "PC21",
-          "kennzeichen": "QA353",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.764,
-          "lon": 51.105,
-          "hoehe_ft": 1825
-        },
-        {
-          "callsign": "NBS22",
-          "typ": "PC21",
-          "kennzeichen": "QA368",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.775,
-          "lon": 51.108,
-          "hoehe_ft": 1825
-        },
-        {
-          "callsign": "NBS23",
-          "typ": "PC21",
-          "kennzeichen": "QA365",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.755,
-          "lon": 51.123,
-          "hoehe_ft": 1800
-        },
-        {
-          "callsign": "FRS21",
-          "typ": "PC21",
-          "kennzeichen": "943",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 23.371,
-          "lon": 54.909,
-          "hoehe_ft": 13850
-        },
-        {
-          "callsign": "FRSB1",
-          "typ": "PC21",
-          "kennzeichen": "944",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 23.355,
-          "lon": 54.925,
-          "hoehe_ft": 13825
-        },
-        {
-          "callsign": "FR139",
-          "typ": "PC21",
-          "kennzeichen": "958",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 22.978,
-          "lon": 54.932,
-          "hoehe_ft": 13750
-        },
-        {
-          "callsign": "FRSD1",
-          "typ": "PC21",
-          "kennzeichen": "942",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 23.687,
-          "lon": 55.145,
-          "hoehe_ft": 15025
-        },
-        {
-          "callsign": "FRS41",
-          "typ": "PC21",
-          "kennzeichen": "935",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 23.693,
-          "lon": 55.153,
-          "hoehe_ft": 15025
-        },
-        {
-          "callsign": "FRS51",
-          "typ": "PC21",
-          "kennzeichen": "952",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 23.655,
-          "lon": 55.301,
-          "hoehe_ft": 14325
-        },
-        {
-          "callsign": "FRSE1",
-          "typ": "PC21",
-          "kennzeichen": "955",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 23.652,
-          "lon": 55.302,
-          "hoehe_ft": 12350
+          "callsign": "82475",
+          "typ": "T154",
+          "kennzeichen": "RA-85042",
+          "region": "Schwarzes Meer / Osteuropa",
+          "lat": 54.896,
+          "lon": 40.328,
+          "hoehe_ft": 33225
         },
         {
           "callsign": null,
           "typ": "PC21",
+          "kennzeichen": "QA368",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 25.595,
+          "lon": 51.648,
+          "hoehe_ft": 4275
+        },
+        {
+          "callsign": null,
+          "typ": "PC21",
+          "kennzeichen": "QA350",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 25.591,
+          "lon": 51.648,
+          "hoehe_ft": 4325
+        },
+        {
+          "callsign": "ZAM02",
+          "typ": "PC21",
+          "kennzeichen": "QA353",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 25.59,
+          "lon": 51.648,
+          "hoehe_ft": 4325
+        },
+        {
+          "callsign": "ZAM05",
+          "typ": "PC21",
+          "kennzeichen": "QA363",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 25.595,
+          "lon": 51.648,
+          "hoehe_ft": 4275
+        },
+        {
+          "callsign": "ZAM03",
+          "typ": "PC21",
+          "kennzeichen": "QA358",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 25.597,
+          "lon": 51.649,
+          "hoehe_ft": 4275
+        },
+        {
+          "callsign": null,
+          "typ": "PC21",
+          "kennzeichen": "QA361",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 25.594,
+          "lon": 51.649,
+          "hoehe_ft": 4250
+        },
+        {
+          "callsign": "ZAM06",
+          "typ": "PC21",
+          "kennzeichen": "QA365",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 25.597,
+          "lon": 51.65,
+          "hoehe_ft": 4225
+        },
+        {
+          "callsign": "FRSD1",
+          "typ": "PC21",
+          "kennzeichen": "955",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.104,
+          "lon": 54.772,
+          "hoehe_ft": 13475
+        },
+        {
+          "callsign": "FRS41",
+          "typ": "PC21",
+          "kennzeichen": "954",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.074,
+          "lon": 54.795,
+          "hoehe_ft": 14375
+        },
+        {
+          "callsign": null,
+          "typ": "PC21",
+          "kennzeichen": "935",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.327,
+          "lon": 54.835,
+          "hoehe_ft": 12500
+        },
+        {
+          "callsign": "FRSF1",
+          "typ": "PC21",
+          "kennzeichen": "936",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.339,
+          "lon": 54.856,
+          "hoehe_ft": 13100
+        },
+        {
+          "callsign": "FRSB1",
+          "typ": "PC21",
           "kennzeichen": "956",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 23.972,
-          "lon": 55.422,
-          "hoehe_ft": 3775
+          "lat": 23.979,
+          "lon": 54.905,
+          "hoehe_ft": 12850
         },
         {
-          "callsign": "MJN238",
-          "typ": "C130",
-          "kennzeichen": "506",
+          "callsign": "FRS21",
+          "typ": "PC21",
+          "kennzeichen": "952",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 24.381,
-          "lon": 57.205,
-          "hoehe_ft": 18025
+          "lat": 23.981,
+          "lon": 54.908,
+          "hoehe_ft": 12750
         },
         {
-          "callsign": "@@@@@@@@",
-          "typ": "GLEX",
-          "kennzeichen": "N591SR",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 36.963,
-          "lon": 124.427,
-          "hoehe_ft": 40000
+          "callsign": null,
+          "typ": "PC21",
+          "kennzeichen": "934",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.002,
+          "lon": 54.958,
+          "hoehe_ft": 14725
+        },
+        {
+          "callsign": null,
+          "typ": "PC21",
+          "kennzeichen": "947",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 22.993,
+          "lon": 54.962,
+          "hoehe_ft": 15050
+        },
+        {
+          "callsign": "FRSC1",
+          "typ": "PC21",
+          "kennzeichen": "958",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.697,
+          "lon": 55.171,
+          "hoehe_ft": 13925
+        },
+        {
+          "callsign": "FRS31",
+          "typ": "PC21",
+          "kennzeichen": "948",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.691,
+          "lon": 55.192,
+          "hoehe_ft": 13925
+        },
+        {
+          "callsign": "FR144",
+          "typ": "PC21",
+          "kennzeichen": "953",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 24.903,
+          "lon": 55.245,
+          "hoehe_ft": 14450
+        },
+        {
+          "callsign": "FR148",
+          "typ": "PC21",
+          "kennzeichen": "943",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 24.609,
+          "lon": 55.306,
+          "hoehe_ft": 14325
+        },
+        {
+          "callsign": "FRS51",
+          "typ": "PC21",
+          "kennzeichen": "949",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.741,
+          "lon": 55.347,
+          "hoehe_ft": 13400
+        },
+        {
+          "callsign": "FRSE1",
+          "typ": "PC21",
+          "kennzeichen": "942",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 23.712,
+          "lon": 55.362,
+          "hoehe_ft": 14225
+        },
+        {
+          "callsign": "FR137",
+          "typ": "PC21",
+          "kennzeichen": "940",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 24.753,
+          "lon": 55.395,
+          "hoehe_ft": 13350
+        },
+        {
+          "callsign": "FRS71",
+          "typ": "PC21",
+          "kennzeichen": "950",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 24.513,
+          "lon": 55.485,
+          "hoehe_ft": 13850
+        },
+        {
+          "callsign": "FRSG1",
+          "typ": "PC21",
+          "kennzeichen": "939",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 24.523,
+          "lon": 55.497,
+          "hoehe_ft": 13900
+        },
+        {
+          "callsign": "FR170",
+          "typ": "PC21",
+          "kennzeichen": "938",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 24.358,
+          "lon": 55.571,
+          "hoehe_ft": 2850
+        },
+        {
+          "callsign": "FRSH1",
+          "typ": "PC21",
+          "kennzeichen": "937",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 24.729,
+          "lon": 55.604,
+          "hoehe_ft": 12475
         },
         {
           "callsign": "AG502",
           "typ": "E737",
           "kennzeichen": null,
           "region": "Koreanische Halbinsel / Japan",
-          "lat": 37.668,
-          "lon": 127.204,
-          "hoehe_ft": 3825
+          "lat": 36.897,
+          "lon": 126.95,
+          "hoehe_ft": 6725
+        },
+        {
+          "callsign": "CATS93",
+          "typ": "BE20",
+          "kennzeichen": "84-00156",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 37.066,
+          "lon": 127.078,
+          "hoehe_ft": 700
+        },
+        {
+          "callsign": "MOJO66",
+          "typ": "B190",
+          "kennzeichen": "86-0081",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 35.874,
+          "lon": 128.925,
+          "hoehe_ft": 23000
+        },
+        {
+          "callsign": "CATS68",
+          "typ": "B190",
+          "kennzeichen": "86-00082",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 34.144,
+          "lon": 129.945,
+          "hoehe_ft": 15975
+        },
+        {
+          "callsign": "MAGIC56",
+          "typ": "C560",
+          "kennzeichen": "166766",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 31.191,
+          "lon": 130.356,
+          "hoehe_ft": 38000
         },
         {
           "callsign": "HARGR52",
           "typ": "B762",
-          "kennzeichen": "54-3615",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 32.869,
-          "lon": 130.738,
-          "hoehe_ft": 24000
-        },
-        {
-          "callsign": "HARGR51",
-          "typ": "B762",
           "kennzeichen": "24-3612",
           "region": "Koreanische Halbinsel / Japan",
-          "lat": 35.34,
-          "lon": 136.322,
-          "hoehe_ft": 26000
+          "lat": 35.519,
+          "lon": 134.357,
+          "hoehe_ft": 20000
         },
         {
-          "callsign": "MATBA08",
-          "typ": "KC2",
-          "kennzeichen": "28-1216",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 36.139,
-          "lon": 139.042,
-          "hoehe_ft": 28000
-        },
-        {
-          "callsign": null,
-          "typ": null,
-          "kennzeichen": null,
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 36.771,
-          "lon": 139.662,
-          "hoehe_ft": 27800
-        },
-        {
-          "callsign": "3H3333MX",
-          "typ": "P1",
-          "kennzeichen": "5522",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 36.526,
-          "lon": 139.828,
-          "hoehe_ft": 19825
-        },
-        {
-          "callsign": "TRSTY62",
+          "callsign": "TRUSTY62",
           "typ": "B762",
           "kennzeichen": "07-3604",
           "region": "Koreanische Halbinsel / Japan",
-          "lat": 39.358,
-          "lon": 140.673,
-          "hoehe_ft": 26150
+          "lat": 33.497,
+          "lon": 136.701,
+          "hoehe_ft": 11925
+        },
+        {
+          "callsign": "JFS91",
+          "typ": "KC2",
+          "kennzeichen": "58-1219",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 36.753,
+          "lon": 138.746,
+          "hoehe_ft": 18450
+        },
+        {
+          "callsign": "SAINT10",
+          "typ": "GLF4",
+          "kennzeichen": "75-3252",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 36.371,
+          "lon": 139.31,
+          "hoehe_ft": 14500
         }
       ]
     },
     "signale": [
       {
-        "regel": "konflikt_hoch",
-        "stufe": "hoch",
-        "text": "Nigeria: 134 Konfliktereignisse in 24 h, 2,90-fach über dem 7-Tage-Mittel (46,3), z 5,62"
-      },
-      {
-        "regel": "ton_einbruch",
+        "regel": "vix",
         "stufe": "erhöht",
-        "text": "Vereinigtes Königreich: Ton -5,25 gegenüber -3,73 im 7-Tage-Mittel"
-      },
-      {
-        "regel": "konflikt_erhoeht",
-        "stufe": "erhöht",
-        "text": "Iran: 67 Konfliktereignisse in 24 h, 1,59-fach über dem 7-Tage-Mittel (42,1), z 3,55"
-      },
-      {
-        "regel": "konflikt_hoch",
-        "stufe": "hoch",
-        "text": "Saudi-Arabien: 51 Konfliktereignisse in 24 h, 2,12-fach über dem 7-Tage-Mittel (24,0), z 2,53"
-      },
-      {
-        "regel": "ton_einbruch",
-        "stufe": "erhöht",
-        "text": "Saudi-Arabien: Ton -6,31 gegenüber -4,79 im 7-Tage-Mittel"
-      },
-      {
-        "regel": "konflikt_hoch",
-        "stufe": "hoch",
-        "text": "Japan: 41 Konfliktereignisse in 24 h, 3,34-fach über dem 7-Tage-Mittel (12,3), z 3,14"
-      },
-      {
-        "regel": "ton_einbruch",
-        "stufe": "erhöht",
-        "text": "Japan: Ton -5,63 gegenüber -3,05 im 7-Tage-Mittel"
-      },
-      {
-        "regel": "konflikt_hoch",
-        "stufe": "hoch",
-        "text": "Libanon: 32 Konfliktereignisse in 24 h, 2,52-fach über dem 7-Tage-Mittel (12,7), z 3,90"
+        "text": "VIX 26,2, Tagesänderung +26,5 %"
       },
       {
         "regel": "militaerflug",
         "stufe": "erhöht",
-        "text": "Naher Osten / Rotes Meer / Golf: 13 Militärflüge (Mittel 6,2 über 5 Tage)"
+        "text": "Naher Osten / Rotes Meer / Golf: 26 Militärflüge (Mittel 7,3 über 6 Tage)"
       }
     ],
     "brennpunkte": [
       {
-        "code": "NI",
-        "land": "Nigeria",
-        "ereignisse_24h": 134,
-        "mittel_7t": 46.3,
-        "faktor": 2.9,
-        "z": 5.62,
-        "massengewalt_24h": 0,
-        "ton_24h": -5.84,
-        "ton_7t": -6.24,
-        "goldstein_24h": -9.76,
-        "lat": 9.367,
-        "lon": 6.75
-      },
-      {
-        "code": "CO",
-        "land": "Kolumbien",
-        "ereignisse_24h": 28,
-        "mittel_7t": 2.3,
-        "faktor": 12.25,
-        "z": 11.43,
-        "massengewalt_24h": 0,
-        "ton_24h": -8.15,
-        "ton_7t": -5.91,
-        "goldstein_24h": -9.71,
-        "lat": 1.469,
-        "lon": -78.643
-      },
-      {
-        "code": "IR",
-        "land": "Iran",
-        "ereignisse_24h": 67,
-        "mittel_7t": 42.1,
-        "faktor": 1.59,
-        "z": 3.55,
-        "massengewalt_24h": 0,
-        "ton_24h": -5.2,
-        "ton_7t": -4.22,
-        "goldstein_24h": -9.88,
-        "lat": 32.0,
-        "lon": 53.0
-      },
-      {
-        "code": "LE",
-        "land": "Libanon",
-        "ereignisse_24h": 32,
-        "mittel_7t": 12.7,
-        "faktor": 2.52,
-        "z": 3.9,
-        "massengewalt_24h": 0,
-        "ton_24h": -6.34,
-        "ton_7t": -5.83,
-        "goldstein_24h": -9.73,
-        "lat": 33.872,
-        "lon": 35.51
-      },
-      {
-        "code": "JA",
-        "land": "Japan",
-        "ereignisse_24h": 41,
-        "mittel_7t": 12.3,
-        "faktor": 3.34,
-        "z": 3.14,
-        "massengewalt_24h": 0,
-        "ton_24h": -5.63,
-        "ton_7t": -3.05,
-        "goldstein_24h": -9.83,
-        "lat": 35.699,
-        "lon": 138.0
-      },
-      {
-        "code": "SA",
-        "land": "Saudi-Arabien",
-        "ereignisse_24h": 51,
-        "mittel_7t": 24.0,
-        "faktor": 2.12,
-        "z": 2.53,
-        "massengewalt_24h": 0,
-        "ton_24h": -6.31,
-        "ton_7t": -4.79,
-        "goldstein_24h": -9.84,
-        "lat": 24.641,
-        "lon": 46.696
-      },
-      {
         "code": "US",
         "land": "USA",
-        "ereignisse_24h": 599,
-        "mittel_7t": 628.1,
-        "faktor": 0.95,
-        "z": -0.21,
+        "ereignisse_24h": 639,
+        "mittel_7t": 610.1,
+        "faktor": 1.05,
+        "z": 0.22,
         "massengewalt_24h": 0,
-        "ton_24h": -5.11,
-        "ton_7t": -5.33,
-        "goldstein_24h": -9.75,
-        "lat": 38.895,
-        "lon": -87.85
+        "ton_24h": -5.72,
+        "ton_7t": -5.31,
+        "goldstein_24h": -9.76,
+        "lat": 38.522,
+        "lon": -86.26
       },
       {
-        "code": "EI",
-        "land": "Irland",
-        "ereignisse_24h": 27,
-        "mittel_7t": 13.9,
-        "faktor": 1.95,
-        "z": 2.35,
+        "code": "IS",
+        "land": "Israel",
+        "ereignisse_24h": 151,
+        "mittel_7t": 95.6,
+        "faktor": 1.58,
+        "z": 1.42,
+        "massengewalt_24h": 1,
+        "ton_24h": -4.44,
+        "ton_7t": -5.76,
+        "goldstein_24h": -9.89,
+        "lat": 31.417,
+        "lon": 34.333
+      },
+      {
+        "code": "IN",
+        "land": "Indien",
+        "ereignisse_24h": 89,
+        "mittel_7t": 74.4,
+        "faktor": 1.2,
+        "z": 0.96,
         "massengewalt_24h": 0,
-        "ton_24h": -3.21,
-        "ton_7t": -3.78,
-        "goldstein_24h": -9.5,
-        "lat": 53.949,
-        "lon": -6.926
+        "ton_24h": -4.7,
+        "ton_7t": -5.31,
+        "goldstein_24h": -9.67,
+        "lat": 22.717,
+        "lon": 77.2
+      },
+      {
+        "code": "CA",
+        "land": "Kanada",
+        "ereignisse_24h": 37,
+        "mittel_7t": 26.6,
+        "faktor": 1.39,
+        "z": 1.55,
+        "massengewalt_24h": 0,
+        "ton_24h": -3.31,
+        "ton_7t": -4.05,
+        "goldstein_24h": -9.72,
+        "lat": 48.55,
+        "lon": -96.0
+      },
+      {
+        "code": "UK",
+        "land": "Vereinigtes Königreich",
+        "ereignisse_24h": 88,
+        "mittel_7t": 74.4,
+        "faktor": 1.18,
+        "z": 0.63,
+        "massengewalt_24h": 0,
+        "ton_24h": -4.07,
+        "ton_7t": -3.9,
+        "goldstein_24h": -9.77,
+        "lat": 52.2,
+        "lon": -1.265
+      },
+      {
+        "code": "NI",
+        "land": "Nigeria",
+        "ereignisse_24h": 79,
+        "mittel_7t": 58.7,
+        "faktor": 1.35,
+        "z": 0.59,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.08,
+        "ton_7t": -6.03,
+        "goldstein_24h": -9.56,
+        "lat": 8.183,
+        "lon": 6.633
+      },
+      {
+        "code": "CH",
+        "land": "China",
+        "ereignisse_24h": 34,
+        "mittel_7t": 26.3,
+        "faktor": 1.29,
+        "z": 0.77,
+        "massengewalt_24h": 0,
+        "ton_24h": -2.86,
+        "ton_7t": -4.39,
+        "goldstein_24h": -9.88,
+        "lat": 39.929,
+        "lon": 116.388
+      },
+      {
+        "code": "SF",
+        "land": "Südafrika",
+        "ereignisse_24h": 33,
+        "mittel_7t": 23.0,
+        "faktor": 1.43,
+        "z": 0.73,
+        "massengewalt_24h": 0,
+        "ton_24h": -6.84,
+        "ton_7t": -6.0,
+        "goldstein_24h": -9.73,
+        "lat": -29.85,
+        "lon": 28.059
       }
     ],
     "index": {
-      "wert": 37,
+      "wert": 18,
       "komponenten": {
         "konflikt": {
-          "punkte": 4.0,
+          "punkte": 1.0,
           "max": 40
         },
         "brennpunkte": {
-          "punkte": 20.0,
+          "punkte": 0,
           "max": 20
         },
         "vix": {
-          "punkte": 7.8,
+          "punkte": 12.7,
           "max": 25
         },
         "brent": {
-          "punkte": 5.5,
+          "punkte": 3.9,
           "max": 15
         }
       },
       "regel": "Lage-Index 0–100 (höher = angespannter), Summe aus: Konfliktanteil weltweit gegenüber 7 Tagen (0–40 Punkte: 10 + 10 × z, begrenzt), Konflikt-Signale (je 'hoch' 8, je 'erhöht' 4, max. 20), VIX (0–25 Punkte: linear von 12 bis 40), Brent-5-Tage-Änderung (0–15 Punkte: |Änderung| / 15 % × 15). Fehlt eine Komponente, wird auf die vorhandenen hochgerechnet; ohne GDELT kein Index. Ampel: GRÜN < 40, GELB 40–64, ROT ≥ 65; mindestens GELB bei einem 'hoch'-Signal, ROT ab zwei."
     },
-    "ampel": "ROT",
-    "ampel_grund": "Regelbasiert: Lage-Index 37/100, 4 Signal(e) 'hoch', 5 'erhöht'.",
-    "markt_regime": "normal (regelbasiert: VIX 20,7)",
+    "ampel": "GRÜN",
+    "ampel_grund": "Regelbasiert: Lage-Index 18/100, 0 Signal(e) 'hoch', 2 'erhöht'.",
+    "markt_regime": "angespannt (regelbasiert: VIX 26,2)",
     "einordnung": {
-      "text": "Die aktuellen Kennzahlen zeigen, dass die Konflikte in Nigeria, Kolumbien, Iran, Libanon, Japan und Saudi-Arabien im Vergleich zum 7-Tage-Mittel deutlich überdurchschnittlich hoch sind. Besonders auffällig ist Nigeria mit 134 Ereignissen in 24 Stunden, was 2,90-fach über dem 7-Tage-Mittel liegt. Auch Japan und Saudi-Arabien weisen hohe Konflikte auf, wobei Japan mit 41 Ereignissen 3,34-fach über dem Durchschnitt liegt. Die Tonwerte in Nigeria, Kolumbien und Japan sind negativ und haben sich im Vergleich zum 7-Tage-Mittel verschlechtert. In Kolumbien ist der Ton deutlich stärker negativ als im Durchschnitt. Die militärischen Aktivitäten im Nahen Osten / Rotes Meer / Golf mit 13 markierten Flugzeugen sind ebenfalls auffällig, da das 5-Tage-Mittel bei 6,2 liegt. Die Markteinstellungen sind im Normalbereich, wobei der VIX leicht gesunken ist, aber die 5-Tage-Entwicklung noch positiv ist. Die Zinskurve bleibt stabil. Unauffällig sind die Konflikte in Irland und die geringen militärischen Aktivitäten in der Ostsee und am Schwarzen Meer. Im Blick zu behalten sind die hohen Konflikte in Nigeria, Japan und Saudi-Arabien sowie die militärischen Aktivitäten im Nahen Osten. Die Entwicklung der Tonwerte in Kolumbien und Japan könnte weiter beobachtet werden.",
+      "text": "Die aktuellen Kennzahlen zeigen, dass die Konflikte im globalen GDELT-System mit 6,02 % der Ereignisse leicht unter dem 7-Tage-Mittel von 7,12 % liegen. In den Brennpunkten ist Israel mit einem Faktor von 1,58 und einem z-Wert von 1,42 auffällig, was auf eine erhöhte Aktivität im Vergleich zum 7-Tage-Mittel hindeutet. Der mittlere Ton in Israel hat sich von -5,76 auf -4,44 verbessert, was eine Verschärfung der Lage nicht bestätigt. In der Region Naher Osten / Rotes Meer / Golf sind 26 militärisch markierte Luftfahrzeuge registriert, was über das 6-Tage-Mittel von 7,3 liegt und als erhöhtes Signal gemeldet wird. Die VIX-Index-Entwicklung mit einer Tagesänderung von +26,5 % und einem 5-Tage-Plus von 42,1 % deutet auf erhöhte Marktvolatilität hin. Die Lage-Index-Bewertung von 18 von 100 mit Ampel GRÜN zeigt, dass die Situation im Gesamten noch nicht als kritisch eingestuft wird. Die Zinskurve bleibt mit +0,69 Prozentpunkten stabil. In einigen Ländern wie Nigeria und Südafrika sind die Töne weiterhin negativ, was auf anhaltende Spannungen hindeutet. Die Entwicklung der Rohöl- und Goldpreise bleibt leicht rückläufig, während der EUR/USD-Kurs leicht abnimmt. Im Allgemeinen sind die Kennzahlen im Rahmen der Normalverteilung, doch die erhöhte militärische Aktivität im Nahen Osten und die steigende Volatilität sollten weiter beobachtet werden.",
       "modell": "qwen3:14b",
       "label": "Einordnung (Modell qwen3:14b, automatisch)",
       "status": "OK",
-      "dauer_s": 224.6,
-      "woerter": 180
+      "dauer_s": 201.6,
+      "woerter": 200
     }
   },
-  "overall_geoscore": 37,
+  "overall_geoscore": 18,
   "geoscore": {
-    "current_score": 37,
+    "current_score": 18,
     "status": "regelbasiert (lage.py)"
   },
   "fruehwarnung": {
-    "stand": "10.12.2026, 05:44 Uhr",
+    "stand": "11.12.2026, 05:50 Uhr",
     "methode": "regelbasiert, ohne KI (signale.py)",
     "regeln": {
       "geschichte": "Meldungen mit mindestens 2 gemeinsamen seltenen Wörtern bilden eine Geschichte; mindestens 2 unabhängige Quellen",
@@ -1624,20 +1937,220 @@
     },
     "fruehsignale": [
       {
-        "id": "S-1210-01",
-        "titel": "Putin addresses winter provisions for Russian army, strikes on Ukraine’s defense industry",
+        "id": "S-1211-01",
+        "titel": "State-controlled Sberbank’s real estate service drops celebrity designer Artemy Lebedev from forum lineup over offensive remarks about women",
         "begriffe": [
-          "provision",
-          "defense"
+          "estate",
+          "real"
         ],
         "score": 10,
-        "grund": "neu (an 1 von 5 Vortagen genannt); steigt seit 72 h (0 → 1 → 3 Quellen); Nischenvorsprung (3 Nischenquellen aus 3 Klassen, Mainstream 0); Konvergenz (3 Klassen, 2 Regionen)",
+        "grund": "neu (an 1 von 6 Vortagen genannt); steigt seit 72 h (0 → 1 → 3 Quellen); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 2 Regionen)",
+        "n_quellen": 3,
+        "n_main": 1,
+        "n_nische": 2,
+        "klassen": [
+          "community",
+          "investigativ",
+          "mainstream"
+        ],
+        "regionen": [
+          "Europa",
+          "Russland/Eurasien"
+        ],
+        "sprachen": [
+          "en",
+          "et"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": true,
+        "konvergenz": true,
+        "neuheit_faktor": 3.43,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [],
+        "quellen": [
+          "ERR News (Estland / Baltikum)",
+          "Meduza English (Russland Exil)",
+          "X / Twitter OSINT Live"
+        ],
+        "klassen_name": [
+          "Community",
+          "Investigativ",
+          "Mainstream"
+        ],
+        "belege": [
+          {
+            "titel": "State-controlled Sberbank’s real estate service drops celebrity designer Artemy Lebedev from forum lineup over offensive remarks about women",
+            "quelle": "Meduza English (Russland Exil)",
+            "klasse": "investigativ",
+            "url": "https://meduza.io/en/news/2026/12/10/state-controlled-sberbank-s-real-estate-service-drops-celebrity-designer-artemy-lebedev-from-forum-lineup-over-offensive-remarks-about-women",
+            "zeit": "2026-12-10T20:14:42+00:00"
+          },
+          {
+            "titel": "🚨 Takahashi ransomware hits a UK real estate leader in flexible office spaces, highlighting vulnerabilities in commercial operations. 🛡️ Stay vigilant! Full report: 🔗 https://t.co/KqalXhWLnr #CyberSec",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aSXpLX1dCWUphYmtNN1FYSnhoVEdXREVqNlM4Tl95ZXY4WTZUR3NJdkZoS2tKNFFYekVkWHpMQXFBVDZ6bUZpTVBWZ0V0dVpvbmZRajRGYnFjVUJCekpfcg?oc=5",
+            "zeit": "2026-12-10T09:10:17+00:00"
+          },
+          {
+            "titel": "Estonia's new real estate developments experiencing market slump",
+            "quelle": "ERR News (Estland / Baltikum)",
+            "klasse": "mainstream",
+            "url": "https://news.err.ee/1610220439/estonia-s-new-real-estate-developments-experiencing-market-slump",
+            "zeit": "2026-12-10T09:14:00+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1211-02",
+        "titel": "Trump Signals Possible Iraqi Acquisition of Turkey’s S-400s, Posing Threat to Israel",
+        "begriffe": [
+          "posing",
+          "threat"
+        ],
+        "score": 8,
+        "grund": "neu (an 0 von 6 Vortagen genannt); Nischenvorsprung (3 Nischenquellen aus 3 Klassen, Mainstream 0); Konvergenz (3 Klassen, 1 Regionen)",
         "n_quellen": 3,
         "n_main": 0,
         "n_nische": 3,
         "klassen": [
           "alternativ",
-          "osint",
+          "community",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Russland/Eurasien"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": true,
+        "konvergenz": true,
+        "neuheit_faktor": 4.0,
+        "mainstream": "nein",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "GZ",
+          "IR",
+          "IS",
+          "IZ",
+          "RS",
+          "TU",
+          "US"
+        ],
+        "quellen": [
+          "SouthFront (Militär OSINT)",
+          "TASS World",
+          "X / Twitter OSINT Live"
+        ],
+        "klassen_name": [
+          "Alternativ",
+          "Community",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Trump Signals Possible Iraqi Acquisition of Turkey’s S-400s, Posing Threat to Israel",
+            "quelle": "SouthFront (Militär OSINT)",
+            "klasse": "alternativ",
+            "url": "https://southfront.press/trump-signals-possible-iraqi-acquisition-of-turkeys-s-400s-posing-threat-to-israel/",
+            "zeit": "2026-12-10T19:18:03+00:00"
+          },
+          {
+            "titel": "Oreshnik missile can hit EU targets posing threat to Russia without nuke warhead — expert",
+            "quelle": "TASS World",
+            "klasse": "staatsnah",
+            "url": "https://tass.com/defense/2233119",
+            "zeit": "2026-12-10T14:29:12+00:00"
+          },
+          {
+            "titel": "Gadi Eisenkot vows in his Knesset speech that the IDF will grow, insisting the war goals have not yet been achieved, with Hamas still ruling and arming in Gaza and Iran still posing a very grave threa",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DZllDdkJNNGhfV2wxMTNMRE9tb1NtZlZ1c1Z5OHFBMjhqXzlfN1lGZkpzS3hieVhKSnVNSlJtTlJFc3BHMUJRRnpGeW1YRU5VMmxaSUZBdWlfSFFwblUwazdR?oc=5",
+            "zeit": "2026-12-10T16:16:27+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1211-03",
+        "titel": "Israeli army: A short while ago, an interceptor was launched toward a suspicious aerial target identified in southern Syria. No sirens were sounded in accordanc",
+        "begriffe": [
+          "suspiciou",
+          "southern"
+        ],
+        "score": 8,
+        "grund": "neu (an 1 von 6 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0)",
+        "n_quellen": 2,
+        "n_main": 0,
+        "n_nische": 2,
+        "klassen": [
+          "community",
+          "osint"
+        ],
+        "regionen": [],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": true,
+        "konvergenz": false,
+        "neuheit_faktor": 2.57,
+        "mainstream": "nein",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "ET",
+          "IS"
+        ],
+        "quellen": [
+          "Telegram: @liveuamap",
+          "X / Twitter OSINT Live"
+        ],
+        "klassen_name": [
+          "Community",
+          "OSINT"
+        ],
+        "belege": [
+          {
+            "titel": "Israeli army: A short while ago, an interceptor was launched toward a suspicious aerial target identified in southern Syria. No sirens were sounded in accordanc",
+            "quelle": "Telegram: @liveuamap",
+            "klasse": "osint",
+            "url": "https://t.me/liveuamap/12803",
+            "zeit": "2026-12-10T14:51:06+00:00",
+            "vertrauen": "hinweis",
+            "vertrauen_grund": "ukrainischer Ursprung"
+          },
+          {
+            "titel": "Three more suspicious UAE cargo flights bound for Ethiopia 🇪🇹 Southern Spirit Airlines Il-76TD (reg. 7P-HAS) departed from Al Ain 🇦🇪. Vise Air Il-76TD (reg. 7Q-VAA) also departed from Al Ain 🇦🇪. Vise ",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QWE92UU9hNkhrVW0yOGpwYkJFZ01VajBtamJyZXhRSmY5WEFJUFB6a3gzSHlqbW9LbklwdWNRMkhrWE5JRmptZHNYeU9wWW5uT1AxTS1GR0c3SS1wQXQyd1NB?oc=5",
+            "zeit": "2026-12-10T17:33:24+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1211-04",
+        "titel": "Deadly Russian air strike hits northern Ukraine shopping centre",
+        "begriffe": [
+          "shopping",
+          "strike"
+        ],
+        "score": 8,
+        "grund": "neu (an 1 von 6 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 2,
+        "n_main": 0,
+        "n_nische": 2,
+        "klassen": [
+          "investigativ",
           "staatsnah"
         ],
         "regionen": [
@@ -1651,121 +2164,50 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": true,
         "konvergenz": true,
-        "neuheit_faktor": 3.33,
+        "neuheit_faktor": 2.57,
         "mainstream": "nein",
         "gdelt": null,
         "markt": null,
         "laender": [
-          "IS",
           "RS",
-          "UP",
-          "US"
+          "UP"
         ],
         "quellen": [
-          "TASS World",
-          "Telegram: @clashreport",
-          "The Cradle"
+          "Al Jazeera",
+          "Meduza English (Russland Exil)"
         ],
         "klassen_name": [
-          "Alternativ",
-          "OSINT",
+          "Investigativ",
           "Staatsnah"
         ],
         "belege": [
           {
-            "titel": "Putin addresses winter provisions for Russian army, strikes on Ukraine’s defense industry",
-            "quelle": "TASS World",
+            "titel": "Deadly Russian air strike hits northern Ukraine shopping centre",
+            "quelle": "Al Jazeera",
             "klasse": "staatsnah",
-            "url": "https://tass.com/defense/2231957",
-            "zeit": "2026-12-09T12:45:17+00:00"
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss",
+            "zeit": "2026-12-10T15:41:14+00:00"
           },
           {
-            "titel": "Congress has dropped Trump’s plan to permanently rename the Pentagon the Department of War, omitting the provision from both House and Senate defense bills. The",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/109668",
-            "zeit": "2026-12-09T23:43:25+00:00"
-          },
-          {
-            "titel": "US–Israel military integration provisions reportedly repackaged and buried within 2027 defense bill",
-            "quelle": "The Cradle",
-            "klasse": "alternativ",
-            "url": "https://thecradle.co/articles-id/41514",
-            "zeit": "2026-12-09T11:32:22+00:00"
+            "titel": "Ukraine launches its largest attack on Russia’s Taganrog since the start of the full-scale war, likely targeting a drone factory. Russia strikes Ukrainian cities, hitting a shopping mall in Chernihiv.",
+            "quelle": "Meduza English (Russland Exil)",
+            "klasse": "investigativ",
+            "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+            "zeit": "2026-12-10T15:52:51+00:00"
           }
         ]
       },
       {
-        "id": "S-1210-02",
-        "titel": "Nigeria: Govt Admits Nigerians Still Struggle Despite Economic Reforms - allAfrica.com",
+        "id": "S-1211-05",
+        "titel": "Iraq emerges as potential buyer of Turkey's S-400 systems — Trump",
         "begriffe": [
-          "govt",
-          "economic"
-        ],
-        "score": 9,
-        "grund": "neu (an 1 von 5 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (1 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land IR auffällig (z 3,55)",
-        "n_quellen": 2,
-        "n_main": 2,
-        "n_nische": 0,
-        "klassen": [
-          "mainstream"
-        ],
-        "regionen": [
-          "Afrika",
-          "Europa"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.5,
-        "mainstream": "teilweise",
-        "gdelt": {
-          "land": "IR",
-          "z": 3.55,
-          "ereignisse_24h": 67
-        },
-        "markt": null,
-        "laender": [
-          "IR",
-          "NI"
-        ],
-        "quellen": [
-          "AllAfrica (Google News Aggregator)",
-          "France 24 English"
-        ],
-        "klassen_name": [
-          "Mainstream"
-        ],
-        "belege": [
-          {
-            "titel": "Nigeria: Govt Admits Nigerians Still Struggle Despite Economic Reforms - allAfrica.com",
-            "quelle": "AllAfrica (Google News Aggregator)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzOVJWNnR5YmM3TmNGVmphLXZCREpQNTJJR0JTR2l2NjV4SlA5Ty0zQlg2TmRQTzJYTGs2NEZpc1o2bEJQajRURFRrcTVfdGRDOC1hYldERzVPYWM?oc=5",
-            "zeit": "2026-12-09T05:32:45+00:00"
-          },
-          {
-            "titel": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
-            "quelle": "France 24 English",
-            "klasse": "mainstream",
-            "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
-            "zeit": "2026-12-09T15:49:48+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1210-03",
-        "titel": "Iran attaches prime importance to Iraq’s security, stability: Araghchi",
-        "begriffe": [
+          "s-400",
           "iraq",
-          "araghchi"
+          "turkey",
+          "system"
         ],
         "score": 8,
-        "grund": "neu (an 0 von 5 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land IR auffällig (z 3,55)",
+        "grund": "neu (an 1 von 6 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0)",
         "n_quellen": 2,
         "n_main": 0,
         "n_nische": 2,
@@ -1774,7 +2216,7 @@
           "staatsnah"
         ],
         "regionen": [
-          "Nahost"
+          "Russland/Eurasien"
         ],
         "sprachen": [
           "en"
@@ -1783,20 +2225,17 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": true,
         "konvergenz": false,
-        "neuheit_faktor": 3.0,
+        "neuheit_faktor": 2.57,
         "mainstream": "nein",
-        "gdelt": {
-          "land": "IR",
-          "z": 3.55,
-          "ereignisse_24h": 67
-        },
+        "gdelt": null,
         "markt": null,
         "laender": [
-          "IR",
-          "IZ"
+          "IZ",
+          "TU",
+          "US"
         ],
         "quellen": [
-          "IRNA / Anadolu Agency",
+          "TASS World",
           "Telegram: @liveuamap"
         ],
         "klassen_name": [
@@ -1805,40 +2244,105 @@
         ],
         "belege": [
           {
-            "titel": "Iran attaches prime importance to Iraq’s security, stability: Araghchi",
-            "quelle": "IRNA / Anadolu Agency",
+            "titel": "Iraq emerges as potential buyer of Turkey's S-400 systems — Trump",
+            "quelle": "TASS World",
             "klasse": "staatsnah",
-            "url": "https://en.irna.ir/news/86345125/Iran-attaches-prime-importance-to-Iraq-s-security-stability",
-            "zeit": "2026-12-09T05:08:14+00:00"
+            "url": "https://tass.com/world/2233185",
+            "zeit": "2026-12-10T16:19:48+00:00"
           },
           {
-            "titel": "Iranian Foreign Minister Abbas Araghchi arrived in Erbil, where he was welcomed by officials from the Kurdistan Region of Iraq. https://iran.liveuamap.com/en/20",
+            "titel": "Trump: I know that Iraq is considering purchasing the Russian S-400 systems currently in Turkey's possession, and we will look into the matter. https://iraq.liv",
             "quelle": "Telegram: @liveuamap",
             "klasse": "osint",
-            "url": "https://t.me/liveuamap/12795",
-            "zeit": "2026-12-09T16:09:38+00:00",
+            "url": "https://t.me/liveuamap/12802",
+            "zeit": "2026-12-10T14:38:59+00:00",
             "vertrauen": "hinweis",
             "vertrauen_grund": "ukrainischer Ursprung"
           }
         ]
       },
       {
-        "id": "S-1210-04",
-        "titel": "Russia to require company executives to answer for employees’ patriotic education",
+        "id": "S-1211-06",
+        "titel": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
         "begriffe": [
-          "employee",
-          "require"
+          "born",
+          "right"
         ],
         "score": 8,
-        "grund": "neu (an 0 von 5 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen)",
+        "grund": "neu (an 0 von 6 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land SU auffällig (z 4,62)",
         "n_quellen": 2,
         "n_main": 0,
         "n_nische": 2,
         "klassen": [
-          "alternativ",
-          "investigativ"
+          "community",
+          "offiziell"
+        ],
+        "regionen": [],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": true,
+        "konvergenz": false,
+        "neuheit_faktor": 3.0,
+        "mainstream": "nein",
+        "gdelt": {
+          "land": "SU",
+          "z": 4.62,
+          "ereignisse_24h": 11
+        },
+        "markt": null,
+        "laender": [
+          "SU"
+        ],
+        "quellen": [
+          "ReliefWeb UN OCHA",
+          "X / Twitter OSINT Live"
+        ],
+        "klassen_name": [
+          "Community",
+          "Offiziell"
+        ],
+        "belege": [
+          {
+            "titel": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
+            "quelle": "ReliefWeb UN OCHA",
+            "klasse": "offiziell",
+            "url": "https://reliefweb.int/report/sudan/rights-children-born-result-rape-sudan-analytical-study-reviewing-legal-framework",
+            "zeit": "2026-12-11T02:18:01+00:00"
+          },
+          {
+            "titel": "@VertigoWarrior Hehe I think I am born in just the right era to experience the best of both. - X",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tV0FuZU1kZV83UEFWODd0NUd3cWxwV3hiUlJUVF9XQlVWSEJJLU1wV0l2VE83Q1VzbW9NS0tUSkJlNHpSMEhyYzVXR2NEdl85eHZSbDc0U1VFdnBBUjBxS3prNjFDQQ?oc=5",
+            "zeit": "2026-12-10T13:31:24+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1211-07",
+        "titel": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+        "begriffe": [
+          "nobel",
+          "prize",
+          "peace",
+          "pillay"
+        ],
+        "score": 7,
+        "grund": "Neuheit 3,8-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 2 → 9 Quellen); Konvergenz (3 Klassen, 4 Regionen)",
+        "n_quellen": 9,
+        "n_main": 6,
+        "n_nische": 3,
+        "klassen": [
+          "community",
+          "mainstream",
+          "staatsnah"
         ],
         "regionen": [
+          "Europa",
+          "Nahost",
           "Nordamerika",
           "Russland/Eurasien"
         ],
@@ -1847,379 +2351,99 @@
         ],
         "einseitig": false,
         "vertrauen_eingeschraenkt": false,
-        "luecke": true,
+        "luecke": false,
         "konvergenz": true,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
+        "neuheit_faktor": 3.75,
+        "mainstream": "ja",
         "gdelt": null,
-        "markt": null,
-        "laender": [
-          "RS"
-        ],
-        "quellen": [
-          "Meduza English (Russland Exil)",
-          "Reason Magazine"
-        ],
-        "klassen_name": [
-          "Alternativ",
-          "Investigativ"
-        ],
-        "belege": [
-          {
-            "titel": "Russia to require company executives to answer for employees’ patriotic education",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/09/russia-to-require-company-executives-to-answer-for-employees-patriotic-education",
-            "zeit": "2026-12-09T08:07:21+00:00"
-          },
-          {
-            "titel": "Court Temporary Blocks Release of USAID Files, Concluding Law Requires Employee Identities Likely Must Be Redacted",
-            "quelle": "Reason Magazine",
-            "klasse": "alternativ",
-            "url": "https://reason.com/volokh/2026/12/09/court-temporary-blocks-release-of-usaid-files-concluding-law-requires-employee-identities-likely-must-be-redacted/",
-            "zeit": "2026-12-09T20:11:49+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1210-05",
-        "titel": "Iran, Egypt FMs discuss regional developments, de-escalation efforts",
-        "begriffe": [
-          "effort",
-          "development"
-        ],
-        "score": 8,
-        "grund": "neu (an 0 von 5 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land EG auffällig (z 4,35)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "community",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Nahost"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": false,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": {
-          "land": "EG",
-          "z": 4.35,
-          "ereignisse_24h": 12
+        "markt": {
+          "instrument": "gold",
+          "name": "Gold (USD/Unze)",
+          "z_1t": -1.31,
+          "aenderung_1t_pct": -2.03,
+          "eingepreist": false
         },
-        "markt": null,
-        "laender": [
-          "EG",
-          "IR"
-        ],
+        "laender": [],
         "quellen": [
-          "IRNA / Anadolu Agency",
-          "X / Twitter OSINT Live"
-        ],
-        "klassen_name": [
-          "Community",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Iran, Egypt FMs discuss regional developments, de-escalation efforts",
-            "quelle": "IRNA / Anadolu Agency",
-            "klasse": "staatsnah",
-            "url": "https://en.irna.ir/news/86345126/Iran-Egypt-FMs-discuss-regional-developments-de-escalation",
-            "zeit": "2026-12-09T05:31:39+00:00"
-          },
-          {
-            "titel": "This is a welcome development. Such an agreement could go a long way in strengthening cooperation between both countries through intelligence sharing, joint operations and coordinated efforts to disma",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRmVNZHBoRlFZbHowMlNQUkdVVmVibTJKbFFnMEV2QVJoa1cyZ2RzUXFFcDZmSHZZZU10YkFoTkpRY0lmUjdnSF9ldUdjU0pIejg4U0k2TXo5Vjc2clR0Q0RTTQ?oc=5",
-            "zeit": "2026-12-09T06:58:18+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1210-06",
-        "titel": "Kalashnikov develops software to control Goliath, Karakurt drones",
-        "begriffe": [
-          "develop",
-          "drone"
-        ],
-        "score": 8,
-        "grund": "neu (an 0 von 5 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land IR auffällig (z 3,55)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "community",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": false,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": {
-          "land": "IR",
-          "z": 3.55,
-          "ereignisse_24h": 67
-        },
-        "markt": null,
-        "laender": [
-          "IR",
-          "YM"
-        ],
-        "quellen": [
-          "TASS World",
-          "X / Twitter OSINT Live"
-        ],
-        "klassen_name": [
-          "Community",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Kalashnikov develops software to control Goliath, Karakurt drones",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/defense/2232001",
-            "zeit": "2026-12-09T13:58:47+00:00"
-          },
-          {
-            "titel": "My press comments publised by @CNNI's @hcregan @Amro_AlHalabi: “If it wasn’t for Iran, the Houthis will not be able to develop the arsenal” of ballistic missiles and drones, Yemen analyst Mohammed al-",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NcEpjd2ZTeDdWcVdIeEFOY3NtUzlPZU94elBKblN4UlM1R0p4c0dVU3RLYjJBdHlMVVc1Z201ZVBwcEZ5dUs5UzZleFBNaEdPNVhiZEFpNkpxeVpnTkc1WHJ3?oc=5",
-            "zeit": "2026-12-09T19:55:12+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1210-07",
-        "titel": "Remarks by Commissioner Várhelyi on the poultry welfare proposal and the Commission's response to the European citizens' initiative 'Fur Free Europe'",
-        "begriffe": [
-          "commission",
-          "european"
-        ],
-        "score": 8,
-        "grund": "neu (an 0 von 5 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "offiziell",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Europa",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "UP"
-        ],
-        "quellen": [
-          "EU-Kommission Press",
-          "TASS World"
-        ],
-        "klassen_name": [
-          "Offiziell",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Remarks by Commissioner Várhelyi on the poultry welfare proposal and the Commission's response to the European citizens' initiative 'Fur Free Europe'",
-            "quelle": "EU-Kommission Press",
-            "klasse": "offiziell",
-            "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
-            "zeit": "2026-12-09T16:36:32+00:00"
-          },
-          {
-            "titel": "European Commission warns Kiev slow pace of reforms could stall EU accession talks",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/world/2231989",
-            "zeit": "2026-12-09T13:34:54+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1210-08",
-        "titel": "Violence at Albania’s Protests Won’t Bring Change Closer",
-        "begriffe": [
-          "closer",
-          "bring"
-        ],
-        "score": 8,
-        "grund": "neu (an 0 von 5 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "investigativ",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Europa",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "RS",
-          "UP"
-        ],
-        "quellen": [
-          "Balkan Insight (BIRN)",
-          "TASS World"
-        ],
-        "klassen_name": [
-          "Investigativ",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Violence at Albania’s Protests Won’t Bring Change Closer",
-            "quelle": "Balkan Insight (BIRN)",
-            "klasse": "investigativ",
-            "url": "https://balkaninsight.com/2026/12/09/violence-at-albanias-protests-wont-bring-change-closer/bi/",
-            "zeit": "2026-12-09T06:57:41+00:00"
-          },
-          {
-            "titel": "US seeks to bring positions of Russia, Ukraine closer together — top diplomat",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/world/2232169",
-            "zeit": "2026-12-09T20:33:23+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1210-09",
-        "titel": "Ukrainian strike kills eight, injures nearly 80 in Russia’s Taganrog, regional governor says",
-        "begriffe": [
-          "eight",
-          "taganrog",
-          "governor",
-          "regional"
-        ],
-        "score": 8,
-        "grund": "neu (an 0 von 5 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 2 Regionen)",
-        "n_quellen": 3,
-        "n_main": 1,
-        "n_nische": 2,
-        "klassen": [
-          "investigativ",
-          "mainstream",
-          "osint"
-        ],
-        "regionen": [
-          "Europa",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 4.0,
-        "mainstream": "teilweise",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "RS",
-          "UP"
-        ],
-        "quellen": [
-          "Meduza English (Russland Exil)",
+          "Al Jazeera",
+          "Associated Press (Google Search Feed)",
+          "France 24 English",
+          "New York Times World",
           "Reuters World (Google Search Feed)",
-          "Telegram: @liveuamap"
+          "TASS World",
+          "The Globe and Mail (Kanada)",
+          "Times of Israel",
+          "X / Twitter OSINT Live"
         ],
         "klassen_name": [
-          "Investigativ",
+          "Community",
           "Mainstream",
-          "OSINT"
+          "Staatsnah"
         ],
         "belege": [
           {
-            "titel": "Ukrainian strike kills eight, injures nearly 80 in Russia’s Taganrog, regional governor says",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says",
-            "zeit": "2026-12-09T17:36:15+00:00"
+            "titel": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+            "zeit": "2026-12-10T22:04:32+00:00"
           },
           {
-            "titel": "Eight people were killed and 77 wounded in missile strikes on a military industrial facility in Taganrog, Russia's Rostov region. The regional governor has decl",
-            "quelle": "Telegram: @liveuamap",
-            "klasse": "osint",
-            "url": "https://t.me/liveuamap/12796",
-            "zeit": "2026-12-09T18:03:06+00:00",
-            "vertrauen": "hinweis",
-            "vertrauen_grund": "ukrainischer Ursprung"
+            "titel": "South Africa's Navanathem Pillay wins 2026 Nobel Peace Prize",
+            "quelle": "TASS World",
+            "klasse": "staatsnah",
+            "url": "https://tass.com/science/2233147",
+            "zeit": "2026-12-10T14:50:33+00:00"
           },
           {
-            "titel": "Eight killed in Ukrainian attack on Russia's Taganrog, governor says - Reuters",
+            "titel": "Finally, someone's speaking about the person receiving the Nobel Peace Prize rather than the person who went to see her receive it. No one can forget her contribution to raising the Sri Lankan Genocid",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02NTlQZThSUnBrVGNwNnFsaGxPaEdUQkVKdlFBRzFpR1RlQV9UaXlYZXN3NVJlNWhYdUlNR1ZjVm9EUmlWLW1qekgxR0w1U2lQNENxWVlHTFZySkRWaDYydkVZNDJudw?oc=5",
+            "zeit": "2026-12-10T15:06:36+00:00"
+          },
+          {
+            "titel": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court - AP News",
+            "quelle": "Associated Press (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkJFekpxOW1FeVo5bWVLWjRCN3BUMDRFMmU2R3pPQW1WVjVTOUllQ1FGcV9UMEZacC1VR1hSa0RMRUlWLTR2WGRJR2xDd0d4R3l1RGNHak1QT3pjenNpZDZYNlRpdnp3d3loS1UzSkZ4dGJEYm53Mzd3aEg2R2FlcGZ5azNZTE1rd0w3Sk1oaFhIX2JlT25QRjBsVnFEUG1fTmRpMUlqR1JfaHpN?oc=5",
+            "zeit": "2026-12-10T19:25:00+00:00"
+          },
+          {
+            "titel": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+            "quelle": "France 24 English",
+            "klasse": "mainstream",
+            "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+            "zeit": "2026-12-10T16:05:48+00:00"
+          },
+          {
+            "titel": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible - Reuters",
             "quelle": "Reuters World (Google Search Feed)",
             "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjZqMzk1ZW5VRThDLUdscWJLNGoyWW5pR0VLUXpFTEVkdndRVUdUSURDcWs3NWpsd1Q2a2N4d0ptTkU0eDkxa0NOYllqOGtSdno1WkRZTWpncXJGVUJlWmZRVDV0MWVQanQtM0dvenZjamV0bk5kLXYwX1JxZzhEWlpBdFVqaGFSa1ZNUDlQZ244M2lBRmJSUmdqQm9nZy1qLVBNVw?oc=5",
-            "zeit": "2026-12-09T17:54:55+00:00"
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPallOcFVfMDFwaEZmSHRpY1lTdmxrTmtwaGszVFQtOU1tSWJ6SHVSaDRoejVfY3J5Sy0yQzFYblZTWTliNU9mNDktSTFPV3R2OUlBZk1lRkp1Xy1tUzFxXzFoclFIMDV6MFFLSm5UX20yTlJQaE1Lb0ZiNXJSejlEYXlxNXdMVFVSY3VxcFBQQWRnTF84YmpaLUMyUEluUGM0dVVDY1NndGFXWGQtX2FFc3hWVzlvTEk?oc=5",
+            "zeit": "2026-12-10T14:37:11+00:00"
           }
         ]
       },
       {
-        "id": "S-1210-10",
-        "titel": "'Tax the Rich To Cut Our Costs': A Dispatch From Mamdani's Rally",
+        "id": "S-1211-08",
+        "titel": "World leaders need dialogue to boost trust — Putin",
         "begriffe": [
-          "rich",
-          "mamdani",
-          "rally"
+          "trust",
+          "leader"
         ],
         "score": 7,
-        "grund": "neu (an 1 von 5 Vortagen genannt); steigt seit 72 h (0 → 3 → 4 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 4,
-        "n_main": 2,
-        "n_nische": 2,
+        "grund": "neu (an 1 von 6 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 2,
+        "n_main": 1,
+        "n_nische": 1,
         "klassen": [
-          "alternativ",
-          "mainstream"
+          "mainstream",
+          "staatsnah"
         ],
         "regionen": [
           "Asien-Pazifik",
-          "Nordamerika"
+          "Russland/Eurasien"
         ],
         "sprachen": [
           "en"
@@ -2228,131 +2452,190 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": false,
         "konvergenz": true,
-        "neuheit_faktor": 3.12,
+        "neuheit_faktor": 2.57,
         "mainstream": "teilweise",
         "gdelt": null,
         "markt": null,
-        "laender": [],
+        "laender": [
+          "RS"
+        ],
         "quellen": [
-          "Economic Times India",
-          "Fox News Latest",
-          "Reason Magazine",
-          "ZeroHedge"
+          "South China Morning Post",
+          "TASS World"
         ],
         "klassen_name": [
-          "Alternativ",
-          "Mainstream"
+          "Mainstream",
+          "Staatsnah"
         ],
         "belege": [
           {
-            "titel": "'Tax the Rich To Cut Our Costs': A Dispatch From Mamdani's Rally",
-            "quelle": "Reason Magazine",
-            "klasse": "alternativ",
-            "url": "https://reason.com/2026/12/09/tax-the-rich-to-cut-our-costs-a-dispatch-from-mamdanis-rally/",
-            "zeit": "2026-12-09T19:46:46+00:00"
+            "titel": "World leaders need dialogue to boost trust — Putin",
+            "quelle": "TASS World",
+            "klasse": "staatsnah",
+            "url": "https://tass.com/politics/2233151",
+            "zeit": "2026-12-10T14:52:59+00:00"
           },
           {
-            "titel": "Mamdani Wants $8 Billion More From NYC's Rich, Pushing Their Muni Yields To 11%",
-            "quelle": "ZeroHedge",
-            "klasse": "alternativ",
-            "url": "https://www.zerohedge.com/political/mamdani-wants-8-billion-more-nycs-rich-pushing-their-muni-yields-11",
-            "zeit": "2026-12-09T21:13:23+00:00"
+            "titel": "News leaders call for empathy and fact-checking as AI and cyber threats hit trust",
+            "quelle": "South China Morning Post",
+            "klasse": "mainstream",
+            "url": "https://www.scmp.com/news/hong-kong/society/article/3377608/news-leaders-call-empathy-and-fact-checking-ai-and-cyber-threats-hit-trust",
+            "zeit": "2026-12-10T11:05:55+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1211-09",
+        "titel": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+        "begriffe": [
+          "centcom",
+          "planning"
+        ],
+        "score": 7,
+        "grund": "neu (an 1 von 6 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 2,
+        "n_main": 1,
+        "n_nische": 1,
+        "klassen": [
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Asien-Pazifik",
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 2.57,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "IR"
+        ],
+        "quellen": [
+          "Al Jazeera",
+          "Economic Times India"
+        ],
+        "klassen_name": [
+          "Mainstream",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
+            "zeit": "2026-12-10T15:43:29+00:00"
           },
           {
-            "titel": "'Hollywood actress lecturing us on…': Internet tears into NYC Mayor Mamdani's 'Tax the Rich' rally",
+            "titel": "‘Adm Cooper warned more planning needed, yet …’: Reed mocks Trump, CENTCOM Deputy over Iran war",
             "quelle": "Economic Times India",
             "klasse": "mainstream",
-            "url": "https://economictimes.indiatimes.com/news/international/world-news/hollywood-actress-lecturing-us-on-internet-tears-into-nyc-mayor-mamdanis-tax-the-rich-rally/videoshow/136604368.cms",
-            "zeit": "2026-12-09T19:42:01+00:00"
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/adm-cooper-warned-more-planning-needed-yet-reed-mocks-trump-centcom-deputy-over-iran-war/videoshow/136634080.cms",
+            "zeit": "2026-12-10T18:06:01+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1211-10",
+        "titel": "Putin refuses to give timeline for ending Ukraine war",
+        "begriffe": [
+          "timeline",
+          "give"
+        ],
+        "score": 7,
+        "grund": "Neuheit 3,0-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 1 → 3 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 3,
+        "n_main": 2,
+        "n_nische": 1,
+        "klassen": [
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Europa",
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 3.0,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "RS",
+          "UP"
+        ],
+        "quellen": [
+          "Al Jazeera",
+          "France 24 English",
+          "Reuters World (Google Search Feed)"
+        ],
+        "klassen_name": [
+          "Mainstream",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Putin refuses to give timeline for ending Ukraine war",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
+            "zeit": "2026-12-10T14:15:32+00:00"
           },
           {
-            "titel": "Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating",
-            "quelle": "Fox News Latest",
+            "titel": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+            "quelle": "France 24 English",
             "klasse": "mainstream",
-            "url": "https://www.foxnews.com/media/mamdani-tax-rich-rallygoers-speak-out-jacky-liang-fatal-nyc-subway-beating",
-            "zeit": "2026-12-10T00:00:00+00:00"
+            "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+            "zeit": "2026-12-10T16:11:58+00:00"
+          },
+          {
+            "titel": "EXCLUSIVE: Greenland seeks NATO mission as US yet to give timeline for new bases - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVZd0ZxdjBjblQ0cXpycDV1d3RQcTcxbG12RVVYdTJXQklKZUE2aWxJYzZ2V25tcU41MTVqTjBxM1dTWlNPLWM5dWVZcmdUdzJpa2pFdzF6R2owdk1TS3A2N3Fya3VXTS1ITFFiN1ctYUExZk5HR2RhcmVqbnpLNGFROTkyNzZfaDBhMGFQd3RUazZ4UXJ5OHdyMjZTWnpFclVhT1lORXo3TXgwZ3NHa1liRkcweF9wVFVTMkRFZw?oc=5",
+            "zeit": "2026-12-10T07:37:39+00:00"
           }
         ]
       }
     ],
     "eingeholt": [],
     "quellenlage": {
-      "feedsMitMeldungen": 136,
-      "nischeFeedsMitMeldungen": 87,
-      "meldungen24h": 2147,
-      "meldungenGesamt": 6576,
-      "geschichten": 236,
-      "verlaufTage": 5,
+      "feedsMitMeldungen": 172,
+      "nischeFeedsMitMeldungen": 88,
+      "meldungen24h": 3396,
+      "meldungenGesamt": 8522,
+      "geschichten": 415,
+      "verlaufTage": 6,
       "basis": "Archiv",
       "feedsGesamt": 161,
       "feedsOk": 132,
       "telegramBeitraege": 96,
       "archiv": {
-        "tag": "2026-12-10",
-        "eintraege": 6576,
-        "neu": 6576,
+        "tag": "2026-12-11",
+        "eintraege": 8522,
+        "neu": 8522,
         "entfernt": []
       }
     },
     "modelle": [
       "qwen3:14b"
     ],
-    "szenarien_status": "OK (3 geprüft, 0 verworfen, 687.3 s)",
+    "szenarien_status": "OK (1 geprüft, 2 verworfen, 469.9 s)",
     "szenarien": [
-      {
-        "id": "Z-261210-01",
-        "titel": "Regionale Entspannungsversuche im Nahen Osten",
-        "kurz": "Erhöhte diplomatische Aktivitäten im Nahen Osten, insbesondere zwischen Iran und Ägypten, könnten zu einer regionalen Entspannung führen.",
-        "status": "vorgeschlagen",
-        "wahrscheinlichkeit": "mittel",
-        "horizont": "Wochen",
-        "ausloeser": [
-          "S-1210-03",
-          "S-1210-05"
-        ],
-        "indikatoren": [
-          {
-            "text": "Erwähnungen von iranischen Bemühungen, die Sicherheit im Irak zu stabilisieren",
-            "stand": "offen"
-          },
-          {
-            "text": "Diskussionen zwischen Iran und Ägypten über Entspannungsversuche in der Region",
-            "stand": "offen"
-          }
-        ],
-        "widerlegtWenn": "Es kommt zu einem militärischen Konflikt zwischen Iran und einem Nachbarstaat.",
-        "mainstream": "nein",
-        "belege": [
-          {
-            "titel": "Iran attaches prime importance to Iraq’s security, stability: Araghchi",
-            "quelle": "IRNA / Anadolu Agency",
-            "klasse": "staatsnah",
-            "url": "https://en.irna.ir/news/86345125/Iran-attaches-prime-importance-to-Iraq-s-security-stability"
-          },
-          {
-            "titel": "Iranian Foreign Minister Abbas Araghchi arrived in Erbil, where he was welcomed by officials from the Kurdistan Region of Iraq. https://iran.liveuamap.com/en/20",
-            "quelle": "Telegram: @liveuamap",
-            "klasse": "osint",
-            "url": "https://t.me/liveuamap/12795",
-            "vertrauen": "hinweis",
-            "vertrauen_grund": "ukrainischer Ursprung"
-          },
-          {
-            "titel": "Iran, Egypt FMs discuss regional developments, de-escalation efforts",
-            "quelle": "IRNA / Anadolu Agency",
-            "klasse": "staatsnah",
-            "url": "https://en.irna.ir/news/86345126/Iran-Egypt-FMs-discuss-regional-developments-de-escalation"
-          },
-          {
-            "titel": "This is a welcome development. Such an agreement could go a long way in strengthening cooperation between both countries through intelligence sharing, joint operations and coordinated efforts to disma",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KRmVNZHBoRlFZbHowMlNQUkdVVmVibTJKbFFnMEV2QVJoa1cyZ2RzUXFFcDZmSHZZZU10YkFoTkpRY0lmUjdnSF9ldUdjU0pIejg4U0k2TXo5Vjc2clR0Q0RTTQ?oc=5"
-          }
-        ],
-        "seit": "2026-12-10",
-        "eingetretenVorschlag": false
-      },
       {
         "id": "Z-261210-02",
         "titel": "Ausbau der russischen militärischen Technologie im Krieg gegen die Ukraine",
@@ -2409,6 +2692,70 @@
           }
         ],
         "seit": "2026-12-10",
+        "eingetretenVorschlag": false
+      },
+      {
+        "id": "Z-261211-01",
+        "titel": "Internationale politische Spannungen durch Gaza-Genozid-Bericht und Ukraine-Krieg",
+        "kurz": "Internationale politische Spannungen durch den Gaza-Genozid-Bericht und die Haltung Putins zum Ukraine-Krieg.",
+        "status": "vorgeschlagen",
+        "wahrscheinlichkeit": "mittel",
+        "horizont": "Monate",
+        "ausloeser": [
+          "S-1211-07",
+          "S-1211-10"
+        ],
+        "indikatoren": [
+          {
+            "text": "Erwähnungen von internationalen Reaktionen auf den Gaza-Genozid-Bericht",
+            "stand": "offen"
+          },
+          {
+            "text": "Erwähnungen von Putin, der keine Frist für den Ukraine-Krieg nennt",
+            "stand": "offen"
+          }
+        ],
+        "widerlegtWenn": "Putin nennt eine Frist für den Ukraine-Krieg und der Gaza-Genozid-Bericht wird offiziell zurückgezogen.",
+        "mainstream": "ja",
+        "belege": [
+          {
+            "titel": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
+          },
+          {
+            "titel": "South Africa's Navanathem Pillay wins 2026 Nobel Peace Prize",
+            "quelle": "TASS World",
+            "klasse": "staatsnah",
+            "url": "https://tass.com/science/2233147"
+          },
+          {
+            "titel": "Finally, someone's speaking about the person receiving the Nobel Peace Prize rather than the person who went to see her receive it. No one can forget her contribution to raising the Sri Lankan Genocid",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02NTlQZThSUnBrVGNwNnFsaGxPaEdUQkVKdlFBRzFpR1RlQV9UaXlYZXN3NVJlNWhYdUlNR1ZjVm9EUmlWLW1qekgxR0w1U2lQNENxWVlHTFZySkRWaDYydkVZNDJudw?oc=5"
+          },
+          {
+            "titel": "Putin refuses to give timeline for ending Ukraine war",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
+          },
+          {
+            "titel": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+            "quelle": "France 24 English",
+            "klasse": "mainstream",
+            "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+          },
+          {
+            "titel": "EXCLUSIVE: Greenland seeks NATO mission as US yet to give timeline for new bases - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVZd0ZxdjBjblQ0cXpycDV1d3RQcTcxbG12RVVYdTJXQklKZUE2aWxJYzZ2V25tcU41MTVqTjBxM1dTWlNPLWM5dWVZcmdUdzJpa2pFdzF6R2owdk1TS3A2N3Fya3VXTS1ITFFiN1ctYUExZk5HR2RhcmVqbnpLNGFROTkyNzZfaDBhMGFQd3RUazZ4UXJ5OHdyMjZTWnpFclVhT1lORXo3TXgwZ3NHa1liRkcweF9wVFVTMkRFZw?oc=5"
+          }
+        ],
+        "seit": "2026-12-11",
         "eingetretenVorschlag": false
       },
       {
@@ -2602,22 +2949,8 @@
     ],
     "gedaechtnis": [
       {
-        "id": "Z-261210-01",
-        "titel": "Regionale Entspannungsversuche im Nahen Osten",
-        "vorher": "–",
-        "jetzt": "vorgeschlagen",
-        "grund": "neu aus geprüften Frühsignalen"
-      },
-      {
-        "id": "Z-261210-02",
-        "titel": "Ausbau der russischen militärischen Technologie im Krieg gegen die Ukraine",
-        "vorher": "–",
-        "jetzt": "vorgeschlagen",
-        "grund": "neu aus geprüften Frühsignalen"
-      },
-      {
-        "id": "Z-261210-03",
-        "titel": "Zunehmende Gewalt in Russland und Albanien",
+        "id": "Z-261211-01",
+        "titel": "Internationale politische Spannungen durch Gaza-Genozid-Bericht und Ukraine-Krieg",
         "vorher": "–",
         "jetzt": "vorgeschlagen",
         "grund": "neu aus geprüften Frühsignalen"
@@ -2635,13 +2968,13 @@
     "top_5_buys": [],
     "flop_5_sells": []
   },
-  "timestamp": "2026-12-10T04:56:16.205069+00:00",
+  "timestamp": "2026-12-11T04:58:05.569355+00:00",
   "pipeline_health": {
-    "timestamp": "2026-12-10T04:40:04.070475+00:00",
+    "timestamp": "2026-12-11T04:45:26.266397+00:00",
     "feeds_total": 161,
     "feeds_successful": 132,
     "feeds_failed": 29,
-    "gdelt_articles": 0,
+    "gdelt_articles": 35,
     "telegram_posts": 96,
     "bakers_active": [],
     "swarm_debate_status": "NICHT VERWENDET",
@@ -2652,26 +2985,35 @@
     "llm_enabled": true,
     "llm_status": "AKTIV",
     "errors": [],
-    "lage_status": "GDELT: OK | Märkte: 10 OK | adsb.lol: OK (158 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
-    "gdelt_events_24h": 30210,
-    "llm_dauer_s": 224.6,
-    "szenarien_status": "OK (3 geprüft, 0 verworfen, 687.3 s)",
-    "szenarien_verworfen": [],
-    "fruehwarnung_status": "10 Frühsignale | Szenarien: OK (3 geprüft, 0 verworfen, 687.3 s) | Gedächtnis: 7 gesamt, 3 Änderungen"
+    "lage_status": "GDELT: OK | Märkte: 10 OK | adsb.lol: OK (132 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+    "gdelt_events_24h": 29500,
+    "llm_dauer_s": 201.6,
+    "szenarien_status": "OK (1 geprüft, 2 verworfen, 469.9 s)",
+    "szenarien_verworfen": [
+      {
+        "titel": "Militärische Spannungen durch S-400-Systeme in Irak",
+        "grund": "Name ohne Beleg: Irak-Kauf von S-400-Systemen"
+      },
+      {
+        "titel": "Militärische Aktivitäten in Syrien und Ukraine",
+        "grund": "Länder ohne Beleg: SY"
+      }
+    ],
+    "fruehwarnung_status": "10 Frühsignale | Szenarien: OK (1 geprüft, 2 verworfen, 469.9 s) | Gedächtnis: 8 gesamt, 1 Änderungen"
   },
   "delta": {
     "has_previous": true,
-    "ampel_prev": "GELB",
-    "ampel_now": "ROT",
+    "ampel_prev": "ROT",
+    "ampel_now": "GRÜN",
     "ampel_changed": true,
-    "geoscore_prev": 39,
-    "geoscore_now": 37,
-    "geoscore_delta": -2,
+    "geoscore_prev": 37,
+    "geoscore_now": 18,
+    "geoscore_delta": -19,
     "defcon_prev": null,
     "defcon_now": null,
     "nodes_prev": 0,
     "nodes_now": 0,
-    "hotspots_now": 30,
-    "summary": "Ampel GELB → ROT · Geoscore 39 → 37 (-2)"
+    "hotspots_now": 46,
+    "summary": "Ampel ROT → GRÜN · Geoscore 37 → 18 (-19)"
   }
 }

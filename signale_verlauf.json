@@ -1102,6 +1102,185 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-11",
+      "signale": [
+        {
+          "id": "S-1211-01",
+          "begriffe": [
+            "estate",
+            "real"
+          ],
+          "titel": "State-controlled Sberbank’s real estate service drops celebrity designer Artemy Lebedev from forum lineup over offensive remarks about women",
+          "score": 10,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "ERR News (Estland / Baltikum)",
+            "Meduza English (Russland Exil)",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1211-02",
+          "begriffe": [
+            "posing",
+            "threat"
+          ],
+          "titel": "Trump Signals Possible Iraqi Acquisition of Turkey’s S-400s, Posing Threat to Israel",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "SouthFront (Militär OSINT)",
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1211-03",
+          "begriffe": [
+            "suspiciou",
+            "southern"
+          ],
+          "titel": "Israeli army: A short while ago, an interceptor was launched toward a suspicious aerial target identified in southern Syria. No sirens were sounded in accordanc",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @liveuamap",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1211-04",
+          "begriffe": [
+            "shopping",
+            "strike"
+          ],
+          "titel": "Deadly Russian air strike hits northern Ukraine shopping centre",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Meduza English (Russland Exil)"
+          ]
+        },
+        {
+          "id": "S-1211-05",
+          "begriffe": [
+            "s-400",
+            "iraq",
+            "turkey",
+            "system"
+          ],
+          "titel": "Iraq emerges as potential buyer of Turkey's S-400 systems — Trump",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @liveuamap"
+          ]
+        },
+        {
+          "id": "S-1211-06",
+          "begriffe": [
+            "born",
+            "right"
+          ],
+          "titel": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "ReliefWeb UN OCHA",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1211-07",
+          "begriffe": [
+            "nobel",
+            "prize",
+            "peace",
+            "pillay"
+          ],
+          "titel": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 6,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "France 24 English",
+            "New York Times World",
+            "Reuters World (Google Search Feed)",
+            "TASS World",
+            "The Globe and Mail (Kanada)",
+            "Times of Israel",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1211-08",
+          "begriffe": [
+            "trust",
+            "leader"
+          ],
+          "titel": "World leaders need dialogue to boost trust — Putin",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "South China Morning Post",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1211-09",
+          "begriffe": [
+            "centcom",
+            "planning"
+          ],
+          "titel": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Economic Times India"
+          ]
+        },
+        {
+          "id": "S-1211-10",
+          "begriffe": [
+            "timeline",
+            "give"
+          ],
+          "titel": "Putin refuses to give timeline for ending Ukraine war",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "France 24 English",
+            "Reuters World (Google Search Feed)"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
