@@ -1281,6 +1281,181 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-12",
+      "signale": [
+        {
+          "id": "S-1212-01",
+          "begriffe": [
+            "exile",
+            "risk",
+            "leader",
+            "accept"
+          ],
+          "titel": "U.S. Warns Cuban Leaders to Accept Exile or Risk Invasion",
+          "score": 10,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "MercoPress (Südamerika)",
+            "SouthFront (Militär OSINT)",
+            "Telegram: @clashreport",
+            "The Cradle"
+          ]
+        },
+        {
+          "id": "S-1212-02",
+          "begriffe": [
+            "facility",
+            "support"
+          ],
+          "titel": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation",
+          "score": 10,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Europäischer Rat",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1212-03",
+          "begriffe": [
+            "upper",
+            "house"
+          ],
+          "titel": "Putin opened Russia’s military firefighting units to conscripts on November 30. Now senators in the upper house want those units used for territorial defense.",
+          "score": 10,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "TASS World",
+            "The Japan Times (Japan)"
+          ]
+        },
+        {
+          "id": "S-1212-04",
+          "begriffe": [
+            "four",
+            "killed",
+            "kyiv"
+          ],
+          "titel": "Four killed in suspected car bombing in central Kyiv",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1212-05",
+          "begriffe": [
+            "slip",
+            "away"
+          ],
+          "titel": "Ukraine’s Autumn Gains Slip Away At Lyman",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "RNZ News (Neuseeland)",
+            "SouthFront (Militär OSINT)"
+          ]
+        },
+        {
+          "id": "S-1212-06",
+          "begriffe": [
+            "dnipro",
+            "bridge",
+            "southern",
+            "kyiv"
+          ],
+          "titel": "Russian strikes kill four in Dnipro and Kyiv region, damage Kyiv’s Southern Bridge and metro infrastructure",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "France 24 English",
+            "Meduza English (Russland Exil)"
+          ]
+        },
+        {
+          "id": "S-1212-07",
+          "begriffe": [
+            "assembly",
+            "national"
+          ],
+          "titel": "Putin receives Chairman of National Assembly of Vietnam Tran Thanh Man",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1212-08",
+          "begriffe": [
+            "ships",
+            "hormuz"
+          ],
+          "titel": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "Splash247 Shipping",
+            "The Cradle"
+          ]
+        },
+        {
+          "id": "S-1212-09",
+          "begriffe": [
+            "naval",
+            "missile"
+          ],
+          "titel": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Naval News",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1212-10",
+          "begriffe": [
+            "doing",
+            "well"
+          ],
+          "titel": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Telegram: @clashreport"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [

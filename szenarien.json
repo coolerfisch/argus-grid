@@ -497,7 +497,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-11",
+      "letzte_stuetze": "2026-12-12",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -509,7 +509,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1211-04"
+        "S-1212-03"
       ]
     },
     {
@@ -582,7 +582,7 @@
         "closer",
         "bring"
       ],
-      "letzte_stuetze": "2026-12-11",
+      "letzte_stuetze": "2026-12-12",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -594,7 +594,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1211-04"
+        "S-1212-02"
       ]
     },
     {
@@ -682,11 +682,183 @@
         }
       ],
       "mainstream": "ja",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261212-01",
+      "titel": "US-Druck auf Kuba und russische Verteidigungsumstellung",
+      "kurz": "US drängt auf Exil für kubanische Führer; Russland mobilisiert Brandschutz-Einheiten für territoriale Verteidigung.",
+      "angelegt": "2026-12-12",
+      "ausloeser": [
+        "S-1212-01",
+        "S-1212-03"
+      ],
+      "indikatoren": [
+        {
+          "text": "US-Druck auf kubanische Führer, Exil in der Türkei zu akzeptieren",
+          "stand": "offen"
+        },
+        {
+          "text": "Verwendung militärischer Brandschutz-Einheiten für territoriale Verteidigung in Russland",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Kuba akzeptiert Exilangebot; Russland nutzt Brandschutz-Einheiten nicht für territoriale Verteidigung.",
+      "signale": [
+        "S-1212-01",
+        "S-1212-03"
+      ],
+      "belege": [
+        {
+          "titel": "U.S. Warns Cuban Leaders to Accept Exile or Risk Invasion",
+          "quelle": "SouthFront (Militär OSINT)",
+          "klasse": "alternativ",
+          "url": "https://southfront.press/u-s-warns-cuban-leaders-to-accept-exile-or-risk-invasion/"
+        },
+        {
+          "titel": "BIG: Trump administration is pressuring Cuba's top leaders to accept exile in Türkiye or risk a Venezuela-style military operation. Source: NYT READ MORE",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/109950"
+        },
+        {
+          "titel": "US pressures Cuban leaders to 'accept exile' in Turkiye or risk military intervention: Report",
+          "quelle": "The Cradle",
+          "klasse": "alternativ",
+          "url": "https://thecradle.co/articles-id/41555"
+        },
+        {
+          "titel": "Putin opened Russia’s military firefighting units to conscripts on November 30. Now senators in the upper house want those units used for territorial defense.",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/11/president-putin-opened-russia-s-military-firefighting-units-to-conscripts-on-november-30-now-senators-in-the-upper-house-want-those-units-used-for-territorial-defense-kommersant-reports"
+        },
+        {
+          "titel": "Russian parliament prioritizes ties with Vietnamese lawmakers — upper house speaker",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/politics/2233681"
+        },
+        {
+          "titel": "Upper House committee rejects bill to cut consumption tax",
+          "quelle": "The Japan Times (Japan)",
+          "klasse": "mainstream",
+          "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/tax-bill-voted-down-committee/"
+        }
+      ],
+      "begriffe": [
+        "exile",
+        "risk",
+        "leader",
+        "accept",
+        "Land CU",
+        "Land TU",
+        "Land US",
+        "upper",
+        "house",
+        "Land RS"
+      ],
+      "letzte_stuetze": "2026-12-12",
+      "modell_bestaetigt": "2026-12-12",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-12",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1211-07",
-        "S-1211-10"
+        "S-1212-01",
+        "S-1212-03"
+      ]
+    },
+    {
+      "id": "Z-261212-02",
+      "titel": "Zunahme von Angriffen auf Kyiv und Infrastruktur",
+      "kurz": "Angriffe auf Kyiv steigen; Infrastruktur beschädigt.",
+      "angelegt": "2026-12-12",
+      "ausloeser": [
+        "S-1212-04",
+        "S-1212-06"
+      ],
+      "indikatoren": [
+        {
+          "text": "Vier Tote durch vermuteten Autobombenanschlag in Kyiv",
+          "stand": "offen"
+        },
+        {
+          "text": "Russische Angriffe beschädigen Brücken und Metro-Infrastruktur in Kyiv",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Keine weiteren Angriffe auf Kyiv; Infrastruktur bleibt unbeschädigt.",
+      "signale": [
+        "S-1212-04",
+        "S-1212-06"
+      ],
+      "belege": [
+        {
+          "titel": "Four killed in suspected car bombing in central Kyiv",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss"
+        },
+        {
+          "titel": "RUSSIA FIRED 16 BALLISTIC MISSILES AT KYIV AND DNIPRO IN AN HOUR, SAYS ZELENSKYY • President Volodymyr Zelenskyy says Moscow fired 16 ballistic missiles within an hour at the capital and Dnipro on 11 ",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0bFBucEZwdHlMelZXWjFZcUs5d0tuWU1SOXJSeGs4cVNyNmRkS2VPcHJiT1prcHpNN1FFc3pUejlBQldybWlWQTFocDRYUkxfX2RrcjEybTJUZ0ZjTjd3OE02LWQ?oc=5"
+        },
+        {
+          "titel": "Four killed in Kyiv car blast, police say - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VTQVY1VldkSDVXQ2dUYTF6YWRkNXZ6VXVnREk1UzVtOUVzS21FT1VOMWRySzlMSnNzWnVTczl5c0pidWhDeGtacTk2aXNuaDhBN2k4MFoyd2s4OUhiMVdFOWRKekZjNEtQbW1fUDF6cnRUajYzTUs3eVpPRGVscnNBSEZEM3Nxa2ZpNnJkZw?oc=5"
+        },
+        {
+          "titel": "Russian strikes kill four in Dnipro and Kyiv region, damage Kyiv’s Southern Bridge and metro infrastructure",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/11/russian-strikes-kill-four-in-dnipro-and-kyiv-region-damage-kyiv-s-southern-bridge-and-metro-infrastructure"
+        },
+        {
+          "titel": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+          "quelle": "France 24 English",
+          "klasse": "mainstream",
+          "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
+        }
+      ],
+      "begriffe": [
+        "four",
+        "killed",
+        "kyiv",
+        "Land UP",
+        "dnipro",
+        "bridge",
+        "southern"
+      ],
+      "letzte_stuetze": "2026-12-12",
+      "modell_bestaetigt": "2026-12-12",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-12",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1212-04",
+        "S-1212-06"
       ]
     }
   ],
-  "stand": "2026-12-11"
+  "stand": "2026-12-12"
 }
