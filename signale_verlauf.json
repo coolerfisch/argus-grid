@@ -1456,6 +1456,194 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-13",
+      "signale": [
+        {
+          "id": "S-1213-01",
+          "begriffe": [
+            "assistance",
+            "following"
+          ],
+          "titel": "Russia ready to provide assistance to Serbia following munitions plant emergency — MFA",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @liveuamap"
+          ]
+        },
+        {
+          "id": "S-1213-02",
+          "begriffe": [
+            "massive",
+            "explosive",
+            "hundred",
+            "iskra"
+          ],
+          "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 3,
+          "quellen": [
+            "B92 Vesti (Serbien)",
+            "France 24 English",
+            "New York Times World",
+            "SouthFront (Militär OSINT)",
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1213-03",
+          "begriffe": [
+            "four",
+            "drone"
+          ],
+          "titel": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1213-04",
+          "begriffe": [
+            "haitian",
+            "flee"
+          ],
+          "titel": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1213-05",
+          "begriffe": [
+            "egypt",
+            "review",
+            "billion",
+            "final"
+          ],
+          "titel": "Egypt secures $2.3 billion in IMF funding after final loan reviews",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "CGTN World",
+            "Reuters World (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1213-06",
+          "begriffe": [
+            "defence",
+            "facility",
+            "injure"
+          ],
+          "titel": "Serbia live: Explosion at Serbia defence facility injures 700",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1213-07",
+          "begriffe": [
+            "agency",
+            "nuclear"
+          ],
+          "titel": "Cyberattack Disrupts Work at Top UK Nuclear Research Agency",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "SouthFront (Militär OSINT)",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1213-08",
+          "begriffe": [
+            "catalan",
+            "separatist",
+            "return",
+            "spain"
+          ],
+          "titel": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 5,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "France 24 English",
+            "Jerusalem Post",
+            "Reuters World (Google Search Feed)",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1213-09",
+          "begriffe": [
+            "injured",
+            "serbian",
+            "explosive",
+            "dead"
+          ],
+          "titel": "Massive Blast Flattens Serbian Explosives Factory, 1,000 Injured",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 6,
+          "n_nische": 1,
+          "quellen": [
+            "CBC News World (Kanada)",
+            "Financial Times",
+            "MSNBC / NBC News",
+            "The Globe and Mail (Kanada)",
+            "The Guardian World",
+            "Times of Israel",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1213-10",
+          "begriffe": [
+            "explosivo",
+            "fábrica",
+            "menos"
+          ],
+          "titel": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "El Mundo (Spanien)",
+            "Folha de S.Paulo (Brasilien)"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [

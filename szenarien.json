@@ -166,12 +166,17 @@
       ],
       "letzte_stuetze": "2026-12-06",
       "modell_bestaetigt": "2026-12-06",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-06",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-13",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -256,12 +261,17 @@
       ],
       "letzte_stuetze": "2026-12-06",
       "modell_bestaetigt": "2026-12-06",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-06",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-13",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -497,7 +507,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-12",
+      "letzte_stuetze": "2026-12-13",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -509,7 +519,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1212-03"
+        "S-1213-03"
       ]
     },
     {
@@ -593,9 +603,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1212-02"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261211-01",
@@ -760,7 +768,7 @@
         "house",
         "Land RS"
       ],
-      "letzte_stuetze": "2026-12-12",
+      "letzte_stuetze": "2026-12-13",
       "modell_bestaetigt": "2026-12-12",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -770,10 +778,9 @@
           "grund": "neu aus geprüften Frühsignalen"
         }
       ],
-      "mainstream": "nein",
+      "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1212-01",
-        "S-1212-03"
+        "S-1213-08"
       ]
     },
     {
@@ -854,11 +861,271 @@
         }
       ],
       "mainstream": "nein",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261213-01",
+      "titel": "Explosionen in serbischer Munitionsfabrik führen zu Sicherheitsbedenken",
+      "kurz": "Massive Explosionen in einer serbischen Munitionsfabrik führen zu hohen Verletztenzahlen und könnten zu regionalen Sicherheitsbedenken führen.",
+      "angelegt": "2026-12-13",
+      "ausloeser": [
+        "S-1213-02",
+        "S-1213-09"
+      ],
+      "indikatoren": [
+        {
+          "text": "Massive Explosionen in einer serbischen Munitionsfabrik",
+          "stand": "offen"
+        },
+        {
+          "text": "Berichte über zahlreiche Verletzte und Tote",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "hoch",
+      "horizont": "Tage",
+      "widerlegtWenn": "Die Fabrik wird vollständig geschlossen und keine weiteren Explosionen berichtet.",
+      "signale": [
+        "S-1213-02",
+        "S-1213-09"
+      ],
+      "belege": [
+        {
+          "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16SWI2M2wxUmFZZlJZOVh6SWtBNGRrS1FvU1dwbVhXck0tTlkzQmxYSEp4TlRMWUZKNUZIWnFKaTBSZFlhb002OXd1UUpFZkF0cFZ3MTZiUnozMjlOb1FOYk9NSmF2QQ?oc=5"
+        },
+        {
+          "titel": "Massive Explosion at Serbian Military Explosives Plant Injures Hundreds (Videos)",
+          "quelle": "SouthFront (Militär OSINT)",
+          "klasse": "alternativ",
+          "url": "https://southfront.press/massive-explosion-at-serbian-military-explosives-plant-injures-hundreds/"
+        },
+        {
+          "titel": "Massive explosions rocked the Prva Iskra defense plant near Serbia’s capital, Belgrade, overnight. Several people were reportedly injured, and nearby homes were",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/110018"
+        },
+        {
+          "titel": "Massive Blast Flattens Serbian Explosives Factory, 1,000 Injured",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/military/massive-blast-flattens-serbia-explosives-factory-1000-injured"
+        },
+        {
+          "titel": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
+          "quelle": "CBC News World (Kanada)",
+          "klasse": "mainstream",
+          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss"
+        },
+        {
+          "titel": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+          "quelle": "MSNBC / NBC News",
+          "klasse": "mainstream",
+          "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
+        }
+      ],
+      "begriffe": [
+        "massive",
+        "explosive",
+        "hundred",
+        "iskra",
+        "Land RI",
+        "injured",
+        "serbian",
+        "dead"
+      ],
+      "letzte_stuetze": "2026-12-13",
+      "modell_bestaetigt": "2026-12-13",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-13",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1212-04",
-        "S-1212-06"
+        "S-1213-02",
+        "S-1213-09"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-13",
+        "grund": "Mainstream berichtet breit (S-1213-02, S-1213-09), GDELT auffällig"
+      }
+    },
+    {
+      "id": "Z-261213-02",
+      "titel": "Russische militärische Unterstützung für Serbien nach Explosionen",
+      "kurz": "Russland könnte aufgrund der Explosionen in Serbien militärische Unterstützung verstärken, was regionale Spannungen erhöhen könnte.",
+      "angelegt": "2026-12-13",
+      "ausloeser": [
+        "S-1213-01",
+        "S-1213-02"
+      ],
+      "indikatoren": [
+        {
+          "text": "Russland bietet Unterstützung für Serbien an",
+          "stand": "offen"
+        },
+        {
+          "text": "Explosionen in einer serbischen Munitionsfabrik",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Russland zieht seine Unterstützung für Serbien zurück und keine weiteren Explosionen berichtet.",
+      "signale": [
+        "S-1213-01",
+        "S-1213-02"
+      ],
+      "belege": [
+        {
+          "titel": "Russia ready to provide assistance to Serbia following munitions plant emergency — MFA",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/politics/2234121"
+        },
+        {
+          "titel": "The bodies of 51 people have been recovered, and 27 wounded people have received medical assistance following Saudi airstrikes on a detention facility belonging",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12813",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16SWI2M2wxUmFZZlJZOVh6SWtBNGRrS1FvU1dwbVhXck0tTlkzQmxYSEp4TlRMWUZKNUZIWnFKaTBSZFlhb002OXd1UUpFZkF0cFZ3MTZiUnozMjlOb1FOYk9NSmF2QQ?oc=5"
+        },
+        {
+          "titel": "Massive Explosion at Serbian Military Explosives Plant Injures Hundreds (Videos)",
+          "quelle": "SouthFront (Militär OSINT)",
+          "klasse": "alternativ",
+          "url": "https://southfront.press/massive-explosion-at-serbian-military-explosives-plant-injures-hundreds/"
+        },
+        {
+          "titel": "Massive explosions rocked the Prva Iskra defense plant near Serbia’s capital, Belgrade, overnight. Several people were reportedly injured, and nearby homes were",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/110018"
+        }
+      ],
+      "begriffe": [
+        "assistance",
+        "following",
+        "Land RI",
+        "Land RS",
+        "Land SA",
+        "massive",
+        "explosive",
+        "hundred",
+        "iskra"
+      ],
+      "letzte_stuetze": "2026-12-13",
+      "modell_bestaetigt": "2026-12-13",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-13",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1213-01",
+        "S-1213-02",
+        "S-1213-09"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-13",
+        "grund": "Mainstream berichtet breit (S-1213-02, S-1213-09), GDELT auffällig"
+      }
+    },
+    {
+      "id": "Z-261213-03",
+      "titel": "Zunahme von Drohnenangriffen und Fluchtwellen in mehreren Regionen",
+      "kurz": "Drohnenangriffe und Fluchtwellen in verschiedenen Regionen könnten zu einer regionalen Sicherheitskrise führen.",
+      "angelegt": "2026-12-13",
+      "ausloeser": [
+        "S-1213-03",
+        "S-1213-04"
+      ],
+      "indikatoren": [
+        {
+          "text": "Drohnenangriff auf Yemen",
+          "stand": "offen"
+        },
+        {
+          "text": "Haitianer fliehen aufgrund von Sicherheitsbedenken",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Monate",
+      "widerlegtWenn": "Die Anzahl der Drohnenangriffe sinkt und keine weiteren Fluchtwellen berichtet.",
+      "signale": [
+        "S-1213-03",
+        "S-1213-04"
+      ],
+      "belege": [
+        {
+          "titel": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+        },
+        {
+          "titel": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
+          "quelle": "gCaptain Maritime",
+          "klasse": "fach",
+          "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/"
+        },
+        {
+          "titel": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss"
+        },
+        {
+          "titel": "US’s Haitian churches fall quiet for Christmas as families flee Trump crackdown",
+          "quelle": "The Guardian World",
+          "klasse": "mainstream",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown"
+        }
+      ],
+      "begriffe": [
+        "four",
+        "drone",
+        "Land RO",
+        "Land YM",
+        "haitian",
+        "flee",
+        "Land US"
+      ],
+      "letzte_stuetze": "2026-12-13",
+      "modell_bestaetigt": "2026-12-13",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-13",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1213-03",
+        "S-1213-04"
       ]
     }
   ],
-  "stand": "2026-12-12"
+  "stand": "2026-12-13"
 }

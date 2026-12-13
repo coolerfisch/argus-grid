@@ -1,41 +1,57 @@
 {
-  "ampel_status": "ROT",
-  "ampel_reason_simple": "Regelbasiert: Lage-Index 53/100, 3 Signal(e) 'hoch', 4 'erhöht'.",
-  "daily_executive_summary": "Lage 12.12.2026 (regelbasiert, ohne KI): Lage-Index 53/100, Ampel ROT.\nBrennpunkte nach GDELT: Ukraine (154, Faktor 3,67), Russland (135, Faktor 2,62), USA (650, Faktor 1,08), China (58, Faktor 1,99), Israel (163, Faktor 1,52).\nSignale: Ukraine: 154 Konfliktereignisse in 24 h, 3,67-fach über dem 7-Tage-Mittel (42,0), z 8,69; Russland: 135 Konfliktereignisse in 24 h, 2,62-fach über dem 7-Tage-Mittel (51,6), z 4,39; Irland: 32 Konfliktereignisse in 24 h, 2,64-fach über dem 7-Tage-Mittel (12,1), z 2,91; China: 58 Konfliktereignisse in 24 h, 1,99-fach über dem 7-Tage-Mittel (29,1), z 3,22.\n\nRegelbasierter Überblick (ohne KI) vom 12.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. US Senate passes stopgap bill to avert weekend government shutdown - Reuters – 2 Quellen.\n2. My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you. – 2 Quellen.\n3. Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title – 2 Quellen.\n4. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires – 2 Quellen.\n5. CISA Adds Four Known Exploited Vulnerabilities to Catalog – 1 Quellen.",
-  "daily_executive_summary_simple": "Lage 12.12.2026 (regelbasiert, ohne KI): Lage-Index 53/100, Ampel ROT.\nBrennpunkte nach GDELT: Ukraine (154, Faktor 3,67), Russland (135, Faktor 2,62), USA (650, Faktor 1,08), China (58, Faktor 1,99), Israel (163, Faktor 1,52).\nSignale: Ukraine: 154 Konfliktereignisse in 24 h, 3,67-fach über dem 7-Tage-Mittel (42,0), z 8,69; Russland: 135 Konfliktereignisse in 24 h, 2,62-fach über dem 7-Tage-Mittel (51,6), z 4,39; Irland: 32 Konfliktereignisse in 24 h, 2,64-fach über dem 7-Tage-Mittel (12,1), z 2,91; China: 58 Konfliktereignisse in 24 h, 1,99-fach über dem 7-Tage-Mittel (29,1), z 3,22.\n\nRegelbasierter Überblick (ohne KI) vom 12.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. US Senate passes stopgap bill to avert weekend government shutdown - Reuters – 2 Quellen.\n2. My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you. – 2 Quellen.\n3. Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title – 2 Quellen.\n4. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires – 2 Quellen.\n5. CISA Adds Four Known Exploited Vulnerabilities to Catalog – 1 Quellen.",
+  "ampel_status": "GRÜN",
+  "ampel_reason_simple": "Regelbasiert: Lage-Index 32/100, 0 Signal(e) 'hoch', 1 'erhöht'.",
+  "daily_executive_summary": "Lage 13.12.2026 (regelbasiert, ohne KI): Lage-Index 32/100, Ampel GRÜN.\nBrennpunkte nach GDELT: USA (414, Faktor 0,69), Somalia (25, Faktor 2,13), Indien (83, Faktor 1,02), Israel (95, Faktor 0,79), Philippinen (20, Faktor 1,44).\nSignale: Brent 84,77 USD, 1 Tag -6,0 %, 5 Tage -7,5 %.\n\nRegelbasierter Überblick (ohne KI) vom 13.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. 🇷🇸 Here's what we know so far about the massive explosions at Serbia's Prva Iskra explosives factory in Barič, near Belgrade: A series of powerful explosions rocked the industrial complex overnight, causing extensive destruction, damaging homes across the - X – 2 Quellen.\n2. Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds – 2 Quellen.\n3. ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole? – 2 Quellen.\n4. Russia's Defense Ministry says air defense systems shot down 892 Ukrainian drones over Russian regions overnight. – 2 Quellen.\n5. CISA Adds Four Known Exploited Vulnerabilities to Catalog – 1 Quellen.",
+  "daily_executive_summary_simple": "Lage 13.12.2026 (regelbasiert, ohne KI): Lage-Index 32/100, Ampel GRÜN.\nBrennpunkte nach GDELT: USA (414, Faktor 0,69), Somalia (25, Faktor 2,13), Indien (83, Faktor 1,02), Israel (95, Faktor 0,79), Philippinen (20, Faktor 1,44).\nSignale: Brent 84,77 USD, 1 Tag -6,0 %, 5 Tage -7,5 %.\n\nRegelbasierter Überblick (ohne KI) vom 13.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. 🇷🇸 Here's what we know so far about the massive explosions at Serbia's Prva Iskra explosives factory in Barič, near Belgrade: A series of powerful explosions rocked the industrial complex overnight, causing extensive destruction, damaging homes across the - X – 2 Quellen.\n2. Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds – 2 Quellen.\n3. ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole? – 2 Quellen.\n4. Russia's Defense Ministry says air defense systems shot down 892 Ukrainian drones over Russian regions overnight. – 2 Quellen.\n5. CISA Adds Four Known Exploited Vulnerabilities to Catalog – 1 Quellen.",
   "key_takeaways": [
-    "US Senate passes stopgap bill to avert weekend government shutdown - Reuters (2 Quellen: Financial Times, Reuters World (Google Search Feed))",
-    "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you. (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title (2 Quellen: The Globe and Mail (Kanada), Fox News Latest)",
-    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (2 Quellen: BBC World News, Al Jazeera)",
+    "🇷🇸 Here's what we know so far about the massive explosions at Serbia's Prva Iskra explosives factory in Barič, near Belgrade: A series of powerful explosions rocked the industrial complex overnight, causing extensive destruction, damaging homes across the - X (2 Quellen: BBC World News, X / Twitter OSINT Live)",
+    "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds (2 Quellen: New York Times World, Balkan Insight (BIRN))",
+    "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Russia's Defense Ministry says air defense systems shot down 892 Ukrainian drones over Russian regions overnight. (2 Quellen: The Cradle, Telegram: @wartranslated)",
     "CISA Adds Four Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)"
   ],
   "simple_key_takeaways": [
-    "US Senate passes stopgap bill to avert weekend government shutdown - Reuters (2 Quellen: Financial Times, Reuters World (Google Search Feed))",
-    "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you. (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title (2 Quellen: The Globe and Mail (Kanada), Fox News Latest)",
-    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires (2 Quellen: BBC World News, Al Jazeera)",
+    "🇷🇸 Here's what we know so far about the massive explosions at Serbia's Prva Iskra explosives factory in Barič, near Belgrade: A series of powerful explosions rocked the industrial complex overnight, causing extensive destruction, damaging homes across the - X (2 Quellen: BBC World News, X / Twitter OSINT Live)",
+    "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds (2 Quellen: New York Times World, Balkan Insight (BIRN))",
+    "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Russia's Defense Ministry says air defense systems shot down 892 Ukrainian drones over Russian regions overnight. (2 Quellen: The Cradle, Telegram: @wartranslated)",
     "CISA Adds Four Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)"
   ],
   "top5": [
     {
-      "title": "US Senate passes stopgap bill to avert weekend government shutdown - Reuters",
+      "title": "🇷🇸 Here's what we know so far about the massive explosions at Serbia's Prva Iskra explosives factory in Barič, near Belgrade: A series of powerful explosions rocked the industrial complex overnight, causing extensive destruction, damaging homes across the - X",
       "source_count": 2,
-      "article_count": 2,
+      "article_count": 3,
       "sources": [
-        "Financial Times",
-        "Reuters World (Google Search Feed)"
+        "BBC World News",
+        "X / Twitter OSINT Live"
       ],
       "categories": [
-        "UK/Finanzen",
-        "Agentur"
+        "UK/Medien",
+        "OSINT / X"
       ],
-      "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
       "methode": "regelbasiert, ohne KI",
       "rank": 1
     },
     {
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "New York Times World",
+        "Balkan Insight (BIRN)"
+      ],
+      "categories": [
+        "US/Presse",
+        "Balkan/OSINT"
+      ],
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 2
+    },
+    {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -46,39 +62,23 @@
         "US/Finanzen",
         "Bond Stress"
       ],
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 2
-    },
-    {
-      "title": "Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "The Globe and Mail (Kanada)",
-        "Fox News Latest"
-      ],
-      "categories": [
-        "CA/Presse",
-        "US/Politik"
-      ],
-      "link": "https://www.theglobeandmail.com/world/article-joshua-outpoints-fury-to-become-three-time-heavyweight-champion/",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "methode": "regelbasiert, ohne KI",
       "rank": 3
     },
     {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "title": "Russia's Defense Ministry says air defense systems shot down 892 Ukrainian drones over Russian regions overnight.",
       "source_count": 2,
       "article_count": 2,
       "sources": [
-        "BBC World News",
-        "Al Jazeera"
+        "The Cradle",
+        "Telegram: @wartranslated"
       ],
       "categories": [
-        "UK/Medien",
-        "BRICS / Arabisch"
+        "Alternative",
+        "OSINT/Militär"
       ],
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "link": "https://thecradle.co/articles-id/41567",
       "methode": "regelbasiert, ohne KI",
       "rank": 4
     },
@@ -99,23 +99,72 @@
   ],
   "synthesis_method": "regelbasiert, ohne KI (lage.py + Top 5 der Schlagzeilen)",
   "market_regime": "angespannt (regelbasiert: VIX 23,2)",
-  "top_risk": "Ukraine: 154 Konfliktereignisse in 24 h, 3,67-fach über dem 7-Tage-Mittel (42,0), z 8,69",
+  "top_risk": "Brent 84,77 USD, 1 Tag -6,0 %, 5 Tage -7,5 %",
   "game_theory_analysis": "Keine Spieltheorie-Debatte: Der Überblick ist regelbasiert, ohne KI.",
   "predictive_horizon": {
     "base_case_probability_pct": null,
     "base_case_summary": "keine Prognose (regelbasiert, ohne KI).",
     "leading_indicators_to_watch": [
-      "Ukraine: 154 Konfliktereignisse in 24 h, 3,67-fach über dem 7-Tage-Mittel (42,0), z 8,69",
-      "Russland: 135 Konfliktereignisse in 24 h, 2,62-fach über dem 7-Tage-Mittel (51,6), z 4,39",
-      "China: 58 Konfliktereignisse in 24 h, 1,99-fach über dem 7-Tage-Mittel (29,1), z 3,22",
-      "Kanada: 43 Konfliktereignisse in 24 h, 1,50-fach über dem 7-Tage-Mittel (28,7), z 1,96",
-      "Irland: 32 Konfliktereignisse in 24 h, 2,64-fach über dem 7-Tage-Mittel (12,1), z 2,91",
-      "Irland: Ton -7,76 gegenüber -3,22 im 7-Tage-Mittel",
-      "Brent 82,74 USD, 1 Tag -8,2 %, 5 Tage -9,7 %"
+      "Brent 84,77 USD, 1 Tag -6,0 %, 5 Tage -7,5 %"
     ],
     "horizon_list": []
   },
   "conflict_hotspots": [
+    {
+      "name": "USA",
+      "region": "USA",
+      "lat": 39.283,
+      "lon": -87.906,
+      "lng": -87.906,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "414 Konfliktereignisse in 24 h (7-Tage-Mittel 600,1, Faktor 0,69, z -1,46)",
+      "impact": "GDELT, regelbasiert; Ton -5,91 gegenüber -5,37"
+    },
+    {
+      "name": "Somalia",
+      "region": "Somalia",
+      "lat": 3.114,
+      "lon": 43.65,
+      "lng": 43.65,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "25 Konfliktereignisse in 24 h (7-Tage-Mittel 11,7, Faktor 2,13, z 1,90)",
+      "impact": "GDELT, regelbasiert; Ton -6,24 gegenüber -6,68"
+    },
+    {
+      "name": "Indien",
+      "region": "Indien",
+      "lat": 23.5,
+      "lon": 77.583,
+      "lng": 77.583,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "83 Konfliktereignisse in 24 h (7-Tage-Mittel 81,7, Faktor 1,02, z 0,10)",
+      "impact": "GDELT, regelbasiert; Ton -5,06 gegenüber -4,93"
+    },
+    {
+      "name": "Israel",
+      "region": "Israel",
+      "lat": 31.5,
+      "lon": 34.75,
+      "lng": 34.75,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "95 Konfliktereignisse in 24 h (7-Tage-Mittel 121,0, Faktor 0,79, z -0,62)",
+      "impact": "GDELT, regelbasiert; Ton -5,97 gegenüber -5,36"
+    },
+    {
+      "name": "Philippinen",
+      "region": "Philippinen",
+      "lat": 14.604,
+      "lon": 120.982,
+      "lng": 120.982,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "20 Konfliktereignisse in 24 h (7-Tage-Mittel 13,9, Faktor 1,44, z 1,00)",
+      "impact": "GDELT, regelbasiert; Ton -5,97 gegenüber -5,85"
+    },
     {
       "name": "Ukraine",
       "region": "Ukraine",
@@ -123,184 +172,96 @@
       "lon": 30.517,
       "lng": 30.517,
       "type": "conflict",
-      "intensity": "ROT",
-      "description": "154 Konfliktereignisse in 24 h (7-Tage-Mittel 42,0, Faktor 3,67, z 8,69)",
-      "impact": "GDELT, regelbasiert; Ton -6,61 gegenüber -5,24"
-    },
-    {
-      "name": "Russland",
-      "region": "Russland",
-      "lat": 55.752,
-      "lon": 37.616,
-      "lng": 37.616,
-      "type": "conflict",
-      "intensity": "ROT",
-      "description": "135 Konfliktereignisse in 24 h (7-Tage-Mittel 51,6, Faktor 2,62, z 4,39)",
-      "impact": "GDELT, regelbasiert; Ton -6,24 gegenüber -5,15"
-    },
-    {
-      "name": "USA",
-      "region": "USA",
-      "lat": 39.828,
-      "lon": -87.65,
-      "lng": -87.65,
-      "type": "conflict",
       "intensity": "GRAU",
-      "description": "650 Konfliktereignisse in 24 h (7-Tage-Mittel 600,4, Faktor 1,08, z 0,39)",
-      "impact": "GDELT, regelbasiert; Ton -5,54 gegenüber -5,38"
-    },
-    {
-      "name": "China",
-      "region": "China",
-      "lat": 35.0,
-      "lon": 105.0,
-      "lng": 105.0,
-      "type": "conflict",
-      "intensity": "GELB",
-      "description": "58 Konfliktereignisse in 24 h (7-Tage-Mittel 29,1, Faktor 1,99, z 3,22)",
-      "impact": "GDELT, regelbasiert; Ton -3,50 gegenüber -4,41"
-    },
-    {
-      "name": "Israel",
-      "region": "Israel",
-      "lat": 31.417,
-      "lon": 34.333,
-      "lng": 34.333,
-      "type": "conflict",
-      "intensity": "GRAU",
-      "description": "163 Konfliktereignisse in 24 h (7-Tage-Mittel 107,0, Faktor 1,52, z 1,34)",
-      "impact": "GDELT, regelbasiert; Ton -4,55 gegenüber -5,43"
-    },
-    {
-      "name": "Vereinigtes Königreich",
-      "region": "Vereinigtes Königreich",
-      "lat": 51.6,
-      "lon": -0.45,
-      "lng": -0.45,
-      "type": "conflict",
-      "intensity": "GRAU",
-      "description": "105 Konfliktereignisse in 24 h (7-Tage-Mittel 72,0, Faktor 1,46, z 1,76)",
-      "impact": "GDELT, regelbasiert; Ton -3,68 gegenüber -4,07"
-    },
-    {
-      "name": "Irland",
-      "region": "Irland",
-      "lat": 53.333,
-      "lon": -6.396,
-      "lng": -6.396,
-      "type": "conflict",
-      "intensity": "ROT",
-      "description": "32 Konfliktereignisse in 24 h (7-Tage-Mittel 12,1, Faktor 2,64, z 2,91)",
-      "impact": "GDELT, regelbasiert; Ton -7,76 gegenüber -3,22"
+      "description": "51 Konfliktereignisse in 24 h (7-Tage-Mittel 54,0, Faktor 0,94, z -0,07)",
+      "impact": "GDELT, regelbasiert; Ton -5,69 gegenüber -5,74"
     },
     {
       "name": "Kanada",
       "region": "Kanada",
-      "lat": 43.867,
+      "lat": 43.683,
       "lon": -79.417,
       "lng": -79.417,
       "type": "conflict",
-      "intensity": "GELB",
-      "description": "43 Konfliktereignisse in 24 h (7-Tage-Mittel 28,7, Faktor 1,50, z 1,96)",
-      "impact": "GDELT, regelbasiert; Ton -5,20 gegenüber -4,07"
+      "intensity": "GRAU",
+      "description": "32 Konfliktereignisse in 24 h (7-Tage-Mittel 30,4, Faktor 1,05, z 0,18)",
+      "impact": "GDELT, regelbasiert; Ton -5,68 gegenüber -4,26"
     },
     {
-      "name": "Flug 30534",
+      "name": "Vereinigtes Königreich",
+      "region": "Vereinigtes Königreich",
+      "lat": 53.5,
+      "lon": -2.217,
+      "lng": -2.217,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "44 Konfliktereignisse in 24 h (7-Tage-Mittel 76,3, Faktor 0,58, z -1,46)",
+      "impact": "GDELT, regelbasiert; Ton -5,34 gegenüber -3,92"
+    },
+    {
+      "name": "Flug RCH434",
       "region": "Schwarzes Meer / Osteuropa",
-      "lat": 54.249,
-      "lon": 40.61,
-      "lng": 40.61,
+      "lat": 42.7,
+      "lon": 23.959,
+      "lng": 23.959,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: 30534 | Typ: A148 | Höhe: 31025 ft",
+      "description": "Callsign: RCH434 | Typ: C17 | Höhe: 29000 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug AUH02",
+      "name": "Flug RCH162",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.035,
-      "lon": 53.803,
-      "lng": 53.803,
+      "lat": 30.84,
+      "lon": 35.81,
+      "lng": 35.81,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: AUH02 | Typ: B773 | Höhe: 24075 ft",
+      "description": "Callsign: RCH162 | Typ: C17 | Höhe: 27925 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Militärflug B762",
+      "name": "Flug ZAM37",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.191,
-      "lon": 55.58,
-      "lng": 55.58,
+      "lat": 25.246,
+      "lon": 51.041,
+      "lng": 51.041,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: unbekannt | Typ: B762 | Höhe: 27500 ft",
+      "description": "Callsign: ZAM37 | Typ: PC21 | Höhe: 8775 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug @@@@@@@@",
-      "region": "Koreanische Halbinsel / Japan",
-      "lat": 37.359,
-      "lon": 126.631,
-      "lng": 126.631,
+      "name": "Flug SUHL102",
+      "region": "Naher Osten / Rotes Meer / Golf",
+      "lat": 24.276,
+      "lon": 55.087,
+      "lng": 55.087,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: @@@@@@@@ | Typ: GLEX | Höhe: 38000 ft",
+      "description": "Callsign: SUHL102 | Typ: C17 | Höhe: 1850 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug RMAF211",
+      "name": "Flug 3H3333MX",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 34.123,
-      "lon": 129.569,
-      "lng": 129.569,
+      "lat": 35.919,
+      "lon": 139.869,
+      "lng": 139.869,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: RMAF211 | Typ: C130 | Höhe: 22000 ft",
+      "description": "Callsign: 3H3333MX | Typ: P1 | Höhe: 1100 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug MAGIC17",
+      "name": "Militärflug P1",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 35.061,
-      "lon": 132.649,
-      "lng": 132.649,
+      "lat": 35.838,
+      "lon": 140.009,
+      "lng": 140.009,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: MAGIC17 | Typ: BE20 | Höhe: 22000 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug KANTO81",
-      "region": "Koreanische Halbinsel / Japan",
-      "lat": 36.007,
-      "lon": 139.31,
-      "lng": 139.31,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: KANTO81 | Typ: C30J | Höhe: 3725 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug N138UA",
-      "region": "Koreanische Halbinsel / Japan",
-      "lat": 35.752,
-      "lon": 139.348,
-      "lng": 139.348,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: N138UA | Typ: DA40 | Höhe: 325 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug JPANG01",
-      "region": "Koreanische Halbinsel / Japan",
-      "lat": 39.108,
-      "lon": 141.035,
-      "lng": 141.035,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: JPANG01 | Typ: B77W | Höhe: 34000 ft",
+      "description": "Callsign: unbekannt | Typ: P1 | Höhe: 1100 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     }
   ],
@@ -317,7 +278,7 @@
   },
   "lage": {
     "methode": "regelbasiert, ohne KI (lage.py)",
-    "stand_utc": "2026-12-12T04:44:56.280999+00:00",
+    "stand_utc": "2026-12-13T04:45:45.362319+00:00",
     "regeln": {
       "konflikt_hoch": "Land mit ≥ 30 Konfliktereignissen (CAMEO 18–20) in den letzten 24 h, mindestens 2,0-fach über dem 7-Tage-Mittel und z ≥ 2,0",
       "konflikt_erhoeht": "Land mit ≥ 30 Konfliktereignissen, mindestens 1,5-fach über dem 7-Tage-Mittel und z ≥ 1,5",
@@ -332,7 +293,7 @@
     "gdelt": {
       "status": "OK",
       "stichprobe": "24 von 96 Viertelstunden-Exporten je Tag (jeweils zur vollen Stunde), Werte auf diese Stichprobe bezogen",
-      "zeitraum_ende_utc": "2026-12-12T04:00:00+00:00",
+      "zeitraum_ende_utc": "2026-12-13T04:00:00+00:00",
       "dateien_je_tag": [
         24,
         24,
@@ -343,572 +304,522 @@
         24,
         24
       ],
-      "ereignisse_24h_gesamt": 27788,
-      "konfliktanteil_24h_pct": 7.46,
-      "konfliktanteil_7t_pct": 7.13,
-      "konfliktanteil_z": 0.28,
+      "ereignisse_24h_gesamt": 15525,
+      "konfliktanteil_24h_pct": 7.77,
+      "konfliktanteil_7t_pct": 7.28,
+      "konfliktanteil_z": 0.42,
       "laender": [
         {
           "code": "US",
           "land": "USA",
-          "ereignisse_24h": 650,
-          "mittel_7t": 600.4,
-          "faktor": 1.08,
-          "z": 0.39,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.54,
-          "ton_7t": -5.38,
-          "goldstein_24h": -9.81,
-          "lat": 39.828,
-          "lon": -87.65
+          "ereignisse_24h": 414,
+          "mittel_7t": 600.1,
+          "faktor": 0.69,
+          "z": -1.46,
+          "massengewalt_24h": 3,
+          "ton_24h": -5.91,
+          "ton_7t": -5.37,
+          "goldstein_24h": -9.86,
+          "lat": 39.283,
+          "lon": -87.906
         },
         {
           "code": "IS",
           "land": "Israel",
-          "ereignisse_24h": 163,
-          "mittel_7t": 107.0,
-          "faktor": 1.52,
-          "z": 1.34,
-          "massengewalt_24h": 2,
-          "ton_24h": -4.55,
-          "ton_7t": -5.43,
-          "goldstein_24h": -9.88,
-          "lat": 31.417,
-          "lon": 34.333
-        },
-        {
-          "code": "UP",
-          "land": "Ukraine",
-          "ereignisse_24h": 154,
-          "mittel_7t": 42.0,
-          "faktor": 3.67,
-          "z": 8.69,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.61,
-          "ton_7t": -5.24,
-          "goldstein_24h": -9.88,
-          "lat": 50.433,
-          "lon": 30.517
-        },
-        {
-          "code": "RS",
-          "land": "Russland",
-          "ereignisse_24h": 135,
-          "mittel_7t": 51.6,
-          "faktor": 2.62,
-          "z": 4.39,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.24,
-          "ton_7t": -5.15,
-          "goldstein_24h": -9.91,
-          "lat": 55.752,
-          "lon": 37.616
-        },
-        {
-          "code": "UK",
-          "land": "Vereinigtes Königreich",
-          "ereignisse_24h": 105,
-          "mittel_7t": 72.0,
-          "faktor": 1.46,
-          "z": 1.76,
-          "massengewalt_24h": 0,
-          "ton_24h": -3.68,
-          "ton_7t": -4.07,
-          "goldstein_24h": -9.71,
-          "lat": 51.6,
-          "lon": -0.45
+          "ereignisse_24h": 95,
+          "mittel_7t": 121.0,
+          "faktor": 0.79,
+          "z": -0.62,
+          "massengewalt_24h": 1,
+          "ton_24h": -5.97,
+          "ton_7t": -5.36,
+          "goldstein_24h": -9.79,
+          "lat": 31.5,
+          "lon": 34.75
         },
         {
           "code": "IN",
           "land": "Indien",
           "ereignisse_24h": 83,
-          "mittel_7t": 79.0,
-          "faktor": 1.05,
-          "z": 0.28,
-          "massengewalt_24h": 4,
-          "ton_24h": -4.94,
-          "ton_7t": -5.15,
-          "goldstein_24h": -9.78,
-          "lat": 22.717,
-          "lon": 77.217
+          "mittel_7t": 81.7,
+          "faktor": 1.02,
+          "z": 0.1,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.06,
+          "ton_7t": -4.93,
+          "goldstein_24h": -9.65,
+          "lat": 23.5,
+          "lon": 77.583
         },
         {
-          "code": "IR",
-          "land": "Iran",
-          "ereignisse_24h": 61,
-          "mittel_7t": 45.3,
-          "faktor": 1.35,
-          "z": 1.45,
+          "code": "UP",
+          "land": "Ukraine",
+          "ereignisse_24h": 51,
+          "mittel_7t": 54.0,
+          "faktor": 0.94,
+          "z": -0.07,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.69,
+          "ton_7t": -5.74,
+          "goldstein_24h": -9.91,
+          "lat": 50.433,
+          "lon": 30.517
+        },
+        {
+          "code": "UK",
+          "land": "Vereinigtes Königreich",
+          "ereignisse_24h": 44,
+          "mittel_7t": 76.3,
+          "faktor": 0.58,
+          "z": -1.46,
           "massengewalt_24h": 0,
           "ton_24h": -5.34,
           "ton_7t": -3.92,
-          "goldstein_24h": -9.8,
-          "lat": 32.0,
-          "lon": 53.0
+          "goldstein_24h": -9.78,
+          "lat": 53.5,
+          "lon": -2.217
+        },
+        {
+          "code": "RS",
+          "land": "Russland",
+          "ereignisse_24h": 44,
+          "mittel_7t": 59.1,
+          "faktor": 0.74,
+          "z": -0.44,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.03,
+          "ton_7t": -5.39,
+          "goldstein_24h": -9.81,
+          "lat": 56.241,
+          "lon": 43.455
         },
         {
           "code": "CH",
           "land": "China",
-          "ereignisse_24h": 58,
-          "mittel_7t": 29.1,
-          "faktor": 1.99,
-          "z": 3.22,
+          "ereignisse_24h": 34,
+          "mittel_7t": 36.0,
+          "faktor": 0.94,
+          "z": -0.2,
           "massengewalt_24h": 0,
-          "ton_24h": -3.5,
-          "ton_7t": -4.41,
+          "ton_24h": -5.63,
+          "ton_7t": -4.25,
           "goldstein_24h": -9.84,
           "lat": 35.0,
           "lon": 105.0
         },
         {
-          "code": "AS",
-          "land": "Australien",
-          "ereignisse_24h": 55,
-          "mittel_7t": 50.3,
-          "faktor": 1.09,
-          "z": 0.26,
+          "code": "PK",
+          "land": "Pakistan",
+          "ereignisse_24h": 33,
+          "mittel_7t": 85.4,
+          "faktor": 0.39,
+          "z": -1.11,
           "massengewalt_24h": 0,
-          "ton_24h": -3.42,
-          "ton_7t": -4.49,
-          "goldstein_24h": -9.88,
-          "lat": -33.818,
-          "lon": 151.112
-        },
-        {
-          "code": "NI",
-          "land": "Nigeria",
-          "ereignisse_24h": 44,
-          "mittel_7t": 66.1,
-          "faktor": 0.67,
-          "z": -0.68,
-          "massengewalt_24h": 1,
-          "ton_24h": -7.13,
-          "ton_7t": -5.87,
-          "goldstein_24h": -9.78,
-          "lat": 8.433,
-          "lon": 6.75
+          "ton_24h": -5.77,
+          "ton_7t": -6.38,
+          "goldstein_24h": -9.73,
+          "lat": 30.0,
+          "lon": 70.0
         },
         {
           "code": "CA",
           "land": "Kanada",
-          "ereignisse_24h": 43,
-          "mittel_7t": 28.7,
-          "faktor": 1.5,
-          "z": 1.96,
+          "ereignisse_24h": 32,
+          "mittel_7t": 30.4,
+          "faktor": 1.05,
+          "z": 0.18,
           "massengewalt_24h": 0,
-          "ton_24h": -5.2,
-          "ton_7t": -4.07,
-          "goldstein_24h": -9.79,
-          "lat": 43.867,
+          "ton_24h": -5.68,
+          "ton_7t": -4.26,
+          "goldstein_24h": -9.5,
+          "lat": 43.683,
           "lon": -79.417
         },
         {
-          "code": "PK",
-          "land": "Pakistan",
-          "ereignisse_24h": 34,
-          "mittel_7t": 83.6,
-          "faktor": 0.41,
-          "z": -1.01,
+          "code": "AS",
+          "land": "Australien",
+          "ereignisse_24h": 25,
+          "mittel_7t": 50.6,
+          "faktor": 0.49,
+          "z": -1.43,
           "massengewalt_24h": 0,
-          "ton_24h": -4.49,
-          "ton_7t": -6.43,
-          "goldstein_24h": -9.87,
-          "lat": 28.976,
-          "lon": 65.644
-        },
-        {
-          "code": "SA",
-          "land": "Saudi-Arabien",
-          "ereignisse_24h": 32,
-          "mittel_7t": 24.6,
-          "faktor": 1.3,
-          "z": 0.57,
-          "massengewalt_24h": 0,
-          "ton_24h": -4.38,
-          "ton_7t": -4.93,
-          "goldstein_24h": -9.94,
-          "lat": 24.641,
-          "lon": 45.0
-        },
-        {
-          "code": "EI",
-          "land": "Irland",
-          "ereignisse_24h": 32,
-          "mittel_7t": 12.1,
-          "faktor": 2.64,
-          "z": 2.91,
-          "massengewalt_24h": 0,
-          "ton_24h": -7.76,
-          "ton_7t": -3.22,
-          "goldstein_24h": -9.66,
-          "lat": 53.333,
-          "lon": -6.396
-        },
-        {
-          "code": "YM",
-          "land": "Jemen",
-          "ereignisse_24h": 27,
-          "mittel_7t": 12.4,
-          "faktor": 2.17,
-          "z": 2.54,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.25,
-          "ton_7t": -5.28,
-          "goldstein_24h": -9.93,
-          "lat": 15.355,
-          "lon": 44.207
-        },
-        {
-          "code": "LE",
-          "land": "Libanon",
-          "ereignisse_24h": 24,
-          "mittel_7t": 13.7,
-          "faktor": 1.75,
-          "z": 1.35,
-          "massengewalt_24h": 0,
-          "ton_24h": -3.36,
-          "ton_7t": -5.96,
-          "goldstein_24h": -9.98,
-          "lat": 33.833,
-          "lon": 35.8
-        },
-        {
-          "code": "MX",
-          "land": "Mexiko",
-          "ereignisse_24h": 21,
-          "mittel_7t": 8.4,
-          "faktor": 2.49,
-          "z": 1.97,
-          "massengewalt_24h": 0,
-          "ton_24h": -2.43,
-          "ton_7t": -6.32,
-          "goldstein_24h": -9.76,
-          "lat": 19.434,
-          "lon": -99.139
-        },
-        {
-          "code": "ET",
-          "land": "Äthiopien",
-          "ereignisse_24h": 19,
-          "mittel_7t": 2.7,
-          "faktor": 7.0,
-          "z": 7.04,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.59,
-          "ton_7t": -2.79,
-          "goldstein_24h": -9.79,
-          "lat": 12.418,
-          "lon": 39.5
-        },
-        {
-          "code": "WE",
-          "land": "Westjordanland",
-          "ereignisse_24h": 19,
-          "mittel_7t": 11.6,
-          "faktor": 1.64,
-          "z": 1.6,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.74,
-          "ton_7t": -5.15,
-          "goldstein_24h": -9.89,
-          "lat": 31.903,
-          "lon": 35.25
+          "ton_24h": -2.03,
+          "ton_7t": -4.55,
+          "goldstein_24h": -9.96,
+          "lat": -33.883,
+          "lon": 150.081
         },
         {
           "code": "SO",
           "land": "Somalia",
-          "ereignisse_24h": 17,
-          "mittel_7t": 9.4,
-          "faktor": 1.8,
-          "z": 1.01,
+          "ereignisse_24h": 25,
+          "mittel_7t": 11.7,
+          "faktor": 2.13,
+          "z": 1.9,
           "massengewalt_24h": 0,
-          "ton_24h": -4.48,
-          "ton_7t": -7.21,
-          "goldstein_24h": -9.88,
+          "ton_24h": -6.24,
+          "ton_7t": -6.68,
+          "goldstein_24h": -9.9,
           "lat": 3.114,
           "lon": 43.65
         },
         {
-          "code": "SF",
-          "land": "Südafrika",
-          "ereignisse_24h": 17,
-          "mittel_7t": 26.3,
-          "faktor": 0.65,
-          "z": -0.72,
+          "code": "SA",
+          "land": "Saudi-Arabien",
+          "ereignisse_24h": 21,
+          "mittel_7t": 25.7,
+          "faktor": 0.82,
+          "z": -0.35,
           "massengewalt_24h": 0,
-          "ton_24h": -6.01,
-          "ton_7t": -6.17,
-          "goldstein_24h": -9.91,
-          "lat": -29.85,
-          "lon": 30.393
+          "ton_24h": -4.66,
+          "ton_7t": -5.07,
+          "goldstein_24h": -9.98,
+          "lat": 24.641,
+          "lon": 46.773
         },
         {
-          "code": "FR",
-          "land": "Frankreich",
-          "ereignisse_24h": 14,
-          "mittel_7t": 13.1,
-          "faktor": 1.07,
-          "z": 0.24,
+          "code": "RP",
+          "land": "Philippinen",
+          "ereignisse_24h": 20,
+          "mittel_7t": 13.9,
+          "faktor": 1.44,
+          "z": 1.0,
           "massengewalt_24h": 0,
-          "ton_24h": -2.67,
-          "ton_7t": -4.03,
-          "goldstein_24h": -9.86,
-          "lat": 46.0,
-          "lon": 2.0
+          "ton_24h": -5.97,
+          "ton_7t": -5.85,
+          "goldstein_24h": -9.95,
+          "lat": 14.604,
+          "lon": 120.982
         },
         {
-          "code": "CO",
-          "land": "Kolumbien",
-          "ereignisse_24h": 11,
-          "mittel_7t": 8.1,
-          "faktor": 1.35,
-          "z": 0.29,
+          "code": "YM",
+          "land": "Jemen",
+          "ereignisse_24h": 18,
+          "mittel_7t": 14.3,
+          "faktor": 1.26,
+          "z": 0.48,
           "massengewalt_24h": 0,
-          "ton_24h": -7.22,
-          "ton_7t": -7.65,
-          "goldstein_24h": -9.82,
-          "lat": 1.469,
-          "lon": -77.417
+          "ton_24h": -8.0,
+          "ton_7t": -5.42,
+          "goldstein_24h": -9.97,
+          "lat": 15.355,
+          "lon": 44.98
         },
         {
           "code": "SY",
           "land": "Syrien",
-          "ereignisse_24h": 10,
-          "mittel_7t": 13.0,
-          "faktor": 0.77,
-          "z": -0.25,
+          "ereignisse_24h": 18,
+          "mittel_7t": 8.9,
+          "faktor": 2.03,
+          "z": 1.7,
           "massengewalt_24h": 0,
-          "ton_24h": -2.61,
-          "ton_7t": -3.96,
-          "goldstein_24h": -9.6,
-          "lat": 35.0,
-          "lon": 38.0
+          "ton_24h": -8.11,
+          "ton_7t": -4.29,
+          "goldstein_24h": -9.33,
+          "lat": 33.5,
+          "lon": 36.3
         },
         {
-          "code": "VE",
-          "land": "Venezuela",
-          "ereignisse_24h": 10,
-          "mittel_7t": 5.9,
-          "faktor": 1.71,
-          "z": 1.3,
+          "code": "IR",
+          "land": "Iran",
+          "ereignisse_24h": 17,
+          "mittel_7t": 48.3,
+          "faktor": 0.35,
+          "z": -2.64,
           "massengewalt_24h": 0,
-          "ton_24h": -6.38,
-          "ton_7t": -4.02,
-          "goldstein_24h": -9.65,
-          "lat": 8.0,
-          "lon": -66.0
+          "ton_24h": -6.2,
+          "ton_7t": -4.28,
+          "goldstein_24h": -9.82,
+          "lat": 32.0,
+          "lon": 53.0
+        },
+        {
+          "code": "WE",
+          "land": "Westjordanland",
+          "ereignisse_24h": 13,
+          "mittel_7t": 12.4,
+          "faktor": 1.05,
+          "z": 0.11,
+          "massengewalt_24h": 0,
+          "ton_24h": -9.31,
+          "ton_7t": -5.81,
+          "goldstein_24h": -9.81,
+          "lat": 32.084,
+          "lon": 35.261
+        },
+        {
+          "code": "SP",
+          "land": "Spanien",
+          "ereignisse_24h": 11,
+          "mittel_7t": 6.3,
+          "faktor": 1.75,
+          "z": 1.71,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.84,
+          "ton_7t": -0.69,
+          "goldstein_24h": -9.82,
+          "lat": 41.383,
+          "lon": -0.819
+        },
+        {
+          "code": "RB",
+          "land": "RB",
+          "ereignisse_24h": 11,
+          "mittel_7t": 0.4,
+          "faktor": null,
+          "z": 10.57,
+          "massengewalt_24h": 0,
+          "ton_24h": -6.93,
+          "ton_7t": -3.73,
+          "goldstein_24h": -9.68,
+          "lat": 44.819,
+          "lon": 20.468
+        },
+        {
+          "code": "JA",
+          "land": "Japan",
+          "ereignisse_24h": 11,
+          "mittel_7t": 16.0,
+          "faktor": 0.69,
+          "z": -0.36,
+          "massengewalt_24h": 0,
+          "ton_24h": -2.9,
+          "ton_7t": -4.07,
+          "goldstein_24h": -9.77,
+          "lat": 35.685,
+          "lon": 139.751
+        },
+        {
+          "code": "BG",
+          "land": "Bangladesch",
+          "ereignisse_24h": 11,
+          "mittel_7t": 11.3,
+          "faktor": 0.97,
+          "z": -0.07,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.78,
+          "ton_7t": -4.17,
+          "goldstein_24h": -9.64,
+          "lat": 23.623,
+          "lon": 90.409
+        },
+        {
+          "code": "RI",
+          "land": "Serbien",
+          "ereignisse_24h": 10,
+          "mittel_7t": 0.4,
+          "faktor": null,
+          "z": 9.57,
+          "massengewalt_24h": 0,
+          "ton_24h": -8.26,
+          "ton_7t": -0.56,
+          "goldstein_24h": -9.85,
+          "lat": 44.0,
+          "lon": 21.0
+        },
+        {
+          "code": "LE",
+          "land": "Libanon",
+          "ereignisse_24h": 10,
+          "mittel_7t": 15.3,
+          "faktor": 0.65,
+          "z": -0.63,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.27,
+          "ton_7t": -5.31,
+          "goldstein_24h": -9.75,
+          "lat": 33.872,
+          "lon": 35.51
+        },
+        {
+          "code": "FR",
+          "land": "Frankreich",
+          "ereignisse_24h": 9,
+          "mittel_7t": 13.4,
+          "faktor": 0.67,
+          "z": -1.21,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.1,
+          "ton_7t": -3.97,
+          "goldstein_24h": -9.89,
+          "lat": 46.0,
+          "lon": 2.0
+        },
+        {
+          "code": "GY",
+          "land": "GY",
+          "ereignisse_24h": 9,
+          "mittel_7t": 0.1,
+          "faktor": null,
+          "z": 8.86,
+          "massengewalt_24h": 0,
+          "ton_24h": -9.93,
+          "ton_7t": -1.04,
+          "goldstein_24h": -9.78,
+          "lat": 6.283,
+          "lon": -57.533
         }
       ],
       "laender_kompakt": {
         "US": {
-          "n": 650,
-          "mittel": 600.4,
-          "z": 0.39
+          "n": 414,
+          "mittel": 600.1,
+          "z": -1.46
         },
         "IS": {
-          "n": 163,
-          "mittel": 107.0,
-          "z": 1.34
-        },
-        "UP": {
-          "n": 154,
-          "mittel": 42.0,
-          "z": 8.69
-        },
-        "RS": {
-          "n": 135,
-          "mittel": 51.6,
-          "z": 4.39
-        },
-        "UK": {
-          "n": 105,
-          "mittel": 72.0,
-          "z": 1.76
+          "n": 95,
+          "mittel": 121.0,
+          "z": -0.62
         },
         "IN": {
           "n": 83,
-          "mittel": 79.0,
-          "z": 0.28
+          "mittel": 81.7,
+          "z": 0.1
         },
-        "IR": {
-          "n": 61,
-          "mittel": 45.3,
-          "z": 1.45
+        "UP": {
+          "n": 51,
+          "mittel": 54.0,
+          "z": -0.07
+        },
+        "UK": {
+          "n": 44,
+          "mittel": 76.3,
+          "z": -1.46
+        },
+        "RS": {
+          "n": 44,
+          "mittel": 59.1,
+          "z": -0.44
         },
         "CH": {
-          "n": 58,
-          "mittel": 29.1,
-          "z": 3.22
-        },
-        "AS": {
-          "n": 55,
-          "mittel": 50.3,
-          "z": 0.26
-        },
-        "NI": {
-          "n": 44,
-          "mittel": 66.1,
-          "z": -0.68
-        },
-        "CA": {
-          "n": 43,
-          "mittel": 28.7,
-          "z": 1.96
+          "n": 34,
+          "mittel": 36.0,
+          "z": -0.2
         },
         "PK": {
-          "n": 34,
-          "mittel": 83.6,
-          "z": -1.01
+          "n": 33,
+          "mittel": 85.4,
+          "z": -1.11
         },
-        "SA": {
+        "CA": {
           "n": 32,
-          "mittel": 24.6,
-          "z": 0.57
+          "mittel": 30.4,
+          "z": 0.18
         },
-        "EI": {
-          "n": 32,
-          "mittel": 12.1,
-          "z": 2.91
-        },
-        "YM": {
-          "n": 27,
-          "mittel": 12.4,
-          "z": 2.54
-        },
-        "LE": {
-          "n": 24,
-          "mittel": 13.7,
-          "z": 1.35
-        },
-        "MX": {
-          "n": 21,
-          "mittel": 8.4,
-          "z": 1.97
-        },
-        "ET": {
-          "n": 19,
-          "mittel": 2.7,
-          "z": 7.04
-        },
-        "WE": {
-          "n": 19,
-          "mittel": 11.6,
-          "z": 1.6
+        "AS": {
+          "n": 25,
+          "mittel": 50.6,
+          "z": -1.43
         },
         "SO": {
-          "n": 17,
-          "mittel": 9.4,
-          "z": 1.01
+          "n": 25,
+          "mittel": 11.7,
+          "z": 1.9
         },
-        "SF": {
-          "n": 17,
-          "mittel": 26.3,
-          "z": -0.72
+        "SA": {
+          "n": 21,
+          "mittel": 25.7,
+          "z": -0.35
         },
-        "FR": {
-          "n": 14,
-          "mittel": 13.1,
-          "z": 0.24
+        "RP": {
+          "n": 20,
+          "mittel": 13.9,
+          "z": 1.0
         },
-        "CO": {
-          "n": 11,
-          "mittel": 8.1,
-          "z": 0.29
+        "YM": {
+          "n": 18,
+          "mittel": 14.3,
+          "z": 0.48
         },
         "SY": {
-          "n": 10,
-          "mittel": 13.0,
-          "z": -0.25
+          "n": 18,
+          "mittel": 8.9,
+          "z": 1.7
         },
-        "VE": {
-          "n": 10,
-          "mittel": 5.9,
-          "z": 1.3
+        "IR": {
+          "n": 17,
+          "mittel": 48.3,
+          "z": -2.64
         },
-        "GH": {
-          "n": 10,
-          "mittel": 6.4,
-          "z": 1.02
+        "WE": {
+          "n": 13,
+          "mittel": 12.4,
+          "z": 0.11
         },
-        "CU": {
-          "n": 9,
-          "mittel": 6.4,
-          "z": 0.55
+        "SP": {
+          "n": 11,
+          "mittel": 6.3,
+          "z": 1.71
         },
-        "EG": {
-          "n": 9,
-          "mittel": 5.1,
-          "z": 1.01
-        },
-        "TU": {
-          "n": 9,
-          "mittel": 5.6,
-          "z": 0.68
-        },
-        "RO": {
-          "n": 9,
-          "mittel": 2.0,
-          "z": 3.95
-        },
-        "BU": {
-          "n": 8,
-          "mittel": 0.0,
-          "z": 8.0
-        },
-        "KE": {
-          "n": 8,
-          "mittel": 7.1,
-          "z": 0.16
+        "RB": {
+          "n": 11,
+          "mittel": 0.4,
+          "z": 10.57
         },
         "JA": {
-          "n": 7,
-          "mittel": 16.3,
-          "z": -0.68
-        },
-        "KS": {
-          "n": 7,
-          "mittel": 5.1,
-          "z": 0.4
-        },
-        "OD": {
-          "n": 7,
-          "mittel": 2.4,
-          "z": 1.97
+          "n": 11,
+          "mittel": 16.0,
+          "z": -0.36
         },
         "BG": {
+          "n": 11,
+          "mittel": 11.3,
+          "z": -0.07
+        },
+        "RI": {
+          "n": 10,
+          "mittel": 0.4,
+          "z": 9.57
+        },
+        "LE": {
+          "n": 10,
+          "mittel": 15.3,
+          "z": -0.63
+        },
+        "FR": {
+          "n": 9,
+          "mittel": 13.4,
+          "z": -1.21
+        },
+        "GY": {
+          "n": 9,
+          "mittel": 0.1,
+          "z": 8.86
+        },
+        "EI": {
           "n": 7,
           "mittel": 15.0,
-          "z": -0.98
-        },
-        "CE": {
-          "n": 6,
-          "mittel": 3.4,
-          "z": 0.56
-        },
-        "GM": {
-          "n": 6,
-          "mittel": 14.7,
-          "z": -2.27
-        },
-        "CI": {
-          "n": 5,
-          "mittel": 0.9,
-          "z": 3.68
-        },
-        "MY": {
-          "n": 5,
-          "mittel": 2.6,
-          "z": 1.02
+          "z": -0.82
         },
         "AF": {
-          "n": 5,
-          "mittel": 20.1,
-          "z": -1.03
+          "n": 7,
+          "mittel": 19.9,
+          "z": -0.86
         },
-        "WA": {
+        "PM": {
           "n": 5,
-          "mittel": 0.3,
-          "z": 4.71
+          "mittel": 0.4,
+          "z": 4.57
+        },
+        "IZ": {
+          "n": 5,
+          "mittel": 3.1,
+          "z": 0.86
+        },
+        "NI": {
+          "n": 5,
+          "mittel": 64.3,
+          "z": -1.79
+        },
+        "GM": {
+          "n": 5,
+          "mittel": 12.7,
+          "z": -2.16
+        },
+        "IT": {
+          "n": 5,
+          "mittel": 6.0,
+          "z": -0.32
         }
       }
     },
@@ -919,10 +830,10 @@
         "einheit": "USD",
         "status": "OK",
         "stand": "2026-12-11",
-        "wert": 82.74,
-        "aenderung_1t_pct": -8.25,
-        "aenderung_5t_pct": -9.7,
-        "z_1t": -3.03
+        "wert": 84.77,
+        "aenderung_1t_pct": -6.0,
+        "aenderung_5t_pct": -7.49,
+        "z_1t": -2.19
       },
       "gold": {
         "name": "Gold (USD/Unze)",
@@ -930,10 +841,10 @@
         "einheit": "USD",
         "status": "OK",
         "stand": "2026-12-11",
-        "wert": 3753.3999,
-        "aenderung_1t_pct": 0.2,
-        "aenderung_5t_pct": -0.79,
-        "z_1t": 0.13
+        "wert": 3743.7,
+        "aenderung_1t_pct": -0.06,
+        "aenderung_5t_pct": -1.05,
+        "z_1t": -0.04
       },
       "vix": {
         "name": "VIX (Volatilität S&P 500)",
@@ -987,10 +898,10 @@
         "einheit": "US-Cent",
         "status": "OK",
         "stand": "2026-12-11",
-        "wert": 560.0,
-        "aenderung_1t_pct": 3.51,
-        "aenderung_5t_pct": 0.45,
-        "z_1t": 2.73
+        "wert": 534.75,
+        "aenderung_1t_pct": -1.16,
+        "aenderung_5t_pct": -4.08,
+        "z_1t": -0.89
       },
       "erdgas": {
         "name": "Erdgas Henry Hub (USD/MMBtu)",
@@ -998,10 +909,10 @@
         "einheit": "USD",
         "status": "OK",
         "stand": "2026-12-11",
-        "wert": 4.001,
-        "aenderung_1t_pct": 0.68,
-        "aenderung_5t_pct": 11.64,
-        "z_1t": 0.19
+        "wert": 3.971,
+        "aenderung_1t_pct": -0.08,
+        "aenderung_5t_pct": 10.8,
+        "z_1t": -0.02
       },
       "kupfer": {
         "name": "Kupfer (USD/lb)",
@@ -1009,10 +920,10 @@
         "einheit": "USD",
         "status": "OK",
         "stand": "2026-12-11",
-        "wert": 5.4885,
-        "aenderung_1t_pct": 0.25,
-        "aenderung_5t_pct": -1.6,
-        "z_1t": 0.15
+        "wert": 5.389,
+        "aenderung_1t_pct": -1.57,
+        "aenderung_5t_pct": -3.39,
+        "z_1t": -0.97
       },
       "ezb_eurusd": {
         "name": "EZB-Referenzkurs EUR/USD",
@@ -1024,259 +935,202 @@
       "zinskurve_10j_3m_pp": 0.638
     },
     "militaerfluege": {
-      "status": "OK (76 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
-      "weltweit": 76,
+      "status": "OK (57 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+      "weltweit": 57,
       "regionen": {
         "Schwarzes Meer / Osteuropa": 1,
         "Ostsee / Baltikum": 0,
-        "Naher Osten / Rotes Meer / Golf": 2,
+        "Naher Osten / Rotes Meer / Golf": 3,
         "Taiwan-Straße / Südchinesisches Meer": 0,
-        "Koreanische Halbinsel / Japan": 6
+        "Koreanische Halbinsel / Japan": 2
       },
       "fluege": [
         {
-          "callsign": "30534",
-          "typ": "A148",
-          "kennzeichen": "RA-61731",
+          "callsign": "RCH434",
+          "typ": "C17",
+          "kennzeichen": "08-8197",
           "region": "Schwarzes Meer / Osteuropa",
-          "lat": 54.249,
-          "lon": 40.61,
-          "hoehe_ft": 31025
+          "lat": 42.7,
+          "lon": 23.959,
+          "hoehe_ft": 29000
         },
         {
-          "callsign": "AUH02",
-          "typ": "B773",
-          "kennzeichen": "A6-SIL",
+          "callsign": "RCH162",
+          "typ": "C17",
+          "kennzeichen": "94-0065",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.035,
-          "lon": 53.803,
-          "hoehe_ft": 24075
+          "lat": 30.84,
+          "lon": 35.81,
+          "hoehe_ft": 27925
+        },
+        {
+          "callsign": "ZAM37",
+          "typ": "PC21",
+          "kennzeichen": "QA365",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 25.246,
+          "lon": 51.041,
+          "hoehe_ft": 8775
+        },
+        {
+          "callsign": "SUHL102",
+          "typ": "C17",
+          "kennzeichen": "1224",
+          "region": "Naher Osten / Rotes Meer / Golf",
+          "lat": 24.276,
+          "lon": 55.087,
+          "hoehe_ft": 1850
+        },
+        {
+          "callsign": "3H3333MX",
+          "typ": "P1",
+          "kennzeichen": "5522",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 35.919,
+          "lon": 139.869,
+          "hoehe_ft": 1100
         },
         {
           "callsign": null,
-          "typ": "B762",
-          "kennzeichen": "19-46111",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.191,
-          "lon": 55.58,
-          "hoehe_ft": 27500
-        },
-        {
-          "callsign": "@@@@@@@@",
-          "typ": "GLEX",
-          "kennzeichen": "N591SR",
+          "typ": "P1",
+          "kennzeichen": "5508",
           "region": "Koreanische Halbinsel / Japan",
-          "lat": 37.359,
-          "lon": 126.631,
-          "hoehe_ft": 38000
-        },
-        {
-          "callsign": "RMAF211",
-          "typ": "C130",
-          "kennzeichen": "CN-AOF",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 34.123,
-          "lon": 129.569,
-          "hoehe_ft": 22000
-        },
-        {
-          "callsign": "MAGIC17",
-          "typ": "BE20",
-          "kennzeichen": "169539",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 35.061,
-          "lon": 132.649,
-          "hoehe_ft": 22000
-        },
-        {
-          "callsign": "KANTO81",
-          "typ": "C30J",
-          "kennzeichen": "08-5692",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 36.007,
-          "lon": 139.31,
-          "hoehe_ft": 3725
-        },
-        {
-          "callsign": "N138UA",
-          "typ": "DA40",
-          "kennzeichen": "N138UA",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 35.752,
-          "lon": 139.348,
-          "hoehe_ft": 325
-        },
-        {
-          "callsign": "JPANG01",
-          "typ": "B77W",
-          "kennzeichen": "80-1111",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 39.108,
-          "lon": 141.035,
-          "hoehe_ft": 34000
+          "lat": 35.838,
+          "lon": 140.009,
+          "hoehe_ft": 1100
         }
       ]
     },
     "signale": [
       {
-        "regel": "konflikt_hoch",
-        "stufe": "hoch",
-        "text": "Ukraine: 154 Konfliktereignisse in 24 h, 3,67-fach über dem 7-Tage-Mittel (42,0), z 8,69"
-      },
-      {
-        "regel": "konflikt_hoch",
-        "stufe": "hoch",
-        "text": "Russland: 135 Konfliktereignisse in 24 h, 2,62-fach über dem 7-Tage-Mittel (51,6), z 4,39"
-      },
-      {
-        "regel": "konflikt_erhoeht",
-        "stufe": "erhöht",
-        "text": "China: 58 Konfliktereignisse in 24 h, 1,99-fach über dem 7-Tage-Mittel (29,1), z 3,22"
-      },
-      {
-        "regel": "konflikt_erhoeht",
-        "stufe": "erhöht",
-        "text": "Kanada: 43 Konfliktereignisse in 24 h, 1,50-fach über dem 7-Tage-Mittel (28,7), z 1,96"
-      },
-      {
-        "regel": "konflikt_hoch",
-        "stufe": "hoch",
-        "text": "Irland: 32 Konfliktereignisse in 24 h, 2,64-fach über dem 7-Tage-Mittel (12,1), z 2,91"
-      },
-      {
-        "regel": "ton_einbruch",
-        "stufe": "erhöht",
-        "text": "Irland: Ton -7,76 gegenüber -3,22 im 7-Tage-Mittel"
-      },
-      {
         "regel": "oel",
         "stufe": "erhöht",
-        "text": "Brent 82,74 USD, 1 Tag -8,2 %, 5 Tage -9,7 %"
+        "text": "Brent 84,77 USD, 1 Tag -6,0 %, 5 Tage -7,5 %"
       }
     ],
     "brennpunkte": [
       {
-        "code": "UP",
-        "land": "Ukraine",
-        "ereignisse_24h": 154,
-        "mittel_7t": 42.0,
-        "faktor": 3.67,
-        "z": 8.69,
-        "massengewalt_24h": 0,
-        "ton_24h": -6.61,
-        "ton_7t": -5.24,
-        "goldstein_24h": -9.88,
-        "lat": 50.433,
-        "lon": 30.517
-      },
-      {
-        "code": "RS",
-        "land": "Russland",
-        "ereignisse_24h": 135,
-        "mittel_7t": 51.6,
-        "faktor": 2.62,
-        "z": 4.39,
-        "massengewalt_24h": 0,
-        "ton_24h": -6.24,
-        "ton_7t": -5.15,
-        "goldstein_24h": -9.91,
-        "lat": 55.752,
-        "lon": 37.616
-      },
-      {
         "code": "US",
         "land": "USA",
-        "ereignisse_24h": 650,
-        "mittel_7t": 600.4,
-        "faktor": 1.08,
-        "z": 0.39,
-        "massengewalt_24h": 0,
-        "ton_24h": -5.54,
-        "ton_7t": -5.38,
-        "goldstein_24h": -9.81,
-        "lat": 39.828,
-        "lon": -87.65
+        "ereignisse_24h": 414,
+        "mittel_7t": 600.1,
+        "faktor": 0.69,
+        "z": -1.46,
+        "massengewalt_24h": 3,
+        "ton_24h": -5.91,
+        "ton_7t": -5.37,
+        "goldstein_24h": -9.86,
+        "lat": 39.283,
+        "lon": -87.906
       },
       {
-        "code": "CH",
-        "land": "China",
-        "ereignisse_24h": 58,
-        "mittel_7t": 29.1,
-        "faktor": 1.99,
-        "z": 3.22,
+        "code": "SO",
+        "land": "Somalia",
+        "ereignisse_24h": 25,
+        "mittel_7t": 11.7,
+        "faktor": 2.13,
+        "z": 1.9,
         "massengewalt_24h": 0,
-        "ton_24h": -3.5,
-        "ton_7t": -4.41,
-        "goldstein_24h": -9.84,
-        "lat": 35.0,
-        "lon": 105.0
+        "ton_24h": -6.24,
+        "ton_7t": -6.68,
+        "goldstein_24h": -9.9,
+        "lat": 3.114,
+        "lon": 43.65
+      },
+      {
+        "code": "IN",
+        "land": "Indien",
+        "ereignisse_24h": 83,
+        "mittel_7t": 81.7,
+        "faktor": 1.02,
+        "z": 0.1,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.06,
+        "ton_7t": -4.93,
+        "goldstein_24h": -9.65,
+        "lat": 23.5,
+        "lon": 77.583
       },
       {
         "code": "IS",
         "land": "Israel",
-        "ereignisse_24h": 163,
-        "mittel_7t": 107.0,
-        "faktor": 1.52,
-        "z": 1.34,
-        "massengewalt_24h": 2,
-        "ton_24h": -4.55,
-        "ton_7t": -5.43,
-        "goldstein_24h": -9.88,
-        "lat": 31.417,
-        "lon": 34.333
+        "ereignisse_24h": 95,
+        "mittel_7t": 121.0,
+        "faktor": 0.79,
+        "z": -0.62,
+        "massengewalt_24h": 1,
+        "ton_24h": -5.97,
+        "ton_7t": -5.36,
+        "goldstein_24h": -9.79,
+        "lat": 31.5,
+        "lon": 34.75
       },
       {
-        "code": "UK",
-        "land": "Vereinigtes Königreich",
-        "ereignisse_24h": 105,
-        "mittel_7t": 72.0,
-        "faktor": 1.46,
-        "z": 1.76,
+        "code": "RP",
+        "land": "Philippinen",
+        "ereignisse_24h": 20,
+        "mittel_7t": 13.9,
+        "faktor": 1.44,
+        "z": 1.0,
         "massengewalt_24h": 0,
-        "ton_24h": -3.68,
-        "ton_7t": -4.07,
-        "goldstein_24h": -9.71,
-        "lat": 51.6,
-        "lon": -0.45
+        "ton_24h": -5.97,
+        "ton_7t": -5.85,
+        "goldstein_24h": -9.95,
+        "lat": 14.604,
+        "lon": 120.982
       },
       {
-        "code": "EI",
-        "land": "Irland",
-        "ereignisse_24h": 32,
-        "mittel_7t": 12.1,
-        "faktor": 2.64,
-        "z": 2.91,
+        "code": "UP",
+        "land": "Ukraine",
+        "ereignisse_24h": 51,
+        "mittel_7t": 54.0,
+        "faktor": 0.94,
+        "z": -0.07,
         "massengewalt_24h": 0,
-        "ton_24h": -7.76,
-        "ton_7t": -3.22,
-        "goldstein_24h": -9.66,
-        "lat": 53.333,
-        "lon": -6.396
+        "ton_24h": -5.69,
+        "ton_7t": -5.74,
+        "goldstein_24h": -9.91,
+        "lat": 50.433,
+        "lon": 30.517
       },
       {
         "code": "CA",
         "land": "Kanada",
-        "ereignisse_24h": 43,
-        "mittel_7t": 28.7,
-        "faktor": 1.5,
-        "z": 1.96,
+        "ereignisse_24h": 32,
+        "mittel_7t": 30.4,
+        "faktor": 1.05,
+        "z": 0.18,
         "massengewalt_24h": 0,
-        "ton_24h": -5.2,
-        "ton_7t": -4.07,
-        "goldstein_24h": -9.79,
-        "lat": 43.867,
+        "ton_24h": -5.68,
+        "ton_7t": -4.26,
+        "goldstein_24h": -9.5,
+        "lat": 43.683,
         "lon": -79.417
+      },
+      {
+        "code": "UK",
+        "land": "Vereinigtes Königreich",
+        "ereignisse_24h": 44,
+        "mittel_7t": 76.3,
+        "faktor": 0.58,
+        "z": -1.46,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.34,
+        "ton_7t": -3.92,
+        "goldstein_24h": -9.78,
+        "lat": 53.5,
+        "lon": -2.217
       }
     ],
     "index": {
-      "wert": 53,
+      "wert": 32,
       "komponenten": {
         "konflikt": {
-          "punkte": 12.8,
+          "punkte": 14.2,
           "max": 40
         },
         "brennpunkte": {
-          "punkte": 20.0,
+          "punkte": 0,
           "max": 20
         },
         "vix": {
@@ -1284,31 +1138,31 @@
           "max": 25
         },
         "brent": {
-          "punkte": 9.7,
+          "punkte": 7.5,
           "max": 15
         }
       },
       "regel": "Lage-Index 0–100 (höher = angespannter), Summe aus: Konfliktanteil weltweit gegenüber 7 Tagen (0–40 Punkte: 10 + 10 × z, begrenzt), Konflikt-Signale (je 'hoch' 8, je 'erhöht' 4, max. 20), VIX (0–25 Punkte: linear von 12 bis 40), Brent-5-Tage-Änderung (0–15 Punkte: |Änderung| / 15 % × 15). Fehlt eine Komponente, wird auf die vorhandenen hochgerechnet; ohne GDELT kein Index. Ampel: GRÜN < 40, GELB 40–64, ROT ≥ 65; mindestens GELB bei einem 'hoch'-Signal, ROT ab zwei."
     },
-    "ampel": "ROT",
-    "ampel_grund": "Regelbasiert: Lage-Index 53/100, 3 Signal(e) 'hoch', 4 'erhöht'.",
+    "ampel": "GRÜN",
+    "ampel_grund": "Regelbasiert: Lage-Index 32/100, 0 Signal(e) 'hoch', 1 'erhöht'.",
     "markt_regime": "angespannt (regelbasiert: VIX 23,2)",
     "einordnung": {
-      "text": "Die aktuelle Lage zeigt auffällige Entwicklungen in mehreren Regionen. In der Ukraine und Russland sind die Konfliktereignisse in den letzten 24 Stunden deutlich über dem 7-Tage-Mittel, mit Faktoren von 3,67 und 2,62. Der Ton der Ereignisse in der Ukraine und Russland ist negativer als im 7-Tage-Mittel, was auf eine Verschärfung der Spannungen hinweist. Irland zeigt mit 32 Ereignissen und einem Faktor von 2,64 ebenfalls ein auffällig hohes Niveau, begleitet von einem stark negativen Ton. In China und Kanada sind die Ereignisse zwar erhöht, aber unterhalb der Schwelle für ein „hoch“-Signal. Die Markteinstellungen sind angespannt, wie der VIX-Index mit 23,25 und einem Rückgang um 11,4 % am Tag zeigt. Rohölpreise sind stark gefallen, während Gold leicht gestiegen ist. Die Zinskurve bleibt positiv, mit 0,64 Prozentpunkten zwischen 10 Jahren und 3 Monaten. Militärisch markierte Luftfahrzeuge sind in der Region Naher Osten/Rotes Meer/Golf und auf der Koreanischen Halbinsel/Japan vorhanden, was auf erhöhte militärische Präsenz hinweist. Die Lage ist insgesamt ROT markiert, was auf eine hohe Spannung in der Weltordnung hindeutet. Unauffällig sind die Ereignisse in den USA, die nahe dem 7-Tage-Mittel liegen. Im Blick zu behalten sind die Entwicklungen in der Ukraine, Russland und Irland sowie die Marktbewegungen, insbesondere die starken Kursverluste bei Rohöl.",
+      "text": "Die aktuelle Lage zeigt, dass die Konfliktereignisse im Vergleich zum 7-Tage-Mittel leicht gestiegen sind, mit einem Anteil von 7,77 % an allen Ereignissen. Auffällig sind die hohen Ereigniszahlen in den USA, Israel und Somalia, wobei die USA mit 414 Ereignissen deutlich über dem 7-Tage-Mittel liegen. In Somalia ist die Ereigniszahl stark angestiegen, was mit einem Faktor von 2,13 ein deutliches Ansteigen zeigt. In Israel ist die Zahl der Ereignisse leicht unter dem 7-Tage-Mittel, aber der Ton der Ereignisse bleibt negativ. In der Ukraine und im Vereinigten Königreich sind die Ereigniszahlen nahe am 7-Tage-Mittel, wobei der Vereinigten Königreich ein deutlicher Rückgang der Ereignisse zu verzeichnen ist. Die Marktdaten zeigen, dass der Rohölpreis Brent stark gefallen ist, mit einem Minus von 6,0 % am Tag und 7,5 % in fünf Tagen. Die Volatilität des S&P 500 (VIX) ist stark gesunken, was auf eine kurzfristige Beruhigung hindeutet. Die Zinskurve bleibt positiv, was auf stabile Finanzmärkte hindeutet. Militärisch markierte Luftfahrzeuge sind in der Region Naher Osten / Rotes Meer / Golf vorhanden, was auf erhöhte militärische Aktivitäten hinweist. Der Lage-Index ist mit 32 von 100 im grünen Bereich, was auf eine stabile, aber angespannte Marktsituation hindeutet. Im Blick zu behalten sind die Entwicklungen in Somalia, die Rohölpreise und die militärischen Aktivitäten im Nahen Osten.",
       "modell": "qwen3:14b",
       "label": "Einordnung (Modell qwen3:14b, automatisch)",
       "status": "OK",
-      "dauer_s": 220.0,
-      "woerter": 201
+      "dauer_s": 212.3,
+      "woerter": 210
     }
   },
-  "overall_geoscore": 53,
+  "overall_geoscore": 32,
   "geoscore": {
-    "current_score": 53,
+    "current_score": 32,
     "status": "regelbasiert (lage.py)"
   },
   "fruehwarnung": {
-    "stand": "12.12.2026, 05:48 Uhr",
+    "stand": "13.12.2026, 05:49 Uhr",
     "methode": "regelbasiert, ohne KI (signale.py)",
     "regeln": {
       "geschichte": "Meldungen mit mindestens 2 gemeinsamen seltenen Wörtern bilden eine Geschichte; mindestens 2 unabhängige Quellen",
@@ -1324,27 +1178,22 @@
     },
     "fruehsignale": [
       {
-        "id": "S-1212-01",
-        "titel": "U.S. Warns Cuban Leaders to Accept Exile or Risk Invasion",
+        "id": "S-1213-01",
+        "titel": "Russia ready to provide assistance to Serbia following munitions plant emergency — MFA",
         "begriffe": [
-          "exile",
-          "risk",
-          "leader",
-          "accept"
+          "assistance",
+          "following"
         ],
-        "score": 10,
-        "grund": "neu (an 1 von 7 Vortagen genannt); steigt seit 72 h (0 → 1 → 4 Quellen); Nischenvorsprung (3 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 3 Regionen)",
-        "n_quellen": 4,
-        "n_main": 1,
-        "n_nische": 3,
+        "score": 8,
+        "grund": "neu (an 0 von 8 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land RI auffällig (z 9,57)",
+        "n_quellen": 2,
+        "n_main": 0,
+        "n_nische": 2,
         "klassen": [
-          "alternativ",
-          "mainstream",
-          "osint"
+          "osint",
+          "staatsnah"
         ],
         "regionen": [
-          "Lateinamerika",
-          "Nahost",
           "Russland/Eurasien"
         ],
         "sprachen": [
@@ -1353,480 +1202,168 @@
         "einseitig": false,
         "vertrauen_eingeschraenkt": false,
         "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 4.38,
-        "mainstream": "teilweise",
-        "gdelt": null,
+        "konvergenz": false,
+        "neuheit_faktor": 3.0,
+        "mainstream": "nein",
+        "gdelt": {
+          "land": "RI",
+          "z": 9.57,
+          "ereignisse_24h": 10
+        },
         "markt": null,
         "laender": [
-          "CU",
-          "TU",
-          "US"
+          "RI",
+          "RS",
+          "SA"
         ],
         "quellen": [
-          "MercoPress (Südamerika)",
+          "TASS World",
+          "Telegram: @liveuamap"
+        ],
+        "klassen_name": [
+          "OSINT",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Russia ready to provide assistance to Serbia following munitions plant emergency — MFA",
+            "quelle": "TASS World",
+            "klasse": "staatsnah",
+            "url": "https://tass.com/politics/2234121",
+            "zeit": "2026-12-12T15:30:47+00:00"
+          },
+          {
+            "titel": "The bodies of 51 people have been recovered, and 27 wounded people have received medical assistance following Saudi airstrikes on a detention facility belonging",
+            "quelle": "Telegram: @liveuamap",
+            "klasse": "osint",
+            "url": "https://t.me/liveuamap/12813",
+            "zeit": "2026-12-12T08:15:54+00:00",
+            "vertrauen": "hinweis",
+            "vertrauen_grund": "ukrainischer Ursprung"
+          }
+        ]
+      },
+      {
+        "id": "S-1213-02",
+        "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
+        "begriffe": [
+          "massive",
+          "explosive",
+          "hundred",
+          "iskra"
+        ],
+        "score": 7,
+        "grund": "Neuheit 5,6-fach über dem Mittel der Vortage; Konvergenz (4 Klassen, 3 Regionen); GDELT: Konfliktereignisse im Land RI auffällig (z 9,57)",
+        "n_quellen": 6,
+        "n_main": 3,
+        "n_nische": 3,
+        "klassen": [
+          "alternativ",
+          "community",
+          "mainstream",
+          "osint"
+        ],
+        "regionen": [
+          "Europa",
+          "Nordamerika",
+          "Russland/Eurasien"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 5.6,
+        "mainstream": "ja",
+        "gdelt": {
+          "land": "RI",
+          "z": 9.57,
+          "ereignisse_24h": 10
+        },
+        "markt": null,
+        "laender": [
+          "RI"
+        ],
+        "quellen": [
+          "B92 Vesti (Serbien)",
+          "France 24 English",
+          "New York Times World",
           "SouthFront (Militär OSINT)",
           "Telegram: @clashreport",
-          "The Cradle"
+          "X / Twitter OSINT Live"
         ],
         "klassen_name": [
           "Alternativ",
+          "Community",
           "Mainstream",
           "OSINT"
         ],
         "belege": [
           {
-            "titel": "U.S. Warns Cuban Leaders to Accept Exile or Risk Invasion",
-            "quelle": "SouthFront (Militär OSINT)",
-            "klasse": "alternativ",
-            "url": "https://southfront.press/u-s-warns-cuban-leaders-to-accept-exile-or-risk-invasion/",
-            "zeit": "2026-12-11T14:11:23+00:00"
-          },
-          {
-            "titel": "BIG: Trump administration is pressuring Cuba's top leaders to accept exile in Türkiye or risk a Venezuela-style military operation. Source: NYT READ MORE",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/109950",
-            "zeit": "2026-12-11T10:26:36+00:00"
-          },
-          {
-            "titel": "US pressures Cuban leaders to 'accept exile' in Turkiye or risk military intervention: Report",
-            "quelle": "The Cradle",
-            "klasse": "alternativ",
-            "url": "https://thecradle.co/articles-id/41555",
-            "zeit": "2026-12-11T17:17:17+00:00"
-          },
-          {
-            "titel": "US offers Cuba's leaders exile in Turkey or risk of invasion, NYT reports",
-            "quelle": "MercoPress (Südamerika)",
-            "klasse": "mainstream",
-            "url": "https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-            "zeit": "2026-12-12T01:31:00+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1212-02",
-        "titel": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation",
-        "begriffe": [
-          "facility",
-          "support"
-        ],
-        "score": 10,
-        "grund": "neu (an 0 von 7 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land UP auffällig (z 8,69)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "offiziell",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Europa",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": {
-          "land": "UP",
-          "z": 8.69,
-          "ereignisse_24h": 154
-        },
-        "markt": null,
-        "laender": [
-          "UP"
-        ],
-        "quellen": [
-          "Europäischer Rat",
-          "TASS World"
-        ],
-        "klassen_name": [
-          "Offiziell",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation",
-            "quelle": "Europäischer Rat",
-            "klasse": "offiziell",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
-            "zeit": "2026-12-11T10:45:00+00:00"
-          },
-          {
-            "titel": "Kherson Region boosts energy facility security with federal support — governor",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/politics/2233981",
-            "zeit": "2026-12-11T23:55:00+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1212-03",
-        "titel": "Putin opened Russia’s military firefighting units to conscripts on November 30. Now senators in the upper house want those units used for territorial defense.",
-        "begriffe": [
-          "upper",
-          "house"
-        ],
-        "score": 10,
-        "grund": "neu (an 1 von 7 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land RS auffällig (z 4,39)",
-        "n_quellen": 3,
-        "n_main": 1,
-        "n_nische": 2,
-        "klassen": [
-          "investigativ",
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Asien-Pazifik",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 3.5,
-        "mainstream": "teilweise",
-        "gdelt": {
-          "land": "RS",
-          "z": 4.39,
-          "ereignisse_24h": 135
-        },
-        "markt": null,
-        "laender": [
-          "RS"
-        ],
-        "quellen": [
-          "Meduza English (Russland Exil)",
-          "TASS World",
-          "The Japan Times (Japan)"
-        ],
-        "klassen_name": [
-          "Investigativ",
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Putin opened Russia’s military firefighting units to conscripts on November 30. Now senators in the upper house want those units used for territorial defense.",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/11/president-putin-opened-russia-s-military-firefighting-units-to-conscripts-on-november-30-now-senators-in-the-upper-house-want-those-units-used-for-territorial-defense-kommersant-reports",
-            "zeit": "2026-12-11T20:59:17+00:00"
-          },
-          {
-            "titel": "Russian parliament prioritizes ties with Vietnamese lawmakers — upper house speaker",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/politics/2233681",
-            "zeit": "2026-12-11T13:03:41+00:00"
-          },
-          {
-            "titel": "Upper House committee rejects bill to cut consumption tax",
-            "quelle": "The Japan Times (Japan)",
-            "klasse": "mainstream",
-            "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/tax-bill-voted-down-committee/",
-            "zeit": "2026-12-11T08:34:00+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1212-04",
-        "titel": "Four killed in suspected car bombing in central Kyiv",
-        "begriffe": [
-          "four",
-          "killed",
-          "kyiv"
-        ],
-        "score": 9,
-        "grund": "steigt seit 72 h (0 → 2 → 3 Quellen); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land UP auffällig (z 8,69)",
-        "n_quellen": 3,
-        "n_main": 1,
-        "n_nische": 2,
-        "klassen": [
-          "community",
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Europa",
-          "Nahost"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 2.33,
-        "mainstream": "teilweise",
-        "gdelt": {
-          "land": "UP",
-          "z": 8.69,
-          "ereignisse_24h": 154
-        },
-        "markt": null,
-        "laender": [
-          "UP"
-        ],
-        "quellen": [
-          "Al Jazeera",
-          "Reuters World (Google Search Feed)",
-          "X / Twitter OSINT Live"
-        ],
-        "klassen_name": [
-          "Community",
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Four killed in suspected car bombing in central Kyiv",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
-            "zeit": "2026-12-11T13:55:20+00:00"
-          },
-          {
-            "titel": "RUSSIA FIRED 16 BALLISTIC MISSILES AT KYIV AND DNIPRO IN AN HOUR, SAYS ZELENSKYY • President Volodymyr Zelenskyy says Moscow fired 16 ballistic missiles within an hour at the capital and Dnipro on 11 ",
+            "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
             "quelle": "X / Twitter OSINT Live",
             "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0bFBucEZwdHlMelZXWjFZcUs5d0tuWU1SOXJSeGs4cVNyNmRkS2VPcHJiT1prcHpNN1FFc3pUejlBQldybWlWQTFocDRYUkxfX2RrcjEybTJUZ0ZjTjd3OE02LWQ?oc=5",
-            "zeit": "2026-12-11T10:52:11+00:00"
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16SWI2M2wxUmFZZlJZOVh6SWtBNGRrS1FvU1dwbVhXck0tTlkzQmxYSEp4TlRMWUZKNUZIWnFKaTBSZFlhb002OXd1UUpFZkF0cFZ3MTZiUnozMjlOb1FOYk9NSmF2QQ?oc=5",
+            "zeit": "2026-12-12T06:53:32+00:00"
           },
           {
-            "titel": "Four killed in Kyiv car blast, police say - Reuters",
-            "quelle": "Reuters World (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VTQVY1VldkSDVXQ2dUYTF6YWRkNXZ6VXVnREk1UzVtOUVzS21FT1VOMWRySzlMSnNzWnVTczl5c0pidWhDeGtacTk2aXNuaDhBN2k4MFoyd2s4OUhiMVdFOWRKekZjNEtQbW1fUDF6cnRUajYzTUs3eVpPRGVscnNBSEZEM3Nxa2ZpNnJkZw?oc=5",
-            "zeit": "2026-12-11T09:58:08+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1212-05",
-        "titel": "Ukraine’s Autumn Gains Slip Away At Lyman",
-        "begriffe": [
-          "slip",
-          "away"
-        ],
-        "score": 9,
-        "grund": "neu (an 1 von 7 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land UP auffällig (z 8,69)",
-        "n_quellen": 2,
-        "n_main": 1,
-        "n_nische": 1,
-        "klassen": [
-          "alternativ",
-          "mainstream"
-        ],
-        "regionen": [
-          "Asien-Pazifik",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.62,
-        "mainstream": "teilweise",
-        "gdelt": {
-          "land": "UP",
-          "z": 8.69,
-          "ereignisse_24h": 154
-        },
-        "markt": null,
-        "laender": [
-          "UP"
-        ],
-        "quellen": [
-          "RNZ News (Neuseeland)",
-          "SouthFront (Militär OSINT)"
-        ],
-        "klassen_name": [
-          "Alternativ",
-          "Mainstream"
-        ],
-        "belege": [
-          {
-            "titel": "Ukraine’s Autumn Gains Slip Away At Lyman",
+            "titel": "Massive Explosion at Serbian Military Explosives Plant Injures Hundreds (Videos)",
             "quelle": "SouthFront (Militär OSINT)",
             "klasse": "alternativ",
-            "url": "https://southfront.press/ukraine-autumn-gains-slip-away/",
-            "zeit": "2026-12-11T19:30:27+00:00"
+            "url": "https://southfront.press/massive-explosion-at-serbian-military-explosives-plant-injures-hundreds/",
+            "zeit": "2026-12-12T08:01:00+00:00"
           },
           {
-            "titel": "'Stay away': Active slip at Cape Kidnappers, risk of falling rocks",
-            "quelle": "RNZ News (Neuseeland)",
-            "klasse": "mainstream",
-            "url": "https://www.rnz.co.nz/news/emergencies_local/3167488/stay-away-active-slip-at-cape-kidnappers-risk-of-falling-rocks",
-            "zeit": "2026-12-11T07:58:27+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1212-06",
-        "titel": "Russian strikes kill four in Dnipro and Kyiv region, damage Kyiv’s Southern Bridge and metro infrastructure",
-        "begriffe": [
-          "dnipro",
-          "bridge",
-          "southern",
-          "kyiv"
-        ],
-        "score": 9,
-        "grund": "neu (an 1 von 7 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land UP auffällig (z 8,69)",
-        "n_quellen": 2,
-        "n_main": 1,
-        "n_nische": 1,
-        "klassen": [
-          "investigativ",
-          "mainstream"
-        ],
-        "regionen": [
-          "Europa",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.62,
-        "mainstream": "teilweise",
-        "gdelt": {
-          "land": "UP",
-          "z": 8.69,
-          "ereignisse_24h": 154
-        },
-        "markt": null,
-        "laender": [
-          "UP"
-        ],
-        "quellen": [
-          "France 24 English",
-          "Meduza English (Russland Exil)"
-        ],
-        "klassen_name": [
-          "Investigativ",
-          "Mainstream"
-        ],
-        "belege": [
-          {
-            "titel": "Russian strikes kill four in Dnipro and Kyiv region, damage Kyiv’s Southern Bridge and metro infrastructure",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/11/russian-strikes-kill-four-in-dnipro-and-kyiv-region-damage-kyiv-s-southern-bridge-and-metro-infrastructure",
-            "zeit": "2026-12-11T08:15:53+00:00"
+            "titel": "Massive explosions rocked the Prva Iskra defense plant near Serbia’s capital, Belgrade, overnight. Several people were reportedly injured, and nearby homes were",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/110018",
+            "zeit": "2026-12-12T05:33:35+00:00"
           },
           {
-            "titel": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+            "titel": "Serbia: Massive blasts at explosives factory, hundreds wounded",
             "quelle": "France 24 English",
             "klasse": "mainstream",
-            "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged",
-            "zeit": "2026-12-11T08:00:03+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1212-07",
-        "titel": "Putin receives Chairman of National Assembly of Vietnam Tran Thanh Man",
-        "begriffe": [
-          "assembly",
-          "national"
-        ],
-        "score": 9,
-        "grund": "neu (an 1 von 7 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land RS auffällig (z 4,39)",
-        "n_quellen": 2,
-        "n_main": 1,
-        "n_nische": 1,
-        "klassen": [
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Afrika",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.62,
-        "mainstream": "teilweise",
-        "gdelt": {
-          "land": "RS",
-          "z": 4.39,
-          "ereignisse_24h": 135
-        },
-        "markt": null,
-        "laender": [
-          "RS",
-          "SF",
-          "VM"
-        ],
-        "quellen": [
-          "AllAfrica (Google News Aggregator)",
-          "TASS World"
-        ],
-        "klassen_name": [
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Putin receives Chairman of National Assembly of Vietnam Tran Thanh Man",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/politics/2233719",
-            "zeit": "2026-12-11T14:07:00+00:00"
+            "url": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded",
+            "zeit": "2026-12-12T17:39:10+00:00"
           },
           {
-            "titel": "South Africa: National Assembly Passes Adjustments Appropriation Bill - allAfrica.com",
-            "quelle": "AllAfrica (Google News Aggregator)",
+            "titel": "Live Updates: Fatal Blasts at Serbian Explosives Plant Injure Hundreds",
+            "quelle": "New York Times World",
             "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UQTFqZFZTb1d2bmE4aFpQYUI5NUVLSjE5MjRyYkRsdWVHVEJKTWoxLTlMUnNoS1o0WFlrS3FCU0ZrRHhEdVU4ajFVbEtpaUZEMXMwMGJjQlg2SVU?oc=5",
-            "zeit": "2026-12-11T05:33:46+00:00"
+            "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
+            "zeit": "2026-12-12T10:54:15+00:00"
+          },
+          {
+            "titel": "Povređeno 41 dete u eksploziji u fabrici \"Prva iskra – Namenska\" u Bariču; Jedno dete na intenzivnoj",
+            "quelle": "B92 Vesti (Serbien)",
+            "klasse": "mainstream",
+            "url": "https://www.b92.net/info/hronika/292973/povredjeno-41-dete-u-eksploziji-u-fabrici-prva-iskra-namenska-u-baricu-jedno-dete-na-intenzivnoj/vest",
+            "zeit": "2026-12-12T14:27:00+00:00"
           }
         ]
       },
       {
-        "id": "S-1212-08",
-        "titel": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+        "id": "S-1213-03",
+        "titel": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
         "begriffe": [
-          "ships",
-          "hormuz"
+          "four",
+          "drone"
         ],
-        "score": 8,
-        "grund": "steigt seit 72 h (1 → 2 → 3 Quellen); Nischenvorsprung (3 Nischenquellen aus 3 Klassen, Mainstream 0); Konvergenz (3 Klassen, 1 Regionen); Markt reagiert (Brent (Rohöl, USD/Barrel), z -3,03)",
-        "n_quellen": 3,
+        "score": 7,
+        "grund": "steigt seit 72 h (0 → 1 → 2 Quellen); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 2,
         "n_main": 0,
-        "n_nische": 3,
+        "n_nische": 2,
         "klassen": [
-          "alternativ",
           "fach",
           "staatsnah"
         ],
         "regionen": [
-          "Nahost"
+          "Nahost",
+          "Nordamerika"
         ],
         "sprachen": [
           "en"
@@ -1835,134 +1372,57 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": true,
         "konvergenz": true,
-        "neuheit_faktor": 2.33,
+        "neuheit_faktor": 1.6,
         "mainstream": "nein",
         "gdelt": null,
-        "markt": {
-          "instrument": "brent",
-          "name": "Brent (Rohöl, USD/Barrel)",
-          "z_1t": -3.03,
-          "aenderung_1t_pct": -8.25,
-          "eingepreist": true
-        },
+        "markt": null,
         "laender": [
-          "IR",
-          "IS"
+          "RO",
+          "YM"
         ],
         "quellen": [
           "Al Jazeera",
-          "Splash247 Shipping",
-          "The Cradle"
+          "gCaptain Maritime"
         ],
         "klassen_name": [
-          "Alternativ",
           "Fachquelle",
           "Staatsnah"
         ],
         "belege": [
           {
-            "titel": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+            "titel": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
             "quelle": "Al Jazeera",
             "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-            "zeit": "2026-12-11T11:05:38+00:00"
+            "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+            "zeit": "2026-12-12T16:27:37+00:00"
           },
           {
-            "titel": "Iran threatens two-year Hormuz ban for ships calling at Israel",
-            "quelle": "Splash247 Shipping",
+            "titel": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
+            "quelle": "gCaptain Maritime",
             "klasse": "fach",
-            "url": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/",
-            "zeit": "2026-12-11T07:00:11+00:00"
-          },
-          {
-            "titel": "Iran bars all ships docking in Israel from crossing Hormuz",
-            "quelle": "The Cradle",
-            "klasse": "alternativ",
-            "url": "https://thecradle.co/articles-id/41552",
-            "zeit": "2026-12-11T15:40:00+00:00"
+            "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
+            "zeit": "2026-12-13T01:58:03+00:00"
           }
         ]
       },
       {
-        "id": "S-1212-09",
-        "titel": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+        "id": "S-1213-04",
+        "titel": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
         "begriffe": [
-          "naval",
-          "missile"
+          "haitian",
+          "flee"
         ],
-        "score": 8,
-        "grund": "neu (an 0 von 7 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land RS auffällig (z 4,39)",
+        "score": 7,
+        "grund": "neu (an 1 von 8 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
         "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
+        "n_main": 1,
+        "n_nische": 1,
         "klassen": [
-          "osint",
+          "mainstream",
           "staatsnah"
         ],
         "regionen": [
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": false,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": {
-          "land": "RS",
-          "z": 4.39,
-          "ereignisse_24h": 135
-        },
-        "markt": null,
-        "laender": [
-          "FR",
-          "RS"
-        ],
-        "quellen": [
-          "Naval News",
-          "TASS World"
-        ],
-        "klassen_name": [
-          "OSINT",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
-            "quelle": "Naval News",
-            "klasse": "osint",
-            "url": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
-            "zeit": "2026-12-11T09:28:10+00:00"
-          },
-          {
-            "titel": "Some Russian naval missile systems still unsurpassed abroad — USC",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/economy/2233427",
-            "zeit": "2026-12-11T07:14:12+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1212-10",
-        "titel": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-        "begriffe": [
-          "doing",
-          "well"
-        ],
-        "score": 8,
-        "grund": "neu (an 0 von 7 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land RS auffällig (z 4,39)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "osint",
-          "staatsnah"
-        ],
-        "regionen": [
+          "Europa",
           "Nahost"
         ],
         "sprachen": [
@@ -1970,71 +1430,559 @@
         ],
         "einseitig": false,
         "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": false,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": {
-          "land": "RS",
-          "z": 4.39,
-          "ereignisse_24h": 135
-        },
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 2.67,
+        "mainstream": "teilweise",
+        "gdelt": null,
         "markt": null,
         "laender": [
-          "RS",
-          "UP",
           "US"
         ],
         "quellen": [
           "Al Jazeera",
-          "Telegram: @clashreport"
+          "The Guardian World"
         ],
         "klassen_name": [
-          "OSINT",
+          "Mainstream",
           "Staatsnah"
         ],
         "belege": [
           {
-            "titel": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+            "titel": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
             "quelle": "Al Jazeera",
             "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss",
-            "zeit": "2026-12-11T14:27:56+00:00"
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+            "zeit": "2026-12-12T09:24:17+00:00"
           },
           {
-            "titel": "Trump: Our country is doing things and seeing numbers. Well, let's go up till the election because we have lost about $4 trillion since then. But I'm not going ",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/109905",
-            "zeit": "2026-12-11T07:43:45+00:00"
+            "titel": "US’s Haitian churches fall quiet for Christmas as families flee Trump crackdown",
+            "quelle": "The Guardian World",
+            "klasse": "mainstream",
+            "url": "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown",
+            "zeit": "2026-12-12T13:00:36+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1213-05",
+        "titel": "Egypt secures $2.3 billion in IMF funding after final loan reviews",
+        "begriffe": [
+          "egypt",
+          "review",
+          "billion",
+          "final"
+        ],
+        "score": 7,
+        "grund": "neu (an 1 von 8 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 2,
+        "n_main": 1,
+        "n_nische": 1,
+        "klassen": [
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Asien-Pazifik",
+          "Europa"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 2.67,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "EG"
+        ],
+        "quellen": [
+          "CGTN World",
+          "Reuters World (Google Search Feed)"
+        ],
+        "klassen_name": [
+          "Mainstream",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Egypt secures $2.3 billion in IMF funding after final loan reviews",
+            "quelle": "CGTN World",
+            "klasse": "staatsnah",
+            "url": "https://newsaf.cgtn.com/news/2026-12-12/Egypt-secures-2-3-billion-in-IMF-funding-after-final-loan-reviews-1SOOJiLB5K0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+            "zeit": "2026-12-12T14:30:38+00:00"
+          },
+          {
+            "titel": "Egypt gains access to $2.3 billion after IMF completes final reviews - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
+            "zeit": "2026-12-12T15:26:16+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1213-06",
+        "titel": "Serbia live: Explosion at Serbia defence facility injures 700",
+        "begriffe": [
+          "defence",
+          "facility",
+          "injure"
+        ],
+        "score": 7,
+        "grund": "neu (an 1 von 8 Vortagen genannt); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land RI auffällig (z 9,57)",
+        "n_quellen": 2,
+        "n_main": 1,
+        "n_nische": 1,
+        "klassen": [
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Europa",
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 2.67,
+        "mainstream": "teilweise",
+        "gdelt": {
+          "land": "RI",
+          "z": 9.57,
+          "ereignisse_24h": 10
+        },
+        "markt": null,
+        "laender": [
+          "RI"
+        ],
+        "quellen": [
+          "Al Jazeera",
+          "Reuters World (Google Search Feed)"
+        ],
+        "klassen_name": [
+          "Mainstream",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Serbia live: Explosion at Serbia defence facility injures 700",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+            "zeit": "2026-12-12T08:35:15+00:00"
+          },
+          {
+            "titel": "Explosion at Serbia defence facility injures 700, official says - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDgyYmtzcmZhOUoyd2FrWDRHRmRJX25iZzlCZzNib3Z4OWM3U0ROemtWOUM0SW1XSk0yMGJJVU9wVF9pLXhpZnhFLW9EVWdQbDBadVF4Y0JVM0hNMElwOTJGTDMwbjdrNnAwalI2dHFjUE1PLWdWWVZUWkE2ZThXUS1jeVBIRUNOMk52MWRkWjgxZVF1WldGaHRSeHQ2RzFvSmFhck11YzdPaTNw?oc=5",
+            "zeit": "2026-12-12T08:47:43+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1213-07",
+        "titel": "Cyberattack Disrupts Work at Top UK Nuclear Research Agency",
+        "begriffe": [
+          "agency",
+          "nuclear"
+        ],
+        "score": 7,
+        "grund": "neu (an 1 von 8 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 2,
+        "n_main": 1,
+        "n_nische": 1,
+        "klassen": [
+          "alternativ",
+          "mainstream"
+        ],
+        "regionen": [
+          "Europa",
+          "Russland/Eurasien"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 2.67,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [],
+        "quellen": [
+          "SouthFront (Militär OSINT)",
+          "The Guardian World"
+        ],
+        "klassen_name": [
+          "Alternativ",
+          "Mainstream"
+        ],
+        "belege": [
+          {
+            "titel": "Cyberattack Disrupts Work at Top UK Nuclear Research Agency",
+            "quelle": "SouthFront (Militär OSINT)",
+            "klasse": "alternativ",
+            "url": "https://southfront.press/cyberattack-disrupts-work-at-top-uk-nuclear-research-agency/",
+            "zeit": "2026-12-12T15:48:54+00:00"
+          },
+          {
+            "titel": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+            "quelle": "The Guardian World",
+            "klasse": "mainstream",
+            "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+            "zeit": "2026-12-12T16:29:55+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1213-08",
+        "titel": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+        "begriffe": [
+          "catalan",
+          "separatist",
+          "return",
+          "spain"
+        ],
+        "score": 7,
+        "grund": "Neuheit 4,7-fach über dem Mittel der Vortage; steigt seit 72 h (1 → 2 → 6 Quellen); Konvergenz (2 Klassen, 3 Regionen)",
+        "n_quellen": 6,
+        "n_main": 5,
+        "n_nische": 1,
+        "klassen": [
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Europa",
+          "Nahost",
+          "Nordamerika"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 4.67,
+        "mainstream": "ja",
+        "gdelt": null,
+        "markt": null,
+        "laender": [],
+        "quellen": [
+          "Al Jazeera",
+          "Associated Press (Google Search Feed)",
+          "France 24 English",
+          "Jerusalem Post",
+          "Reuters World (Google Search Feed)",
+          "The Guardian World"
+        ],
+        "klassen_name": [
+          "Mainstream",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+            "zeit": "2026-12-12T11:40:51+00:00"
+          },
+          {
+            "titel": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile - AP News",
+            "quelle": "Associated Press (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5",
+            "zeit": "2026-12-12T11:17:00+00:00"
+          },
+          {
+            "titel": "Catalan separatist Puigdemont renews call for independence after return to Spain",
+            "quelle": "France 24 English",
+            "klasse": "mainstream",
+            "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+            "zeit": "2026-12-12T09:48:44+00:00"
+          },
+          {
+            "titel": "Catalan separatist Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+            "quelle": "Jerusalem Post",
+            "klasse": "mainstream",
+            "url": "https://www.jpost.com/international/article-917921",
+            "zeit": "2026-12-12T09:52:00+00:00"
+          },
+          {
+            "titel": "Catalan separatist leader returns to Spain after nine years in exile",
+            "quelle": "The Guardian World",
+            "klasse": "mainstream",
+            "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+            "zeit": "2026-12-12T14:52:36+00:00"
+          },
+          {
+            "titel": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
+            "zeit": "2026-12-12T21:39:46+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1213-09",
+        "titel": "Massive Blast Flattens Serbian Explosives Factory, 1,000 Injured",
+        "begriffe": [
+          "injured",
+          "serbian",
+          "explosive",
+          "dead"
+        ],
+        "score": 7,
+        "grund": "Neuheit 4,3-fach über dem Mittel der Vortage; steigt seit 72 h (1 → 4 → 7 Quellen); Konvergenz (2 Klassen, 3 Regionen)",
+        "n_quellen": 7,
+        "n_main": 6,
+        "n_nische": 1,
+        "klassen": [
+          "alternativ",
+          "mainstream"
+        ],
+        "regionen": [
+          "Europa",
+          "Nahost",
+          "Nordamerika"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 4.27,
+        "mainstream": "ja",
+        "gdelt": null,
+        "markt": null,
+        "laender": [],
+        "quellen": [
+          "CBC News World (Kanada)",
+          "Financial Times",
+          "MSNBC / NBC News",
+          "The Globe and Mail (Kanada)",
+          "The Guardian World",
+          "Times of Israel",
+          "ZeroHedge"
+        ],
+        "klassen_name": [
+          "Alternativ",
+          "Mainstream"
+        ],
+        "belege": [
+          {
+            "titel": "Massive Blast Flattens Serbian Explosives Factory, 1,000 Injured",
+            "quelle": "ZeroHedge",
+            "klasse": "alternativ",
+            "url": "https://www.zerohedge.com/military/massive-blast-flattens-serbia-explosives-factory-1000-injured",
+            "zeit": "2026-12-12T19:55:00+00:00"
+          },
+          {
+            "titel": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
+            "quelle": "CBC News World (Kanada)",
+            "klasse": "mainstream",
+            "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss",
+            "zeit": "2026-12-12T10:30:16+00:00"
+          },
+          {
+            "titel": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+            "quelle": "MSNBC / NBC News",
+            "klasse": "mainstream",
+            "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819",
+            "zeit": "2026-12-12T23:38:58+00:00"
+          },
+          {
+            "titel": "More than 1,770 injured, at least 11 dead after large blast at Serbian explosives factory",
+            "quelle": "The Globe and Mail (Kanada)",
+            "klasse": "mainstream",
+            "url": "https://www.theglobeandmail.com/world/article-more-than-1000-injured-at-least-seven-dead-after-large-blast-at/",
+            "zeit": "2026-12-12T13:07:16+00:00"
+          },
+          {
+            "titel": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+            "quelle": "The Guardian World",
+            "klasse": "mainstream",
+            "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+            "zeit": "2026-12-12T17:59:59+00:00"
+          },
+          {
+            "titel": "11 dead and over 1,700 injured in Serbian arms factory explosions",
+            "quelle": "Financial Times",
+            "klasse": "mainstream",
+            "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+            "zeit": "2026-12-12T19:31:01+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1213-10",
+        "titel": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+        "begriffe": [
+          "explosivo",
+          "fábrica",
+          "menos"
+        ],
+        "score": 7,
+        "grund": "neu (an 0 von 8 Vortagen genannt); Konvergenz (1 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land RI auffällig (z 9,57)",
+        "n_quellen": 2,
+        "n_main": 2,
+        "n_nische": 0,
+        "klassen": [
+          "mainstream"
+        ],
+        "regionen": [
+          "Europa",
+          "Lateinamerika"
+        ],
+        "sprachen": [
+          "es",
+          "pt"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 3.0,
+        "mainstream": "teilweise",
+        "gdelt": {
+          "land": "RI",
+          "z": 9.57,
+          "ereignisse_24h": 10
+        },
+        "markt": null,
+        "laender": [
+          "RI"
+        ],
+        "quellen": [
+          "El Mundo (Spanien)",
+          "Folha de S.Paulo (Brasilien)"
+        ],
+        "klassen_name": [
+          "Mainstream"
+        ],
+        "belege": [
+          {
+            "titel": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+            "quelle": "El Mundo (Spanien)",
+            "klasse": "mainstream",
+            "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+            "zeit": "2026-12-12T16:23:56+00:00"
+          },
+          {
+            "titel": "Explosão em fábrica de explosivos na Sérvia mata ao menos 11 pessoas e fere mais de 1.700",
+            "quelle": "Folha de S.Paulo (Brasilien)",
+            "klasse": "mainstream",
+            "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/explosao-em-fabrica-de-explosivos-na-servia-deixa-mortos-e-fere-ao-menos-700.shtml",
+            "zeit": "2026-12-12T11:05:00+00:00"
           }
         ]
       }
     ],
     "eingeholt": [],
     "quellenlage": {
-      "feedsMitMeldungen": 172,
-      "nischeFeedsMitMeldungen": 88,
-      "meldungen24h": 4057,
-      "meldungenGesamt": 12693,
-      "geschichten": 429,
-      "verlaufTage": 7,
+      "feedsMitMeldungen": 139,
+      "nischeFeedsMitMeldungen": 89,
+      "meldungen24h": 2735,
+      "meldungenGesamt": 9210,
+      "geschichten": 305,
+      "verlaufTage": 8,
       "basis": "Archiv",
       "feedsGesamt": 161,
       "feedsOk": 132,
-      "telegramBeitraege": 95,
+      "telegramBeitraege": 96,
       "archiv": {
-        "tag": "2026-12-12",
-        "eintraege": 12693,
-        "neu": 12693,
+        "tag": "2026-12-13",
+        "eintraege": 9210,
+        "neu": 9210,
         "entfernt": []
       }
     },
     "modelle": [
       "qwen3:14b"
     ],
-    "szenarien_status": "OK (2 geprüft, 2 verworfen, 915.6 s)",
+    "szenarien_status": "OK (3 geprüft, 0 verworfen, 557.2 s)",
     "szenarien": [
+      {
+        "id": "Z-261213-01",
+        "titel": "Explosionen in serbischer Munitionsfabrik führen zu Sicherheitsbedenken",
+        "kurz": "Massive Explosionen in einer serbischen Munitionsfabrik führen zu hohen Verletztenzahlen und könnten zu regionalen Sicherheitsbedenken führen.",
+        "status": "vorgeschlagen",
+        "wahrscheinlichkeit": "hoch",
+        "horizont": "Tage",
+        "ausloeser": [
+          "S-1213-02",
+          "S-1213-09"
+        ],
+        "indikatoren": [
+          {
+            "text": "Massive Explosionen in einer serbischen Munitionsfabrik",
+            "stand": "offen"
+          },
+          {
+            "text": "Berichte über zahlreiche Verletzte und Tote",
+            "stand": "offen"
+          }
+        ],
+        "widerlegtWenn": "Die Fabrik wird vollständig geschlossen und keine weiteren Explosionen berichtet.",
+        "mainstream": "ja",
+        "belege": [
+          {
+            "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16SWI2M2wxUmFZZlJZOVh6SWtBNGRrS1FvU1dwbVhXck0tTlkzQmxYSEp4TlRMWUZKNUZIWnFKaTBSZFlhb002OXd1UUpFZkF0cFZ3MTZiUnozMjlOb1FOYk9NSmF2QQ?oc=5"
+          },
+          {
+            "titel": "Massive Explosion at Serbian Military Explosives Plant Injures Hundreds (Videos)",
+            "quelle": "SouthFront (Militär OSINT)",
+            "klasse": "alternativ",
+            "url": "https://southfront.press/massive-explosion-at-serbian-military-explosives-plant-injures-hundreds/"
+          },
+          {
+            "titel": "Massive explosions rocked the Prva Iskra defense plant near Serbia’s capital, Belgrade, overnight. Several people were reportedly injured, and nearby homes were",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/110018"
+          },
+          {
+            "titel": "Massive Blast Flattens Serbian Explosives Factory, 1,000 Injured",
+            "quelle": "ZeroHedge",
+            "klasse": "alternativ",
+            "url": "https://www.zerohedge.com/military/massive-blast-flattens-serbia-explosives-factory-1000-injured"
+          },
+          {
+            "titel": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
+            "quelle": "CBC News World (Kanada)",
+            "klasse": "mainstream",
+            "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss"
+          },
+          {
+            "titel": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+            "quelle": "MSNBC / NBC News",
+            "klasse": "mainstream",
+            "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
+          }
+        ],
+        "seit": "2026-12-13",
+        "eingetretenVorschlag": true
+      },
       {
         "id": "Z-261210-02",
         "titel": "Ausbau der russischen militärischen Technologie im Krieg gegen die Ukraine",
@@ -2115,7 +2063,7 @@
           }
         ],
         "widerlegtWenn": "Kuba akzeptiert Exilangebot; Russland nutzt Brandschutz-Einheiten nicht für territoriale Verteidigung.",
-        "mainstream": "nein",
+        "mainstream": "ja",
         "belege": [
           {
             "titel": "U.S. Warns Cuban Leaders to Accept Exile or Risk Invasion",
@@ -2158,207 +2106,167 @@
         "eingetretenVorschlag": false
       },
       {
-        "id": "Z-261212-02",
-        "titel": "Zunahme von Angriffen auf Kyiv und Infrastruktur",
-        "kurz": "Angriffe auf Kyiv steigen; Infrastruktur beschädigt.",
+        "id": "Z-261213-02",
+        "titel": "Russische militärische Unterstützung für Serbien nach Explosionen",
+        "kurz": "Russland könnte aufgrund der Explosionen in Serbien militärische Unterstützung verstärken, was regionale Spannungen erhöhen könnte.",
         "status": "vorgeschlagen",
         "wahrscheinlichkeit": "mittel",
         "horizont": "Wochen",
         "ausloeser": [
-          "S-1212-04",
-          "S-1212-06"
+          "S-1213-01",
+          "S-1213-02"
         ],
         "indikatoren": [
           {
-            "text": "Vier Tote durch vermuteten Autobombenanschlag in Kyiv",
+            "text": "Russland bietet Unterstützung für Serbien an",
             "stand": "offen"
           },
           {
-            "text": "Russische Angriffe beschädigen Brücken und Metro-Infrastruktur in Kyiv",
+            "text": "Explosionen in einer serbischen Munitionsfabrik",
             "stand": "offen"
           }
         ],
-        "widerlegtWenn": "Keine weiteren Angriffe auf Kyiv; Infrastruktur bleibt unbeschädigt.",
-        "mainstream": "nein",
+        "widerlegtWenn": "Russland zieht seine Unterstützung für Serbien zurück und keine weiteren Explosionen berichtet.",
+        "mainstream": "ja",
         "belege": [
           {
-            "titel": "Four killed in suspected car bombing in central Kyiv",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss"
-          },
-          {
-            "titel": "RUSSIA FIRED 16 BALLISTIC MISSILES AT KYIV AND DNIPRO IN AN HOUR, SAYS ZELENSKYY • President Volodymyr Zelenskyy says Moscow fired 16 ballistic missiles within an hour at the capital and Dnipro on 11 ",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0bFBucEZwdHlMelZXWjFZcUs5d0tuWU1SOXJSeGs4cVNyNmRkS2VPcHJiT1prcHpNN1FFc3pUejlBQldybWlWQTFocDRYUkxfX2RrcjEybTJUZ0ZjTjd3OE02LWQ?oc=5"
-          },
-          {
-            "titel": "Four killed in Kyiv car blast, police say - Reuters",
-            "quelle": "Reuters World (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VTQVY1VldkSDVXQ2dUYTF6YWRkNXZ6VXVnREk1UzVtOUVzS21FT1VOMWRySzlMSnNzWnVTczl5c0pidWhDeGtacTk2aXNuaDhBN2k4MFoyd2s4OUhiMVdFOWRKekZjNEtQbW1fUDF6cnRUajYzTUs3eVpPRGVscnNBSEZEM3Nxa2ZpNnJkZw?oc=5"
-          },
-          {
-            "titel": "Russian strikes kill four in Dnipro and Kyiv region, damage Kyiv’s Southern Bridge and metro infrastructure",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/11/russian-strikes-kill-four-in-dnipro-and-kyiv-region-damage-kyiv-s-southern-bridge-and-metro-infrastructure"
-          },
-          {
-            "titel": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
-            "quelle": "France 24 English",
-            "klasse": "mainstream",
-            "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
-          }
-        ],
-        "seit": "2026-12-12",
-        "eingetretenVorschlag": false
-      },
-      {
-        "id": "Z-261210-03",
-        "titel": "Zunehmende Gewalt in Russland und Albanien",
-        "kurz": "Zunehmende Gewalt in Russland und Albanien könnte zu regionalen Unruhen führen.",
-        "status": "vorgeschlagen",
-        "wahrscheinlichkeit": "niedrig",
-        "horizont": "Wochen",
-        "ausloeser": [
-          "S-1210-09",
-          "S-1210-08"
-        ],
-        "indikatoren": [
-          {
-            "text": "Berichte über ukrainische Angriffe auf russische Städte",
-            "stand": "offen"
-          },
-          {
-            "text": "Erwähnungen von Gewalt bei Protesten in Albanien",
-            "stand": "offen"
-          }
-        ],
-        "widerlegtWenn": "Es kommt zu einer friedlichen Lösung der Konflikte in Russland und Albanien.",
-        "mainstream": "nein",
-        "belege": [
-          {
-            "titel": "Ukrainian strike kills eight, injures nearly 80 in Russia’s Taganrog, regional governor says",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says"
-          },
-          {
-            "titel": "Eight people were killed and 77 wounded in missile strikes on a military industrial facility in Taganrog, Russia's Rostov region. The regional governor has decl",
-            "quelle": "Telegram: @liveuamap",
-            "klasse": "osint",
-            "url": "https://t.me/liveuamap/12796",
-            "vertrauen": "hinweis",
-            "vertrauen_grund": "ukrainischer Ursprung"
-          },
-          {
-            "titel": "Eight killed in Ukrainian attack on Russia's Taganrog, governor says - Reuters",
-            "quelle": "Reuters World (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjZqMzk1ZW5VRThDLUdscWJLNGoyWW5pR0VLUXpFTEVkdndRVUdUSURDcWs3NWpsd1Q2a2N4d0ptTkU0eDkxa0NOYllqOGtSdno1WkRZTWpncXJGVUJlWmZRVDV0MWVQanQtM0dvenZjamV0bk5kLXYwX1JxZzhEWlpBdFVqaGFSa1ZNUDlQZ244M2lBRmJSUmdqQm9nZy1qLVBNVw?oc=5"
-          },
-          {
-            "titel": "Violence at Albania’s Protests Won’t Bring Change Closer",
-            "quelle": "Balkan Insight (BIRN)",
-            "klasse": "investigativ",
-            "url": "https://balkaninsight.com/2026/12/09/violence-at-albanias-protests-wont-bring-change-closer/bi/"
-          },
-          {
-            "titel": "US seeks to bring positions of Russia, Ukraine closer together — top diplomat",
+            "titel": "Russia ready to provide assistance to Serbia following munitions plant emergency — MFA",
             "quelle": "TASS World",
             "klasse": "staatsnah",
-            "url": "https://tass.com/world/2232169"
-          }
-        ],
-        "seit": "2026-12-10",
-        "eingetretenVorschlag": false
-      },
-      {
-        "id": "Z-261206-01",
-        "titel": "Militärische Zwischenfälle im Golf von Hormuz",
-        "kurz": "Zunahme von militärischen Zwischenfällen im Golf von Hormuz, möglicherweise aufgrund von Fehlern im Verbündeten-Koordinationsmechanismus.",
-        "status": "vorgeschlagen",
-        "wahrscheinlichkeit": "mittel",
-        "horizont": "Wochen",
-        "ausloeser": [
-          "S-1206-04",
-          "S-1206-06"
-        ],
-        "indikatoren": [
-          {
-            "text": "Zunahme von Zwischenfallsberichten im Golf von Hormuz",
-            "stand": "offen"
+            "url": "https://tass.com/politics/2234121"
           },
           {
-            "text": "Erwähnungen von 'friendly fire'-Vorfällen in der Region",
-            "stand": "offen"
-          }
-        ],
-        "widerlegtWenn": "Keine weiteren Zwischenfälle im Golf von Hormuz und keine offizielle Bestätigung von 'friendly fire'-Vorfällen.",
-        "mainstream": "nein",
-        "belege": [
-          {
-            "titel": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
-            "quelle": "CGTN World",
-            "klasse": "staatsnah",
-            "url": "https://news.cgtn.com/news/2026-12-05/news-1SCRkbCniAU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-          },
-          {
-            "titel": "Iran says US friendly fire to blame for downed F-16 over Strait of Hormuz",
-            "quelle": "The Cradle",
-            "klasse": "alternativ",
-            "url": "https://thecradle.co/articles-id/41459"
-          },
-          {
-            "titel": "The US believes that the F-16 downed over the Strait of Hormuz last night was hit in a friendly fire incident - Air and Space Forces Magazine Iranian forces issued a similar claim earlier today. - X",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02R1N1WVU5Qlh3dmZ2dHZEd1RUTklvc3dnU3JxUzVYSjhfZmJkMG9McGZrUGFkRUdMNExrRGw2WU1KVkdQQ3dPY1VZZEUxeVVEZnNRbG1PWTlJdGo1TWN0Y25tS0lSZw?oc=5"
-          },
-          {
-            "titel": "UPDATE: TANKER HIT OFF FUJAIRAH, IRAN CLAIMS IT SEIZED A US UNMANNED VESSEL • UKMTO says a projectile hit a tanker 18 nautical miles east of Fujairah on 5 December. The fire was put out and the crew a",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55akNYQ1NWd3BFc0lNZGpRWXRoSndMT2ZOZ2NKZzU2d1VHbkNIeEpISTlQdnVzMm5CRkpXTDczVEFsa0pzckwxTjVDQnhOQzVYOHRRVllTRFFtQUFjaGpKN3E0b04?oc=5"
-          },
-          {
-            "titel": "UKMTO has received a report of an incident 18 nautical miles east of Fujairah, United Arab Emirates. The company's security officer reported that a tanker was s",
+            "titel": "The bodies of 51 people have been recovered, and 27 wounded people have received medical assistance following Saudi airstrikes on a detention facility belonging",
             "quelle": "Telegram: @liveuamap",
             "klasse": "osint",
-            "url": "https://t.me/liveuamap/12769",
+            "url": "https://t.me/liveuamap/12813",
             "vertrauen": "hinweis",
             "vertrauen_grund": "ukrainischer Ursprung"
           },
           {
-            "titel": "Tanker Struck By Unidentified Projectile Off UAE",
-            "quelle": "gCaptain Maritime",
-            "klasse": "fach",
-            "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
+            "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16SWI2M2wxUmFZZlJZOVh6SWtBNGRrS1FvU1dwbVhXck0tTlkzQmxYSEp4TlRMWUZKNUZIWnFKaTBSZFlhb002OXd1UUpFZkF0cFZ3MTZiUnozMjlOb1FOYk9NSmF2QQ?oc=5"
+          },
+          {
+            "titel": "Massive Explosion at Serbian Military Explosives Plant Injures Hundreds (Videos)",
+            "quelle": "SouthFront (Militär OSINT)",
+            "klasse": "alternativ",
+            "url": "https://southfront.press/massive-explosion-at-serbian-military-explosives-plant-injures-hundreds/"
+          },
+          {
+            "titel": "Massive explosions rocked the Prva Iskra defense plant near Serbia’s capital, Belgrade, overnight. Several people were reportedly injured, and nearby homes were",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/110018"
           }
         ],
-        "seit": "2026-12-06",
+        "seit": "2026-12-13",
+        "eingetretenVorschlag": true
+      },
+      {
+        "id": "Z-261213-03",
+        "titel": "Zunahme von Drohnenangriffen und Fluchtwellen in mehreren Regionen",
+        "kurz": "Drohnenangriffe und Fluchtwellen in verschiedenen Regionen könnten zu einer regionalen Sicherheitskrise führen.",
+        "status": "vorgeschlagen",
+        "wahrscheinlichkeit": "niedrig",
+        "horizont": "Monate",
+        "ausloeser": [
+          "S-1213-03",
+          "S-1213-04"
+        ],
+        "indikatoren": [
+          {
+            "text": "Drohnenangriff auf Yemen",
+            "stand": "offen"
+          },
+          {
+            "text": "Haitianer fliehen aufgrund von Sicherheitsbedenken",
+            "stand": "offen"
+          }
+        ],
+        "widerlegtWenn": "Die Anzahl der Drohnenangriffe sinkt und keine weiteren Fluchtwellen berichtet.",
+        "mainstream": "nein",
+        "belege": [
+          {
+            "titel": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+          },
+          {
+            "titel": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
+            "quelle": "gCaptain Maritime",
+            "klasse": "fach",
+            "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/"
+          },
+          {
+            "titel": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss"
+          },
+          {
+            "titel": "US’s Haitian churches fall quiet for Christmas as families flee Trump crackdown",
+            "quelle": "The Guardian World",
+            "klasse": "mainstream",
+            "url": "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown"
+          }
+        ],
+        "seit": "2026-12-13",
         "eingetretenVorschlag": false
       }
     ],
     "gedaechtnis": [
       {
-        "id": "Z-261212-01",
-        "titel": "US-Druck auf Kuba und russische Verteidigungsumstellung",
+        "id": "Z-261213-01",
+        "titel": "Explosionen in serbischer Munitionsfabrik führen zu Sicherheitsbedenken",
         "vorher": "–",
         "jetzt": "vorgeschlagen",
         "grund": "neu aus geprüften Frühsignalen"
       },
       {
-        "id": "Z-261212-02",
-        "titel": "Zunahme von Angriffen auf Kyiv und Infrastruktur",
+        "id": "Z-261213-02",
+        "titel": "Russische militärische Unterstützung für Serbien nach Explosionen",
         "vorher": "–",
         "jetzt": "vorgeschlagen",
         "grund": "neu aus geprüften Frühsignalen"
+      },
+      {
+        "id": "Z-261213-03",
+        "titel": "Zunahme von Drohnenangriffen und Fluchtwellen in mehreren Regionen",
+        "vorher": "–",
+        "jetzt": "vorgeschlagen",
+        "grund": "neu aus geprüften Frühsignalen"
+      },
+      {
+        "id": "Z-261206-02",
+        "titel": "Erhöhte militärische Aktivitäten im Nahen Osten",
+        "vorher": "vorgeschlagen",
+        "jetzt": "schwächer",
+        "grund": "7 Tage ohne stützendes Frühsignal"
+      },
+      {
+        "id": "Z-261206-03",
+        "titel": "Öffentliche Aufmerksamkeit für chinesische Einflüsse und militärische Aktionen in den USA",
+        "vorher": "vorgeschlagen",
+        "jetzt": "schwächer",
+        "grund": "7 Tage ohne stützendes Frühsignal"
       }
     ],
-    "zurBestaetigung": []
+    "zurBestaetigung": [
+      {
+        "id": "Z-261213-01",
+        "titel": "Explosionen in serbischer Munitionsfabrik führen zu Sicherheitsbedenken",
+        "grund": "Mainstream berichtet breit (S-1213-02, S-1213-09), GDELT auffällig"
+      },
+      {
+        "id": "Z-261213-02",
+        "titel": "Russische militärische Unterstützung für Serbien nach Explosionen",
+        "grund": "Mainstream berichtet breit (S-1213-02, S-1213-09), GDELT auffällig"
+      }
+    ]
   },
   "defcon_level": null,
   "defcon": null,
@@ -2370,14 +2278,14 @@
     "top_5_buys": [],
     "flop_5_sells": []
   },
-  "timestamp": "2026-12-12T05:03:57.020502+00:00",
+  "timestamp": "2026-12-13T04:58:39.324136+00:00",
   "pipeline_health": {
-    "timestamp": "2026-12-12T04:43:38.562258+00:00",
+    "timestamp": "2026-12-13T04:44:47.543351+00:00",
     "feeds_total": 161,
     "feeds_successful": 132,
     "feeds_failed": 29,
-    "gdelt_articles": 35,
-    "telegram_posts": 95,
+    "gdelt_articles": 0,
+    "telegram_posts": 96,
     "bakers_active": [],
     "swarm_debate_status": "NICHT VERWENDET",
     "synthesizer_status": "EINORDNUNG",
@@ -2387,35 +2295,26 @@
     "llm_enabled": true,
     "llm_status": "AKTIV",
     "errors": [],
-    "lage_status": "GDELT: OK | Märkte: 10 OK | adsb.lol: OK (76 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
-    "gdelt_events_24h": 27788,
-    "llm_dauer_s": 220.0,
-    "szenarien_status": "OK (2 geprüft, 2 verworfen, 915.6 s)",
-    "szenarien_verworfen": [
-      {
-        "titel": "Iranische Schifffahrtsbeschränkung und militärische Spannungen im Golf von Hormuz",
-        "grund": "nur 1 gültige Signal-IDs (mindestens 2)"
-      },
-      {
-        "titel": "Finanzielle Unterstützung für Ukraine und Energieinfrastruktur",
-        "grund": "nur 1 gültige Signal-IDs (mindestens 2)"
-      }
-    ],
-    "fruehwarnung_status": "10 Frühsignale | Szenarien: OK (2 geprüft, 2 verworfen, 915.6 s) | Gedächtnis: 10 gesamt, 2 Änderungen"
+    "lage_status": "GDELT: OK | Märkte: 10 OK | adsb.lol: OK (57 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+    "gdelt_events_24h": 15525,
+    "llm_dauer_s": 212.3,
+    "szenarien_status": "OK (3 geprüft, 0 verworfen, 557.2 s)",
+    "szenarien_verworfen": [],
+    "fruehwarnung_status": "10 Frühsignale | Szenarien: OK (3 geprüft, 0 verworfen, 557.2 s) | Gedächtnis: 13 gesamt, 5 Änderungen"
   },
   "delta": {
     "has_previous": true,
-    "ampel_prev": "GRÜN",
-    "ampel_now": "ROT",
+    "ampel_prev": "ROT",
+    "ampel_now": "GRÜN",
     "ampel_changed": true,
-    "geoscore_prev": 18,
-    "geoscore_now": 53,
-    "geoscore_delta": 35,
+    "geoscore_prev": 53,
+    "geoscore_now": 32,
+    "geoscore_delta": -21,
     "defcon_prev": null,
     "defcon_now": null,
     "nodes_prev": 0,
     "nodes_now": 0,
-    "hotspots_now": 17,
-    "summary": "Ampel GRÜN → ROT · Geoscore 18 → 53 (+35)"
+    "hotspots_now": 14,
+    "summary": "Ampel ROT → GRÜN · Geoscore 53 → 32 (-21)"
   }
 }
