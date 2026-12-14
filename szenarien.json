@@ -518,9 +518,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1213-03"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261210-03",
@@ -779,9 +777,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1213-08"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261212-02",
@@ -937,7 +933,7 @@
         "serbian",
         "dead"
       ],
-      "letzte_stuetze": "2026-12-13",
+      "letzte_stuetze": "2026-12-14",
       "modell_bestaetigt": "2026-12-13",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -949,12 +945,13 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1213-02",
-        "S-1213-09"
+        "S-1214-01",
+        "S-1214-03",
+        "S-1214-05"
       ],
       "eingetreten_vorschlag": {
-        "datum": "2026-12-13",
-        "grund": "Mainstream berichtet breit (S-1213-02, S-1213-09), GDELT auffällig"
+        "datum": "2026-12-14",
+        "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
       }
     },
     {
@@ -1028,7 +1025,7 @@
         "hundred",
         "iskra"
       ],
-      "letzte_stuetze": "2026-12-13",
+      "letzte_stuetze": "2026-12-14",
       "modell_bestaetigt": "2026-12-13",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -1040,13 +1037,13 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1213-01",
-        "S-1213-02",
-        "S-1213-09"
+        "S-1214-01",
+        "S-1214-03",
+        "S-1214-05"
       ],
       "eingetreten_vorschlag": {
-        "datum": "2026-12-13",
-        "grund": "Mainstream berichtet breit (S-1213-02, S-1213-09), GDELT auffällig"
+        "datum": "2026-12-14",
+        "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
       }
     },
     {
@@ -1121,11 +1118,8 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1213-03",
-        "S-1213-04"
-      ]
+      "stuetzende_signale_heute": []
     }
   ],
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
 }

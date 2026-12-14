@@ -1644,6 +1644,192 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-14",
+      "signale": [
+        {
+          "id": "S-1214-01",
+          "begriffe": [
+            "blast",
+            "serbia",
+            "deadly",
+            "factory"
+          ],
+          "titel": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 9,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "BBC World News",
+            "CBC News World (Kanada)",
+            "France 24 English",
+            "South China Morning Post",
+            "The Globe and Mail (Kanada)",
+            "The Guardian World",
+            "The Japan Times (Japan)",
+            "The Washington Times",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1214-02",
+          "begriffe": [
+            "populist",
+            "vance"
+          ],
+          "titel": "Can JD Vance win back populist voters?",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "The Washington Times",
+            "UnHerd"
+          ]
+        },
+        {
+          "id": "S-1214-03",
+          "begriffe": [
+            "iskra",
+            "prva",
+            "explosive",
+            "factory"
+          ],
+          "titel": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "France 24 English"
+          ]
+        },
+        {
+          "id": "S-1214-04",
+          "begriffe": [
+            "expect",
+            "summit"
+          ],
+          "titel": "Trump expects G20 summit participants to behave respectfully during Putin’s speech",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 1,
+          "quellen": [
+            "Jerusalem Post",
+            "Reuters World (Google Search Feed)",
+            "TASS World",
+            "The Japan Times (Japan)"
+          ]
+        },
+        {
+          "id": "S-1214-05",
+          "begriffe": [
+            "cause",
+            "blast",
+            "serbia"
+          ],
+          "titel": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "BBC World News",
+            "Jerusalem Post"
+          ]
+        },
+        {
+          "id": "S-1214-06",
+          "begriffe": [
+            "battle",
+            "evacuated"
+          ],
+          "titel": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "RNZ News (Neuseeland)",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-1214-07",
+          "begriffe": [
+            "zero",
+            "power"
+          ],
+          "titel": "INFO: Germany switched off nuclear power. China switched it on. In 2001, Germany peaked at 171 TWh. By 2024, China hit 450.9 TWh. And Germany hit zero.",
+          "score": 6,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1214-08",
+          "begriffe": [
+            "rescue",
+            "operation"
+          ],
+          "titel": "Azerbaijani cargo ship safely reaches Anzali port after 52-hour rescue operation",
+          "score": 6,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1214-09",
+          "begriffe": [
+            "established",
+            "palestinian"
+          ],
+          "titel": "Palestinian State not to be established in near future — top Israeli diplomat",
+          "score": 6,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1214-10",
+          "begriffe": [
+            "leyen",
+            "ursula",
+            "costa",
+            "miami"
+          ],
+          "titel": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
+          "score": 5,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 4,
+          "quellen": [
+            "CGTN World",
+            "EU-Kommission Press",
+            "Europäischer Rat",
+            "Le Monde (Frankreich)",
+            "Tichys Einblick"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
