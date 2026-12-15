@@ -1830,6 +1830,209 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-15",
+      "signale": [
+        {
+          "id": "S-1215-01",
+          "begriffe": [
+            "tether",
+            "billion"
+          ],
+          "titel": "Russian payment network built to evade sanctions moved more than $10 billion in Tether’s stablecoin in just six months, FT investigation finds",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1215-02",
+          "begriffe": [
+            "position",
+            "taking"
+          ],
+          "titel": "Marine Le Pen: I think we can quite legitimately assume that Russia is, in a way, taking revenge for France's position by supporting every territorial dispute a",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1215-03",
+          "begriffe": [
+            "chancellor",
+            "german",
+            "talks"
+          ],
+          "titel": "‘He doesn’t listen, he talks.’ German Chancellor Friedrich Merz says Russian President Vladimir Putin logged off right after addressing the G20 by video.",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1215-04",
+          "begriffe": [
+            "perfect",
+            "storm",
+            "farmer",
+            "face"
+          ],
+          "titel": "Ukraine’s farmers face 'perfect storm' as Black Sea export disruptions deepen — Reuters",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "TASS World",
+            "War on the Rocks"
+          ]
+        },
+        {
+          "id": "S-1215-05",
+          "begriffe": [
+            "taganrog",
+            "fires",
+            "drone",
+            "tambov"
+          ],
+          "titel": "Woman injured in Tambov Region, fires break out in Taganrog following drone attacks",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1215-06",
+          "begriffe": [
+            "kuwait",
+            "communication",
+            "center",
+            "drone"
+          ],
+          "titel": "IRGC destroys US drone communications center in Kuwait",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "France 24 English",
+            "IRNA / Anadolu Agency",
+            "SouthFront (Militär OSINT)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1215-07",
+          "begriffe": [
+            "inquiry",
+            "cabinet",
+            "approve",
+            "october"
+          ],
+          "titel": "Israeli cabinet approves state inquiry into October 7 attack failures",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 5,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "BBC World News",
+            "Fox News Latest",
+            "Jerusalem Post",
+            "New York Times World",
+            "The Cradle",
+            "Times of Israel",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1215-08",
+          "begriffe": [
+            "northwestern",
+            "earthquake"
+          ],
+          "titel": "IN BRIEF: What is known about aftermath of earthquake in northwestern China",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "Fox News Latest",
+            "France 24 English",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1215-09",
+          "begriffe": [
+            "aston",
+            "martin",
+            "drone",
+            "ends"
+          ],
+          "titel": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 4,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Jerusalem Post",
+            "Reuters World (Google Search Feed)",
+            "The Japan Times (Japan)",
+            "Times of Israel"
+          ]
+        },
+        {
+          "id": "S-1215-10",
+          "begriffe": [
+            "meta",
+            "instagram",
+            "whatsapp",
+            "facebook"
+          ],
+          "titel": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 12,
+          "n_nische": 1,
+          "quellen": [
+            "ABC News Australia",
+            "Al Jazeera",
+            "BBC World News",
+            "Die Zeit Online",
+            "El Mundo (Spanien)",
+            "France 24 English",
+            "Jerusalem Post",
+            "Le Figaro (Frankreich)",
+            "Le Monde (Frankreich)",
+            "Reuters World (Google Search Feed)",
+            "South China Morning Post",
+            "The Guardian World",
+            "Times of Israel"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [

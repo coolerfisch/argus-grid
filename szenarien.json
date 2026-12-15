@@ -80,12 +80,17 @@
       ],
       "letzte_stuetze": "2026-12-08",
       "modell_bestaetigt": "2026-12-06",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-06",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-15",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -350,12 +355,17 @@
       ],
       "letzte_stuetze": "2026-12-08",
       "modell_bestaetigt": "2026-12-08",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-08",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-15",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -507,7 +517,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-13",
+      "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -517,8 +527,12 @@
           "grund": "neu aus geprüften Frühsignalen"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1215-05",
+        "S-1215-06",
+        "S-1215-09"
+      ]
     },
     {
       "id": "Z-261210-03",
@@ -590,7 +604,7 @@
         "closer",
         "bring"
       ],
-      "letzte_stuetze": "2026-12-12",
+      "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -601,7 +615,10 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1215-02",
+        "S-1215-05"
+      ]
     },
     {
       "id": "Z-261211-01",
@@ -677,7 +694,7 @@
         "Land RS",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-11",
+      "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-11",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -688,7 +705,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1215-03"
+      ]
     },
     {
       "id": "Z-261212-01",
@@ -944,11 +963,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1214-01",
-        "S-1214-03",
-        "S-1214-05"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1025,7 +1040,7 @@
         "hundred",
         "iskra"
       ],
-      "letzte_stuetze": "2026-12-14",
+      "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-13",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -1037,9 +1052,7 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1214-01",
-        "S-1214-03",
-        "S-1214-05"
+        "S-1215-05"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
@@ -1119,7 +1132,270 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261215-01",
+      "titel": "Zunahme von Drohnenangriffen auf Russland",
+      "kurz": "Zunahme von Drohnenangriffen auf Russland führt zu regionalen Unruhen und Brandereignissen.",
+      "angelegt": "2026-12-15",
+      "ausloeser": [
+        "S-1215-05"
+      ],
+      "indikatoren": [
+        {
+          "text": "Zunahme von Drohnenangriffen auf russische Städte",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Bränden in Taganrog und Tambov",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Keine weiteren Drohnenangriffe in Russland und keine Berichte über Brände in der Region.",
+      "signale": [
+        "S-1215-05",
+        "S-1215-03"
+      ],
+      "belege": [
+        {
+          "titel": "Woman injured in Tambov Region, fires break out in Taganrog following drone attacks",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/politics/2234417"
+        },
+        {
+          "titel": "⚡️ Fires broke out at industrial and military-linked sites in Russia’s Rostov and Tambov regions following drone attacks. OSINT analysts geolocated the blaze in Taganrog near the Beriev Aviation Plant",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rRHB3VnhXeWxaUUJFWjBIV2ctejY0VFBpWTdGY3BqY05LajhCbExHOFlkOUlxMURVZElPUTNMa1VNX2dJT0k2Z0NSQTBSTWQ4S1JpUjkwdWU3UFV2ZmVuUUUzZVg?oc=5"
+        },
+        {
+          "titel": "Ukrainian drones strike Russia’s Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh"
+        },
+        {
+          "titel": "‘He doesn’t listen, he talks.’ German Chancellor Friedrich Merz says Russian President Vladimir Putin logged off right after addressing the G20 by video.",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/15/he-doesn-t-listen-he-talks-german-chancellor-friedrich-merz-says-russian-president-vladimir-putin-logged-off-right-after-addressing-the-g20-by-video"
+        },
+        {
+          "titel": "West ready for Ukraine peace talks with Russia on neutral ground — German chancellor",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2235037"
+        }
+      ],
+      "begriffe": [
+        "taganrog",
+        "fires",
+        "drone",
+        "tambov",
+        "Land RS",
+        "chancellor",
+        "german",
+        "talks",
+        "Land GM"
+      ],
+      "letzte_stuetze": "2026-12-15",
+      "modell_bestaetigt": "2026-12-15",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-15",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1215-03",
+        "S-1215-05"
+      ]
+    },
+    {
+      "id": "Z-261215-02",
+      "titel": "Militärische Aktionen im Nahen Osten und Drohnenangriffe auf Russland",
+      "kurz": "Militärische Aktionen im Nahen Osten und Drohnenangriffe auf Russland führen zu regionalen Spannungen.",
+      "angelegt": "2026-12-15",
+      "ausloeser": [
+        "S-1215-06"
+      ],
+      "indikatoren": [
+        {
+          "text": "Zunahme von militärischen Aktionen im Nahen Osten",
+          "stand": "offen"
+        },
+        {
+          "text": "Drohnenangriffe auf russische und iranische Ziele",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Keine weiteren militärischen Aktionen im Nahen Osten und keine Drohnenangriffe auf Russland.",
+      "signale": [
+        "S-1215-06",
+        "S-1215-05"
+      ],
+      "belege": [
+        {
+          "titel": "IRGC destroys US drone communications center in Kuwait",
+          "quelle": "IRNA / Anadolu Agency",
+          "klasse": "staatsnah",
+          "url": "https://en.irna.ir/news/86349110/IRGC-destroys-US-drone-communications-center-in-Kuwait"
+        },
+        {
+          "titel": "Iran Strikes U.S. Drone Center in Kuwait as Gulf Tensions Escalate (Video)",
+          "quelle": "SouthFront (Militär OSINT)",
+          "klasse": "alternativ",
+          "url": "https://southfront.press/iran-strikes-u-s-drone-center-in-kuwait-as-gulf-tensions-escalate-video/"
+        },
+        {
+          "titel": "IRGC reports strike on communications center at US base in Kuwait",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2234401"
+        },
+        {
+          "titel": "Woman injured in Tambov Region, fires break out in Taganrog following drone attacks",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/politics/2234417"
+        },
+        {
+          "titel": "⚡️ Fires broke out at industrial and military-linked sites in Russia’s Rostov and Tambov regions following drone attacks. OSINT analysts geolocated the blaze in Taganrog near the Beriev Aviation Plant",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rRHB3VnhXeWxaUUJFWjBIV2ctejY0VFBpWTdGY3BqY05LajhCbExHOFlkOUlxMURVZElPUTNMa1VNX2dJT0k2Z0NSQTBSTWQ4S1JpUjkwdWU3UFV2ZmVuUUUzZVg?oc=5"
+        },
+        {
+          "titel": "Ukrainian drones strike Russia’s Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh"
+        }
+      ],
+      "begriffe": [
+        "kuwait",
+        "communication",
+        "center",
+        "drone",
+        "Land IR",
+        "taganrog",
+        "fires",
+        "tambov",
+        "Land RS"
+      ],
+      "letzte_stuetze": "2026-12-15",
+      "modell_bestaetigt": "2026-12-15",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-15",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1215-05",
+        "S-1215-06"
+      ]
+    },
+    {
+      "id": "Z-261215-03",
+      "titel": "Untersuchungen in Israel und internationale Geschäftsbeziehungen zu israelischen Unternehmen",
+      "kurz": "Untersuchungen in Israel und internationale Geschäftsbeziehungen zu israelischen Unternehmen führen zu politischen Spannungen.",
+      "angelegt": "2026-12-15",
+      "ausloeser": [
+        "S-1215-07"
+      ],
+      "indikatoren": [
+        {
+          "text": "Untersuchung der israelischen Regierung zu Sicherheitsmängeln",
+          "stand": "offen"
+        },
+        {
+          "text": "Zusammenbruch von Geschäftsbeziehungen mit israelischen Unternehmen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Monate",
+      "widerlegtWenn": "Keine weiteren Untersuchungen in Israel und keine internationale Geschäftsbeziehungen zu israelischen Unternehmen.",
+      "signale": [
+        "S-1215-07",
+        "S-1215-09"
+      ],
+      "belege": [
+        {
+          "titel": "Israeli cabinet approves state inquiry into October 7 attack failures",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
+        },
+        {
+          "titel": "Israel's new PM Eisenkot holds a cabinet meeting to approve an inquiry into the October 7 attacks, backing a Supreme Court-led investigation to restore public trust and mark a break from Benjamin Neta",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44dWtPT1lDbDlWa2l0X00yMnU1YV9QazFNUkxERkE0bkR4NWpDRTVnV2FJRFd6MmVwSGdOQU1VWDV4dUVfQ2lEc2lWTzgwaGFHOTYtRC1odU5HWm9mZ3llR2dGcw?oc=5"
+        },
+        {
+          "titel": "Eisenkot cabinet unanimously approves state inquiry into 7 Oct 'security failures'",
+          "quelle": "The Cradle",
+          "klasse": "alternativ",
+          "url": "https://thecradle.co/articles-id/41576"
+        },
+        {
+          "titel": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss"
+        },
+        {
+          "titel": "Aston Martin F1 team ends sponsorship contract with defense company supplying drones to IDF",
+          "quelle": "Jerusalem Post",
+          "klasse": "mainstream",
+          "url": "https://www.jpost.com/international/article-918094"
+        },
+        {
+          "titel": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc. - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnhmNndJbmh5aFRMalhpd3R2cG1HcUNRYnZZelN0YXhSQ3RkYTA5dWkzaVFJSzZMQzBRcUh0MGhTcEZnLUY1a0hTMXkwTUsySVlyN0xlMlRjaW15UXpXRTdDWk9HazQtSlNobUt4QkwtZkxrN3BJUDBuVGQyU2RpenhrY2c0ekRTdTZ0emp4b2UtWDFScHlQbkl4bWF5Wk5ETXNIVVhxMWlMT1VNS2J5RE1zeXJ4NjkzbUpqT29sT0xCQQ?oc=5"
+        }
+      ],
+      "begriffe": [
+        "inquiry",
+        "cabinet",
+        "approve",
+        "october",
+        "aston",
+        "martin",
+        "drone",
+        "ends"
+      ],
+      "letzte_stuetze": "2026-12-15",
+      "modell_bestaetigt": "2026-12-15",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-15",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1215-07",
+        "S-1215-09"
+      ]
     }
   ],
-  "stand": "2026-12-14"
+  "stand": "2026-12-15"
 }
