@@ -7,11 +7,12 @@
 # Exit: 0 ok, 3 sarah nicht erreichbar. Fehler sind für den ARGUS-Lauf nie fatal (Aufrufer: "|| true").
 set -uo pipefail
 HOST="${SARAH_HOST:-176.123.1.38}"
+PORT="${SARAH_PORT:-28417}"   # echtes SSH liegt seit 10.12.2026 auf 28417; Port 22 ist ein Tarpit (endlessh)
 KEY="${SARAH_KEY:-$HOME/.ssh/sarah_ed25519}"
 USERN="${SARAH_USER:-sollwert}"
 ZIEL="${ARGUS_SARAH_DIR:-/workspace/argus-sarah-daten}"
 HIER="$(cd "$(dirname "$0")" && pwd)"
-SSHO=(-i "$KEY" -o IdentitiesOnly=yes -o PasswordAuthentication=no -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes)
+SSHO=(-i "$KEY" -o Port="$PORT" -o IdentitiesOnly=yes -o PasswordAuthentication=no -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes)
 mkdir -p "$ZIEL/feeds"
 
 # 1) Quellenliste hochladen, wenn geändert
