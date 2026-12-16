@@ -169,9 +169,9 @@
         "Land CH",
         "Land SY"
       ],
-      "letzte_stuetze": "2026-12-06",
+      "letzte_stuetze": "2026-12-16",
       "modell_bestaetigt": "2026-12-06",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-06",
@@ -182,10 +182,17 @@
           "datum": "2026-12-13",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-16",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1216-09"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1216-09"
+      ]
     },
     {
       "id": "Z-261206-03",
@@ -434,7 +441,7 @@
         "development",
         "Land EG"
       ],
-      "letzte_stuetze": "2026-12-10",
+      "letzte_stuetze": "2026-12-16",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -445,7 +452,10 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1216-03",
+        "S-1216-09"
+      ]
     },
     {
       "id": "Z-261210-02",
@@ -528,11 +538,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1215-05",
-        "S-1215-06",
-        "S-1215-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261210-03",
@@ -615,10 +621,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1215-02",
-        "S-1215-05"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261211-01",
@@ -705,9 +708,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1215-03"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261212-01",
@@ -1051,9 +1052,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1215-05"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1212,10 +1211,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1215-03",
-        "S-1215-05"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261215-02",
@@ -1302,10 +1298,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1215-05",
-        "S-1215-06"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261215-03",
@@ -1391,11 +1384,189 @@
         }
       ],
       "mainstream": "ja",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261216-01",
+      "titel": "Politische Instabilität und G20-Unterschiede",
+      "kurz": "Politische Instabilität in Venezuela und G20-Unterschiede könnten zu regionalen oder globalen politischen Konflikten führen.",
+      "angelegt": "2026-12-16",
+      "ausloeser": [
+        "S-1216-01",
+        "S-1216-06"
+      ],
+      "indikatoren": [
+        {
+          "text": "Venezuela begnadigt über 1000 Gefangene",
+          "stand": "offen"
+        },
+        {
+          "text": "Brasilien lehnt Doral-Erklärung ab, da Klimawandel und Ukraine-Krieg nicht erwähnt werden",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Monate",
+      "widerlegtWenn": "Venezuela stabilisiert sich politisch und Brasilien akzeptiert die Doral-Erklärung.",
+      "signale": [
+        "S-1216-01",
+        "S-1216-06"
+      ],
+      "belege": [
+        {
+          "titel": "Venezuela: Übergangspräsidentin Delcy Rodríguez begnadigt über 1000 Gefangene",
+          "quelle": "Der Spiegel",
+          "klasse": "mainstream",
+          "url": "https://www.spiegel.de/ausland/venezuela-uebergangspraesidentin-delcy-rodriguez-begnadigt-ueber-1000-gefangene-a-4932ff2a-b38f-456b-87db-1990b1a84bde#ref=rss"
+        },
+        {
+          "titel": "Venezuela: Übergangspräsidentin Rodríguez begnadigt 1200 Menschen",
+          "quelle": "FAZ Politik",
+          "klasse": "mainstream",
+          "url": "https://www.faz.net/aktuell/politik/ausland/grosse-amnestie-in-venezuela-rodriguez-begnadigt-1200-menschen-accg-201776500.html"
+        },
+        {
+          "titel": "Amnestie in Venezuela: Übergangspräsidentin Rodríguez begnadigt 1200 Menschen",
+          "quelle": "taz die tageszeitung",
+          "klasse": "mainstream",
+          "url": "https://taz.de/Amnestie-in-Venezuela/!6238615/"
+        },
+        {
+          "titel": "G20 Consensus Fractures As Brazil Rejects 'Doral Declaration' Over Omission Of Climate Change, Also As Ukraine War Left Out",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/all-smiles-lavrov-holds-court-mar-lago-vance-rubio-musk-european-leaders-fume"
+        },
+        {
+          "titel": "G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026",
+          "quelle": "Europäischer Rat",
+          "klasse": "offiziell",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/"
+        },
+        {
+          "titel": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight",
+          "quelle": "South China Morning Post",
+          "klasse": "mainstream",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight"
+        }
+      ],
+      "begriffe": [
+        "venezuela",
+        "begnadigt",
+        "rodríguez",
+        "übergangspräsidentin",
+        "Land VE",
+        "doral",
+        "declaration",
+        "brazil",
+        "Land BR"
+      ],
+      "letzte_stuetze": "2026-12-16",
+      "modell_bestaetigt": "2026-12-16",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-16",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1215-07",
-        "S-1215-09"
+        "S-1216-01",
+        "S-1216-06"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-16",
+        "grund": "Mainstream berichtet breit (S-1216-01), GDELT auffällig"
+      }
+    },
+    {
+      "id": "Z-261216-02",
+      "titel": "Militärische Drohungen und diplomatische Brüche",
+      "kurz": "Militärische Drohungen der USA gegen Kuba und diplomatische Brüche könnten zu regionalen Spannungen führen.",
+      "angelegt": "2026-12-16",
+      "ausloeser": [
+        "S-1216-04",
+        "S-1216-08"
+      ],
+      "indikatoren": [
+        {
+          "text": "USA drohen Kuba mit militärischen Aktionen",
+          "stand": "offen"
+        },
+        {
+          "text": "Kolumbien bricht diplomatische Beziehungen zu Kuba ab",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "USA ziehen militärische Drohungen zurück und Kolumbien stellt diplomatische Beziehungen zu Kuba wieder her.",
+      "signale": [
+        "S-1216-04",
+        "S-1216-08"
+      ],
+      "belege": [
+        {
+          "titel": "After Six Decades of Economic Warfare, Washington Is Now Threatening Cuba With Military Action",
+          "quelle": "Scheerpost",
+          "klasse": "alternativ",
+          "url": "https://scheerpost.com/2026/12/15/after-six-decades-of-economic-warfare-washington-is-now-threatening-cuba-with-military-action/"
+        },
+        {
+          "titel": "GOOD NEWS Imagine the decades of waiting, the sacrifices made and the uncertainty these military veterans endured since 1979, waiting for recognition and the pensions they were entitled to. Their long",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tNGJNRVV3Q0c5NUVNYmFNc2NTQ2FrdXAtWnNlQWZSSDhzTXJ0Y2U1TVl4dV9mQUI2ZzRIdEVsWk5GdTBKNzBXWUdZbHQ1Ujd2ZnA2clVSb29sOFlmT21kS19CNA?oc=5"
+        },
+        {
+          "titel": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss"
+        },
+        {
+          "titel": "Colombia severs diplomatic ties with Cuba, Nicaragua — president",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2235073"
+        },
+        {
+          "titel": "Colombia has severed diplomatic ties with Cuba and Nicaragua, with President Abelardo de la Espriella describing both countries as “authoritarian regimes” and g",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/110513"
+        }
+      ],
+      "begriffe": [
+        "decade",
+        "military",
+        "Land CU",
+        "Land US",
+        "diplomatic",
+        "nicaragua",
+        "colombia",
+        "ties",
+        "Land CO"
+      ],
+      "letzte_stuetze": "2026-12-16",
+      "modell_bestaetigt": "2026-12-16",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-16",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1216-03",
+        "S-1216-04",
+        "S-1216-08"
       ]
     }
   ],
-  "stand": "2026-12-15"
+  "stand": "2026-12-16"
 }

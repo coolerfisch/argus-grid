@@ -2033,6 +2033,189 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-16",
+      "signale": [
+        {
+          "id": "S-1216-01",
+          "begriffe": [
+            "venezuela",
+            "begnadigt",
+            "rodríguez",
+            "übergangspräsidentin"
+          ],
+          "titel": "Venezuela: Übergangspräsidentin Delcy Rodríguez begnadigt über 1000 Gefangene",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 4,
+          "n_nische": 0,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "Der Spiegel",
+            "FAZ Politik",
+            "taz die tageszeitung"
+          ]
+        },
+        {
+          "id": "S-1216-02",
+          "begriffe": [
+            "poland",
+            "country"
+          ],
+          "titel": "Poland fears US could renege on plans to establish military base in country",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1216-03",
+          "begriffe": [
+            "diplomatic",
+            "effort"
+          ],
+          "titel": "Ghana FM urges end to war on Iran, calls for diplomatic efforts",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1216-04",
+          "begriffe": [
+            "decade",
+            "military"
+          ],
+          "titel": "After Six Decades of Economic Warfare, Washington Is Now Threatening Cuba With Military Action",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Scheerpost",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1216-05",
+          "begriffe": [
+            "abundance",
+            "energy"
+          ],
+          "titel": "China's vision for a world of shared energy abundance at the G20",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "CGTN World",
+            "Europäischer Rat"
+          ]
+        },
+        {
+          "id": "S-1216-06",
+          "begriffe": [
+            "doral",
+            "declaration",
+            "brazil"
+          ],
+          "titel": "G20 Consensus Fractures As Brazil Rejects 'Doral Declaration' Over Omission Of Climate Change, Also As Ukraine War Left Out",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Europäischer Rat",
+            "South China Morning Post",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1216-07",
+          "begriffe": [
+            "caucu",
+            "freedom",
+            "fisa",
+            "vote"
+          ],
+          "titel": "Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vote",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "The Intercept",
+            "The Washington Times",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1216-08",
+          "begriffe": [
+            "diplomatic",
+            "nicaragua",
+            "colombia",
+            "ties"
+          ],
+          "titel": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "TASS World",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1216-09",
+          "begriffe": [
+            "kataib",
+            "iraqi",
+            "hezbollah",
+            "al-zaidi"
+          ],
+          "titel": "Iraqi Prime Minister and Commander-in-Chief Ali Faleh al-Zaidi @AliFalihAlzaidy is doubling down on efforts to dismantle Kataib Hezbollah’s formal military structure within the Popular Mobilization Fo",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Jerusalem Post",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1216-10",
+          "begriffe": [
+            "bets",
+            "maduro",
+            "soldier",
+            "polymarket"
+          ],
+          "titel": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Polymarket Geopolitics & War",
+            "Reuters World (Google Search Feed)"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
@@ -2062,12 +2245,27 @@
         "X / Twitter OSINT Live"
       ],
       "mainstream_heute": 6
+    },
+    {
+      "id": "S-1205-03",
+      "titel": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+      "erstmals": "2026-12-05",
+      "eingeholt_am": "2026-12-16",
+      "vorlauf_tage": 11,
+      "quellen": [
+        "EU-Kommission Press",
+        "Europäischer Rat",
+        "TASS World"
+      ],
+      "mainstream_heute": 3
     }
   ],
   "quellenbilanz": {
-    "TASS World": 2,
+    "TASS World": 3,
     "Al Jazeera": 1,
     "CGTN World": 1,
+    "EU-Kommission Press": 1,
+    "Europäischer Rat": 1,
     "Telegram: @intelSlava": 1,
     "The Cradle": 1,
     "X / Twitter OSINT Live": 1
