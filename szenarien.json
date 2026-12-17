@@ -169,7 +169,7 @@
         "Land CH",
         "Land SY"
       ],
-      "letzte_stuetze": "2026-12-16",
+      "letzte_stuetze": "2026-12-17",
       "modell_bestaetigt": "2026-12-06",
       "status": "stärker",
       "verlauf": [
@@ -191,7 +191,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1216-09"
+        "S-1217-06"
       ]
     },
     {
@@ -452,10 +452,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1216-03",
-        "S-1216-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261210-02",
@@ -527,7 +524,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-15",
+      "letzte_stuetze": "2026-12-17",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -538,7 +535,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1217-01"
+      ]
     },
     {
       "id": "Z-261210-03",
@@ -697,7 +696,7 @@
         "Land RS",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-15",
+      "letzte_stuetze": "2026-12-17",
       "modell_bestaetigt": "2026-12-11",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -708,7 +707,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1217-09"
+      ]
     },
     {
       "id": "Z-261212-01",
@@ -786,7 +787,7 @@
         "house",
         "Land RS"
       ],
-      "letzte_stuetze": "2026-12-13",
+      "letzte_stuetze": "2026-12-17",
       "modell_bestaetigt": "2026-12-12",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -797,7 +798,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1217-09"
+      ]
     },
     {
       "id": "Z-261212-02",
@@ -1472,10 +1475,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1216-01",
-        "S-1216-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-16",
         "grund": "Mainstream berichtet breit (S-1216-01), GDELT auffällig"
@@ -1550,7 +1550,7 @@
         "ties",
         "Land CO"
       ],
-      "letzte_stuetze": "2026-12-16",
+      "letzte_stuetze": "2026-12-17",
       "modell_bestaetigt": "2026-12-16",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -1562,11 +1562,257 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1216-03",
-        "S-1216-04",
-        "S-1216-08"
+        "S-1217-09"
+      ]
+    },
+    {
+      "id": "Z-261217-01",
+      "titel": "Erhöhte militärische Zusammenarbeit zwischen Türkei und Russland",
+      "kurz": "Erhöhte militärische Zusammenarbeit zwischen Türkei und Russland könnte zu einer regionalen Waffenverbreitung führen.",
+      "angelegt": "2026-12-17",
+      "ausloeser": [
+        "S-1217-05"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von Gesprächen zwischen Türkei und Russland über S-400-Systeme",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von diplomatischen Spannungen zwischen Russland und der EU",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Zusammenbruch der Gespräche über S-400-Systeme oder ein offizielles Verbot durch die EU.",
+      "signale": [
+        "S-1217-05",
+        "S-1217-07"
+      ],
+      "belege": [
+        {
+          "titel": "Turkey in close contact with Russia over possible re-export of S-400s — Erdogan",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2236349"
+        },
+        {
+          "titel": "Turkish President Erdogan: Our efforts regarding the S-400s have been ongoing for some time. In this context, our officials have also held talks with Indonesia.",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/110763"
+        },
+        {
+          "titel": "G20 summit’s final declaration omits any mention of Russia’s war against Ukraine",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/16/g20-summit-s-final-declaration-omits-any-mention-of-russia-s-war-against-ukraine"
+        },
+        {
+          "titel": "G20 final declaration omits Ukraine for first time since 2022",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2235957"
+        }
+      ],
+      "begriffe": [
+        "s-400",
+        "erdogan",
+        "Land TU",
+        "omits",
+        "declaration",
+        "final",
+        "Land UP"
+      ],
+      "letzte_stuetze": "2026-12-17",
+      "modell_bestaetigt": "2026-12-17",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-17",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1217-05",
+        "S-1217-07"
+      ]
+    },
+    {
+      "id": "Z-261217-02",
+      "titel": "Regionale Flüchtlingskrise durch politische Spannungen",
+      "kurz": "Militärische oder politische Spannungen in Niger und im Nahen Osten könnten zu regionalen Flüchtlingskrise führen.",
+      "angelegt": "2026-12-17",
+      "ausloeser": [
+        "S-1217-03"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von Flüchtlingsströmen aus Niger nach Nigeria",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Protesten in Beirut, die zu Blockaden führen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Stabilisierung der Situation in Niger und Lösung der Proteste in Beirut.",
+      "signale": [
+        "S-1217-03",
+        "S-1217-06"
+      ],
+      "belege": [
+        {
+          "titel": "Thousands of Arab nomads expelled by Niger seek refuge in northeastern Nigeria - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3M3VDN4ZnZpd2RrZkgtVGtyZ0IwREU2S01xRUtYY2FqVnkzTUNPOFVOQy1adkZObWhvMldyb0Z5MWRPVDBlM2hPMFdyb3ctWERxblRiRldPQ0I2WEwxQk92a3pRTWJGaWc5SjdneTJ6OEZrWXUwS1FCdWtVZHVHZU5ydzlfamFVZ2xrNmdn?oc=5"
+        },
+        {
+          "titel": "Thousands of Arab nomads expelled by Niger seek refuge in northeastern Nigeria",
+          "quelle": "The Washington Times",
+          "klasse": "mainstream",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/thousands-arab-nomads-expelled-niger-seeking-refuge-northeastern/"
+        },
+        {
+          "titel": "Nigeria: Shettima Visit - Nami Urges Niger PDP Supporters to Respect Presidency - allAfrica.com",
+          "quelle": "AllAfrica (Google News Aggregator)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxLTlFdG5zMjhVNnlwLWJDSkVVd3ZoY0g4LVN6OTZnR3p3MDZ6UnlwM2w5V1lHaXhraEJHYXdETmlvc3RpcFV5QXFRWms3dUs3SVFiWmstN0ZDWDg?oc=5"
+        },
+        {
+          "titel": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss"
+        },
+        {
+          "titel": "Clearing Albania’s Streets of Protesters Won’t Clear Away Their Grievances",
+          "quelle": "Balkan Insight (BIRN)",
+          "klasse": "investigativ",
+          "url": "https://balkaninsight.com/2026/12/16/clearing-albanias-streets-of-protesters-wont-clear-away-their-grievances/bi/"
+        }
+      ],
+      "begriffe": [
+        "niger",
+        "nigeria",
+        "nomad",
+        "northeastern",
+        "Land NG",
+        "Land NI",
+        "protester",
+        "street",
+        "Land LE"
+      ],
+      "letzte_stuetze": "2026-12-17",
+      "modell_bestaetigt": "2026-12-17",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-17",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1217-03",
+        "S-1217-06"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-17",
+        "grund": "Mainstream berichtet breit (S-1217-03), GDELT auffällig"
+      }
+    },
+    {
+      "id": "Z-261217-03",
+      "titel": "Umstrukturierung der globalen Satelliteninfrastruktur",
+      "kurz": "Technologische und militärische Entwicklungen könnten zu einer Umstrukturierung der globalen Satelliteninfrastruktur führen.",
+      "angelegt": "2026-12-17",
+      "ausloeser": [
+        "S-1217-01"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von alternativen Satellitensystemen wie Starshield",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Verzögerungen bei militärischen Projekten in Dänemark",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Monate",
+      "widerlegtWenn": "Keine weiteren Entwicklungen in der Satellitenindustrie oder keine Verzögerungen bei militärischen Projekten.",
+      "signale": [
+        "S-1217-01",
+        "S-1217-04"
+      ],
+      "belege": [
+        {
+          "titel": "EU’s Starlink Rival Will Offer Alternative to Starshield, Eutelsat CEO Says",
+          "quelle": "gCaptain Maritime",
+          "klasse": "fach",
+          "url": "https://gcaptain.com/eus-starlink-rival-will-offer-alternative-to-starshield-eutelsat-ceo-says/"
+        },
+        {
+          "titel": "Canadian PM Mark Carney: So much of what happens in defense and security will depend on satellites in space. So do we rely on Starlink and Starshield, the U.S.,",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/110818"
+        },
+        {
+          "titel": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5"
+        },
+        {
+          "titel": "Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge",
+          "quelle": "Naval News",
+          "klasse": "osint",
+          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-postpones-new-frigate-decision-amid-arctic-ship-cost-surge/"
+        },
+        {
+          "titel": "Trump’s Greenland Push Tests Denmark’s Arctic Security Buildup as Patrol Ship Costs Double",
+          "quelle": "gCaptain Maritime",
+          "klasse": "fach",
+          "url": "https://gcaptain.com/trumps-greenland-push-tests-denmarks-arctic-security-buildup-as-patrol-ship-costs-double/"
+        }
+      ],
+      "begriffe": [
+        "starshield",
+        "starlink",
+        "eutelsat",
+        "alternative",
+        "Land CA",
+        "Land US",
+        "ship",
+        "denmark",
+        "arctic"
+      ],
+      "letzte_stuetze": "2026-12-17",
+      "modell_bestaetigt": "2026-12-17",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-17",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1217-01",
+        "S-1217-04"
       ]
     }
   ],
-  "stand": "2026-12-16"
+  "stand": "2026-12-17"
 }

@@ -2216,6 +2216,179 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-17",
+      "signale": [
+        {
+          "id": "S-1217-01",
+          "begriffe": [
+            "starshield",
+            "starlink",
+            "eutelsat",
+            "alternative"
+          ],
+          "titel": "EU’s Starlink Rival Will Offer Alternative to Starshield, Eutelsat CEO Says",
+          "score": 10,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "Telegram: @clashreport",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1217-02",
+          "begriffe": [
+            "regulation",
+            "reject"
+          ],
+          "titel": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1217-03",
+          "begriffe": [
+            "niger",
+            "nigeria",
+            "nomad",
+            "northeastern"
+          ],
+          "titel": "Thousands of Arab nomads expelled by Niger seek refuge in northeastern Nigeria - AP News",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 0,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "Associated Press (Google Search Feed)",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-1217-04",
+          "begriffe": [
+            "ship",
+            "denmark",
+            "arctic"
+          ],
+          "titel": "Denmark Postpones New Frigate Decision Amid Arctic Ship Cost Surge",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Naval News",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1217-05",
+          "begriffe": [
+            "s-400",
+            "erdogan"
+          ],
+          "titel": "Turkey in close contact with Russia over possible re-export of S-400s — Erdogan",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1217-06",
+          "begriffe": [
+            "protester",
+            "street"
+          ],
+          "titel": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Balkan Insight (BIRN)"
+          ]
+        },
+        {
+          "id": "S-1217-07",
+          "begriffe": [
+            "omits",
+            "declaration",
+            "final"
+          ],
+          "titel": "G20 summit’s final declaration omits any mention of Russia’s war against Ukraine",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1217-08",
+          "begriffe": [
+            "minab",
+            "school"
+          ],
+          "titel": "Legal pursuit of Minab school massacre will not stop: Judiciary official",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "The Intercept"
+          ]
+        },
+        {
+          "id": "S-1217-09",
+          "begriffe": [
+            "demanded",
+            "leader"
+          ],
+          "titel": "Russia’s presence at the G20 summit sparked diplomatic friction between Washington and its allies. European leaders demanded Sergei Lavrov’s exclusion from the ",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1217-10",
+          "begriffe": [
+            "deliverie",
+            "united"
+          ],
+          "titel": "Zelensky: Everyone knows how difficult it is to obtain Patriots, especially now, when the United States, frankly speaking, is halting deliveries of anti-ballist",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
