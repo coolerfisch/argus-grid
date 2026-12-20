@@ -2389,6 +2389,195 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-20",
+      "signale": [
+        {
+          "id": "S-1220-01",
+          "begriffe": [
+            "peacekeeping",
+            "mission",
+            "congo",
+            "extend"
+          ],
+          "titel": "UN extends peacekeeping mission in DR Congo for a year",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "CGTN World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1220-02",
+          "begriffe": [
+            "revised",
+            "document"
+          ],
+          "titel": "Protesters rally in Tokyo against revised security documents",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "CGTN World",
+            "US Dept of State"
+          ]
+        },
+        {
+          "id": "S-1220-03",
+          "begriffe": [
+            "earth",
+            "hell",
+            "cuba",
+            "tension"
+          ],
+          "titel": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Polymarket Geopolitics & War",
+            "South China Morning Post"
+          ]
+        },
+        {
+          "id": "S-1220-04",
+          "begriffe": [
+            "zaluzhny",
+            "zelensky",
+            "panic",
+            "resign"
+          ],
+          "titel": "Gerasimov Warns NATO Plans Arctic Kaliningrad Wars; Ukraine Chaos Zelensky UK Panic Zaluzhny Resigns",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "The Duran"
+          ]
+        },
+        {
+          "id": "S-1220-05",
+          "begriffe": [
+            "corporate",
+            "america",
+            "vance",
+            "illegal"
+          ],
+          "titel": "Vance slams 'corporate America', illegal immigration in Phoenix speech - TRT World",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Polymarket Geopolitics & War",
+            "Reuters World (Google Search Feed)",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1220-06",
+          "begriffe": [
+            "tool",
+            "turns"
+          ],
+          "titel": "Ukraine Turns Highway Checkpoints Into a New Tool for Forced Mobilization (Videos)",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Fox News Latest",
+            "SouthFront (Militär OSINT)"
+          ]
+        },
+        {
+          "id": "S-1220-07",
+          "begriffe": [
+            "treasury",
+            "lifts",
+            "nine",
+            "sanction"
+          ],
+          "titel": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "Jerusalem Post",
+            "Reuters World (Google Search Feed)",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1220-08",
+          "begriffe": [
+            "sure",
+            "bring"
+          ],
+          "titel": "Q: What do you support at this moment, sending American troops into Cuba to bring about regime change? Ron DeSantis: I'm not sure that that would be successful.",
+          "score": 6,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1220-09",
+          "begriffe": [
+            "kyiv",
+            "killed",
+            "bomb",
+            "suspect"
+          ],
+          "titel": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general https://t.co/nQGGb56kCn - X",
+          "score": 6,
+          "mainstream": "ja",
+          "n_main": 5,
+          "n_nische": 2,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "BBC World News",
+            "SouthFront (Militär OSINT)",
+            "The Globe and Mail (Kanada)",
+            "The Guardian World",
+            "The Washington Times",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1220-10",
+          "begriffe": [
+            "strait",
+            "hormuz",
+            "violating",
+            "tanker"
+          ],
+          "titel": "Second violating tanker catches fire in Strait of Hormuz: Iranian Navy",
+          "score": 5,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "TASS World",
+            "Telegram: @clashreport"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [

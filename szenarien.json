@@ -4,11 +4,10 @@
     {
       "id": "Z-261206-01",
       "titel": "Militärische Zwischenfälle im Golf von Hormuz",
-      "kurz": "Zunahme von militärischen Zwischenfällen im Golf von Hormuz, möglicherweise aufgrund von Fehlern im Verbündeten-Koordinationsmechanismus.",
+      "kurz": "Erhöhte militärische Aktivitäten im Golf von Hormuz könnten zu Zwischenfällen führen.",
       "angelegt": "2026-12-06",
       "ausloeser": [
-        "S-1206-04",
-        "S-1206-06"
+        "S-1220-07"
       ],
       "indikatoren": [
         {
@@ -18,16 +17,62 @@
         {
           "text": "Erwähnungen von 'friendly fire'-Vorfällen in der Region",
           "stand": "offen"
+        },
+        {
+          "text": "Erhöhte militärische Aktivitäten im Golf von Hormuz",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Sanktionen gegen iranische Tanker",
+          "stand": "offen"
         }
       ],
       "wahrscheinlichkeit": "mittel",
-      "horizont": "Wochen",
-      "widerlegtWenn": "Keine weiteren Zwischenfälle im Golf von Hormuz und keine offizielle Bestätigung von 'friendly fire'-Vorfällen.",
+      "horizont": "Monate",
+      "widerlegtWenn": "Die internationale Gemeinschaft verhindert weitere Zwischenfälle im Golf von Hormuz.",
       "signale": [
         "S-1206-04",
-        "S-1206-06"
+        "S-1206-06",
+        "S-1220-07",
+        "S-1220-10"
       ],
       "belege": [
+        {
+          "titel": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+          "quelle": "gCaptain Maritime",
+          "klasse": "fach",
+          "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+        },
+        {
+          "titel": "US Treasury lifts Iran-related sanctions on six companies, nine tankers",
+          "quelle": "Jerusalem Post",
+          "klasse": "mainstream",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-918688"
+        },
+        {
+          "titel": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5"
+        },
+        {
+          "titel": "Second violating tanker catches fire in Strait of Hormuz: Iranian Navy",
+          "quelle": "IRNA / Anadolu Agency",
+          "klasse": "staatsnah",
+          "url": "https://en.irna.ir/news/86353764/Second-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian"
+        },
+        {
+          "titel": "Two oil tankers hit mines in Strait of Hormuz — Iranian military",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2238309"
+        },
+        {
+          "titel": "Men on the Oman's coast drinking tea and watching what appear to be burning tankers in the Strait of Hormuz.",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111134"
+        },
         {
           "titel": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
           "quelle": "CGTN World",
@@ -39,32 +84,6 @@
           "quelle": "The Cradle",
           "klasse": "alternativ",
           "url": "https://thecradle.co/articles-id/41459"
-        },
-        {
-          "titel": "The US believes that the F-16 downed over the Strait of Hormuz last night was hit in a friendly fire incident - Air and Space Forces Magazine Iranian forces issued a similar claim earlier today. - X",
-          "quelle": "X / Twitter OSINT Live",
-          "klasse": "community",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02R1N1WVU5Qlh3dmZ2dHZEd1RUTklvc3dnU3JxUzVYSjhfZmJkMG9McGZrUGFkRUdMNExrRGw2WU1KVkdQQ3dPY1VZZEUxeVVEZnNRbG1PWTlJdGo1TWN0Y25tS0lSZw?oc=5"
-        },
-        {
-          "titel": "UPDATE: TANKER HIT OFF FUJAIRAH, IRAN CLAIMS IT SEIZED A US UNMANNED VESSEL • UKMTO says a projectile hit a tanker 18 nautical miles east of Fujairah on 5 December. The fire was put out and the crew a",
-          "quelle": "X / Twitter OSINT Live",
-          "klasse": "community",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55akNYQ1NWd3BFc0lNZGpRWXRoSndMT2ZOZ2NKZzU2d1VHbkNIeEpISTlQdnVzMm5CRkpXTDczVEFsa0pzckwxTjVDQnhOQzVYOHRRVllTRFFtQUFjaGpKN3E0b04?oc=5"
-        },
-        {
-          "titel": "UKMTO has received a report of an incident 18 nautical miles east of Fujairah, United Arab Emirates. The company's security officer reported that a tanker was s",
-          "quelle": "Telegram: @liveuamap",
-          "klasse": "osint",
-          "url": "https://t.me/liveuamap/12769",
-          "vertrauen": "hinweis",
-          "vertrauen_grund": "ukrainischer Ursprung"
-        },
-        {
-          "titel": "Tanker Struck By Unidentified Projectile Off UAE",
-          "quelle": "gCaptain Maritime",
-          "klasse": "fach",
-          "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
         }
       ],
       "begriffe": [
@@ -76,11 +95,17 @@
         "tanker",
         "fujairah",
         "projectile",
-        "ukmto"
+        "ukmto",
+        "treasury",
+        "lifts",
+        "nine",
+        "sanction",
+        "hormuz",
+        "violating"
       ],
-      "letzte_stuetze": "2026-12-08",
-      "modell_bestaetigt": "2026-12-06",
-      "status": "schwächer",
+      "letzte_stuetze": "2026-12-20",
+      "modell_bestaetigt": "2026-12-20",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-06",
@@ -91,10 +116,18 @@
           "datum": "2026-12-15",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-20",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-1220-07, S-1220-10)"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1220-07",
+        "S-1220-10"
+      ]
     },
     {
       "id": "Z-261206-02",
@@ -190,9 +223,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1217-06"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261206-03",
@@ -535,9 +566,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1217-01"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261210-03",
@@ -707,9 +736,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1217-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261212-01",
@@ -787,7 +814,7 @@
         "house",
         "Land RS"
       ],
-      "letzte_stuetze": "2026-12-17",
+      "letzte_stuetze": "2026-12-20",
       "modell_bestaetigt": "2026-12-12",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -799,17 +826,16 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1217-09"
+        "S-1220-03"
       ]
     },
     {
       "id": "Z-261212-02",
       "titel": "Zunahme von Angriffen auf Kyiv und Infrastruktur",
-      "kurz": "Angriffe auf Kyiv steigen; Infrastruktur beschädigt.",
+      "kurz": "Erhöhte Angriffe auf Kyiv könnten zu weiteren militärischen Aktionen führen.",
       "angelegt": "2026-12-12",
       "ausloeser": [
-        "S-1212-04",
-        "S-1212-06"
+        "S-1220-09"
       ],
       "indikatoren": [
         {
@@ -819,16 +845,56 @@
         {
           "text": "Russische Angriffe beschädigen Brücken und Metro-Infrastruktur in Kyiv",
           "stand": "offen"
+        },
+        {
+          "text": "Erhöhte Angriffe auf Kyiv",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Mobilisierungsmaßnahmen in der Ukraine",
+          "stand": "offen"
         }
       ],
       "wahrscheinlichkeit": "mittel",
       "horizont": "Wochen",
-      "widerlegtWenn": "Keine weiteren Angriffe auf Kyiv; Infrastruktur bleibt unbeschädigt.",
+      "widerlegtWenn": "Die Ukraine verhindert weitere Angriffe durch militärische Verteidigung.",
       "signale": [
         "S-1212-04",
-        "S-1212-06"
+        "S-1212-06",
+        "S-1220-09",
+        "S-1220-06"
       ],
       "belege": [
+        {
+          "titel": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general https://t.co/nQGGb56kCn - X",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PT1o3UDNyUWllNFIwRy1kZ3dWRDFtWUpLc1hXUDhCM3JpWlF4cWx4WFJvNERoZmh5WWdZRHNNMXZuZ01LMG1DdXpPV0ZDLV9jbnVnR29YNmY0UUZxREE?oc=5"
+        },
+        {
+          "titel": "Kyiv Releases Footage of Blast That Killed Senior Ukrainian General",
+          "quelle": "SouthFront (Militär OSINT)",
+          "klasse": "alternativ",
+          "url": "https://southfront.press/kyiv-releases-footage-of-blast-that-killed-senior-ukrainian-general/"
+        },
+        {
+          "titel": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5"
+        },
+        {
+          "titel": "Ukraine Turns Highway Checkpoints Into a New Tool for Forced Mobilization (Videos)",
+          "quelle": "SouthFront (Militär OSINT)",
+          "klasse": "alternativ",
+          "url": "https://southfront.press/ukraine-turns-highway-checkpoints-into-a-new-tool-for-forced-mobilization-videos/"
+        },
+        {
+          "titel": "Left turns on itself, slamming progressive ‘Bloc’ over Jeffries reversal and branding Mamdani ‘Zionist tool’",
+          "quelle": "Fox News Latest",
+          "klasse": "mainstream",
+          "url": "https://www.foxnews.com/politics/left-turns-itself-slamming-progressive-bloc-over-jeffries-reversal-branding-mamdani-zionist-tool"
+        },
         {
           "titel": "Four killed in suspected car bombing in central Kyiv",
           "quelle": "Al Jazeera",
@@ -846,18 +912,6 @@
           "quelle": "Reuters World (Google Search Feed)",
           "klasse": "mainstream",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VTQVY1VldkSDVXQ2dUYTF6YWRkNXZ6VXVnREk1UzVtOUVzS21FT1VOMWRySzlMSnNzWnVTczl5c0pidWhDeGtacTk2aXNuaDhBN2k4MFoyd2s4OUhiMVdFOWRKekZjNEtQbW1fUDF6cnRUajYzTUs3eVpPRGVscnNBSEZEM3Nxa2ZpNnJkZw?oc=5"
-        },
-        {
-          "titel": "Russian strikes kill four in Dnipro and Kyiv region, damage Kyiv’s Southern Bridge and metro infrastructure",
-          "quelle": "Meduza English (Russland Exil)",
-          "klasse": "investigativ",
-          "url": "https://meduza.io/en/news/2026/12/11/russian-strikes-kill-four-in-dnipro-and-kyiv-region-damage-kyiv-s-southern-bridge-and-metro-infrastructure"
-        },
-        {
-          "titel": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
-          "quelle": "France 24 English",
-          "klasse": "mainstream",
-          "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
         }
       ],
       "begriffe": [
@@ -867,20 +921,36 @@
         "Land UP",
         "dnipro",
         "bridge",
-        "southern"
+        "southern",
+        "bomb",
+        "suspect",
+        "tool",
+        "turns"
       ],
-      "letzte_stuetze": "2026-12-12",
-      "modell_bestaetigt": "2026-12-12",
-      "status": "vorgeschlagen",
+      "letzte_stuetze": "2026-12-20",
+      "modell_bestaetigt": "2026-12-20",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-12",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-20",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-1220-09, S-1220-06)"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1220-06",
+        "S-1220-09"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-20",
+        "grund": "Mainstream berichtet breit (S-1220-09), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261213-01",
@@ -1124,12 +1194,17 @@
       ],
       "letzte_stuetze": "2026-12-13",
       "modell_bestaetigt": "2026-12-13",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-13",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-20",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -1561,9 +1636,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1217-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261217-01",
@@ -1636,10 +1709,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1217-05",
-        "S-1217-07"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261217-02",
@@ -1720,10 +1790,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1217-03",
-        "S-1217-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-17",
         "grund": "Mainstream berichtet breit (S-1217-03), GDELT auffällig"
@@ -1808,11 +1875,93 @@
         }
       ],
       "mainstream": "nein",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261220-01",
+      "titel": "Militärische Spannungen zwischen USA und Kuba",
+      "kurz": "Erhöhte Spannungen zwischen den USA und Kuba könnten zu militärischen Aktionen führen.",
+      "angelegt": "2026-12-20",
+      "ausloeser": [
+        "S-1220-03"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erhöhte militärische Rüstung in der Region um Kuba",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Drohungen durch US-Präsidenten",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Kuba und die USA beginnen mit diplomatischen Gesprächen zur Entspannung.",
+      "signale": [
+        "S-1220-03",
+        "S-1220-04"
+      ],
+      "belege": [
+        {
+          "titel": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+        },
+        {
+          "titel": "Cuba vows 'hell on Earth' if attacked as tensions with US mount - TRT World",
+          "quelle": "Polymarket Geopolitics & War",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tRlhYZ29TWXpqRHdfUGp2MVdSZmhKTG1nRTNzTVN6dm0wOWlTUWdFTzhvQWQyVjBaNEVFa283eUJRc2FiRlNnVHh2ZnU5N3U5bTFGcTRhdng?oc=5"
+        },
+        {
+          "titel": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
+          "quelle": "South China Morning Post",
+          "klasse": "mainstream",
+          "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning"
+        },
+        {
+          "titel": "Gerasimov Warns NATO Plans Arctic Kaliningrad Wars; Ukraine Chaos Zelensky UK Panic Zaluzhny Resigns",
+          "quelle": "The Duran",
+          "klasse": "alternativ",
+          "url": "https://theduran.com/gerasimov-warns-nato-plans-arctic-kaliningrad-wars-ukraine-chaos-zelensky-uk-panic-zaluzhny-resigns/"
+        },
+        {
+          "titel": "Zelensky tried to dissuade Zaluzhny from running for Ukraine’s president — Bloomberg",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2238339"
+        }
+      ],
+      "begriffe": [
+        "earth",
+        "hell",
+        "cuba",
+        "tension",
+        "Land CU",
+        "zaluzhny",
+        "zelensky",
+        "panic",
+        "resign",
+        "Land UP"
+      ],
+      "letzte_stuetze": "2026-12-20",
+      "modell_bestaetigt": "2026-12-20",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-20",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1217-01",
-        "S-1217-04"
+        "S-1220-03",
+        "S-1220-04"
       ]
     }
   ],
-  "stand": "2026-12-17"
+  "stand": "2026-12-20"
 }
