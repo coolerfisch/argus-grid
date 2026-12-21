@@ -2578,6 +2578,199 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-21",
+      "signale": [
+        {
+          "id": "S-1221-01",
+          "begriffe": [
+            "rubio",
+            "peace",
+            "lebanon",
+            "syria"
+          ],
+          "titel": "🔴 US Sec. of State Rubio: Trump-Eisenkot talks to go beyond Iran, will discuss lasting peace between Israel and Lebanon and a deal with Syria - X",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Jerusalem Post",
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1221-02",
+          "begriffe": [
+            "kerch",
+            "bridge",
+            "deformed",
+            "destroyed"
+          ],
+          "titel": "A satellite image of the Kerch Bridge after the December 20 strikes shows the arch on the Kerch side badly deformed, probably partly destroyed. A better-quality",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Telegram: @wartranslated",
+            "X / Twitter OSINT Live",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1221-03",
+          "begriffe": [
+            "confirm",
+            "nominee",
+            "senate"
+          ],
+          "titel": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 5,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "France 24 English",
+            "Polymarket Geopolitics & War",
+            "Reuters World (Google Search Feed)",
+            "The Globe and Mail (Kanada)",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-1221-04",
+          "begriffe": [
+            "seoul",
+            "troop"
+          ],
+          "titel": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Yonhap News (Südkorea)"
+          ]
+        },
+        {
+          "id": "S-1221-05",
+          "begriffe": [
+            "chile",
+            "spill"
+          ],
+          "titel": "Chile suspends Anglo American copper mine after toxic river spill",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1221-06",
+          "begriffe": [
+            "thai",
+            "island",
+            "migrant",
+            "trafficking"
+          ],
+          "titel": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "BBC World News",
+            "France 24 English",
+            "South China Morning Post"
+          ]
+        },
+        {
+          "id": "S-1221-07",
+          "begriffe": [
+            "execute",
+            "jordan",
+            "church",
+            "deadly"
+          ],
+          "titel": "Jordan executes nine convicted of ‘terrorist’ crimes",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "BBC World News",
+            "Jerusalem Post",
+            "Reuters World (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1221-08",
+          "begriffe": [
+            "lake",
+            "ontario",
+            "renaming",
+            "york"
+          ],
+          "titel": "Local New York governments sue Trump over Lake Ontario name change",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 6,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "CBC News World (Kanada)",
+            "Fox News Latest",
+            "The Globe and Mail (Kanada)",
+            "The Guardian World",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-1221-09",
+          "begriffe": [
+            "fresh",
+            "launche",
+            "bridge"
+          ],
+          "titel": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "New York Times World",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1221-10",
+          "begriffe": [
+            "florida",
+            "shooting"
+          ],
+          "titel": "4 charged in deadly campsite shooting of Florida State student",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "MSNBC / NBC News",
+            "The Guardian World"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
@@ -2620,14 +2813,29 @@
         "TASS World"
       ],
       "mainstream_heute": 3
+    },
+    {
+      "id": "S-1220-10",
+      "titel": "Second violating tanker catches fire in Strait of Hormuz: Iranian Navy",
+      "erstmals": "2026-12-20",
+      "eingeholt_am": "2026-12-21",
+      "vorlauf_tage": 1,
+      "quellen": [
+        "IRNA / Anadolu Agency",
+        "TASS World",
+        "Telegram: @clashreport"
+      ],
+      "mainstream_heute": 3
     }
   ],
   "quellenbilanz": {
-    "TASS World": 3,
+    "TASS World": 4,
     "Al Jazeera": 1,
     "CGTN World": 1,
     "EU-Kommission Press": 1,
     "Europäischer Rat": 1,
+    "IRNA / Anadolu Agency": 1,
+    "Telegram: @clashreport": 1,
     "Telegram: @intelSlava": 1,
     "The Cradle": 1,
     "X / Twitter OSINT Live": 1

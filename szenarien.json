@@ -124,10 +124,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1220-07",
-        "S-1220-10"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261206-02",
@@ -825,9 +822,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1220-03"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261212-02",
@@ -927,7 +922,7 @@
         "tool",
         "turns"
       ],
-      "letzte_stuetze": "2026-12-20",
+      "letzte_stuetze": "2026-12-21",
       "modell_bestaetigt": "2026-12-20",
       "status": "stärker",
       "verlauf": [
@@ -944,8 +939,7 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1220-06",
-        "S-1220-09"
+        "S-1221-09"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-20",
@@ -1028,12 +1022,17 @@
       ],
       "letzte_stuetze": "2026-12-14",
       "modell_bestaetigt": "2026-12-13",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-13",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-21",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -1946,7 +1945,7 @@
         "resign",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-20",
+      "letzte_stuetze": "2026-12-21",
       "modell_bestaetigt": "2026-12-20",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -1958,10 +1957,278 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1220-03",
-        "S-1220-04"
+        "S-1221-09"
+      ]
+    },
+    {
+      "id": "Z-261221-01",
+      "titel": "Friedensverhandlungen zwischen Israel, Libanon und Syrien",
+      "kurz": "Ein dauerhafter Frieden zwischen Israel und dem Libanon sowie ein Deal mit Syrien wird im Zuge von Trumps Gesprächen mit Eisenkot diskutiert.",
+      "angelegt": "2026-12-21",
+      "ausloeser": [
+        "S-1221-01"
+      ],
+      "indikatoren": [
+        {
+          "text": "Verhandlungen zwischen Trump und Eisenkot über einen dauerhaften Frieden zwischen Israel und dem Libanon",
+          "stand": "offen"
+        },
+        {
+          "text": "Fortschritte in Gesprächen über einen Deal mit Syrien",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Es gibt keine Fortschritte in den Friedensverhandlungen oder keine offiziellen Bestätigungen durch die Beteiligten.",
+      "signale": [
+        "S-1221-01",
+        "S-1221-03"
+      ],
+      "belege": [
+        {
+          "titel": "🔴 US Sec. of State Rubio: Trump-Eisenkot talks to go beyond Iran, will discuss lasting peace between Israel and Lebanon and a deal with Syria - X",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZWDhMVHp5cmYzRzYwTkNtenIycTBjNEpvQ3c2c0pOcE5Pb29TNlhGeEJYdkdrVXJwUXNLbDRUR0Y5SFFRUjUtX0dkb3NNN0kwME5MZ1A5bDJFcjdhVDVJMw?oc=5"
+        },
+        {
+          "titel": "Marco Rubio: We have done a lot of work there to find permanent peace between Israel and Lebanon, and we have made real progress this year. There's a potential ",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111226"
+        },
+        {
+          "titel": "Rubio eyes peace between Israel, Lebanon, and Syria ahead of Eisenkot's first meeting with Trump",
+          "quelle": "Jerusalem Post",
+          "klasse": "mainstream",
+          "url": "https://www.jpost.com/american-politics/article-918724"
+        },
+        {
+          "titel": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
+        },
+        {
+          "titel": "Senate confirms CFTC nominees amid prediction market overhaul - NEXTPredict",
+          "quelle": "Polymarket Geopolitics & War",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ESW16RGFiMGE0Z0tfSU5vdFFHS0lOV2NQVGx6VU1JMWdWSTgyM1p2Q3lKNjVyWGx5dVdGRDQtNkhPb0dUaEJSclhVZGRkbWZaNUxWTXhFVFZqcl8zbkFRNDM3LWRRMlFVcnRUakJlV0s3dFkzOEFkRVRuWQ?oc=5"
+        },
+        {
+          "titel": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5"
+        }
+      ],
+      "begriffe": [
+        "rubio",
+        "peace",
+        "lebanon",
+        "syria",
+        "Land IS",
+        "Land LE",
+        "Land SY",
+        "confirm",
+        "nominee",
+        "senate",
+        "Land US"
+      ],
+      "letzte_stuetze": "2026-12-21",
+      "modell_bestaetigt": "2026-12-21",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-21",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1221-01",
+        "S-1221-03"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-21",
+        "grund": "Mainstream berichtet breit (S-1221-03), GDELT auffällig"
+      }
+    },
+    {
+      "id": "Z-261221-02",
+      "titel": "Weitere Angriffe auf die Kerch-Brücke",
+      "kurz": "Weitere Angriffe auf die Kerch-Brücke könnten zu erheblichen Schäden führen und die militärische Situation in der Region verschärfen.",
+      "angelegt": "2026-12-21",
+      "ausloeser": [
+        "S-1221-02"
+      ],
+      "indikatoren": [
+        {
+          "text": "Satellitenbilder zeigen Schäden am Kerch-Brückenteil in der Krim",
+          "stand": "offen"
+        },
+        {
+          "text": "Weitere Angriffe auf die Brücke durch die Ukraine",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren Angriffe auf die Kerch-Brücke oder keine Bestätigung von Schäden an der Brücke.",
+      "signale": [
+        "S-1221-02",
+        "S-1221-09"
+      ],
+      "belege": [
+        {
+          "titel": "A satellite image of the Kerch Bridge after the December 20 strikes shows the arch on the Kerch side badly deformed, probably partly destroyed. A better-quality",
+          "quelle": "Telegram: @wartranslated",
+          "klasse": "osint",
+          "url": "https://t.me/wartranslated/21253",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "ukrainebezogen, Quellen unregelmäßig"
+        },
+        {
+          "titel": "The Crimea Bridge has sustained serious new damage. According to OSINT analysts, the railway arch on the Kerch side is severely deformed, and parts of the structure have been destroyed. Damage to the ",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XeU5Ddkw1WVlJZllSYmZ5ZVp2VTZSaENkdHZtdVJGbER4eG9PYUE4WHR6VmZVSXJGZnFVMU9pS2tmbm5tcVlNTHBiOURsMU5MWWxDLUFiZmVMd2xaRWc?oc=5"
+        },
+        {
+          "titel": "Ukraine Launches Fresh Attack On Kerch Bridge, Second Strike In Days",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/ukraine-launches-fresh-attack-kerch-bridge-second-strike-days"
+        },
+        {
+          "titel": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "quelle": "New York Times World",
+          "klasse": "mainstream",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        },
+        {
+          "titel": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "quelle": "The Guardian World",
+          "klasse": "mainstream",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        }
+      ],
+      "begriffe": [
+        "kerch",
+        "bridge",
+        "deformed",
+        "destroyed",
+        "fresh",
+        "launche",
+        "Land UP"
+      ],
+      "letzte_stuetze": "2026-12-21",
+      "modell_bestaetigt": "2026-12-21",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-21",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1221-02",
+        "S-1221-09"
+      ]
+    },
+    {
+      "id": "Z-261221-03",
+      "titel": "Rechtliche Streitigkeiten um die Umbenennung von Lake Ontario",
+      "kurz": "Die Umbenennung von Lake Ontario in 'Lake America' könnte zu rechtlichen Streitigkeiten und politischen Spannungen führen.",
+      "angelegt": "2026-12-21",
+      "ausloeser": [
+        "S-1221-08"
+      ],
+      "indikatoren": [
+        {
+          "text": "Lokale Regierungen in New York verklagen Trump wegen der Umbenennung von Lake Ontario",
+          "stand": "offen"
+        },
+        {
+          "text": "Trump wird wegen der Umbenennung von Lake Ontario in 'Lake America' verklagt",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren rechtlichen Schritte oder keine offizielle Bestätigung der Umbenennung.",
+      "signale": [
+        "S-1221-08",
+        "S-1221-03"
+      ],
+      "belege": [
+        {
+          "titel": "Local New York governments sue Trump over Lake Ontario name change",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss"
+        },
+        {
+          "titel": "Upstate New York governments sue Trump over renaming Lake Ontario - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5"
+        },
+        {
+          "titel": "Upstate New York governments sue Trump over ‘petty and unlawful’ renaming of Lake Ontario",
+          "quelle": "The Globe and Mail (Kanada)",
+          "klasse": "mainstream",
+          "url": "https://www.theglobeandmail.com/world/us-politics/article-new-york-sue-trump-lake-ontario/"
+        },
+        {
+          "titel": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
+        },
+        {
+          "titel": "Senate confirms CFTC nominees amid prediction market overhaul - NEXTPredict",
+          "quelle": "Polymarket Geopolitics & War",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ESW16RGFiMGE0Z0tfSU5vdFFHS0lOV2NQVGx6VU1JMWdWSTgyM1p2Q3lKNjVyWGx5dVdGRDQtNkhPb0dUaEJSclhVZGRkbWZaNUxWTXhFVFZqcl8zbkFRNDM3LWRRMlFVcnRUakJlV0s3dFkzOEFkRVRuWQ?oc=5"
+        },
+        {
+          "titel": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5"
+        }
+      ],
+      "begriffe": [
+        "lake",
+        "ontario",
+        "renaming",
+        "york",
+        "Land US",
+        "confirm",
+        "nominee",
+        "senate"
+      ],
+      "letzte_stuetze": "2026-12-21",
+      "modell_bestaetigt": "2026-12-21",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-21",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1221-03",
+        "S-1221-08"
       ]
     }
   ],
-  "stand": "2026-12-20"
+  "stand": "2026-12-21"
 }
