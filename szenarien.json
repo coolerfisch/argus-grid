@@ -4,10 +4,11 @@
     {
       "id": "Z-261206-01",
       "titel": "Militärische Zwischenfälle im Golf von Hormuz",
-      "kurz": "Erhöhte militärische Aktivitäten im Golf von Hormuz könnten zu Zwischenfällen führen.",
+      "kurz": "Militärische Zwischenfälle im Golf von Hormuz könnten zunehmen, da Iran sich entschlossen zeigt, den Blockade zu brechen und bereits mehrere Schiffe angegriffen wurden.",
       "angelegt": "2026-12-06",
       "ausloeser": [
-        "S-1220-07"
+        "S-1222-01",
+        "S-1222-05"
       ],
       "indikatoren": [
         {
@@ -28,15 +29,41 @@
         }
       ],
       "wahrscheinlichkeit": "mittel",
-      "horizont": "Monate",
-      "widerlegtWenn": "Die internationale Gemeinschaft verhindert weitere Zwischenfälle im Golf von Hormuz.",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren Berichte über Angriffe auf Schiffe im Golf von Hormuz und Iran signalisiert Entspannung.",
       "signale": [
         "S-1206-04",
         "S-1206-06",
         "S-1220-07",
-        "S-1220-10"
+        "S-1220-10",
+        "S-1222-01",
+        "S-1222-05"
       ],
       "belege": [
+        {
+          "titel": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the Blockade",
+          "quelle": "Naked Capitalism",
+          "klasse": "alternativ",
+          "url": "https://www.nakedcapitalism.com/2026/12/iran-war-peering-through-the-informational-fog-as-iran-resolves-to-break-the-blockade.html"
+        },
+        {
+          "titel": "Turkish President Erdogan: We primarily seek to resolve disagreements through dialogue and diplomacy. When that is insufficient, we do not hesitate to employ el",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111337"
+        },
+        {
+          "titel": "Two more ships attacked in Hormuz as Iran remains defiant",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+        },
+        {
+          "titel": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+          "quelle": "gCaptain Maritime",
+          "klasse": "fach",
+          "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/"
+        },
         {
           "titel": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
           "quelle": "gCaptain Maritime",
@@ -60,30 +87,6 @@
           "quelle": "IRNA / Anadolu Agency",
           "klasse": "staatsnah",
           "url": "https://en.irna.ir/news/86353764/Second-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian"
-        },
-        {
-          "titel": "Two oil tankers hit mines in Strait of Hormuz — Iranian military",
-          "quelle": "TASS World",
-          "klasse": "staatsnah",
-          "url": "https://tass.com/world/2238309"
-        },
-        {
-          "titel": "Men on the Oman's coast drinking tea and watching what appear to be burning tankers in the Strait of Hormuz.",
-          "quelle": "Telegram: @clashreport",
-          "klasse": "osint",
-          "url": "https://t.me/ClashReport/111134"
-        },
-        {
-          "titel": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
-          "quelle": "CGTN World",
-          "klasse": "staatsnah",
-          "url": "https://news.cgtn.com/news/2026-12-05/news-1SCRkbCniAU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
-        },
-        {
-          "titel": "Iran says US friendly fire to blame for downed F-16 over Strait of Hormuz",
-          "quelle": "The Cradle",
-          "klasse": "alternativ",
-          "url": "https://thecradle.co/articles-id/41459"
         }
       ],
       "begriffe": [
@@ -101,10 +104,11 @@
         "nine",
         "sanction",
         "hormuz",
-        "violating"
+        "violating",
+        "resolve"
       ],
-      "letzte_stuetze": "2026-12-20",
-      "modell_bestaetigt": "2026-12-20",
+      "letzte_stuetze": "2026-12-22",
+      "modell_bestaetigt": "2026-12-22",
       "status": "stärker",
       "verlauf": [
         {
@@ -121,10 +125,18 @@
           "datum": "2026-12-20",
           "status": "stärker",
           "grund": "KI bestätigt mit neuen Belegen (S-1220-07, S-1220-10)"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-1222-01, S-1222-05)"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1222-01",
+        "S-1222-05"
+      ]
     },
     {
       "id": "Z-261206-02",
@@ -299,9 +311,9 @@
         "execute",
         "army"
       ],
-      "letzte_stuetze": "2026-12-06",
+      "letzte_stuetze": "2026-12-22",
       "modell_bestaetigt": "2026-12-06",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-06",
@@ -312,10 +324,17 @@
           "datum": "2026-12-13",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1222-04"
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1222-04"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-06",
         "grund": "Mainstream berichtet breit (S-1206-01, S-1206-10), GDELT auffällig"
@@ -637,12 +656,17 @@
       ],
       "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-10",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-10",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -922,7 +946,7 @@
         "tool",
         "turns"
       ],
-      "letzte_stuetze": "2026-12-21",
+      "letzte_stuetze": "2026-12-22",
       "modell_bestaetigt": "2026-12-20",
       "status": "stärker",
       "verlauf": [
@@ -939,7 +963,7 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1221-09"
+        "S-1222-03"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-20",
@@ -949,11 +973,11 @@
     {
       "id": "Z-261213-01",
       "titel": "Explosionen in serbischer Munitionsfabrik führen zu Sicherheitsbedenken",
-      "kurz": "Massive Explosionen in einer serbischen Munitionsfabrik führen zu hohen Verletztenzahlen und könnten zu regionalen Sicherheitsbedenken führen.",
+      "kurz": "Explosionen in einer serbischen Munitionsfabrik könnten zunehmen, da China militärische Aktionen testet und AI-Experimente unkontrolliert ablaufen.",
       "angelegt": "2026-12-13",
       "ausloeser": [
-        "S-1213-02",
-        "S-1213-09"
+        "S-1222-06",
+        "S-1222-04"
       ],
       "indikatoren": [
         {
@@ -965,14 +989,52 @@
           "stand": "offen"
         }
       ],
-      "wahrscheinlichkeit": "hoch",
-      "horizont": "Tage",
-      "widerlegtWenn": "Die Fabrik wird vollständig geschlossen und keine weiteren Explosionen berichtet.",
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren Berichte über Explosionen in serbischen Munitionsfabriken und keine unkontrollierten AI-Experimente.",
       "signale": [
         "S-1213-02",
-        "S-1213-09"
+        "S-1213-09",
+        "S-1222-06",
+        "S-1222-04"
       ],
       "belege": [
+        {
+          "titel": "OpenAI halts experiment after AI agents pursue own goals",
+          "quelle": "CGTN World",
+          "klasse": "staatsnah",
+          "url": "https://news.cgtn.com/news/2026-12-21/OpenAI-halts-experiment-after-AI-agents-pursue-own-goals-1T3iDDyslZ6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+        },
+        {
+          "titel": "WATCH: OpenAI asked its AI agents to optimize a chip. Instead, they threw a group wedding, trained a “daughter,” and forced OpenAI to pull the plug.",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111318"
+        },
+        {
+          "titel": "OpenAI shuts down experiment after agents stage wedding and create 'daughter'",
+          "quelle": "ABC News Australia",
+          "klasse": "mainstream",
+          "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134"
+        },
+        {
+          "titel": "China’s ‘Liaoning’ Carrier Returns After Record Two-month Combat Training Mission",
+          "quelle": "gCaptain Maritime",
+          "klasse": "fach",
+          "url": "https://gcaptain.com/chinas-liaoning-carrier-returns-after-record-two-month-combat-training-mission/"
+        },
+        {
+          "titel": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
+          "quelle": "US Naval Institute",
+          "klasse": "osint",
+          "url": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol"
+        },
+        {
+          "titel": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
+          "quelle": "South China Morning Post",
+          "klasse": "mainstream",
+          "url": "https://www.scmp.com/news/china/military/article/3378877/china-appears-test-giant-naval-supply-ship-liaoning-carrier-ends-record-run"
+        },
         {
           "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
           "quelle": "X / Twitter OSINT Live",
@@ -984,30 +1046,6 @@
           "quelle": "SouthFront (Militär OSINT)",
           "klasse": "alternativ",
           "url": "https://southfront.press/massive-explosion-at-serbian-military-explosives-plant-injures-hundreds/"
-        },
-        {
-          "titel": "Massive explosions rocked the Prva Iskra defense plant near Serbia’s capital, Belgrade, overnight. Several people were reportedly injured, and nearby homes were",
-          "quelle": "Telegram: @clashreport",
-          "klasse": "osint",
-          "url": "https://t.me/ClashReport/110018"
-        },
-        {
-          "titel": "Massive Blast Flattens Serbian Explosives Factory, 1,000 Injured",
-          "quelle": "ZeroHedge",
-          "klasse": "alternativ",
-          "url": "https://www.zerohedge.com/military/massive-blast-flattens-serbia-explosives-factory-1000-injured"
-        },
-        {
-          "titel": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
-          "quelle": "CBC News World (Kanada)",
-          "klasse": "mainstream",
-          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss"
-        },
-        {
-          "titel": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
-          "quelle": "MSNBC / NBC News",
-          "klasse": "mainstream",
-          "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
         }
       ],
       "begriffe": [
@@ -1018,11 +1056,19 @@
         "Land RI",
         "injured",
         "serbian",
-        "dead"
+        "dead",
+        "agent",
+        "openai",
+        "experiment",
+        "wedding",
+        "liaoning",
+        "carrier",
+        "record",
+        "Land CH"
       ],
-      "letzte_stuetze": "2026-12-14",
-      "modell_bestaetigt": "2026-12-13",
-      "status": "schwächer",
+      "letzte_stuetze": "2026-12-22",
+      "modell_bestaetigt": "2026-12-22",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-13",
@@ -1033,10 +1079,18 @@
           "datum": "2026-12-21",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-1222-06, S-1222-04)"
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1222-04",
+        "S-1222-06"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1115,12 +1169,17 @@
       ],
       "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-13",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-13",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -1279,12 +1338,17 @@
       ],
       "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-15",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-15",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -1366,12 +1430,17 @@
       ],
       "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-15",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-15",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -1452,12 +1521,17 @@
       ],
       "letzte_stuetze": "2026-12-15",
       "modell_bestaetigt": "2026-12-15",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-15",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -1697,7 +1771,7 @@
         "final",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-17",
+      "letzte_stuetze": "2026-12-22",
       "modell_bestaetigt": "2026-12-17",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -1708,7 +1782,9 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1222-01"
+      ]
     },
     {
       "id": "Z-261217-02",
@@ -1721,7 +1797,8 @@
       "indikatoren": [
         {
           "text": "Erwähnungen von Flüchtlingsströmen aus Niger nach Nigeria",
-          "stand": "offen"
+          "stand": "eingetroffen (Vorschlag)",
+          "seit": "2026-12-22"
         },
         {
           "text": "Erwähnungen von Protesten in Beirut, die zu Blockaden führen",
@@ -1778,18 +1855,25 @@
         "street",
         "Land LE"
       ],
-      "letzte_stuetze": "2026-12-17",
+      "letzte_stuetze": "2026-12-22",
       "modell_bestaetigt": "2026-12-17",
-      "status": "vorgeschlagen",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-17",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-22",
+          "status": "stärker",
+          "grund": "Indikator eingetroffen: Erwähnungen von Flüchtlingsströmen aus Niger nach Nigeria"
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1222-02"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-17",
         "grund": "Mainstream berichtet breit (S-1217-03), GDELT auffällig"
@@ -1945,7 +2029,7 @@
         "resign",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-21",
+      "letzte_stuetze": "2026-12-22",
       "modell_bestaetigt": "2026-12-20",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -1957,7 +2041,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1221-09"
+        "S-1222-03"
       ]
     },
     {
@@ -2047,10 +2131,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1221-01",
-        "S-1221-03"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-21",
         "grund": "Mainstream berichtet breit (S-1221-03), GDELT auffällig"
@@ -2135,10 +2216,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1221-02",
-        "S-1221-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261221-03",
@@ -2224,11 +2302,8 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1221-03",
-        "S-1221-08"
-      ]
+      "stuetzende_signale_heute": []
     }
   ],
-  "stand": "2026-12-21"
+  "stand": "2026-12-22"
 }

@@ -2771,6 +2771,180 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-22",
+      "signale": [
+        {
+          "id": "S-1222-01",
+          "begriffe": [
+            "resolve",
+            "through"
+          ],
+          "titel": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the Blockade",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Naked Capitalism",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1222-02",
+          "begriffe": [
+            "republic",
+            "border"
+          ],
+          "titel": "Pakistan | Joint IOM and UNHCR border monitoring report on inflows from the Islamic Republic of Iran #29 (1 Mar - 17 Dec 2026)",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "IOM News",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1222-03",
+          "begriffe": [
+            "adviser",
+            "political"
+          ],
+          "titel": "Zaluzhnyi resigned as Ukraine’s ambassador to the U.K. after ‘pressure intensified’ over his refusal of a ‘joint political project’ with Zelensky, adviser says",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1222-04",
+          "begriffe": [
+            "liaoning",
+            "carrier",
+            "record"
+          ],
+          "titel": "China’s ‘Liaoning’ Carrier Returns After Record Two-month Combat Training Mission",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "South China Morning Post",
+            "US Naval Institute",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1222-05",
+          "begriffe": [
+            "attacked",
+            "ships"
+          ],
+          "titel": "Two more ships attacked in Hormuz as Iran remains defiant",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1222-06",
+          "begriffe": [
+            "agent",
+            "openai",
+            "experiment",
+            "wedding"
+          ],
+          "titel": "OpenAI halts experiment after AI agents pursue own goals",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 5,
+          "n_nische": 2,
+          "quellen": [
+            "ABC News Australia",
+            "CGTN World",
+            "France 24 English",
+            "Jerusalem Post",
+            "South China Morning Post",
+            "Telegram: @clashreport",
+            "The Globe and Mail (Kanada)"
+          ]
+        },
+        {
+          "id": "S-1222-07",
+          "begriffe": [
+            "treaty",
+            "rally"
+          ],
+          "titel": "Australians rally against state gov’t plan to scrap First Nations treaty",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "ABC News Australia",
+            "Al Jazeera"
+          ]
+        },
+        {
+          "id": "S-1222-08",
+          "begriffe": [
+            "shutdown",
+            "month"
+          ],
+          "titel": "Iran Orders 3rd Govt Shutdown This Month To Save Energy Amid War-Hit Supplies",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Jerusalem Post",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1222-09",
+          "begriffe": [
+            "intifada",
+            "netanyahu"
+          ],
+          "titel": "Destabiliser-in-Chief: Netanyahu’s Intifada Against Eisenkot",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Global Research (Kanada)",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1222-10",
+          "begriffe": [
+            "decisive",
+            "vows"
+          ],
+          "titel": "Iran vows decisive response to any further US strikes on its territory — MFA",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "South China Morning Post",
+            "TASS World"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
@@ -2826,10 +3000,24 @@
         "Telegram: @clashreport"
       ],
       "mainstream_heute": 3
+    },
+    {
+      "id": "S-1221-02",
+      "titel": "A satellite image of the Kerch Bridge after the December 20 strikes shows the arch on the Kerch side badly deformed, probably partly destroyed. A better-quality",
+      "erstmals": "2026-12-21",
+      "eingeholt_am": "2026-12-22",
+      "vorlauf_tage": 1,
+      "quellen": [
+        "Telegram: @wartranslated",
+        "X / Twitter OSINT Live",
+        "ZeroHedge"
+      ],
+      "mainstream_heute": 3
     }
   ],
   "quellenbilanz": {
     "TASS World": 4,
+    "X / Twitter OSINT Live": 2,
     "Al Jazeera": 1,
     "CGTN World": 1,
     "EU-Kommission Press": 1,
@@ -2837,7 +3025,8 @@
     "IRNA / Anadolu Agency": 1,
     "Telegram: @clashreport": 1,
     "Telegram: @intelSlava": 1,
+    "Telegram: @wartranslated": 1,
     "The Cradle": 1,
-    "X / Twitter OSINT Live": 1
+    "ZeroHedge": 1
   }
 }
