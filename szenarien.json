@@ -107,7 +107,7 @@
         "violating",
         "resolve"
       ],
-      "letzte_stuetze": "2026-12-22",
+      "letzte_stuetze": "2026-12-23",
       "modell_bestaetigt": "2026-12-22",
       "status": "stärker",
       "verlauf": [
@@ -134,8 +134,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1222-01",
-        "S-1222-05"
+        "S-1223-02"
       ]
     },
     {
@@ -332,9 +331,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1222-04"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-06",
         "grund": "Mainstream berichtet breit (S-1206-01, S-1206-10), GDELT auffällig"
@@ -490,12 +487,17 @@
       ],
       "letzte_stuetze": "2026-12-16",
       "modell_bestaetigt": "2026-12-10",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-10",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-23",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -962,9 +964,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1222-03"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-20",
         "grund": "Mainstream berichtet breit (S-1220-09), GDELT auffällig"
@@ -1087,10 +1087,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1222-04",
-        "S-1222-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1428,9 +1425,9 @@
         "tambov",
         "Land RS"
       ],
-      "letzte_stuetze": "2026-12-15",
+      "letzte_stuetze": "2026-12-23",
       "modell_bestaetigt": "2026-12-15",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-15",
@@ -1441,10 +1438,17 @@
           "datum": "2026-12-22",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-23",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1223-01"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1223-01"
+      ]
     },
     {
       "id": "Z-261215-03",
@@ -1612,7 +1616,7 @@
         "brazil",
         "Land BR"
       ],
-      "letzte_stuetze": "2026-12-16",
+      "letzte_stuetze": "2026-12-23",
       "modell_bestaetigt": "2026-12-16",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -1623,7 +1627,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1223-09"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-16",
         "grund": "Mainstream berichtet breit (S-1216-01), GDELT auffällig"
@@ -1782,9 +1788,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1222-01"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261217-02",
@@ -1871,9 +1875,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1222-02"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-17",
         "grund": "Mainstream berichtet breit (S-1217-03), GDELT auffällig"
@@ -2040,9 +2042,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1222-03"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261221-01",
@@ -2120,7 +2120,7 @@
         "senate",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-21",
+      "letzte_stuetze": "2026-12-23",
       "modell_bestaetigt": "2026-12-21",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2131,7 +2131,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1223-06"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-21",
         "grund": "Mainstream berichtet breit (S-1221-03), GDELT auffällig"
@@ -2291,7 +2293,7 @@
         "nominee",
         "senate"
       ],
-      "letzte_stuetze": "2026-12-21",
+      "letzte_stuetze": "2026-12-23",
       "modell_bestaetigt": "2026-12-21",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2302,8 +2304,348 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1223-06"
+      ]
+    },
+    {
+      "id": "Z-261223-01",
+      "titel": "Militärische Auseinandersetzungen im Golf von Hormuz und im Nahen Osten",
+      "kurz": "Militärische Auseinandersetzungen im Golf von Hormuz und im Nahen Osten könnten sich verschärfen.",
+      "angelegt": "2026-12-23",
+      "ausloeser": [
+        "S-1223-01",
+        "S-1223-02"
+      ],
+      "indikatoren": [
+        {
+          "text": "Angriffe auf US-Militärstützpunkte in Kuwait",
+          "stand": "offen"
+        },
+        {
+          "text": "Brandvorfälle an Tankern im Golf von Hormuz",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren Angriffe auf US-Militärstützpunkte und keine Brandvorfälle an Tankern im Golf von Hormuz.",
+      "signale": [
+        "S-1223-01",
+        "S-1223-02"
+      ],
+      "belege": [
+        {
+          "titel": "IRGC strikes Patriot system in Kuwait in response to ‘failed US aggression’ on south Iran",
+          "quelle": "The Cradle",
+          "klasse": "alternativ",
+          "url": "https://thecradle.co/articles-id/41717"
+        },
+        {
+          "titel": "IRGC Targeted US Patriot System At Kuwait Airbase Overnight",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/irgc-targeted-us-patriot-system-kuwait-airbase-overnight"
+        },
+        {
+          "titel": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+        },
+        {
+          "titel": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy",
+          "quelle": "IRNA / Anadolu Agency",
+          "klasse": "staatsnah",
+          "url": "https://en.irna.ir/news/86356754/Another-offending-tanker-catches-fire-in-Strait-of-Hormuz-Iranian"
+        },
+        {
+          "titel": "Four oil tankers catch fire after explosions in Strait of Hormuz — IRGC",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2239397"
+        },
+        {
+          "titel": "11 tanker silhouettes in the Strait of Hormuz at midnight—captured by Synspective's SAR satellite 'StriX' on Dec 20. Combined with 13 pairs of STS transfers off Sohar 5 days earlier, I tracked how cru",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oMWxtWWVvY1VZeS1raE1XVHRjLWFkMWJjcE9QXzVjZ3EwWml0ckU2aGluU2FzYkVYNWJ3bkNHb3BKS2ZIdWtUUHlWajVpUE1wV0d4eTlBaG40QQ?oc=5"
+        }
+      ],
+      "begriffe": [
+        "kuwait",
+        "patriot",
+        "system",
+        "irgc",
+        "Land IR",
+        "strait",
+        "hormuz",
+        "tanker",
+        "fire"
+      ],
+      "letzte_stuetze": "2026-12-23",
+      "modell_bestaetigt": "2026-12-23",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-23",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1223-01",
+        "S-1223-02"
+      ]
+    },
+    {
+      "id": "Z-261223-02",
+      "titel": "US-Kongress intensiviert Untersuchungen zur Iran-Politik",
+      "kurz": "Der US-Kongress könnte intensivere Untersuchungen zur Iran-Politik einleiten.",
+      "angelegt": "2026-12-23",
+      "ausloeser": [
+        "S-1223-03",
+        "S-1223-06"
+      ],
+      "indikatoren": [
+        {
+          "text": "Testimonien von US-Militärs vor dem Senat über den Iran-Konflikt",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Kritik an der US-Politik gegenüber dem Iran",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren Anfragen von US-Militärs vor dem Senat und keine Kritik an der US-Politik gegenüber dem Iran.",
+      "signale": [
+        "S-1223-03",
+        "S-1223-06"
+      ],
+      "belege": [
+        {
+          "titel": "The Senate Armed Services Committee has called U.S. War Secretary Hegseth to testify about Iran on January 12.",
+          "quelle": "Telegram: @osint613",
+          "klasse": "osint",
+          "url": "https://t.me/osint613/19289",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "israelisch geprägt"
+        },
+        {
+          "titel": "Hegseth summoned to testify before Senate over illegal war on Iran",
+          "quelle": "The Cradle",
+          "klasse": "alternativ",
+          "url": "https://thecradle.co/articles-id/41726"
+        },
+        {
+          "titel": "US Senate summons Pete Hegseth to testify on handling of Iran war, costs of conflict",
+          "quelle": "Jerusalem Post",
+          "klasse": "mainstream",
+          "url": "https://www.jpost.com/international/article-919030"
+        },
+        {
+          "titel": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2239643"
+        },
+        {
+          "titel": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFZUeFBsQ2gzX091eTB0MEFtLUpJVFBqRF9IMDVDWlB6Vm5fRUNYVGpWZlI2RlVXcFdFYWhnTVhFTHhWVjhuRG52ZGF5M1J1RE9fSFc3alBsN0ZHaGpGTnhPbUJNeFNGbkMwZG9CekF3UENpckd6Mm1TQXN0ODIwOExfb2dzSGJvYTFKN1NRcnlaSE9VRjNNRWpZSzE5TndxZmVZU0I0bw?oc=5"
+        }
+      ],
+      "begriffe": [
+        "testify",
+        "hegseth",
+        "senate",
+        "Land IR",
+        "pentagon",
+        "Land US"
+      ],
+      "letzte_stuetze": "2026-12-23",
+      "modell_bestaetigt": "2026-12-23",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-23",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1223-03",
+        "S-1223-06"
+      ]
+    },
+    {
+      "id": "Z-261223-03",
+      "titel": "Huthi-Angriffe auf Saudi-Arabien und US-Strategieunsicherheit",
+      "kurz": "Die Huthis könnten ihre Angriffe auf Saudi-Arabien verstärken, während die USA keine klare Strategie zeigen.",
+      "angelegt": "2026-12-23",
+      "ausloeser": [
+        "S-1223-04",
+        "S-1223-08"
+      ],
+      "indikatoren": [
+        {
+          "text": "Angriffe auf saudische Einrichtungen durch Huthis",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von US-Präsidenten, die keine Pläne für weitere Angriffe auf den Iran haben",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren Angriffe auf saudische Einrichtungen und die USA zeigen eine klare Strategie gegenüber dem Iran.",
+      "signale": [
+        "S-1223-04",
+        "S-1223-08"
+      ],
+      "belege": [
+        {
+          "titel": "Houthis strike Aramco facilities, gas plant, port in Saudi Arabia",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2239399"
+        },
+        {
+          "titel": "Saudi Arabia Can’t Stop Houthis; Eisenkot Meets Trump",
+          "quelle": "The Duran",
+          "klasse": "alternativ",
+          "url": "https://theduran.com/saudi-arabia-cant-stop-houthis-eisenkot-meets-trump/"
+        },
+        {
+          "titel": "Yemen's Houthis say they attacked Saudi Arabia's Jazan port, Aramco energy facilities",
+          "quelle": "Jerusalem Post",
+          "klasse": "mainstream",
+          "url": "https://www.jpost.com/middle-east/article-919017"
+        },
+        {
+          "titel": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+        },
+        {
+          "titel": "Trump meets with Eisenkot, says no immediate plan to hit Iran again",
+          "quelle": "Australian Financial Review",
+          "klasse": "mainstream",
+          "url": "https://www.afr.com/world/north-america/trump-meets-with-eisenkot-says-no-immediate-plan-to-hit-iran-again-20261223-p61ogi?ref=rss&utm_medium=rss&utm_source=rss_feed"
+        }
+      ],
+      "begriffe": [
+        "houthi",
+        "arabia",
+        "saudi",
+        "aramco",
+        "Land SA",
+        "Land YM",
+        "meets",
+        "immediate",
+        "plan",
+        "Land IR",
+        "Land US"
+      ],
+      "letzte_stuetze": "2026-12-23",
+      "modell_bestaetigt": "2026-12-23",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-23",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1223-04",
+        "S-1223-08"
+      ]
+    },
+    {
+      "id": "Z-261223-04",
+      "titel": "Internationale Unterstützung für Palästina und neue politische Allianzen in Europa",
+      "kurz": "Internationale Unterstützung für Palästina könnte sich durch neue politische Allianzen in Europa verstärken.",
+      "angelegt": "2026-12-23",
+      "ausloeser": [
+        "S-1223-05",
+        "S-1223-07"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erhöhte internationale Unterstützung für palästinensische Flüchtlinge",
+          "stand": "offen"
+        },
+        {
+          "text": "Neue Allianzen im kroatischen Parlament",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren internationalen Unterstützungsmaßnahmen für Palästina und keine neuen politischen Allianzen in Europa.",
+      "signale": [
+        "S-1223-05",
+        "S-1223-07"
+      ],
+      "belege": [
+        {
+          "titel": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss"
+        },
+        {
+          "titel": "UN raises Gaza appeal, citing immense needs and costly restrictions - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZm5kdjFjMmR4UXVWY29CWDRCOTR3LWtSRUFNTHY5amc3TVJONjhNMXVCWmJHc25iaURweDg2U0wtaFhxR0ZiU196aUVsNFlOQkdmbllnYmVId1hxTWhiVzhodXVRZjBPb3RrYWxjVk1rcGt4eFB3WTRFcW5lQ0luSnNJalZHaGJzdDBrS19KT3hIamZIWmU0eURfbDBJT2NGMklVSlFPaHpKdG1oamhVeUdtM3Nkek0?oc=5"
+        },
+        {
+          "titel": "Croatian PM Secures New Allies for Parliamentary Majority",
+          "quelle": "Balkan Insight (BIRN)",
+          "klasse": "investigativ",
+          "url": "https://balkaninsight.com/2026/12/22/croatian-pm-secures-new-allies-for-parliamentary-majority/bi/"
+        },
+        {
+          "titel": "Israel Allies Foundation to launch 70th parliamentary caucus in Mozambique",
+          "quelle": "Jerusalem Post",
+          "klasse": "mainstream",
+          "url": "https://www.jpost.com/israel-news/article-918988"
+        }
+      ],
+      "begriffe": [
+        "raise",
+        "appeal",
+        "Land GZ",
+        "Land IS",
+        "parliamentary",
+        "allie"
+      ],
+      "letzte_stuetze": "2026-12-23",
+      "modell_bestaetigt": "2026-12-23",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-23",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1223-05",
+        "S-1223-07"
+      ]
     }
   ],
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
 }

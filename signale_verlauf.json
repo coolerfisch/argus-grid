@@ -2945,6 +2945,187 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-23",
+      "signale": [
+        {
+          "id": "S-1223-01",
+          "begriffe": [
+            "kuwait",
+            "patriot",
+            "system",
+            "irgc"
+          ],
+          "titel": "IRGC strikes Patriot system in Kuwait in response to ‘failed US aggression’ on south Iran",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 5,
+          "quellen": [
+            "Al Jazeera",
+            "IRNA / Anadolu Agency",
+            "SouthFront (Militär OSINT)",
+            "The Cradle",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1223-02",
+          "begriffe": [
+            "strait",
+            "hormuz",
+            "tanker",
+            "fire"
+          ],
+          "titel": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1223-03",
+          "begriffe": [
+            "testify",
+            "hegseth",
+            "senate"
+          ],
+          "titel": "The Senate Armed Services Committee has called U.S. War Secretary Hegseth to testify about Iran on January 12.",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Jerusalem Post",
+            "Telegram: @osint613",
+            "The Cradle"
+          ]
+        },
+        {
+          "id": "S-1223-04",
+          "begriffe": [
+            "houthi",
+            "arabia",
+            "saudi",
+            "aramco"
+          ],
+          "titel": "Houthis strike Aramco facilities, gas plant, port in Saudi Arabia",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Jerusalem Post",
+            "TASS World",
+            "The Duran"
+          ]
+        },
+        {
+          "id": "S-1223-05",
+          "begriffe": [
+            "raise",
+            "appeal"
+          ],
+          "titel": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1223-06",
+          "begriffe": [
+            "pentagon",
+            "testify"
+          ],
+          "titel": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1223-07",
+          "begriffe": [
+            "parliamentary",
+            "allie"
+          ],
+          "titel": "Croatian PM Secures New Allies for Parliamentary Majority",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Balkan Insight (BIRN)",
+            "Jerusalem Post"
+          ]
+        },
+        {
+          "id": "S-1223-08",
+          "begriffe": [
+            "meets",
+            "immediate",
+            "plan"
+          ],
+          "titel": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Australian Financial Review"
+          ]
+        },
+        {
+          "id": "S-1223-09",
+          "begriffe": [
+            "easing",
+            "tension"
+          ],
+          "titel": "Easing tensions around Iran to help open Russia-Pakistan rail link",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1223-10",
+          "begriffe": [
+            "caspian",
+            "tries",
+            "turns",
+            "expand"
+          ],
+          "titel": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "The Japan Times (Japan)",
+            "gCaptain Maritime"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
