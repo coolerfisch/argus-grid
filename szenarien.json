@@ -133,9 +133,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1223-02"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261206-02",
@@ -212,7 +210,7 @@
       ],
       "letzte_stuetze": "2026-12-17",
       "modell_bestaetigt": "2026-12-06",
-      "status": "stärker",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-06",
@@ -228,6 +226,11 @@
           "datum": "2026-12-16",
           "status": "stärker",
           "grund": "wieder gestützt durch S-1216-09"
+        },
+        {
+          "datum": "2026-12-24",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -573,7 +576,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-17",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -584,7 +587,15 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1224-02",
+        "S-1224-05",
+        "S-1224-08"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-24",
+        "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261210-03",
@@ -748,7 +759,7 @@
         "Land RS",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-17",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-11",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -759,7 +770,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1224-10"
+      ]
     },
     {
       "id": "Z-261212-01",
@@ -948,7 +961,7 @@
         "tool",
         "turns"
       ],
-      "letzte_stuetze": "2026-12-22",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-20",
       "status": "stärker",
       "verlauf": [
@@ -964,10 +977,12 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1224-02"
+      ],
       "eingetreten_vorschlag": {
-        "datum": "2026-12-20",
-        "grund": "Mainstream berichtet breit (S-1220-09), GDELT auffällig"
+        "datum": "2026-12-24",
+        "grund": "Mainstream berichtet breit (S-1224-02), GDELT auffällig"
       }
     },
     {
@@ -1164,9 +1179,9 @@
         "hundred",
         "iskra"
       ],
-      "letzte_stuetze": "2026-12-15",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-13",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-13",
@@ -1177,10 +1192,17 @@
           "datum": "2026-12-22",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-24",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1224-10"
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1224-10"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1333,9 +1355,9 @@
         "talks",
         "Land GM"
       ],
-      "letzte_stuetze": "2026-12-15",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-15",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-15",
@@ -1346,10 +1368,23 @@
           "datum": "2026-12-22",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-24",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1224-02, S-1224-05, S-1224-08"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1224-02",
+        "S-1224-05",
+        "S-1224-08"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-24",
+        "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261215-02",
@@ -1425,7 +1460,7 @@
         "tambov",
         "Land RS"
       ],
-      "letzte_stuetze": "2026-12-23",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-15",
       "status": "stärker",
       "verlauf": [
@@ -1445,10 +1480,16 @@
           "grund": "wieder gestützt durch S-1223-01"
         }
       ],
-      "mainstream": "nein",
+      "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1223-01"
-      ]
+        "S-1224-02",
+        "S-1224-05",
+        "S-1224-08"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-24",
+        "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261215-03",
@@ -1627,9 +1668,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1223-09"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-16",
         "grund": "Mainstream berichtet breit (S-1216-01), GDELT auffällig"
@@ -1706,12 +1745,17 @@
       ],
       "letzte_stuetze": "2026-12-17",
       "modell_bestaetigt": "2026-12-16",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-16",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-24",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -1951,12 +1995,17 @@
       ],
       "letzte_stuetze": "2026-12-17",
       "modell_bestaetigt": "2026-12-17",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-17",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-24",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -2120,7 +2169,7 @@
         "senate",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-23",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-21",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2132,7 +2181,8 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1223-06"
+        "S-1224-09",
+        "S-1224-10"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-21",
@@ -2207,7 +2257,7 @@
         "launche",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-21",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-21",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2217,8 +2267,14 @@
           "grund": "neu aus geprüften Frühsignalen"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1224-02"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-24",
+        "grund": "Mainstream berichtet breit (S-1224-02), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261221-03",
@@ -2293,7 +2349,7 @@
         "nominee",
         "senate"
       ],
-      "letzte_stuetze": "2026-12-23",
+      "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-21",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2305,7 +2361,7 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1223-06"
+        "S-1224-09"
       ]
     },
     {
@@ -2394,10 +2450,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1223-01",
-        "S-1223-02"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261223-02",
@@ -2478,10 +2531,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1223-03",
-        "S-1223-06"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261223-03",
@@ -2565,10 +2615,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1223-04",
-        "S-1223-08"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261223-04",
@@ -2641,11 +2688,110 @@
         }
       ],
       "mainstream": "nein",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261224-01",
+      "titel": "Eskalation trotz Weihnachtsfriedensversuchs",
+      "kurz": "Ein Weihnachtsfriedensversuch wird durch intensivere Angriffe auf Kyiv untergraben, was zu einem Mangel an Vertrauen und möglicherweise einer Eskalation führen könnte.",
+      "angelegt": "2026-12-24",
+      "ausloeser": [
+        "S-1224-02",
+        "S-1224-10"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erhöhte Angriffe auf Kyiv vor dem Weihnachtsfriedensversuch",
+          "stand": "offen"
+        },
+        {
+          "text": "Bestätigung des Weihnachtsfriedens durch Putin, aber gleichzeitig intensivere Angriffe",
+          "stand": "offen"
+        },
+        {
+          "text": "Berichte über Zivilopfer in Kyiv vor dem Friedensbeginn",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Die Angriffe auf Kyiv stoppen und der Friedensversuch wird vollständig umgesetzt.",
+      "signale": [
+        "S-1224-02",
+        "S-1224-10"
+      ],
+      "belege": [
+        {
+          "titel": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone"
+        },
+        {
+          "titel": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+          "quelle": "Fox News Latest",
+          "klasse": "mainstream",
+          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
+        },
+        {
+          "titel": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+          "quelle": "France 24 English",
+          "klasse": "mainstream",
+          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
+        },
+        {
+          "titel": "Ceasefire announced by Putin for Christmas takes effect",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/politics/2240311"
+        },
+        {
+          "titel": "And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a m",
+          "quelle": "Telegram: @wartranslated",
+          "klasse": "osint",
+          "url": "https://t.me/wartranslated/21309",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "ukrainebezogen, Quellen unregelmäßig"
+        },
+        {
+          "titel": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+          "quelle": "Fox News Latest",
+          "klasse": "mainstream",
+          "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
+        }
+      ],
+      "begriffe": [
+        "before",
+        "ceasefire",
+        "missile",
+        "hours",
+        "Land RS",
+        "Land UP",
+        "effect",
+        "Land US"
+      ],
+      "letzte_stuetze": "2026-12-24",
+      "modell_bestaetigt": "2026-12-24",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1223-05",
-        "S-1223-07"
-      ]
+        "S-1224-02",
+        "S-1224-03",
+        "S-1224-07",
+        "S-1224-10"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-24",
+        "grund": "Mainstream berichtet breit (S-1224-02), GDELT auffällig"
+      }
     }
   ],
-  "stand": "2026-12-23"
+  "stand": "2026-12-24"
 }

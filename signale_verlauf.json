@@ -3126,6 +3126,189 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-24",
+      "signale": [
+        {
+          "id": "S-1224-01",
+          "begriffe": [
+            "arctic",
+            "without"
+          ],
+          "titel": "Residents of Russian Arctic town left without heat and water for second day in subzero temperatures. They’re melting snow to get by.",
+          "score": 10,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1224-02",
+          "begriffe": [
+            "before",
+            "ceasefire",
+            "missile",
+            "hours"
+          ],
+          "titel": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 5,
+          "n_nische": 1,
+          "quellen": [
+            "ABC News Australia",
+            "Fox News Latest",
+            "France 24 English",
+            "Meduza English (Russland Exil)",
+            "Reuters World (Google Search Feed)",
+            "The Globe and Mail (Kanada)"
+          ]
+        },
+        {
+          "id": "S-1224-03",
+          "begriffe": [
+            "returning",
+            "foreign"
+          ],
+          "titel": "Russian deputy foreign minister sees no prerequisites for returning to arms control issue",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1224-04",
+          "begriffe": [
+            "outage",
+            "possible"
+          ],
+          "titel": "Russian region 6,000 kilometers from Ukraine warns of possible internet outages over New Year holidays, citing security concerns",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1224-05",
+          "begriffe": [
+            "spacex",
+            "unauthorized",
+            "starlink",
+            "slowed"
+          ],
+          "titel": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 4,
+          "n_nische": 4,
+          "quellen": [
+            "Al Jazeera",
+            "Financial Times",
+            "Jerusalem Post",
+            "Reuters World (Google Search Feed)",
+            "SouthFront (Militär OSINT)",
+            "TASS World",
+            "The Washington Times",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1224-06",
+          "begriffe": [
+            "ships",
+            "japan"
+          ],
+          "titel": "Scenario 2: another kind of exercise. On 23 Dec, Japan's Joint Staff reported Russian Udaloy-class ships passing between Yonaguni and Iriomote. The group that left for the Indian Ocean in September is",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "X / Twitter OSINT Live",
+            "gCaptain Maritime"
+          ]
+        },
+        {
+          "id": "S-1224-07",
+          "begriffe": [
+            "fleet",
+            "pacific"
+          ],
+          "titel": "Russian Pacific Fleet holds more than 2,400 military-political events in 2026",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1224-08",
+          "begriffe": [
+            "destroy",
+            "force"
+          ],
+          "titel": "Russian forces destroy over 320,000 military drones in Ukraine operation — top brass",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @wartranslated"
+          ]
+        },
+        {
+          "id": "S-1224-09",
+          "begriffe": [
+            "habibi",
+            "mahmood",
+            "missing",
+            "death"
+          ],
+          "titel": "US confirms death of Mahmood Habibi after more than four years missing",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "New York Times World",
+            "US Dept of State"
+          ]
+        },
+        {
+          "id": "S-1224-10",
+          "begriffe": [
+            "effect",
+            "ceasefire"
+          ],
+          "titel": "Ceasefire announced by Putin for Christmas takes effect",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Fox News Latest",
+            "TASS World",
+            "Telegram: @wartranslated"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
