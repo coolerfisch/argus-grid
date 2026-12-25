@@ -3309,6 +3309,195 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-25",
+      "signale": [
+        {
+          "id": "S-1225-01",
+          "begriffe": [
+            "sweep",
+            "across"
+          ],
+          "titel": "Holiday travellers face delays as storms sweep across US",
+          "score": 10,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "France 24 English",
+            "SouthFront (Militär OSINT)"
+          ]
+        },
+        {
+          "id": "S-1225-02",
+          "begriffe": [
+            "j-10ce",
+            "bangladesh",
+            "fighter",
+            "likely"
+          ],
+          "titel": "Likely final news report before Christmas: 🎄 Bangladesh signs a contract for J-10CE fighters https://t.co/Sl0twePCu2 - X",
+          "score": 10,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "South China Morning Post",
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1225-03",
+          "begriffe": [
+            "integration",
+            "eyes"
+          ],
+          "titel": "Sahel Confederation eyes economic integration",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "CGTN World",
+            "Naval News"
+          ]
+        },
+        {
+          "id": "S-1225-04",
+          "begriffe": [
+            "taiwan",
+            "operation",
+            "east",
+            "enforcement"
+          ],
+          "titel": "China conducts its second special law enforcement operation east of Taiwan",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "South China Morning Post",
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1225-05",
+          "begriffe": [
+            "holding",
+            "truce"
+          ],
+          "titel": "Putin says Christmas ceasefire with Ukraine is ‘generally’ holding and denies receiving proposal to combine three short holiday truces into one",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "France 24 English",
+            "Meduza English (Russland Exil)",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1225-06",
+          "begriffe": [
+            "glasse",
+            "meta",
+            "dutch",
+            "court"
+          ],
+          "titel": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 7,
+          "n_nische": 3,
+          "quellen": [
+            "ABC News Australia",
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "BBC World News",
+            "Reuters World (Google Search Feed)",
+            "South China Morning Post",
+            "Telegram: @clashreport",
+            "The Guardian World",
+            "The Washington Times",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1225-07",
+          "begriffe": [
+            "miner",
+            "rescued"
+          ],
+          "titel": "26 miners rescued from flooded gold mine in northern Bolivia",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1225-08",
+          "begriffe": [
+            "lawyer",
+            "democrat"
+          ],
+          "titel": "Democrats Just Hired The Lawyer Who Beat Trump's DOJ, And They're Preparing To Double The Team Behind Him",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Economic Times India",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1225-09",
+          "begriffe": [
+            "detty",
+            "december",
+            "lagos",
+            "party"
+          ],
+          "titel": "2026 Detty December: Arriving Passengers Share Their Airport Experiences - X",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "Associated Press (Google Search Feed)",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1225-10",
+          "begriffe": [
+            "russia-ukraine",
+            "ceasefire",
+            "begin"
+          ],
+          "titel": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "MSNBC / NBC News",
+            "The Guardian World",
+            "The Washington Times"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
