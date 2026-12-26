@@ -239,9 +239,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1225-02"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261206-03",
@@ -341,9 +339,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1225-02"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-06",
         "grund": "Mainstream berichtet breit (S-1206-01, S-1206-10), GDELT auffällig"
@@ -585,7 +581,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-24",
+      "letzte_stuetze": "2026-12-26",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -596,7 +592,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1226-07"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
         "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
@@ -1180,7 +1178,7 @@
         "hundred",
         "iskra"
       ],
-      "letzte_stuetze": "2026-12-24",
+      "letzte_stuetze": "2026-12-26",
       "modell_bestaetigt": "2026-12-13",
       "status": "stärker",
       "verlauf": [
@@ -1201,7 +1199,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1226-06"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1910,9 +1910,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1225-09"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-17",
         "grund": "Mainstream berichtet breit (S-1217-03), GDELT auffällig"
@@ -2162,7 +2160,7 @@
         "senate",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-24",
+      "letzte_stuetze": "2026-12-26",
       "modell_bestaetigt": "2026-12-21",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2173,7 +2171,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1226-04"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-21",
         "grund": "Mainstream berichtet breit (S-1221-03), GDELT auffällig"
@@ -2601,9 +2601,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1225-01"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261223-04",
@@ -2758,7 +2756,7 @@
         "effect",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-25",
+      "letzte_stuetze": "2026-12-26",
       "modell_bestaetigt": "2026-12-24",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2770,7 +2768,8 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1225-05"
+        "S-1226-06",
+        "S-1226-10"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
@@ -2857,7 +2856,7 @@
         "enforcement",
         "Land TW"
       ],
-      "letzte_stuetze": "2026-12-25",
+      "letzte_stuetze": "2026-12-26",
       "modell_bestaetigt": "2026-12-25",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2869,10 +2868,265 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1225-02",
-        "S-1225-04"
+        "S-1226-06"
+      ]
+    },
+    {
+      "id": "Z-261226-01",
+      "titel": "Cyber- und militärische Eskalation in Südkorea und Ukraine",
+      "kurz": "Mögliche Cyber- und militärische Eskalation in der Region um Südkorea und Ukraine.",
+      "angelegt": "2026-12-26",
+      "ausloeser": [
+        "S-1226-01",
+        "S-1226-10"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erhöhte Cyberangriffe auf kritische Infrastrukturen in Südkorea",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von militärischen Angriffen auf Kyiv nach dem Weihnachtsfriedensversuch",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Keine weiteren Cyberangriffe auf kritische Infrastrukturen in Südkorea und keine militärischen Angriffe auf Kyiv.",
+      "signale": [
+        "S-1226-01",
+        "S-1226-10"
+      ],
+      "belege": [
+        {
+          "titel": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+        },
+        {
+          "titel": "Suspected AI hack compromises data of 860,000 travelers to South Korea",
+          "quelle": "CGTN World",
+          "klasse": "staatsnah",
+          "url": "https://news.cgtn.com/news/2026-12-26/Suspected-AI-hack-compromises-data-of-860-000-travelers-to-South-Korea-1Tbj0N6w68U/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+        },
+        {
+          "titel": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5"
+        },
+        {
+          "titel": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+        },
+        {
+          "titel": "Russian missiles target Kyiv after Christmas truce ends",
+          "quelle": "The Japan Times (Japan)",
+          "klasse": "mainstream",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/"
+        }
+      ],
+      "begriffe": [
+        "hack",
+        "korea",
+        "data",
+        "suspected",
+        "Land KS",
+        "truce",
+        "ends",
+        "kyiv",
+        "Land RS",
+        "Land UP"
+      ],
+      "letzte_stuetze": "2026-12-26",
+      "modell_bestaetigt": "2026-12-26",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-26",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1226-01",
+        "S-1226-02",
+        "S-1226-10"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-26",
+        "grund": "Mainstream berichtet breit (S-1226-01, S-1226-02), GDELT auffällig"
+      }
+    },
+    {
+      "id": "Z-261226-02",
+      "titel": "Militärische Eskalation zwischen Russland und der Ukraine",
+      "kurz": "Mögliche militärische Eskalation zwischen Russland und der Ukraine nach dem Weihnachtsfriedensversuch.",
+      "angelegt": "2026-12-26",
+      "ausloeser": [
+        "S-1226-02",
+        "S-1226-10"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erhöhte militärische Angriffe auf Kyiv nach dem Weihnachtsfriedensversuch",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von gegenseitigen Vorwürfen zwischen Moskau und Kyiv",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Keine weiteren militärischen Angriffe auf Kyiv und keine gegenseitigen Vorwürfe zwischen Moskau und Kyiv.",
+      "signale": [
+        "S-1226-02",
+        "S-1226-10"
+      ],
+      "belege": [
+        {
+          "titel": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5"
+        },
+        {
+          "titel": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "quelle": "The Washington Times",
+          "klasse": "mainstream",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/"
+        },
+        {
+          "titel": "Russian attack kills two, threatening fragile truce with Ukraine",
+          "quelle": "ABC News Australia",
+          "klasse": "mainstream",
+          "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+        },
+        {
+          "titel": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+        },
+        {
+          "titel": "Russian missiles target Kyiv after Christmas truce ends",
+          "quelle": "The Japan Times (Japan)",
+          "klasse": "mainstream",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/"
+        }
+      ],
+      "begriffe": [
+        "kills",
+        "truce",
+        "accusation",
+        "moscow",
+        "Land RS",
+        "Land UP",
+        "ends",
+        "kyiv"
+      ],
+      "letzte_stuetze": "2026-12-26",
+      "modell_bestaetigt": "2026-12-26",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-26",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1226-02",
+        "S-1226-10"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-26",
+        "grund": "Mainstream berichtet breit (S-1226-02), GDELT auffällig"
+      }
+    },
+    {
+      "id": "Z-261226-03",
+      "titel": "Militärische und strategische Veränderungen in der Region um Russland und Japan",
+      "kurz": "Mögliche militärische und strategische Veränderungen in der Region um Russland und Japan.",
+      "angelegt": "2026-12-26",
+      "ausloeser": [
+        "S-1226-06",
+        "S-1226-07"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von russischen Raketenangriffen auf Finnland",
+          "stand": "offen"
+        },
+        {
+          "text": "Japan genehmigt einen Rekord-Verteidigungshaushalt mit Unterseebootsplänen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Monate",
+      "widerlegtWenn": "Keine weiteren russischen Raketenangriffe auf Finnland und keine Genehmigung eines Rekord-Verteidigungshaushalts in Japan.",
+      "signale": [
+        "S-1226-06",
+        "S-1226-07"
+      ],
+      "belege": [
+        {
+          "titel": "The Russian Kh-101 cruise missile that entered Finland was headed in the direction of the sprawling Haapajärvi weapons depot before it was shot down - Major General Timo Herranen The Russian missile w",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94QnJKYVBKaGJudWw5elJweE5IRFdQeTgwOFMyZDdpLVpkaGc0U3o5blg4Tzd0d05jQTBpbDVvRGJPUGFlTmh2WmtmdjBlUTF1U0RlLWxlN3dIZ0RJVTNmR0hpaTdTZw?oc=5"
+        },
+        {
+          "titel": "\"It Contained Explosives\": Likely Russian Cruise Missile Roamed Finnish Skies For 35 Minutes Before A Fighter Jet Downed It",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/it-contained-explosives-likely-russian-cruise-missile-roamed-finnish-skies-35-minutes"
+        },
+        {
+          "titel": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+          "quelle": "Naval News",
+          "klasse": "osint",
+          "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/"
+        },
+        {
+          "titel": "Russian government approves draft agreement with Kazakhstan on Mount Belukha",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/politics/2241393"
+        }
+      ],
+      "begriffe": [
+        "downed",
+        "before",
+        "cruise",
+        "Land RS",
+        "approve",
+        "draft",
+        "Land JA"
+      ],
+      "letzte_stuetze": "2026-12-26",
+      "modell_bestaetigt": "2026-12-26",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-26",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1226-06",
+        "S-1226-07"
       ]
     }
   ],
-  "stand": "2026-12-25"
+  "stand": "2026-12-26"
 }

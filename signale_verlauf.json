@@ -3498,6 +3498,184 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-26",
+      "signale": [
+        {
+          "id": "S-1226-01",
+          "begriffe": [
+            "hack",
+            "korea",
+            "data",
+            "suspected"
+          ],
+          "titel": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "CGTN World",
+            "Reuters World (Google Search Feed)",
+            "South China Morning Post",
+            "Yonhap News (Südkorea)"
+          ]
+        },
+        {
+          "id": "S-1226-02",
+          "begriffe": [
+            "kills",
+            "truce",
+            "accusation",
+            "moscow"
+          ],
+          "titel": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - AP News",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 0,
+          "quellen": [
+            "ABC News Australia",
+            "Associated Press (Google Search Feed)",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-1226-03",
+          "begriffe": [
+            "measure",
+            "public"
+          ],
+          "titel": "Putin calls public assessment most objective measure of government performance",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1226-04",
+          "begriffe": [
+            "language",
+            "children"
+          ],
+          "titel": "The language of Jesus, on the lips of Syria’s children",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1226-05",
+          "begriffe": [
+            "everyone",
+            "merry"
+          ],
+          "titel": "Trump: MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brai",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1226-06",
+          "begriffe": [
+            "downed",
+            "before",
+            "cruise"
+          ],
+          "titel": "The Russian Kh-101 cruise missile that entered Finland was headed in the direction of the sprawling Haapajärvi weapons depot before it was shot down - Major General Timo Herranen The Russian missile w",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "X / Twitter OSINT Live",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1226-07",
+          "begriffe": [
+            "approve",
+            "draft"
+          ],
+          "titel": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Naval News",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1226-08",
+          "begriffe": [
+            "trading",
+            "market"
+          ],
+          "titel": "Best prediction market apps 2026: Reviews of Kalshi, Polymarket, other popular trading sites - CBS Sports",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Kalshi Macro Odds",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1226-09",
+          "begriffe": [
+            "haftar",
+            "khalifa",
+            "libya",
+            "libyan"
+          ],
+          "titel": "Former Libyan National Army commander Khalifa Haftar on Libya's political division: We have opened our hearts to every peaceful initiative in which we saw a gli",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Jerusalem Post",
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1226-10",
+          "begriffe": [
+            "truce",
+            "ends",
+            "kyiv"
+          ],
+          "titel": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "The Japan Times (Japan)"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
