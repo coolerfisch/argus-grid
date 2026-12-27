@@ -208,7 +208,7 @@
         "Land CH",
         "Land SY"
       ],
-      "letzte_stuetze": "2026-12-25",
+      "letzte_stuetze": "2026-12-27",
       "modell_bestaetigt": "2026-12-06",
       "status": "stärker",
       "verlauf": [
@@ -238,8 +238,10 @@
           "grund": "wieder gestützt durch S-1225-02"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1227-04"
+      ]
     },
     {
       "id": "Z-261206-03",
@@ -592,9 +594,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1226-07"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
         "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
@@ -762,7 +762,7 @@
         "Land RS",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-24",
+      "letzte_stuetze": "2026-12-27",
       "modell_bestaetigt": "2026-12-11",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -773,7 +773,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1227-03"
+      ]
     },
     {
       "id": "Z-261212-01",
@@ -853,12 +855,17 @@
       ],
       "letzte_stuetze": "2026-12-20",
       "modell_bestaetigt": "2026-12-12",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-12",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-27",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -962,7 +969,7 @@
         "tool",
         "turns"
       ],
-      "letzte_stuetze": "2026-12-24",
+      "letzte_stuetze": "2026-12-27",
       "modell_bestaetigt": "2026-12-20",
       "status": "stärker",
       "verlauf": [
@@ -978,20 +985,21 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1227-01"
+      ],
       "eingetreten_vorschlag": {
-        "datum": "2026-12-24",
-        "grund": "Mainstream berichtet breit (S-1224-02), GDELT auffällig"
+        "datum": "2026-12-27",
+        "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
       }
     },
     {
       "id": "Z-261213-01",
       "titel": "Explosionen in serbischer Munitionsfabrik führen zu Sicherheitsbedenken",
-      "kurz": "Explosionen in einer serbischen Munitionsfabrik könnten zunehmen, da China militärische Aktionen testet und AI-Experimente unkontrolliert ablaufen.",
+      "kurz": "Explosionen in einer serbischen Munitionsfabrik könnten zu Sicherheitsbedenken und regionaler Instabilität führen.",
       "angelegt": "2026-12-13",
       "ausloeser": [
-        "S-1222-06",
-        "S-1222-04"
+        "S-1227-05"
       ],
       "indikatoren": [
         {
@@ -1003,16 +1011,54 @@
           "stand": "offen"
         }
       ],
-      "wahrscheinlichkeit": "niedrig",
-      "horizont": "Wochen",
-      "widerlegtWenn": "Es gibt keine weiteren Berichte über Explosionen in serbischen Munitionsfabriken und keine unkontrollierten AI-Experimente.",
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Es gibt keine weiteren Berichte über Explosionen in serbischen Munitionsfabriken.",
       "signale": [
         "S-1213-02",
         "S-1213-09",
         "S-1222-06",
-        "S-1222-04"
+        "S-1222-04",
+        "S-1227-05",
+        "S-1227-10"
       ],
       "belege": [
+        {
+          "titel": "Chad confirms 56 soldiers killed, 145 injured as military claims over 200 Boko Haram fighters eliminated The Chadian military has confirmed that 56 soldiers were killed and 145 others injured, includi",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aNWFpMlQ5SUpXMkxxN3pmRUQxbzVXRGc3OUdsblJFZjI3NXdLZllWNGtZTHlJV0lIcDNTRlNJQ00xbmNINmJhM09TWFh4Qm1uUEttTTFLX0RqbEl3ODZ6VDlEQQ?oc=5"
+        },
+        {
+          "titel": "Chad says 56 soldiers killed in Boko Haram attack",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+        },
+        {
+          "titel": "A Boko Haram raid kills 56 Chadian soldiers - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5"
+        },
+        {
+          "titel": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+        },
+        {
+          "titel": "Serbia’s presidential frontrunner Radomir Saicic warned against prematurely blaming Russia for a deadly December 12 factory blast that killed 20 people. “It is ",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111887"
+        },
+        {
+          "titel": "The NYT’s Machiavellian Campaign to Blame Russia for Serbia’s Factory Blast",
+          "quelle": "SouthFront (Militär OSINT)",
+          "klasse": "alternativ",
+          "url": "https://southfront.press/the-nyts-machiavellian-campaign-to-blame-russia-for-serbias-factory-blast/"
+        },
         {
           "titel": "OpenAI halts experiment after AI agents pursue own goals",
           "quelle": "CGTN World",
@@ -1024,42 +1070,6 @@
           "quelle": "Telegram: @clashreport",
           "klasse": "osint",
           "url": "https://t.me/ClashReport/111318"
-        },
-        {
-          "titel": "OpenAI shuts down experiment after agents stage wedding and create 'daughter'",
-          "quelle": "ABC News Australia",
-          "klasse": "mainstream",
-          "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134"
-        },
-        {
-          "titel": "China’s ‘Liaoning’ Carrier Returns After Record Two-month Combat Training Mission",
-          "quelle": "gCaptain Maritime",
-          "klasse": "fach",
-          "url": "https://gcaptain.com/chinas-liaoning-carrier-returns-after-record-two-month-combat-training-mission/"
-        },
-        {
-          "titel": "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
-          "quelle": "US Naval Institute",
-          "klasse": "osint",
-          "url": "https://news.usni.org/2026/12/21/chinese-carrier-liaoning-wraps-record-breaking-patrol"
-        },
-        {
-          "titel": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
-          "quelle": "South China Morning Post",
-          "klasse": "mainstream",
-          "url": "https://www.scmp.com/news/china/military/article/3378877/china-appears-test-giant-naval-supply-ship-liaoning-carrier-ends-record-run"
-        },
-        {
-          "titel": "A massive series of explosions tore through the Prva Iskra explosives factory in Barič, Serbia, this morning, reportedly injuring hundreds. The first explosion occurred on a line for drying explosives",
-          "quelle": "X / Twitter OSINT Live",
-          "klasse": "community",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16SWI2M2wxUmFZZlJZOVh6SWtBNGRrS1FvU1dwbVhXck0tTlkzQmxYSEp4TlRMWUZKNUZIWnFKaTBSZFlhb002OXd1UUpFZkF0cFZ3MTZiUnozMjlOb1FOYk9NSmF2QQ?oc=5"
-        },
-        {
-          "titel": "Massive Explosion at Serbian Military Explosives Plant Injures Hundreds (Videos)",
-          "quelle": "SouthFront (Militär OSINT)",
-          "klasse": "alternativ",
-          "url": "https://southfront.press/massive-explosion-at-serbian-military-explosives-plant-injures-hundreds/"
         }
       ],
       "begriffe": [
@@ -1080,8 +1090,8 @@
         "record",
         "Land CH"
       ],
-      "letzte_stuetze": "2026-12-22",
-      "modell_bestaetigt": "2026-12-22",
+      "letzte_stuetze": "2026-12-27",
+      "modell_bestaetigt": "2026-12-27",
       "status": "stärker",
       "verlauf": [
         {
@@ -1098,6 +1108,11 @@
           "datum": "2026-12-22",
           "status": "stärker",
           "grund": "KI bestätigt mit neuen Belegen (S-1222-06, S-1222-04)"
+        },
+        {
+          "datum": "2026-12-27",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-1227-05, S-1227-10)"
         }
       ],
       "mainstream": "ja",
@@ -1199,9 +1214,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1226-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1648,7 +1661,7 @@
         "brazil",
         "Land BR"
       ],
-      "letzte_stuetze": "2026-12-23",
+      "letzte_stuetze": "2026-12-27",
       "modell_bestaetigt": "2026-12-16",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -1659,10 +1672,12 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1227-01"
+      ],
       "eingetreten_vorschlag": {
-        "datum": "2026-12-16",
-        "grund": "Mainstream berichtet breit (S-1216-01), GDELT auffällig"
+        "datum": "2026-12-27",
+        "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
       }
     },
     {
@@ -1734,9 +1749,9 @@
         "ties",
         "Land CO"
       ],
-      "letzte_stuetze": "2026-12-17",
+      "letzte_stuetze": "2026-12-27",
       "modell_bestaetigt": "2026-12-16",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-16",
@@ -1747,10 +1762,17 @@
           "datum": "2026-12-24",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-27",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1227-09"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1227-09"
+      ]
     },
     {
       "id": "Z-261217-01",
@@ -1894,7 +1916,7 @@
         "street",
         "Land LE"
       ],
-      "letzte_stuetze": "2026-12-25",
+      "letzte_stuetze": "2026-12-27",
       "modell_bestaetigt": "2026-12-17",
       "status": "stärker",
       "verlauf": [
@@ -1910,7 +1932,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1227-08"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-17",
         "grund": "Mainstream berichtet breit (S-1217-03), GDELT auffällig"
@@ -2171,9 +2195,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1226-04"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-21",
         "grund": "Mainstream berichtet breit (S-1221-03), GDELT auffällig"
@@ -2506,7 +2528,7 @@
         "pentagon",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-23",
+      "letzte_stuetze": "2026-12-27",
       "modell_bestaetigt": "2026-12-23",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2517,7 +2539,9 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1227-09"
+      ]
     },
     {
       "id": "Z-261223-03",
@@ -2756,7 +2780,7 @@
         "effect",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-26",
+      "letzte_stuetze": "2026-12-27",
       "modell_bestaetigt": "2026-12-24",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2768,8 +2792,7 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1226-06",
-        "S-1226-10"
+        "S-1227-06"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
@@ -2867,9 +2890,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1226-06"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261226-01",
@@ -2952,11 +2973,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1226-01",
-        "S-1226-02",
-        "S-1226-10"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-26",
         "grund": "Mainstream berichtet breit (S-1226-01, S-1226-02), GDELT auffällig"
@@ -3041,10 +3058,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1226-02",
-        "S-1226-10"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-26",
         "grund": "Mainstream berichtet breit (S-1226-02), GDELT auffällig"
@@ -3122,11 +3136,189 @@
         }
       ],
       "mainstream": "nein",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261227-01",
+      "titel": "Eskalation von militärischen Spannungen zwischen Sudan und Äthiopien",
+      "kurz": "Eskalation von militärischen Spannungen zwischen Sudan und Äthiopien, möglicherweise durch RSF-Operationen.",
+      "angelegt": "2026-12-27",
+      "ausloeser": [
+        "S-1227-03"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von militärischen Operationen im südlichen syrischen Golanhöhen",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von 'friendly fire'-Vorfällen in der Region",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren Berichte über militärische Operationen im südlichen syrischen Golanhöhen.",
+      "signale": [
+        "S-1227-03",
+        "S-1227-05"
+      ],
+      "belege": [
+        {
+          "titel": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+        },
+        {
+          "titel": "WATCH: Abiy Ahmed’s Nobel Peace Prize is dead. With over 100 UAE arms flights and secret RSF camps on Ethiopian soil, he just helped launch an invasion of Sudan",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111871"
+        },
+        {
+          "titel": "Footage of the wreckage of a Turkish-Pakistani 🇹🇷🇵🇰 YIHA-III loitering munition found east of Dinder in Sudan’s Sennar State 🇸🇩, near the Ethiopian border. The drone was reportedly shot down by the SA",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XTVpCY1ctN3cwLTBfZFdIcS1FbVNteTlWa2xvOUJNN2NaYlVWbFJoMU56WkgxUjdnSi1XOGNFZ1E1ZmdTWW9wWTdFS2FxVW9fb3VpcE9lcUlPQzRGUzI1VHdR?oc=5"
+        },
+        {
+          "titel": "Chad confirms 56 soldiers killed, 145 injured as military claims over 200 Boko Haram fighters eliminated The Chadian military has confirmed that 56 soldiers were killed and 145 others injured, includi",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aNWFpMlQ5SUpXMkxxN3pmRUQxbzVXRGc3OUdsblJFZjI3NXdLZllWNGtZTHlJV0lIcDNTRlNJQ00xbmNINmJhM09TWFh4Qm1uUEttTTFLX0RqbEl3ODZ6VDlEQQ?oc=5"
+        },
+        {
+          "titel": "Chad says 56 soldiers killed in Boko Haram attack",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+        },
+        {
+          "titel": "A Boko Haram raid kills 56 Chadian soldiers - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5"
+        }
+      ],
+      "begriffe": [
+        "ethiopian",
+        "sudan",
+        "Land ET",
+        "Land SU",
+        "haram",
+        "soldier",
+        "boko",
+        "chadian"
+      ],
+      "letzte_stuetze": "2026-12-27",
+      "modell_bestaetigt": "2026-12-27",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-27",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1226-06",
-        "S-1226-07"
-      ]
+        "S-1227-03",
+        "S-1227-05"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-27",
+        "grund": "Mainstream berichtet breit (S-1227-05), GDELT auffällig"
+      }
+    },
+    {
+      "id": "Z-261227-02",
+      "titel": "Ein Brand in einer brasilianischen Pflegeeinrichtung führt zu regionalen Sicherheitsbedenken",
+      "kurz": "Ein Brand in einer brasilianischen Pflegeeinrichtung könnte zu regionalen Sicherheitsbedenken führen.",
+      "angelegt": "2026-12-27",
+      "ausloeser": [
+        "S-1227-01"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erhöhte Angriffe auf Kyiv",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Mobilisierungsmaßnahmen in der Ukraine",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Tage",
+      "widerlegtWenn": "Es gibt keine weiteren Berichte über Brände in brasilianischen Pflegeeinrichtungen.",
+      "signale": [
+        "S-1227-01",
+        "S-1227-06"
+      ],
+      "belege": [
+        {
+          "titel": "At least 14 people killed in retirement home fire in southern Brazil",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+        },
+        {
+          "titel": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "quelle": "BBC World News",
+          "klasse": "mainstream",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "titel": "Brazil retirement home fire kills at least 14 on Christmas Day, officials say",
+          "quelle": "Jerusalem Post",
+          "klasse": "mainstream",
+          "url": "https://www.jpost.com/international/article-919399"
+        },
+        {
+          "titel": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/defense/2241477"
+        },
+        {
+          "titel": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "quelle": "MSNBC / NBC News",
+          "klasse": "mainstream",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462"
+        }
+      ],
+      "begriffe": [
+        "retirement",
+        "home",
+        "fire",
+        "brazil",
+        "Land BR",
+        "expire",
+        "ceasefire",
+        "Land RS",
+        "Land UP"
+      ],
+      "letzte_stuetze": "2026-12-27",
+      "modell_bestaetigt": "2026-12-27",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-27",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1227-01",
+        "S-1227-06"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-27",
+        "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
+      }
     }
   ],
-  "stand": "2026-12-26"
+  "stand": "2026-12-27"
 }

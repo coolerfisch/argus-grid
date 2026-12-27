@@ -3676,6 +3676,202 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-27",
+      "signale": [
+        {
+          "id": "S-1227-01",
+          "begriffe": [
+            "retirement",
+            "home",
+            "fire",
+            "brazil"
+          ],
+          "titel": "At least 14 people killed in retirement home fire in southern Brazil",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 7,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "BBC World News",
+            "Fox News Latest",
+            "Jerusalem Post",
+            "Reuters World (Google Search Feed)",
+            "South China Morning Post",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1227-02",
+          "begriffe": [
+            "path",
+            "think",
+            "pnpt",
+            "somewhere"
+          ],
+          "titel": "Think our holiday #OSINT challenges have been too easy so far? 😏 Today's takes us somewhere a little off the beaten path. Where are we? OSINT is also a crucial component of our PNPT exam, which you ca",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1227-03",
+          "begriffe": [
+            "ethiopian",
+            "sudan"
+          ],
+          "titel": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1227-04",
+          "begriffe": [
+            "iraq",
+            "embassy",
+            "kataib",
+            "resident"
+          ],
+          "titel": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 4,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "CGTN World",
+            "Jerusalem Post",
+            "New York Times World",
+            "Reuters World (Google Search Feed)",
+            "The Globe and Mail (Kanada)"
+          ]
+        },
+        {
+          "id": "S-1227-05",
+          "begriffe": [
+            "haram",
+            "soldier",
+            "boko",
+            "chadian"
+          ],
+          "titel": "Chad confirms 56 soldiers killed, 145 injured as military claims over 200 Boko Haram fighters eliminated The Chadian military has confirmed that 56 soldiers were killed and 145 others injured, includi",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 7,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "BBC World News",
+            "CBC News World (Kanada)",
+            "France 24 English",
+            "Jerusalem Post",
+            "The Globe and Mail (Kanada)",
+            "The Guardian World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1227-06",
+          "begriffe": [
+            "expire",
+            "ceasefire"
+          ],
+          "titel": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "MSNBC / NBC News",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1227-07",
+          "begriffe": [
+            "driven",
+            "oversea",
+            "reality",
+            "owner"
+          ],
+          "titel": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1227-08",
+          "begriffe": [
+            "crowd",
+            "food"
+          ],
+          "titel": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "BBC World News",
+            "South China Morning Post"
+          ]
+        },
+        {
+          "id": "S-1227-09",
+          "begriffe": [
+            "reporting",
+            "florida"
+          ],
+          "titel": "WATCH: Something big is building off Cuba. Tankers flooding Florida, a U.S. floating sea base 12 km off the coast, and the WSJ reporting Pentagon strike options",
+          "score": 6,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1227-10",
+          "begriffe": [
+            "factory",
+            "blast",
+            "serbia",
+            "deadly"
+          ],
+          "titel": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "score": 5,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "SouthFront (Militär OSINT)",
+            "Telegram: @clashreport"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
