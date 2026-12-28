@@ -1,61 +1,41 @@
 {
-  "ampel_status": "GELB",
-  "ampel_reason_simple": "Regelbasiert: Lage-Index 60/100, 1 Signal(e) 'hoch', 3 'erhöht'.",
-  "daily_executive_summary": "Lage 27.12.2026 (regelbasiert, ohne KI): Lage-Index 60/100, Ampel GELB.\nBrennpunkte nach GDELT: Tschad (34, Faktor 12,53), Israel (148, Faktor 1,80), Russland (102, Faktor 1,62), USA (255, Faktor 0,64), Indien (72, Faktor 1,18).\nSignale: Tschad: 34 Konfliktereignisse in 24 h, 12,53-fach über dem 7-Tage-Mittel (2,7), z 10,39; Israel: 148 Konfliktereignisse in 24 h, 1,80-fach über dem 7-Tage-Mittel (82,4), z 1,83; Russland: 102 Konfliktereignisse in 24 h, 1,62-fach über dem 7-Tage-Mittel (63,1), z 1,51; Tschad: Ton -10,28 gegenüber -3,07 im 7-Tage-Mittel.\n\nRegelbasierter Überblick (ohne KI) vom 27.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News – 4 Quellen.\n2. Israeli military targets Hezbollah's chief of staff in major strike south of Beirut – 2 Quellen.\n3. ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement – 2 Quellen.\n4. Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect – 1 Quellen.\n5. CISA Adds Four Known Exploited Vulnerabilities to Catalog – 1 Quellen.",
-  "daily_executive_summary_simple": "Lage 27.12.2026 (regelbasiert, ohne KI): Lage-Index 60/100, Ampel GELB.\nBrennpunkte nach GDELT: Tschad (34, Faktor 12,53), Israel (148, Faktor 1,80), Russland (102, Faktor 1,62), USA (255, Faktor 0,64), Indien (72, Faktor 1,18).\nSignale: Tschad: 34 Konfliktereignisse in 24 h, 12,53-fach über dem 7-Tage-Mittel (2,7), z 10,39; Israel: 148 Konfliktereignisse in 24 h, 1,80-fach über dem 7-Tage-Mittel (82,4), z 1,83; Russland: 102 Konfliktereignisse in 24 h, 1,62-fach über dem 7-Tage-Mittel (63,1), z 1,51; Tschad: Ton -10,28 gegenüber -3,07 im 7-Tage-Mittel.\n\nRegelbasierter Überblick (ohne KI) vom 27.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News – 4 Quellen.\n2. Israeli military targets Hezbollah's chief of staff in major strike south of Beirut – 2 Quellen.\n3. ‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement – 2 Quellen.\n4. Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect – 1 Quellen.\n5. CISA Adds Four Known Exploited Vulnerabilities to Catalog – 1 Quellen.",
+  "ampel_status": "ROT",
+  "ampel_reason_simple": "Regelbasiert: Lage-Index 61/100, 3 Signal(e) 'hoch', 5 'erhöht'.",
+  "daily_executive_summary": "Lage 28.12.2026 (regelbasiert, ohne KI): Lage-Index 61/100, Ampel ROT.\nBrennpunkte nach GDELT: Israel (226, Faktor 2,39), Libanon (57, Faktor 3,24), Kuba (20, Faktor 4,00), Ukraine (96, Faktor 1,54), Russland (110, Faktor 1,57).\nSignale: Israel: 226 Konfliktereignisse in 24 h, 2,39-fach über dem 7-Tage-Mittel (94,6), z 3,19; Libanon: 57 Konfliktereignisse in 24 h, 3,24-fach über dem 7-Tage-Mittel (17,6), z 3,89; Irland: 31 Konfliktereignisse in 24 h, 3,95-fach über dem 7-Tage-Mittel (7,9), z 2,51; Ukraine: 96 Konfliktereignisse in 24 h, 1,54-fach über dem 7-Tage-Mittel (62,3), z 1,80.\n\nRegelbasierter Überblick (ohne KI) vom 28.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Shelter Cluster Afghanistan: Central Region Monthly Snapshot (January - November 2026) – 2 Quellen.\n2. ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? – 2 Quellen.\n3. Singapore becomes first country to charge Megaspeed in Nvidia chip scandal – 2 Quellen.\n4. Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect – 1 Quellen.\n5. CISA Adds Four Known Exploited Vulnerabilities to Catalog – 1 Quellen.",
+  "daily_executive_summary_simple": "Lage 28.12.2026 (regelbasiert, ohne KI): Lage-Index 61/100, Ampel ROT.\nBrennpunkte nach GDELT: Israel (226, Faktor 2,39), Libanon (57, Faktor 3,24), Kuba (20, Faktor 4,00), Ukraine (96, Faktor 1,54), Russland (110, Faktor 1,57).\nSignale: Israel: 226 Konfliktereignisse in 24 h, 2,39-fach über dem 7-Tage-Mittel (94,6), z 3,19; Libanon: 57 Konfliktereignisse in 24 h, 3,24-fach über dem 7-Tage-Mittel (17,6), z 3,89; Irland: 31 Konfliktereignisse in 24 h, 3,95-fach über dem 7-Tage-Mittel (7,9), z 2,51; Ukraine: 96 Konfliktereignisse in 24 h, 1,54-fach über dem 7-Tage-Mittel (62,3), z 1,80.\n\nRegelbasierter Überblick (ohne KI) vom 28.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Shelter Cluster Afghanistan: Central Region Monthly Snapshot (January - November 2026) – 2 Quellen.\n2. ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? – 2 Quellen.\n3. Singapore becomes first country to charge Megaspeed in Nvidia chip scandal – 2 Quellen.\n4. Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect – 1 Quellen.\n5. CISA Adds Four Known Exploited Vulnerabilities to Catalog – 1 Quellen.",
   "key_takeaways": [
-    "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News (4 Quellen: New York Times World, France 24 English, Meduza English (Russland Exil), Associated Press (Google Search Feed))",
-    "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut (2 Quellen: BBC World News, Fox News Latest)",
-    "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Shelter Cluster Afghanistan: Central Region Monthly Snapshot (January - November 2026) (2 Quellen: IOM News, ReliefWeb UN OCHA)",
+    "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (2 Quellen: ABC News Australia, BBC World News)",
     "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect (1 Quellen: Federal Reserve Press)",
     "CISA Adds Four Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)"
   ],
   "simple_key_takeaways": [
-    "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News (4 Quellen: New York Times World, France 24 English, Meduza English (Russland Exil), Associated Press (Google Search Feed))",
-    "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut (2 Quellen: BBC World News, Fox News Latest)",
-    "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Shelter Cluster Afghanistan: Central Region Monthly Snapshot (January - November 2026) (2 Quellen: IOM News, ReliefWeb UN OCHA)",
+    "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (2 Quellen: ABC News Australia, BBC World News)",
     "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect (1 Quellen: Federal Reserve Press)",
     "CISA Adds Four Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)"
   ],
   "top5": [
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News",
-      "source_count": 4,
-      "article_count": 4,
+      "title": "Shelter Cluster Afghanistan: Central Region Monthly Snapshot (January - November 2026)",
+      "source_count": 2,
+      "article_count": 3,
       "sources": [
-        "New York Times World",
-        "France 24 English",
-        "Meduza English (Russland Exil)",
-        "Associated Press (Google Search Feed)"
+        "IOM News",
+        "ReliefWeb UN OCHA"
       ],
       "categories": [
-        "US/Presse",
-        "FR/Medien",
-        "RU/Exil-Investigativ",
-        "Agentur"
+        "IOM",
+        "Humanitär"
       ],
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "link": "https://reliefweb.int/report/afghanistan/shelter-cluster-afghanistan-central-region-monthly-snapshot-january-november-2026",
       "methode": "regelbasiert, ohne KI",
       "rank": 1
     },
     {
-      "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World News",
-        "Fox News Latest"
-      ],
-      "categories": [
-        "UK/Medien",
-        "US/Politik"
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 2
-    },
-    {
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -66,7 +46,23 @@
         "US/Finanzen",
         "Bond Stress"
       ],
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 2
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "ABC News Australia",
+        "BBC World News"
+      ],
+      "categories": [
+        "AU/Medien",
+        "UK/Medien"
+      ],
+      "link": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558",
       "methode": "regelbasiert, ohne KI",
       "rank": 3
     },
@@ -101,85 +97,34 @@
   ],
   "synthesis_method": "regelbasiert, ohne KI (lage.py + Top 5 der Schlagzeilen)",
   "market_regime": "ruhig (regelbasiert: VIX 14,8)",
-  "top_risk": "Tschad: 34 Konfliktereignisse in 24 h, 12,53-fach über dem 7-Tage-Mittel (2,7), z 10,39",
+  "top_risk": "Israel: 226 Konfliktereignisse in 24 h, 2,39-fach über dem 7-Tage-Mittel (94,6), z 3,19",
   "game_theory_analysis": "Keine Spieltheorie-Debatte: Der Überblick ist regelbasiert, ohne KI.",
   "predictive_horizon": {
     "base_case_probability_pct": null,
     "base_case_summary": "keine Prognose (regelbasiert, ohne KI).",
     "leading_indicators_to_watch": [
-      "Israel: 148 Konfliktereignisse in 24 h, 1,80-fach über dem 7-Tage-Mittel (82,4), z 1,83",
-      "Russland: 102 Konfliktereignisse in 24 h, 1,62-fach über dem 7-Tage-Mittel (63,1), z 1,51",
-      "Tschad: 34 Konfliktereignisse in 24 h, 12,53-fach über dem 7-Tage-Mittel (2,7), z 10,39",
-      "Tschad: Ton -10,28 gegenüber -3,07 im 7-Tage-Mittel"
+      "Israel: 226 Konfliktereignisse in 24 h, 2,39-fach über dem 7-Tage-Mittel (94,6), z 3,19",
+      "Ukraine: 96 Konfliktereignisse in 24 h, 1,54-fach über dem 7-Tage-Mittel (62,3), z 1,80",
+      "Libanon: 57 Konfliktereignisse in 24 h, 3,24-fach über dem 7-Tage-Mittel (17,6), z 3,89",
+      "Bangladesch: 40 Konfliktereignisse in 24 h, 1,59-fach über dem 7-Tage-Mittel (25,1), z 1,71",
+      "Irland: 31 Konfliktereignisse in 24 h, 3,95-fach über dem 7-Tage-Mittel (7,9), z 2,51",
+      "Irland: Ton -4,55 gegenüber -0,91 im 7-Tage-Mittel",
+      "Saudi-Arabien: 30 Konfliktereignisse in 24 h, 1,60-fach über dem 7-Tage-Mittel (18,7), z 1,50",
+      "Jemen: 30 Konfliktereignisse in 24 h, 2,31-fach über dem 7-Tage-Mittel (13,0), z 1,64"
     ],
     "horizon_list": []
   },
   "conflict_hotspots": [
     {
-      "name": "Tschad",
-      "region": "Tschad",
-      "lat": 15.0,
-      "lon": 19.0,
-      "lng": 19.0,
-      "type": "conflict",
-      "intensity": "ROT",
-      "description": "34 Konfliktereignisse in 24 h (7-Tage-Mittel 2,7, Faktor 12,53, z 10,39)",
-      "impact": "GDELT, regelbasiert; Ton -10,28 gegenüber -3,07"
-    },
-    {
       "name": "Israel",
       "region": "Israel",
-      "lat": 31.417,
-      "lon": 34.333,
-      "lng": 34.333,
+      "lat": 31.5,
+      "lon": 34.75,
+      "lng": 34.75,
       "type": "conflict",
-      "intensity": "GELB",
-      "description": "148 Konfliktereignisse in 24 h (7-Tage-Mittel 82,4, Faktor 1,80, z 1,83)",
-      "impact": "GDELT, regelbasiert; Ton -6,72 gegenüber -5,44"
-    },
-    {
-      "name": "Russland",
-      "region": "Russland",
-      "lat": 58.017,
-      "lon": 37.616,
-      "lng": 37.616,
-      "type": "conflict",
-      "intensity": "GELB",
-      "description": "102 Konfliktereignisse in 24 h (7-Tage-Mittel 63,1, Faktor 1,62, z 1,51)",
-      "impact": "GDELT, regelbasiert; Ton -5,55 gegenüber -5,48"
-    },
-    {
-      "name": "USA",
-      "region": "USA",
-      "lat": 38.895,
-      "lon": -86.749,
-      "lng": -86.749,
-      "type": "conflict",
-      "intensity": "GRAU",
-      "description": "255 Konfliktereignisse in 24 h (7-Tage-Mittel 400,9, Faktor 0,64, z -0,93)",
-      "impact": "GDELT, regelbasiert; Ton -5,11 gegenüber -5,23"
-    },
-    {
-      "name": "Indien",
-      "region": "Indien",
-      "lat": 24.85,
-      "lon": 77.217,
-      "lng": 77.217,
-      "type": "conflict",
-      "intensity": "GRAU",
-      "description": "72 Konfliktereignisse in 24 h (7-Tage-Mittel 61,0, Faktor 1,18, z 0,72)",
-      "impact": "GDELT, regelbasiert; Ton -5,66 gegenüber -5,37"
-    },
-    {
-      "name": "Ukraine",
-      "region": "Ukraine",
-      "lat": 49.556,
-      "lon": 30.517,
-      "lng": 30.517,
-      "type": "conflict",
-      "intensity": "GRAU",
-      "description": "69 Konfliktereignisse in 24 h (7-Tage-Mittel 62,6, Faktor 1,10, z 0,34)",
-      "impact": "GDELT, regelbasiert; Ton -6,00 gegenüber -6,00"
+      "intensity": "ROT",
+      "description": "226 Konfliktereignisse in 24 h (7-Tage-Mittel 94,6, Faktor 2,39, z 3,19)",
+      "impact": "GDELT, regelbasiert; Ton -6,57 gegenüber -5,57"
     },
     {
       "name": "Libanon",
@@ -188,118 +133,173 @@
       "lon": 35.51,
       "lng": 35.51,
       "type": "conflict",
-      "intensity": "GRAU",
-      "description": "26 Konfliktereignisse in 24 h (7-Tage-Mittel 14,3, Faktor 1,82, z 1,11)",
-      "impact": "GDELT, regelbasiert; Ton -6,74 gegenüber -5,92"
+      "intensity": "ROT",
+      "description": "57 Konfliktereignisse in 24 h (7-Tage-Mittel 17,6, Faktor 3,24, z 3,89)",
+      "impact": "GDELT, regelbasiert; Ton -6,00 gegenüber -6,19"
     },
     {
-      "name": "Iran",
-      "region": "Iran",
-      "lat": 32.0,
-      "lon": 51.515,
-      "lng": 51.515,
+      "name": "Kuba",
+      "region": "Kuba",
+      "lat": 23.132,
+      "lon": -82.364,
+      "lng": -82.364,
       "type": "conflict",
       "intensity": "GRAU",
-      "description": "60 Konfliktereignisse in 24 h (7-Tage-Mittel 52,3, Faktor 1,15, z 0,25)",
-      "impact": "GDELT, regelbasiert; Ton -4,79 gegenüber -5,78"
+      "description": "20 Konfliktereignisse in 24 h (7-Tage-Mittel 5,0, Faktor 4,00, z 5,98)",
+      "impact": "GDELT, regelbasiert; Ton -4,15 gegenüber -3,34"
     },
     {
-      "name": "Flug UAE2641",
+      "name": "Ukraine",
+      "region": "Ukraine",
+      "lat": 49.266,
+      "lon": 31.369,
+      "lng": 31.369,
+      "type": "conflict",
+      "intensity": "GELB",
+      "description": "96 Konfliktereignisse in 24 h (7-Tage-Mittel 62,3, Faktor 1,54, z 1,80)",
+      "impact": "GDELT, regelbasiert; Ton -7,00 gegenüber -5,65"
+    },
+    {
+      "name": "Russland",
+      "region": "Russland",
+      "lat": 55.752,
+      "lon": 37.616,
+      "lng": 37.616,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "110 Konfliktereignisse in 24 h (7-Tage-Mittel 69,9, Faktor 1,57, z 1,40)",
+      "impact": "GDELT, regelbasiert; Ton -5,01 gegenüber -5,30"
+    },
+    {
+      "name": "Irland",
+      "region": "Irland",
+      "lat": 53.333,
+      "lon": -6.283,
+      "lng": -6.283,
+      "type": "conflict",
+      "intensity": "ROT",
+      "description": "31 Konfliktereignisse in 24 h (7-Tage-Mittel 7,9, Faktor 3,95, z 2,51)",
+      "impact": "GDELT, regelbasiert; Ton -4,55 gegenüber -0,91"
+    },
+    {
+      "name": "Bangladesch",
+      "region": "Bangladesch",
+      "lat": 23.47,
+      "lon": 90.036,
+      "lng": 90.036,
+      "type": "conflict",
+      "intensity": "GELB",
+      "description": "40 Konfliktereignisse in 24 h (7-Tage-Mittel 25,1, Faktor 1,59, z 1,71)",
+      "impact": "GDELT, regelbasiert; Ton -5,45 gegenüber -7,04"
+    },
+    {
+      "name": "USA",
+      "region": "USA",
+      "lat": 39.118,
+      "lon": -88.978,
+      "lng": -88.978,
+      "type": "conflict",
+      "intensity": "GRAU",
+      "description": "280 Konfliktereignisse in 24 h (7-Tage-Mittel 392,9, Faktor 0,71, z -0,69)",
+      "impact": "GDELT, regelbasiert; Ton -4,42 gegenüber -5,16"
+    },
+    {
+      "name": "Flug ZAM21",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.622,
-      "lon": 53.968,
-      "lng": 53.968,
+      "lat": 25.608,
+      "lon": 51.03,
+      "lng": 51.03,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: UAE2641 | Typ: A319 | Höhe: 28000 ft",
+      "description": "Callsign: ZAM21 | Typ: PC21 | Höhe: 1450 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug ZABEEL03",
+      "name": "Flug ZAM33",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 24.685,
-      "lon": 55.38,
-      "lng": 55.38,
+      "lat": 25.49,
+      "lon": 51.066,
+      "lng": 51.066,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: ZABEEL03 | Typ: A332 | Höhe: 22000 ft",
+      "description": "Callsign: ZAM33 | Typ: PC21 | Höhe: 5300 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug YETI44",
+      "name": "Flug ZAM50",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 24.771,
-      "lon": 55.507,
-      "lng": 55.507,
+      "lat": 25.418,
+      "lon": 51.076,
+      "lng": 51.076,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: YETI44 | Typ: B762 | Höhe: 27500 ft",
+      "description": "Callsign: ZAM50 | Typ: PC21 | Höhe: 5325 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Militärflug B762",
+      "name": "Flug ZAM18",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.461,
-      "lon": 55.915,
-      "lng": 55.915,
+      "lat": 25.209,
+      "lon": 51.153,
+      "lng": 51.153,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: unbekannt | Typ: B762 | Höhe: 27000 ft",
+      "description": "Callsign: ZAM18 | Typ: PC21 | Höhe: 4825 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Militärflug B762",
+      "name": "Flug ORFB",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.457,
-      "lon": 55.918,
-      "lng": 55.918,
+      "lat": 23.579,
+      "lon": 58.224,
+      "lng": 58.224,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: unbekannt | Typ: B762 | Höhe: 24975 ft",
+      "description": "Callsign: ORFB | Typ: EC45 | Höhe: 1225 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug UAF311",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.099,
-      "lon": 56.76,
-      "lng": 56.76,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: UAF311 | Typ: C130 | Höhe: 19825 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Militärflug P8",
+      "name": "Flug @@@@@@@@",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 35.133,
-      "lon": 134.957,
-      "lng": 134.957,
+      "lat": 37.232,
+      "lon": 125.365,
+      "lng": 125.365,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: unbekannt | Typ: P8 | Höhe: 32000 ft",
+      "description": "Callsign: @@@@@@@@ | Typ: GLEX | Höhe: 38000 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug 0",
+      "name": "Flug RMAF211",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 35.574,
-      "lon": 138.291,
-      "lng": 138.291,
+      "lat": 35.025,
+      "lon": 126.691,
+      "lng": 126.691,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: 0 | Typ: P1 | Höhe: 15025 ft",
+      "description": "Callsign: RMAF211 | Typ: C130 | Höhe: 21075 ft",
+      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+    },
+    {
+      "name": "Flug BLCAT62",
+      "region": "Koreanische Halbinsel / Japan",
+      "lat": 35.127,
+      "lon": 139.343,
+      "lng": 139.343,
+      "type": "flight",
+      "intensity": "INFO",
+      "description": "Callsign: BLCAT62 | Typ: BE20 | Höhe: 16500 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
       "name": "Flug N144UA",
       "region": "Koreanische Halbinsel / Japan",
-      "lat": 35.775,
-      "lon": 139.342,
-      "lng": 139.342,
+      "lat": 35.724,
+      "lon": 139.541,
+      "lng": 139.541,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: N144UA | Typ: DA40 | Höhe: 1000 ft",
+      "description": "Callsign: N144UA | Typ: DA40 | Höhe: 2400 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     }
   ],
@@ -316,7 +316,7 @@
   },
   "lage": {
     "methode": "regelbasiert, ohne KI (lage.py)",
-    "stand_utc": "2026-12-27T04:41:37.860286+00:00",
+    "stand_utc": "2026-12-28T04:40:52.791892+00:00",
     "regeln": {
       "konflikt_hoch": "Land mit ≥ 30 Konfliktereignissen (CAMEO 18–20) in den letzten 24 h, mindestens 2,0-fach über dem 7-Tage-Mittel und z ≥ 2,0",
       "konflikt_erhoeht": "Land mit ≥ 30 Konfliktereignissen, mindestens 1,5-fach über dem 7-Tage-Mittel und z ≥ 1,5",
@@ -331,7 +331,7 @@
     "gdelt": {
       "status": "OK",
       "stichprobe": "24 von 96 Viertelstunden-Exporten je Tag (jeweils zur vollen Stunde), Werte auf diese Stichprobe bezogen",
-      "zeitraum_ende_utc": "2026-12-27T04:00:00+00:00",
+      "zeitraum_ende_utc": "2026-12-28T04:00:00+00:00",
       "dateien_je_tag": [
         24,
         24,
@@ -342,542 +342,552 @@
         24,
         24
       ],
-      "ereignisse_24h_gesamt": 13652,
-      "konfliktanteil_24h_pct": 9.02,
-      "konfliktanteil_7t_pct": 7.05,
-      "konfliktanteil_z": 4.31,
+      "ereignisse_24h_gesamt": 15513,
+      "konfliktanteil_24h_pct": 9.48,
+      "konfliktanteil_7t_pct": 7.32,
+      "konfliktanteil_z": 2.61,
       "laender": [
         {
           "code": "US",
           "land": "USA",
-          "ereignisse_24h": 255,
-          "mittel_7t": 400.9,
-          "faktor": 0.64,
-          "z": -0.93,
+          "ereignisse_24h": 280,
+          "mittel_7t": 392.9,
+          "faktor": 0.71,
+          "z": -0.69,
           "massengewalt_24h": 0,
-          "ton_24h": -5.11,
-          "ton_7t": -5.23,
-          "goldstein_24h": -9.8,
-          "lat": 38.895,
-          "lon": -86.749
+          "ton_24h": -4.42,
+          "ton_7t": -5.16,
+          "goldstein_24h": -9.85,
+          "lat": 39.118,
+          "lon": -88.978
         },
         {
           "code": "IS",
           "land": "Israel",
-          "ereignisse_24h": 148,
-          "mittel_7t": 82.4,
-          "faktor": 1.8,
-          "z": 1.83,
-          "massengewalt_24h": 1,
-          "ton_24h": -6.72,
-          "ton_7t": -5.44,
-          "goldstein_24h": -9.88,
-          "lat": 31.417,
-          "lon": 34.333
+          "ereignisse_24h": 226,
+          "mittel_7t": 94.6,
+          "faktor": 2.39,
+          "z": 3.19,
+          "massengewalt_24h": 0,
+          "ton_24h": -6.57,
+          "ton_7t": -5.57,
+          "goldstein_24h": -9.89,
+          "lat": 31.5,
+          "lon": 34.75
         },
         {
           "code": "RS",
           "land": "Russland",
-          "ereignisse_24h": 102,
-          "mittel_7t": 63.1,
-          "faktor": 1.62,
-          "z": 1.51,
+          "ereignisse_24h": 110,
+          "mittel_7t": 69.9,
+          "faktor": 1.57,
+          "z": 1.4,
           "massengewalt_24h": 0,
-          "ton_24h": -5.55,
-          "ton_7t": -5.48,
-          "goldstein_24h": -9.82,
-          "lat": 58.017,
+          "ton_24h": -5.01,
+          "ton_7t": -5.3,
+          "goldstein_24h": -9.85,
+          "lat": 55.752,
           "lon": 37.616
-        },
-        {
-          "code": "IN",
-          "land": "Indien",
-          "ereignisse_24h": 72,
-          "mittel_7t": 61.0,
-          "faktor": 1.18,
-          "z": 0.72,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.66,
-          "ton_7t": -5.37,
-          "goldstein_24h": -9.92,
-          "lat": 24.85,
-          "lon": 77.217
         },
         {
           "code": "UP",
           "land": "Ukraine",
-          "ereignisse_24h": 69,
-          "mittel_7t": 62.6,
-          "faktor": 1.1,
-          "z": 0.34,
+          "ereignisse_24h": 96,
+          "mittel_7t": 62.3,
+          "faktor": 1.54,
+          "z": 1.8,
           "massengewalt_24h": 0,
-          "ton_24h": -6.0,
-          "ton_7t": -6.0,
+          "ton_24h": -7.0,
+          "ton_7t": -5.65,
           "goldstein_24h": -9.91,
-          "lat": 49.556,
-          "lon": 30.517
+          "lat": 49.266,
+          "lon": 31.369
         },
         {
-          "code": "IR",
-          "land": "Iran",
-          "ereignisse_24h": 60,
-          "mittel_7t": 52.3,
-          "faktor": 1.15,
-          "z": 0.25,
+          "code": "IN",
+          "land": "Indien",
+          "ereignisse_24h": 70,
+          "mittel_7t": 62.1,
+          "faktor": 1.13,
+          "z": 0.5,
           "massengewalt_24h": 0,
-          "ton_24h": -4.79,
-          "ton_7t": -5.78,
-          "goldstein_24h": -9.89,
-          "lat": 32.0,
-          "lon": 51.515
+          "ton_24h": -5.26,
+          "ton_7t": -5.31,
+          "goldstein_24h": -9.83,
+          "lat": 21.058,
+          "lon": 77.583
         },
         {
           "code": "UK",
           "land": "Vereinigtes Königreich",
-          "ereignisse_24h": 45,
-          "mittel_7t": 55.1,
-          "faktor": 0.82,
-          "z": -0.68,
+          "ereignisse_24h": 68,
+          "mittel_7t": 56.0,
+          "faktor": 1.21,
+          "z": 0.86,
           "massengewalt_24h": 0,
-          "ton_24h": -4.4,
-          "ton_7t": -4.09,
+          "ton_24h": -3.82,
+          "ton_7t": -4.15,
           "goldstein_24h": -9.74,
-          "lat": 52.2,
-          "lon": -2.5
-        },
-        {
-          "code": "CD",
-          "land": "Tschad",
-          "ereignisse_24h": 34,
-          "mittel_7t": 2.7,
-          "faktor": 12.53,
-          "z": 10.39,
-          "massengewalt_24h": 0,
-          "ton_24h": -10.28,
-          "ton_7t": -3.07,
-          "goldstein_24h": -9.99,
-          "lat": 15.0,
-          "lon": 19.0
+          "lat": 53.016,
+          "lon": -1.892
         },
         {
           "code": "LE",
           "land": "Libanon",
-          "ereignisse_24h": 26,
-          "mittel_7t": 14.3,
-          "faktor": 1.82,
-          "z": 1.11,
+          "ereignisse_24h": 57,
+          "mittel_7t": 17.6,
+          "faktor": 3.24,
+          "z": 3.89,
           "massengewalt_24h": 0,
-          "ton_24h": -6.74,
-          "ton_7t": -5.92,
-          "goldstein_24h": -9.92,
+          "ton_24h": -6.0,
+          "ton_7t": -6.19,
+          "goldstein_24h": -9.93,
           "lat": 33.872,
           "lon": 35.51
         },
         {
-          "code": "PK",
-          "land": "Pakistan",
-          "ereignisse_24h": 25,
-          "mittel_7t": 48.1,
-          "faktor": 0.52,
-          "z": -0.79,
+          "code": "IR",
+          "land": "Iran",
+          "ereignisse_24h": 44,
+          "mittel_7t": 56.4,
+          "faktor": 0.78,
+          "z": -0.41,
           "massengewalt_24h": 0,
-          "ton_24h": -7.25,
-          "ton_7t": -6.86,
-          "goldstein_24h": -9.68,
-          "lat": 28.976,
-          "lon": 65.785
-        },
-        {
-          "code": "NI",
-          "land": "Nigeria",
-          "ereignisse_24h": 25,
-          "mittel_7t": 45.6,
-          "faktor": 0.55,
-          "z": -0.9,
-          "massengewalt_24h": 0,
-          "ton_24h": -8.3,
-          "ton_7t": -5.66,
-          "goldstein_24h": -9.84,
-          "lat": 10.0,
-          "lon": 8.5
-        },
-        {
-          "code": "YM",
-          "land": "Jemen",
-          "ereignisse_24h": 20,
-          "mittel_7t": 13.0,
-          "faktor": 1.54,
-          "z": 0.67,
-          "massengewalt_24h": 0,
-          "ton_24h": -8.12,
-          "ton_7t": -6.19,
+          "ton_24h": -4.23,
+          "ton_7t": -5.78,
           "goldstein_24h": -10.0,
-          "lat": 15.405,
-          "lon": 44.378
-        },
-        {
-          "code": "SA",
-          "land": "Saudi-Arabien",
-          "ereignisse_24h": 20,
-          "mittel_7t": 17.7,
-          "faktor": 1.13,
-          "z": 0.29,
-          "massengewalt_24h": 0,
-          "ton_24h": -7.59,
-          "ton_7t": -5.27,
-          "goldstein_24h": -9.97,
-          "lat": 24.641,
-          "lon": 46.773
-        },
-        {
-          "code": "IZ",
-          "land": "Irak",
-          "ereignisse_24h": 19,
-          "mittel_7t": 16.1,
-          "faktor": 1.18,
-          "z": 0.25,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.42,
-          "ton_7t": -6.13,
-          "goldstein_24h": -9.89,
-          "lat": 33.339,
-          "lon": 44.394
-        },
-        {
-          "code": "KE",
-          "land": "Kenia",
-          "ereignisse_24h": 18,
-          "mittel_7t": 7.4,
-          "faktor": 2.42,
-          "z": 1.57,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.89,
-          "ton_7t": -5.15,
-          "goldstein_24h": -9.75,
-          "lat": -0.527,
-          "lon": 34.762
-        },
-        {
-          "code": "CA",
-          "land": "Kanada",
-          "ereignisse_24h": 18,
-          "mittel_7t": 20.3,
-          "faktor": 0.89,
-          "z": -0.15,
-          "massengewalt_24h": 1,
-          "ton_24h": -1.24,
-          "ton_7t": -4.84,
-          "goldstein_24h": -9.81,
-          "lat": 49.25,
-          "lon": -96.0
-        },
-        {
-          "code": "AS",
-          "land": "Australien",
-          "ereignisse_24h": 15,
-          "mittel_7t": 21.1,
-          "faktor": 0.71,
-          "z": -0.79,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.39,
-          "ton_7t": -3.82,
-          "goldstein_24h": -9.6,
-          "lat": -30.348,
-          "lon": 144.967
+          "lat": 32.0,
+          "lon": 53.0
         },
         {
           "code": "BG",
           "land": "Bangladesch",
-          "ereignisse_24h": 14,
-          "mittel_7t": 29.0,
-          "faktor": 0.48,
-          "z": -1.69,
+          "ereignisse_24h": 40,
+          "mittel_7t": 25.1,
+          "faktor": 1.59,
+          "z": 1.71,
           "massengewalt_24h": 0,
-          "ton_24h": -7.68,
-          "ton_7t": -7.6,
-          "goldstein_24h": -9.89,
-          "lat": 23.108,
-          "lon": 89.06
+          "ton_24h": -5.45,
+          "ton_7t": -7.04,
+          "goldstein_24h": -9.79,
+          "lat": 23.47,
+          "lon": 90.036
+        },
+        {
+          "code": "EI",
+          "land": "Irland",
+          "ereignisse_24h": 31,
+          "mittel_7t": 7.9,
+          "faktor": 3.95,
+          "z": 2.51,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.55,
+          "ton_7t": -0.91,
+          "goldstein_24h": -9.84,
+          "lat": 53.333,
+          "lon": -6.283
+        },
+        {
+          "code": "SA",
+          "land": "Saudi-Arabien",
+          "ereignisse_24h": 30,
+          "mittel_7t": 18.7,
+          "faktor": 1.6,
+          "z": 1.5,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.37,
+          "ton_7t": -5.79,
+          "goldstein_24h": -9.9,
+          "lat": 21.517,
+          "lon": 45.667
+        },
+        {
+          "code": "PK",
+          "land": "Pakistan",
+          "ereignisse_24h": 30,
+          "mittel_7t": 49.6,
+          "faktor": 0.61,
+          "z": -0.7,
+          "massengewalt_24h": 1,
+          "ton_24h": -5.37,
+          "ton_7t": -7.08,
+          "goldstein_24h": -9.63,
+          "lat": 31.442,
+          "lon": 73.067
+        },
+        {
+          "code": "YM",
+          "land": "Jemen",
+          "ereignisse_24h": 30,
+          "mittel_7t": 13.0,
+          "faktor": 2.31,
+          "z": 1.64,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.89,
+          "ton_7t": -6.9,
+          "goldstein_24h": -9.9,
+          "lat": 15.355,
+          "lon": 44.187
+        },
+        {
+          "code": "NI",
+          "land": "Nigeria",
+          "ereignisse_24h": 27,
+          "mittel_7t": 46.9,
+          "faktor": 0.58,
+          "z": -0.93,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.97,
+          "ton_7t": -6.06,
+          "goldstein_24h": -9.72,
+          "lat": 10.0,
+          "lon": 8.0
+        },
+        {
+          "code": "SU",
+          "land": "Sudan",
+          "ereignisse_24h": 22,
+          "mittel_7t": 9.3,
+          "faktor": 2.37,
+          "z": 2.22,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.14,
+          "ton_7t": -5.76,
+          "goldstein_24h": -9.75,
+          "lat": 14.033,
+          "lon": 35.4
+        },
+        {
+          "code": "CU",
+          "land": "Kuba",
+          "ereignisse_24h": 20,
+          "mittel_7t": 5.0,
+          "faktor": 4.0,
+          "z": 5.98,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.15,
+          "ton_7t": -3.34,
+          "goldstein_24h": -9.85,
+          "lat": 23.132,
+          "lon": -82.364
+        },
+        {
+          "code": "WE",
+          "land": "Westjordanland",
+          "ereignisse_24h": 16,
+          "mittel_7t": 5.4,
+          "faktor": 2.95,
+          "z": 1.85,
+          "massengewalt_24h": 0,
+          "ton_24h": -6.75,
+          "ton_7t": -6.48,
+          "goldstein_24h": -10.0,
+          "lat": 32.235,
+          "lon": 35.301
+        },
+        {
+          "code": "ET",
+          "land": "Äthiopien",
+          "ereignisse_24h": 14,
+          "mittel_7t": 4.3,
+          "faktor": 3.27,
+          "z": 2.85,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.58,
+          "ton_7t": -7.08,
+          "goldstein_24h": -9.96,
+          "lat": 8.0,
+          "lon": 38.0
         },
         {
           "code": "FI",
           "land": "Finnland",
           "ereignisse_24h": 14,
-          "mittel_7t": 14.3,
-          "faktor": 0.98,
-          "z": -0.01,
+          "mittel_7t": 16.3,
+          "faktor": 0.86,
+          "z": -0.1,
           "massengewalt_24h": 0,
-          "ton_24h": -5.91,
-          "ton_7t": -5.05,
+          "ton_24h": -3.49,
+          "ton_7t": -5.16,
           "goldstein_24h": -10.0,
-          "lat": 60.4,
-          "lon": 25.667
+          "lat": 60.443,
+          "lon": 24.934
         },
         {
-          "code": "FR",
-          "land": "Frankreich",
-          "ereignisse_24h": 14,
-          "mittel_7t": 9.7,
-          "faktor": 1.44,
-          "z": 0.78,
-          "massengewalt_24h": 0,
-          "ton_24h": -7.68,
-          "ton_7t": -4.62,
-          "goldstein_24h": -9.64,
-          "lat": 46.0,
-          "lon": 2.0
-        },
-        {
-          "code": "BR",
-          "land": "Brasilien",
+          "code": "AS",
+          "land": "Australien",
           "ereignisse_24h": 13,
-          "mittel_7t": 2.6,
-          "faktor": 5.06,
-          "z": 3.7,
+          "mittel_7t": 21.3,
+          "faktor": 0.61,
+          "z": -1.09,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.85,
+          "ton_7t": -4.31,
+          "goldstein_24h": -9.92,
+          "lat": -37.8,
+          "lon": 143.767
+        },
+        {
+          "code": "SY",
+          "land": "Syrien",
+          "ereignisse_24h": 12,
+          "mittel_7t": 9.4,
+          "faktor": 1.27,
+          "z": 0.55,
+          "massengewalt_24h": 0,
+          "ton_24h": -6.08,
+          "ton_7t": -4.46,
+          "goldstein_24h": -9.92,
+          "lat": 33.5,
+          "lon": 36.3
+        },
+        {
+          "code": "CA",
+          "land": "Kanada",
+          "ereignisse_24h": 11,
+          "mittel_7t": 19.0,
+          "faktor": 0.58,
+          "z": -0.53,
+          "massengewalt_24h": 1,
+          "ton_24h": -3.24,
+          "ton_7t": -4.29,
+          "goldstein_24h": -9.64,
+          "lat": 49.883,
+          "lon": -96.0
+        },
+        {
+          "code": "VE",
+          "land": "Venezuela",
+          "ereignisse_24h": 11,
+          "mittel_7t": 5.3,
+          "faktor": 2.08,
+          "z": 1.14,
+          "massengewalt_24h": 0,
+          "ton_24h": -6.27,
+          "ton_7t": -5.7,
+          "goldstein_24h": -9.36,
+          "lat": 8.0,
+          "lon": -66.0
+        },
+        {
+          "code": "CY",
+          "land": "Zypern",
+          "ereignisse_24h": 10,
+          "mittel_7t": 0.3,
+          "faktor": null,
+          "z": 9.71,
           "massengewalt_24h": 0,
           "ton_24h": -2.26,
-          "ton_7t": -7.41,
-          "goldstein_24h": -9.88,
-          "lat": -27.157,
-          "lon": -48.54
-        },
-        {
-          "code": "CH",
-          "land": "China",
-          "ereignisse_24h": 13,
-          "mittel_7t": 21.0,
-          "faktor": 0.62,
-          "z": -0.75,
-          "massengewalt_24h": 0,
-          "ton_24h": -2.65,
-          "ton_7t": -3.18,
-          "goldstein_24h": -9.65,
-          "lat": 32.0,
-          "lon": 113.25
-        },
-        {
-          "code": "EG",
-          "land": "Ägypten",
-          "ereignisse_24h": 12,
-          "mittel_7t": 2.3,
-          "faktor": 5.25,
-          "z": 4.2,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.6,
-          "ton_7t": -2.73,
-          "goldstein_24h": -9.62,
-          "lat": 30.05,
-          "lon": 31.25
-        },
-        {
-          "code": "SU",
-          "land": "Sudan",
-          "ereignisse_24h": 12,
-          "mittel_7t": 7.6,
-          "faktor": 1.58,
-          "z": 0.69,
-          "massengewalt_24h": 0,
-          "ton_24h": -6.06,
-          "ton_7t": -5.69,
+          "ton_7t": -2.44,
           "goldstein_24h": -10.0,
-          "lat": 14.033,
-          "lon": 35.4
+          "lat": 35.038,
+          "lon": 33.421
         },
         {
-          "code": "ET",
-          "land": "Äthiopien",
-          "ereignisse_24h": 12,
-          "mittel_7t": 2.9,
-          "faktor": 4.2,
-          "z": 5.41,
+          "code": "GH",
+          "land": "Ghana",
+          "ereignisse_24h": 9,
+          "mittel_7t": 7.1,
+          "faktor": 1.26,
+          "z": 0.58,
           "massengewalt_24h": 0,
-          "ton_24h": -7.43,
-          "ton_7t": -6.47,
+          "ton_24h": -1.26,
+          "ton_7t": -3.51,
           "goldstein_24h": -10.0,
-          "lat": 8.0,
-          "lon": 38.0
+          "lat": 5.617,
+          "lon": -0.233
         }
       ],
       "laender_kompakt": {
         "US": {
-          "n": 255,
-          "mittel": 400.9,
-          "z": -0.93
+          "n": 280,
+          "mittel": 392.9,
+          "z": -0.69
         },
         "IS": {
-          "n": 148,
-          "mittel": 82.4,
-          "z": 1.83
+          "n": 226,
+          "mittel": 94.6,
+          "z": 3.19
         },
         "RS": {
-          "n": 102,
-          "mittel": 63.1,
-          "z": 1.51
-        },
-        "IN": {
-          "n": 72,
-          "mittel": 61.0,
-          "z": 0.72
+          "n": 110,
+          "mittel": 69.9,
+          "z": 1.4
         },
         "UP": {
-          "n": 69,
-          "mittel": 62.6,
-          "z": 0.34
+          "n": 96,
+          "mittel": 62.3,
+          "z": 1.8
         },
-        "IR": {
-          "n": 60,
-          "mittel": 52.3,
-          "z": 0.25
+        "IN": {
+          "n": 70,
+          "mittel": 62.1,
+          "z": 0.5
         },
         "UK": {
-          "n": 45,
-          "mittel": 55.1,
-          "z": -0.68
-        },
-        "CD": {
-          "n": 34,
-          "mittel": 2.7,
-          "z": 10.39
+          "n": 68,
+          "mittel": 56.0,
+          "z": 0.86
         },
         "LE": {
-          "n": 26,
-          "mittel": 14.3,
-          "z": 1.11
+          "n": 57,
+          "mittel": 17.6,
+          "z": 3.89
         },
-        "PK": {
-          "n": 25,
-          "mittel": 48.1,
-          "z": -0.79
-        },
-        "NI": {
-          "n": 25,
-          "mittel": 45.6,
-          "z": -0.9
-        },
-        "YM": {
-          "n": 20,
-          "mittel": 13.0,
-          "z": 0.67
-        },
-        "SA": {
-          "n": 20,
-          "mittel": 17.7,
-          "z": 0.29
-        },
-        "IZ": {
-          "n": 19,
-          "mittel": 16.1,
-          "z": 0.25
-        },
-        "KE": {
-          "n": 18,
-          "mittel": 7.4,
-          "z": 1.57
-        },
-        "CA": {
-          "n": 18,
-          "mittel": 20.3,
-          "z": -0.15
-        },
-        "AS": {
-          "n": 15,
-          "mittel": 21.1,
-          "z": -0.79
+        "IR": {
+          "n": 44,
+          "mittel": 56.4,
+          "z": -0.41
         },
         "BG": {
+          "n": 40,
+          "mittel": 25.1,
+          "z": 1.71
+        },
+        "EI": {
+          "n": 31,
+          "mittel": 7.9,
+          "z": 2.51
+        },
+        "SA": {
+          "n": 30,
+          "mittel": 18.7,
+          "z": 1.5
+        },
+        "PK": {
+          "n": 30,
+          "mittel": 49.6,
+          "z": -0.7
+        },
+        "YM": {
+          "n": 30,
+          "mittel": 13.0,
+          "z": 1.64
+        },
+        "NI": {
+          "n": 27,
+          "mittel": 46.9,
+          "z": -0.93
+        },
+        "SU": {
+          "n": 22,
+          "mittel": 9.3,
+          "z": 2.22
+        },
+        "CU": {
+          "n": 20,
+          "mittel": 5.0,
+          "z": 5.98
+        },
+        "WE": {
+          "n": 16,
+          "mittel": 5.4,
+          "z": 1.85
+        },
+        "ET": {
           "n": 14,
-          "mittel": 29.0,
-          "z": -1.69
+          "mittel": 4.3,
+          "z": 2.85
         },
         "FI": {
           "n": 14,
-          "mittel": 14.3,
-          "z": -0.01
+          "mittel": 16.3,
+          "z": -0.1
         },
-        "FR": {
-          "n": 14,
-          "mittel": 9.7,
-          "z": 0.78
-        },
-        "BR": {
+        "AS": {
           "n": 13,
-          "mittel": 2.6,
-          "z": 3.7
+          "mittel": 21.3,
+          "z": -1.09
         },
-        "CH": {
-          "n": 13,
-          "mittel": 21.0,
-          "z": -0.75
-        },
-        "EG": {
+        "SY": {
           "n": 12,
-          "mittel": 2.3,
-          "z": 4.2
+          "mittel": 9.4,
+          "z": 0.55
         },
-        "SU": {
-          "n": 12,
-          "mittel": 7.6,
-          "z": 0.69
+        "CA": {
+          "n": 11,
+          "mittel": 19.0,
+          "z": -0.53
         },
-        "ET": {
-          "n": 12,
-          "mittel": 2.9,
-          "z": 5.41
+        "VE": {
+          "n": 11,
+          "mittel": 5.3,
+          "z": 1.14
         },
-        "NG": {
-          "n": 9,
-          "mittel": 2.3,
-          "z": 2.23
-        },
-        "GM": {
-          "n": 8,
-          "mittel": 9.6,
-          "z": -0.3
-        },
-        "QA": {
-          "n": 8,
-          "mittel": 0.4,
-          "z": 7.57
-        },
-        "OD": {
-          "n": 8,
-          "mittel": 1.1,
-          "z": 3.64
-        },
-        "EI": {
-          "n": 8,
-          "mittel": 7.6,
-          "z": 0.05
+        "CY": {
+          "n": 10,
+          "mittel": 0.3,
+          "z": 9.71
         },
         "GH": {
-          "n": 7,
-          "mittel": 6.9,
-          "z": 0.04
+          "n": 9,
+          "mittel": 7.1,
+          "z": 0.58
         },
-        "CU": {
+        "KE": {
+          "n": 9,
+          "mittel": 9.4,
+          "z": -0.06
+        },
+        "CH": {
+          "n": 7,
+          "mittel": 20.1,
+          "z": -1.19
+        },
+        "CD": {
+          "n": 7,
+          "mittel": 7.4,
+          "z": -0.04
+        },
+        "HA": {
           "n": 6,
-          "mittel": 4.4,
-          "z": 0.59
+          "mittel": 1.1,
+          "z": 4.54
         },
         "JA": {
-          "n": 5,
-          "mittel": 6.3,
-          "z": -0.39
+          "n": 6,
+          "mittel": 6.7,
+          "z": -0.25
         },
-        "KS": {
-          "n": 5,
-          "mittel": 3.6,
-          "z": 0.47
+        "KU": {
+          "n": 6,
+          "mittel": 5.6,
+          "z": 0.06
         },
-        "AF": {
+        "GM": {
+          "n": 6,
+          "mittel": 9.3,
+          "z": -0.62
+        },
+        "IT": {
+          "n": 6,
+          "mittel": 4.4,
+          "z": 0.74
+        },
+        "RP": {
+          "n": 6,
+          "mittel": 6.7,
+          "z": -0.1
+        },
+        "IZ": {
+          "n": 6,
+          "mittel": 18.6,
+          "z": -1.28
+        },
+        "CM": {
           "n": 5,
-          "mittel": 15.3,
-          "z": -0.69
+          "mittel": 0.6,
+          "z": 3.16
         },
         "NZ": {
           "n": 5,
-          "mittel": 3.7,
-          "z": 0.5
+          "mittel": 3.9,
+          "z": 0.44
+        },
+        "TU": {
+          "n": 5,
+          "mittel": 3.3,
+          "z": 0.81
         }
       }
     },
@@ -887,22 +897,22 @@
         "symbol": "BZ=F",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-24",
-        "wert": 90.8,
-        "aenderung_1t_pct": 0.17,
-        "aenderung_5t_pct": 1.27,
-        "z_1t": 0.06
+        "stand": "2026-12-28",
+        "wert": 88.18,
+        "aenderung_1t_pct": -2.89,
+        "aenderung_5t_pct": -2.04,
+        "z_1t": -1.02
       },
       "gold": {
         "name": "Gold (USD/Unze)",
         "symbol": "GC=F",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-24",
-        "wert": 3646.7,
-        "aenderung_1t_pct": 0.78,
-        "aenderung_5t_pct": -2.35,
-        "z_1t": 0.47
+        "stand": "2026-12-28",
+        "wert": 3608.0,
+        "aenderung_1t_pct": -1.06,
+        "aenderung_5t_pct": -1.9,
+        "z_1t": -0.66
       },
       "vix": {
         "name": "VIX (Volatilität S&P 500)",
@@ -920,11 +930,11 @@
         "symbol": "EURUSD=X",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-24",
-        "wert": 1.0675,
-        "aenderung_1t_pct": -0.26,
-        "aenderung_5t_pct": 0.03,
-        "z_1t": -0.75
+        "stand": "2026-12-28",
+        "wert": 1.0689,
+        "aenderung_1t_pct": 0.14,
+        "aenderung_5t_pct": -0.38,
+        "z_1t": 0.4
       },
       "us10y": {
         "name": "US-Rendite 10 Jahre",
@@ -955,33 +965,33 @@
         "symbol": "ZW=F",
         "einheit": "US-Cent",
         "status": "OK",
-        "stand": "2026-12-24",
-        "wert": 550.25,
-        "aenderung_1t_pct": -0.54,
-        "aenderung_5t_pct": -0.41,
-        "z_1t": -0.35
+        "stand": "2026-12-28",
+        "wert": 539.75,
+        "aenderung_1t_pct": -1.91,
+        "aenderung_5t_pct": -1.95,
+        "z_1t": -1.25
       },
       "erdgas": {
         "name": "Erdgas Henry Hub (USD/MMBtu)",
         "symbol": "NG=F",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-24",
-        "wert": 3.444,
-        "aenderung_1t_pct": -2.79,
-        "aenderung_5t_pct": -4.52,
-        "z_1t": -0.81
+        "stand": "2026-12-28",
+        "wert": 2.96,
+        "aenderung_1t_pct": -14.05,
+        "aenderung_5t_pct": -17.11,
+        "z_1t": -4.16
       },
       "kupfer": {
         "name": "Kupfer (USD/lb)",
         "symbol": "HG=F",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-24",
-        "wert": 5.455,
-        "aenderung_1t_pct": 0.81,
-        "aenderung_5t_pct": 0.8,
-        "z_1t": 0.49
+        "stand": "2026-12-28",
+        "wert": 5.4805,
+        "aenderung_1t_pct": 0.47,
+        "aenderung_5t_pct": 1.81,
+        "z_1t": 0.28
       },
       "ezb_eurusd": {
         "name": "EZB-Referenzkurs EUR/USD",
@@ -993,244 +1003,264 @@
       "zinskurve_10j_3m_pp": 0.698
     },
     "militaerfluege": {
-      "status": "OK (56 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
-      "weltweit": 56,
+      "status": "OK (68 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+      "weltweit": 68,
       "regionen": {
         "Schwarzes Meer / Osteuropa": 0,
         "Ostsee / Baltikum": 0,
-        "Naher Osten / Rotes Meer / Golf": 6,
+        "Naher Osten / Rotes Meer / Golf": 5,
         "Taiwan-Straße / Südchinesisches Meer": 0,
-        "Koreanische Halbinsel / Japan": 3
+        "Koreanische Halbinsel / Japan": 4
       },
       "fluege": [
         {
-          "callsign": "UAE2641",
-          "typ": "A319",
-          "kennzeichen": "A6-CJE",
+          "callsign": "ZAM21",
+          "typ": "PC21",
+          "kennzeichen": "QA368",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.622,
-          "lon": 53.968,
-          "hoehe_ft": 28000
+          "lat": 25.608,
+          "lon": 51.03,
+          "hoehe_ft": 1450
         },
         {
-          "callsign": "ZABEEL03",
-          "typ": "A332",
-          "kennzeichen": "1302",
+          "callsign": "ZAM33",
+          "typ": "PC21",
+          "kennzeichen": "QA369",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 24.685,
-          "lon": 55.38,
-          "hoehe_ft": 22000
+          "lat": 25.49,
+          "lon": 51.066,
+          "hoehe_ft": 5300
         },
         {
-          "callsign": "YETI44",
-          "typ": "B762",
-          "kennzeichen": "16-46021",
+          "callsign": "ZAM50",
+          "typ": "PC21",
+          "kennzeichen": "QA370",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 24.771,
-          "lon": 55.507,
-          "hoehe_ft": 27500
+          "lat": 25.418,
+          "lon": 51.076,
+          "hoehe_ft": 5325
         },
         {
-          "callsign": null,
-          "typ": "B762",
-          "kennzeichen": "20-46082",
+          "callsign": "ZAM18",
+          "typ": "PC21",
+          "kennzeichen": "QA362",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.461,
-          "lon": 55.915,
-          "hoehe_ft": 27000
+          "lat": 25.209,
+          "lon": 51.153,
+          "hoehe_ft": 4825
         },
         {
-          "callsign": null,
-          "typ": "B762",
-          "kennzeichen": "23-46121",
+          "callsign": "ORFB",
+          "typ": "EC45",
+          "kennzeichen": "A4O-HB",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.457,
-          "lon": 55.918,
-          "hoehe_ft": 24975
+          "lat": 23.579,
+          "lon": 58.224,
+          "hoehe_ft": 1225
         },
         {
-          "callsign": "UAF311",
+          "callsign": "@@@@@@@@",
+          "typ": "GLEX",
+          "kennzeichen": "N291SR",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 37.232,
+          "lon": 125.365,
+          "hoehe_ft": 38000
+        },
+        {
+          "callsign": "RMAF211",
           "typ": "C130",
-          "kennzeichen": "311",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.099,
-          "lon": 56.76,
-          "hoehe_ft": 19825
+          "kennzeichen": "CN-AOF",
+          "region": "Koreanische Halbinsel / Japan",
+          "lat": 35.025,
+          "lon": 126.691,
+          "hoehe_ft": 21075
         },
         {
-          "callsign": null,
-          "typ": "P8",
-          "kennzeichen": null,
+          "callsign": "BLCAT62",
+          "typ": "BE20",
+          "kennzeichen": "163562",
           "region": "Koreanische Halbinsel / Japan",
-          "lat": 35.133,
-          "lon": 134.957,
-          "hoehe_ft": 32000
-        },
-        {
-          "callsign": "0",
-          "typ": "P1",
-          "kennzeichen": "5532",
-          "region": "Koreanische Halbinsel / Japan",
-          "lat": 35.574,
-          "lon": 138.291,
-          "hoehe_ft": 15025
+          "lat": 35.127,
+          "lon": 139.343,
+          "hoehe_ft": 16500
         },
         {
           "callsign": "N144UA",
           "typ": "DA40",
           "kennzeichen": "N144UA",
           "region": "Koreanische Halbinsel / Japan",
-          "lat": 35.775,
-          "lon": 139.342,
-          "hoehe_ft": 1000
+          "lat": 35.724,
+          "lon": 139.541,
+          "hoehe_ft": 2400
         }
       ]
     },
     "signale": [
       {
-        "regel": "konflikt_erhoeht",
-        "stufe": "erhöht",
-        "text": "Israel: 148 Konfliktereignisse in 24 h, 1,80-fach über dem 7-Tage-Mittel (82,4), z 1,83"
+        "regel": "konflikt_hoch",
+        "stufe": "hoch",
+        "text": "Israel: 226 Konfliktereignisse in 24 h, 2,39-fach über dem 7-Tage-Mittel (94,6), z 3,19"
       },
       {
         "regel": "konflikt_erhoeht",
         "stufe": "erhöht",
-        "text": "Russland: 102 Konfliktereignisse in 24 h, 1,62-fach über dem 7-Tage-Mittel (63,1), z 1,51"
+        "text": "Ukraine: 96 Konfliktereignisse in 24 h, 1,54-fach über dem 7-Tage-Mittel (62,3), z 1,80"
       },
       {
         "regel": "konflikt_hoch",
         "stufe": "hoch",
-        "text": "Tschad: 34 Konfliktereignisse in 24 h, 12,53-fach über dem 7-Tage-Mittel (2,7), z 10,39"
+        "text": "Libanon: 57 Konfliktereignisse in 24 h, 3,24-fach über dem 7-Tage-Mittel (17,6), z 3,89"
+      },
+      {
+        "regel": "konflikt_erhoeht",
+        "stufe": "erhöht",
+        "text": "Bangladesch: 40 Konfliktereignisse in 24 h, 1,59-fach über dem 7-Tage-Mittel (25,1), z 1,71"
+      },
+      {
+        "regel": "konflikt_hoch",
+        "stufe": "hoch",
+        "text": "Irland: 31 Konfliktereignisse in 24 h, 3,95-fach über dem 7-Tage-Mittel (7,9), z 2,51"
       },
       {
         "regel": "ton_einbruch",
         "stufe": "erhöht",
-        "text": "Tschad: Ton -10,28 gegenüber -3,07 im 7-Tage-Mittel"
+        "text": "Irland: Ton -4,55 gegenüber -0,91 im 7-Tage-Mittel"
+      },
+      {
+        "regel": "konflikt_erhoeht",
+        "stufe": "erhöht",
+        "text": "Saudi-Arabien: 30 Konfliktereignisse in 24 h, 1,60-fach über dem 7-Tage-Mittel (18,7), z 1,50"
+      },
+      {
+        "regel": "konflikt_erhoeht",
+        "stufe": "erhöht",
+        "text": "Jemen: 30 Konfliktereignisse in 24 h, 2,31-fach über dem 7-Tage-Mittel (13,0), z 1,64"
       }
     ],
     "brennpunkte": [
       {
-        "code": "CD",
-        "land": "Tschad",
-        "ereignisse_24h": 34,
-        "mittel_7t": 2.7,
-        "faktor": 12.53,
-        "z": 10.39,
-        "massengewalt_24h": 0,
-        "ton_24h": -10.28,
-        "ton_7t": -3.07,
-        "goldstein_24h": -9.99,
-        "lat": 15.0,
-        "lon": 19.0
-      },
-      {
         "code": "IS",
         "land": "Israel",
-        "ereignisse_24h": 148,
-        "mittel_7t": 82.4,
-        "faktor": 1.8,
-        "z": 1.83,
-        "massengewalt_24h": 1,
-        "ton_24h": -6.72,
-        "ton_7t": -5.44,
-        "goldstein_24h": -9.88,
-        "lat": 31.417,
-        "lon": 34.333
-      },
-      {
-        "code": "RS",
-        "land": "Russland",
-        "ereignisse_24h": 102,
-        "mittel_7t": 63.1,
-        "faktor": 1.62,
-        "z": 1.51,
+        "ereignisse_24h": 226,
+        "mittel_7t": 94.6,
+        "faktor": 2.39,
+        "z": 3.19,
         "massengewalt_24h": 0,
-        "ton_24h": -5.55,
-        "ton_7t": -5.48,
-        "goldstein_24h": -9.82,
-        "lat": 58.017,
-        "lon": 37.616
-      },
-      {
-        "code": "US",
-        "land": "USA",
-        "ereignisse_24h": 255,
-        "mittel_7t": 400.9,
-        "faktor": 0.64,
-        "z": -0.93,
-        "massengewalt_24h": 0,
-        "ton_24h": -5.11,
-        "ton_7t": -5.23,
-        "goldstein_24h": -9.8,
-        "lat": 38.895,
-        "lon": -86.749
-      },
-      {
-        "code": "IN",
-        "land": "Indien",
-        "ereignisse_24h": 72,
-        "mittel_7t": 61.0,
-        "faktor": 1.18,
-        "z": 0.72,
-        "massengewalt_24h": 0,
-        "ton_24h": -5.66,
-        "ton_7t": -5.37,
-        "goldstein_24h": -9.92,
-        "lat": 24.85,
-        "lon": 77.217
-      },
-      {
-        "code": "UP",
-        "land": "Ukraine",
-        "ereignisse_24h": 69,
-        "mittel_7t": 62.6,
-        "faktor": 1.1,
-        "z": 0.34,
-        "massengewalt_24h": 0,
-        "ton_24h": -6.0,
-        "ton_7t": -6.0,
-        "goldstein_24h": -9.91,
-        "lat": 49.556,
-        "lon": 30.517
+        "ton_24h": -6.57,
+        "ton_7t": -5.57,
+        "goldstein_24h": -9.89,
+        "lat": 31.5,
+        "lon": 34.75
       },
       {
         "code": "LE",
         "land": "Libanon",
-        "ereignisse_24h": 26,
-        "mittel_7t": 14.3,
-        "faktor": 1.82,
-        "z": 1.11,
+        "ereignisse_24h": 57,
+        "mittel_7t": 17.6,
+        "faktor": 3.24,
+        "z": 3.89,
         "massengewalt_24h": 0,
-        "ton_24h": -6.74,
-        "ton_7t": -5.92,
-        "goldstein_24h": -9.92,
+        "ton_24h": -6.0,
+        "ton_7t": -6.19,
+        "goldstein_24h": -9.93,
         "lat": 33.872,
         "lon": 35.51
       },
       {
-        "code": "IR",
-        "land": "Iran",
-        "ereignisse_24h": 60,
-        "mittel_7t": 52.3,
-        "faktor": 1.15,
-        "z": 0.25,
+        "code": "CU",
+        "land": "Kuba",
+        "ereignisse_24h": 20,
+        "mittel_7t": 5.0,
+        "faktor": 4.0,
+        "z": 5.98,
         "massengewalt_24h": 0,
-        "ton_24h": -4.79,
-        "ton_7t": -5.78,
-        "goldstein_24h": -9.89,
-        "lat": 32.0,
-        "lon": 51.515
+        "ton_24h": -4.15,
+        "ton_7t": -3.34,
+        "goldstein_24h": -9.85,
+        "lat": 23.132,
+        "lon": -82.364
+      },
+      {
+        "code": "UP",
+        "land": "Ukraine",
+        "ereignisse_24h": 96,
+        "mittel_7t": 62.3,
+        "faktor": 1.54,
+        "z": 1.8,
+        "massengewalt_24h": 0,
+        "ton_24h": -7.0,
+        "ton_7t": -5.65,
+        "goldstein_24h": -9.91,
+        "lat": 49.266,
+        "lon": 31.369
+      },
+      {
+        "code": "RS",
+        "land": "Russland",
+        "ereignisse_24h": 110,
+        "mittel_7t": 69.9,
+        "faktor": 1.57,
+        "z": 1.4,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.01,
+        "ton_7t": -5.3,
+        "goldstein_24h": -9.85,
+        "lat": 55.752,
+        "lon": 37.616
+      },
+      {
+        "code": "EI",
+        "land": "Irland",
+        "ereignisse_24h": 31,
+        "mittel_7t": 7.9,
+        "faktor": 3.95,
+        "z": 2.51,
+        "massengewalt_24h": 0,
+        "ton_24h": -4.55,
+        "ton_7t": -0.91,
+        "goldstein_24h": -9.84,
+        "lat": 53.333,
+        "lon": -6.283
+      },
+      {
+        "code": "BG",
+        "land": "Bangladesch",
+        "ereignisse_24h": 40,
+        "mittel_7t": 25.1,
+        "faktor": 1.59,
+        "z": 1.71,
+        "massengewalt_24h": 0,
+        "ton_24h": -5.45,
+        "ton_7t": -7.04,
+        "goldstein_24h": -9.79,
+        "lat": 23.47,
+        "lon": 90.036
+      },
+      {
+        "code": "US",
+        "land": "USA",
+        "ereignisse_24h": 280,
+        "mittel_7t": 392.9,
+        "faktor": 0.71,
+        "z": -0.69,
+        "massengewalt_24h": 0,
+        "ton_24h": -4.42,
+        "ton_7t": -5.16,
+        "goldstein_24h": -9.85,
+        "lat": 39.118,
+        "lon": -88.978
       }
     ],
     "index": {
-      "wert": 60,
+      "wert": 61,
       "komponenten": {
         "konflikt": {
-          "punkte": 40.0,
+          "punkte": 36.1,
           "max": 40
         },
         "brennpunkte": {
-          "punkte": 16,
+          "punkte": 20.0,
           "max": 20
         },
         "vix": {
@@ -1238,31 +1268,31 @@
           "max": 25
         },
         "brent": {
-          "punkte": 1.3,
+          "punkte": 2.0,
           "max": 15
         }
       },
       "regel": "Lage-Index 0–100 (höher = angespannter), Summe aus: Konfliktanteil weltweit gegenüber 7 Tagen (0–40 Punkte: 10 + 10 × z, begrenzt), Konflikt-Signale (je 'hoch' 8, je 'erhöht' 4, max. 20), VIX (0–25 Punkte: linear von 12 bis 40), Brent-5-Tage-Änderung (0–15 Punkte: |Änderung| / 15 % × 15). Fehlt eine Komponente, wird auf die vorhandenen hochgerechnet; ohne GDELT kein Index. Ampel: GRÜN < 40, GELB 40–64, ROT ≥ 65; mindestens GELB bei einem 'hoch'-Signal, ROT ab zwei."
     },
-    "ampel": "GELB",
-    "ampel_grund": "Regelbasiert: Lage-Index 60/100, 1 Signal(e) 'hoch', 3 'erhöht'.",
+    "ampel": "ROT",
+    "ampel_grund": "Regelbasiert: Lage-Index 61/100, 3 Signal(e) 'hoch', 5 'erhöht'.",
     "markt_regime": "ruhig (regelbasiert: VIX 14,8)",
     "einordnung": {
-      "text": "Die aktuellen Kennzahlen zeigen, dass die Konflikte im globalen Raum im Vergleich zum 7-Tage-Mittel leicht gestiegen sind, mit einem Anteil von 9,02 % an allen Ereignissen. Tschad, Israel, Russland und Indien weisen auffällig hohe Konfliktereignisse in den letzten 24 Stunden auf, wobei Tschad mit 34 Ereignissen 12,53-fach über dem 7-Tage-Mittel liegt. Israel und Russland folgen mit 148 und 102 Ereignissen, jeweils 1,80- und 1,62-fach über dem Durchschnitt. Der Ton in Tschad ist deutlich negativer als im 7-Tage-Mittel, während in Israel und Russland der Ton leicht negativer ist. Die Märkte sind im Vergleich zu den letzten Tagen stabil, mit geringer Volatilität (VIX 14,82) und einem Markt-Regime „ruhig“. Die Zinskurve bleibt positiv, und die Rohölpreise sowie Gold zeigen geringe Veränderungen. Militärisch markierte Luftfahrzeuge sind in der Region Naher Osten / Rotes Meer / Golf mit 6 Einheiten sichtbar, während andere Regionen keine Aktivitäten zeigen. Die Lage-Index-Bewertung von 60 von 100 (Ampel GELB) deutet auf eine erhöhte Aufmerksamkeit für politische Entwicklungen hin, insbesondere in Tschad, Israel und Russland. Die Entwicklung in diesen Ländern sowie die Stabilität der Märkte sollten weiter beobachtet werden.",
+      "text": "Die aktuelle Lage zeigt eine erhöhte Konfliktaktivität in mehreren Regionen, insbesondere in Israel, Libanon, Irland und Bangladesch, wobei die Ereignisse in Israel und Libanon deutlich über dem 7-Tage-Mittel liegen. In Israel sind 226 Konfliktereignisse in 24 Stunden verzeichnet, was 2,39-fach über dem Durchschnitt liegt. Der Ton der Berichte in Israel und Libanon ist negativ, was auf eine steigende Spannung hinweist. In der Ukraine und Russland liegen die Ereignisse zwar unter dem 7-Tage-Mittel, aber die Ukraine weist einen starken negativen Ton auf. Die Marktdaten zeigen eine ruhige Verfassung, mit einem VIX von 14,82 und einer geringen Volatilität. Die Zinskurve bleibt stabil mit einem Unterschied von +0,70 Prozentpunkte zwischen 10 Jahren und 3 Monaten. Militärisch markierte Luftfahrzeuge sind in Nahen Osten und Koreanischen Halbinsel vorhanden, aber nicht in kritischen Regionen wie dem Schwarzen Meer oder der Taiwan-Straße. Die Lage-Index-Bewertung von 61 von 100 mit einer roten Ampel deutet auf eine erhöhte Risikolage hin, die jedoch nicht in extremen Marktbewegungen resultiert. Auffällig ist die Konzentration von Konflikten in Europa und Nahen Osten, während andere Regionen wie die USA und Japan relativ ruhig bleiben. Im Blick zu behalten sind die Entwicklungen in Israel, Irland und Bangladesch sowie die mögliche Auswirkung auf die globalen Märkte.",
       "modell": "qwen3:14b",
       "label": "Einordnung (Modell qwen3:14b, automatisch)",
       "status": "OK",
-      "dauer_s": 236.3,
-      "woerter": 179
+      "dauer_s": 270.4,
+      "woerter": 200
     }
   },
-  "overall_geoscore": 60,
+  "overall_geoscore": 61,
   "geoscore": {
-    "current_score": 60,
+    "current_score": 61,
     "status": "regelbasiert (lage.py)"
   },
   "fruehwarnung": {
-    "stand": "27.12.2026, 05:45 Uhr",
+    "stand": "28.12.2026, 05:45 Uhr",
     "methode": "regelbasiert, ohne KI (signale.py)",
     "regeln": {
       "geschichte": "Meldungen mit mindestens 2 gemeinsamen seltenen Wörtern bilden eine Geschichte; mindestens 2 unabhängige Quellen",
@@ -1278,117 +1308,14 @@
     },
     "fruehsignale": [
       {
-        "id": "S-1227-01",
-        "titel": "At least 14 people killed in retirement home fire in southern Brazil",
+        "id": "S-1228-01",
+        "titel": "Cuba’s State Security reportedly detained opposition activist Fernando Vázquez Guerra. The OCDH says plainclothes agents lured him outside by asking for beers, ",
         "begriffe": [
-          "retirement",
-          "home",
-          "fire",
-          "brazil"
-        ],
-        "score": 9,
-        "grund": "Neuheit 3,0-fach über dem Mittel der Vortage; steigt seit 72 h (1 → 3 → 8 Quellen); Konvergenz (2 Klassen, 4 Regionen); GDELT: Konfliktereignisse im Land BR auffällig (z 3,70)",
-        "n_quellen": 8,
-        "n_main": 7,
-        "n_nische": 1,
-        "klassen": [
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Asien-Pazifik",
-          "Europa",
-          "Nahost",
-          "Nordamerika"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 3.0,
-        "mainstream": "ja",
-        "gdelt": {
-          "land": "BR",
-          "z": 3.7,
-          "ereignisse_24h": 13
-        },
-        "markt": null,
-        "laender": [
-          "BR"
-        ],
-        "quellen": [
-          "Al Jazeera",
-          "Associated Press (Google Search Feed)",
-          "BBC World News",
-          "Fox News Latest",
-          "Jerusalem Post",
-          "Reuters World (Google Search Feed)",
-          "South China Morning Post",
-          "The Guardian World"
-        ],
-        "klassen_name": [
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "At least 14 people killed in retirement home fire in southern Brazil",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-            "zeit": "2026-12-26T07:30:35+00:00"
-          },
-          {
-            "titel": "At least 14 elderly people killed in retirement home fire in Brazil",
-            "quelle": "BBC World News",
-            "klasse": "mainstream",
-            "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-            "zeit": "2026-12-26T12:10:29+00:00"
-          },
-          {
-            "titel": "Brazil retirement home fire kills at least 14 on Christmas Day, officials say",
-            "quelle": "Jerusalem Post",
-            "klasse": "mainstream",
-            "url": "https://www.jpost.com/international/article-919399",
-            "zeit": "2026-12-26T12:34:05+00:00"
-          },
-          {
-            "titel": "Brazil retirement home fire kills at least 14 on Christmas Day - Reuters",
-            "quelle": "Reuters World (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-            "zeit": "2026-12-26T19:35:43+00:00"
-          },
-          {
-            "titel": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-            "quelle": "South China Morning Post",
-            "klasse": "mainstream",
-            "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-            "zeit": "2026-12-26T15:25:56+00:00"
-          },
-          {
-            "titel": "At least 14 die in retirement home fire in Brazil",
-            "quelle": "The Guardian World",
-            "klasse": "mainstream",
-            "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-            "zeit": "2026-12-26T05:27:33+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1227-02",
-        "titel": "Think our holiday #OSINT challenges have been too easy so far? 😏 Today's takes us somewhere a little off the beaten path. Where are we? OSINT is also a crucial component of our PNPT exam, which you ca",
-        "begriffe": [
-          "path",
-          "think",
-          "pnpt",
-          "somewhere"
+          "asking",
+          "agent"
         ],
         "score": 8,
-        "grund": "neu (an 0 von 20 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land BR auffällig (z 3,70)",
+        "grund": "neu (an 0 von 21 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land CU auffällig (z 5,98)",
         "n_quellen": 2,
         "n_main": 0,
         "n_nische": 2,
@@ -1407,13 +1334,13 @@
         "neuheit_faktor": 3.0,
         "mainstream": "nein",
         "gdelt": {
-          "land": "BR",
-          "z": 3.7,
-          "ereignisse_24h": 13
+          "land": "CU",
+          "z": 5.98,
+          "ereignisse_24h": 20
         },
         "markt": null,
         "laender": [
-          "BR"
+          "CU"
         ],
         "quellen": [
           "Telegram: @clashreport",
@@ -1425,37 +1352,489 @@
         ],
         "belege": [
           {
-            "titel": "Think our holiday #OSINT challenges have been too easy so far? 😏 Today's takes us somewhere a little off the beaten path. Where are we? OSINT is also a crucial component of our PNPT exam, which you ca",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zaEZMM2FOQ2lNbmxGdVJCdEFWQU11RERaSUdwSEdLUGt0V08xVGljR0VBeG9ZbXVENTR4OTdheUZFWmNremk5czZ5SlJYa0pFYzdhNUtTT01NZ0Z2aUhSY2tESHZsMUd0V0pnSw?oc=5",
-            "zeit": "2026-12-26T17:00:00+00:00"
-          },
-          {
-            "titel": "Brazilian President Lula: I think all religions ultimately teach people to follow the path of goodness. There is no religion that teaches the path of evil. You ",
+            "titel": "Cuba’s State Security reportedly detained opposition activist Fernando Vázquez Guerra. The OCDH says plainclothes agents lured him outside by asking for beers, ",
             "quelle": "Telegram: @clashreport",
             "klasse": "osint",
-            "url": "https://t.me/ClashReport/111905",
-            "zeit": "2026-12-26T17:33:31+00:00"
+            "url": "https://t.me/ClashReport/111985",
+            "zeit": "2026-12-27T22:08:27+00:00"
+          },
+          {
+            "titel": "One Prompt, Seven Apps: Claude Sonnet 5.6 Built the SMF Works Mobile Apps Page On Saturday my Hermes agent Nemo ran this one: he gave Claude Sonnet 5.6 a single prompt asking for the most beautiful we",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UbGhLQ2dMdEZ5ODQyTkhwejQ4NUg4SlNqVGZTT1hGcmhUSW44UzFENHI1dFpwZGR3M3RfcTR1dVdCZnlyd212ZlZTVGZOV3R5Z3dHYTNmSEVDMnotNnhfcDZ1ZktCMmM?oc=5",
+            "zeit": "2026-12-27T13:34:29+00:00"
           }
         ]
       },
       {
-        "id": "S-1227-03",
-        "titel": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+        "id": "S-1228-02",
+        "titel": "Trump: Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American ",
         "begriffe": [
-          "ethiopian",
-          "sudan"
+          "welfare",
+          "billion",
+          "looted",
+          "somali"
+        ],
+        "score": 8,
+        "grund": "Neuheit 3,4-fach über dem Mittel der Vortage; Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 1 Regionen)",
+        "n_quellen": 3,
+        "n_main": 1,
+        "n_nische": 2,
+        "klassen": [
+          "alternativ",
+          "mainstream",
+          "osint"
+        ],
+        "regionen": [
+          "Nordamerika"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": true,
+        "konvergenz": true,
+        "neuheit_faktor": 3.36,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "SO",
+          "US"
+        ],
+        "quellen": [
+          "Fox News Latest",
+          "Telegram: @clashreport",
+          "ZeroHedge"
+        ],
+        "klassen_name": [
+          "Alternativ",
+          "Mainstream",
+          "OSINT"
+        ],
+        "belege": [
+          {
+            "titel": "Trump: Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American ",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/111975",
+            "zeit": "2026-12-27T20:36:38+00:00"
+          },
+          {
+            "titel": "Trump To Pull Plug On Somali Remittances, Says Looted Welfare Billions End Up With \"Radical Jihadists\"",
+            "quelle": "ZeroHedge",
+            "klasse": "alternativ",
+            "url": "https://www.zerohedge.com/political/trump-pull-plug-somali-remittances-says-looted-welfare-billions-end-radical-jihadists",
+            "zeit": "2026-12-27T20:00:00+00:00"
+          },
+          {
+            "titel": "California spends billions on 'shadow welfare' for illegal immigrants. Can Trump rein it in?",
+            "quelle": "Fox News Latest",
+            "klasse": "mainstream",
+            "url": "https://www.foxnews.com/politics/california-spends-billions-shadow-welfare-illegal-immigrants-can-trump-rein-it-in",
+            "zeit": "2026-12-27T16:00:55+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1228-03",
+        "titel": "Russia’s Frozen Assets by Holder: Belgium Leads With €180 Billion - ClashReport",
+        "begriffe": [
+          "frozen",
+          "asset"
+        ],
+        "score": 8,
+        "grund": "Neuheit 3,2-fach über dem Mittel der Vortage; Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 2 Regionen)",
+        "n_quellen": 3,
+        "n_main": 1,
+        "n_nische": 2,
+        "klassen": [
+          "community",
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Europa",
+          "Russland/Eurasien"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": true,
+        "konvergenz": true,
+        "neuheit_faktor": 3.23,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "RS"
+        ],
+        "quellen": [
+          "Polymarket Geopolitics & War",
+          "TASS World",
+          "The Guardian World"
+        ],
+        "klassen_name": [
+          "Community",
+          "Mainstream",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Russia’s Frozen Assets by Holder: Belgium Leads With €180 Billion - ClashReport",
+            "quelle": "Polymarket Geopolitics & War",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLTdMeGlEQnFmZEF0bUVhRmZaWUczaHhEQzlsRjV5SEVwVGZPLWp3U05TZnRZbHB1LUkwLXdoSmZLMWdkVUc3R0ZsM2Vzc0dRNVBneGRZblQtNzZQSW1oSWRRUE5oMGZraVJFSzZZbDlhREdMdFRlLUFjQ1RTOUxBOFUtNjBtUmdLLTZlQ3c5dW80a1lqbndsbFNuSEFXazlVSUctSW5zOVYyVlZjTjJsNHdMMzUyQTN1Mjg2SnZOeVc?oc=5",
+            "zeit": "2026-12-27T16:52:00+00:00"
+          },
+          {
+            "titel": "Russia warns that attempts to use its frozen assets will be prosecuted — Kremlin spokesman",
+            "quelle": "TASS World",
+            "klasse": "staatsnah",
+            "url": "https://tass.com/politics/2241693",
+            "zeit": "2026-12-27T14:54:27+00:00"
+          },
+          {
+            "titel": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+            "quelle": "The Guardian World",
+            "klasse": "mainstream",
+            "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+            "zeit": "2026-12-27T12:44:01+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1228-04",
+        "titel": "Hezbollah confirmed that its chief of staff, Bilal Abou Issa, was killed in an Israeli strike in Mount Lebanon. Axios reported that the U.S. was notified ahead ",
+        "begriffe": [
+          "bilal",
+          "issa",
+          "staff"
         ],
         "score": 7,
-        "grund": "Nischenvorsprung (3 Nischenquellen aus 3 Klassen, Mainstream 0); Konvergenz (3 Klassen, 1 Regionen); GDELT: Konfliktereignisse im Land ET auffällig (z 5,41)",
+        "grund": "neu (an 1 von 21 Vortagen genannt); steigt seit 72 h (0 → 2 → 3 Quellen); Nischenvorsprung (3 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land IS auffällig (z 3,19); eingeschränkt vertrauenswürdige Quellen",
         "n_quellen": 3,
         "n_main": 0,
         "n_nische": 3,
         "klassen": [
           "community",
+          "osint"
+        ],
+        "regionen": [],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": true,
+        "luecke": true,
+        "konvergenz": false,
+        "neuheit_faktor": 3.65,
+        "mainstream": "nein",
+        "gdelt": {
+          "land": "IS",
+          "z": 3.19,
+          "ereignisse_24h": 226
+        },
+        "markt": null,
+        "laender": [
+          "IS",
+          "LE"
+        ],
+        "quellen": [
+          "Telegram: @clashreport",
+          "Telegram: @osint613",
+          "X / Twitter OSINT Live"
+        ],
+        "klassen_name": [
+          "Community",
+          "OSINT"
+        ],
+        "belege": [
+          {
+            "titel": "Hezbollah confirmed that its chief of staff, Bilal Abou Issa, was killed in an Israeli strike in Mount Lebanon. Axios reported that the U.S. was notified ahead ",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/111929",
+            "zeit": "2026-12-27T05:18:13+00:00"
+          },
+          {
+            "titel": "Hezbollah has published a memorial video for Bilal Abu Issa, its chief of staff, after his death. Archival footage shows him in combat fatigues, directing opera",
+            "quelle": "Telegram: @osint613",
+            "klasse": "osint",
+            "url": "https://t.me/osint613/19583",
+            "zeit": "2026-12-27T18:38:40+00:00",
+            "vertrauen": "eingeschraenkt",
+            "vertrauen_grund": "israelisch geprägt"
+          },
+          {
+            "titel": "Israel’s New Government Continues Targeted Assassinations, a Policy That Never Stopped Members of the Iranian Threat Network (Axis of Resistance) are mourning Hezbollah’s chief of staff, Bilal Abu Iss",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3N2o3WVJlSHRNMDFiOGFGcWppbjNuTXRmQUxVVkJhNnN6SmtlUUJiNWl5eEppNko3OFJMaWE4b2E2c2VUMURVRUFQV0VwbC1GZTNFVHE5eGhraTlUSldHdnNn?oc=5",
+            "zeit": "2026-12-27T16:10:48+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1228-05",
+        "titel": "A squadron of warplanes carried out more than ten airstrikes targeting the Al-Shaara heights in Lebanon's Bekaa Valley. https://lebanon.liveuamap.com/en/2026/27",
+        "begriffe": [
+          "lebanon",
+          "bekaa",
+          "valley",
+          "airstrike"
+        ],
+        "score": 7,
+        "grund": "Neuheit 3,6-fach über dem Mittel der Vortage; Nischenvorsprung (3 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 1 Regionen); GDELT: Konfliktereignisse im Land IS auffällig (z 3,19); eingeschränkt vertrauenswürdige Quellen",
+        "n_quellen": 4,
+        "n_main": 1,
+        "n_nische": 3,
+        "klassen": [
+          "mainstream",
           "osint",
           "staatsnah"
+        ],
+        "regionen": [
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": true,
+        "luecke": true,
+        "konvergenz": true,
+        "neuheit_faktor": 3.62,
+        "mainstream": "teilweise",
+        "gdelt": {
+          "land": "IS",
+          "z": 3.19,
+          "ereignisse_24h": 226
+        },
+        "markt": null,
+        "laender": [
+          "IS",
+          "LE"
+        ],
+        "quellen": [
+          "Al Jazeera",
+          "Jerusalem Post",
+          "Telegram: @liveuamap",
+          "Telegram: @osint613"
+        ],
+        "klassen_name": [
+          "Mainstream",
+          "OSINT",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "A squadron of warplanes carried out more than ten airstrikes targeting the Al-Shaara heights in Lebanon's Bekaa Valley. https://lebanon.liveuamap.com/en/2026/27",
+            "quelle": "Telegram: @liveuamap",
+            "klasse": "osint",
+            "url": "https://t.me/liveuamap/12891",
+            "zeit": "2026-12-27T08:45:34+00:00",
+            "vertrauen": "hinweis",
+            "vertrauen_grund": "ukrainischer Ursprung"
+          },
+          {
+            "titel": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+            "zeit": "2026-12-27T11:16:44+00:00"
+          },
+          {
+            "titel": "IDF: A wave of airstrikes hit eastern Lebanon today. Hezbollah's subterranean missile manufacturing site near Janta was hit for at least the 9th time, most rece",
+            "quelle": "Telegram: @osint613",
+            "klasse": "osint",
+            "url": "https://t.me/osint613/19551",
+            "zeit": "2026-12-27T12:50:13+00:00",
+            "vertrauen": "eingeschraenkt",
+            "vertrauen_grund": "israelisch geprägt"
+          },
+          {
+            "titel": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say, Aoun condemns strikes",
+            "quelle": "Jerusalem Post",
+            "klasse": "mainstream",
+            "url": "https://www.jpost.com/israel-news/defense-news/article-919466",
+            "zeit": "2026-12-27T09:27:22+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1228-06",
+        "titel": "JD Vance and Scott Bessent sent Iran a written message dated Dec. 5 urging direct talks “within days” to avoid renewed war. Washington said it would no longer c",
+        "begriffe": [
+          "bessent",
+          "vance",
+          "direct",
+          "scott"
+        ],
+        "score": 7,
+        "grund": "Neuheit 4,4-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 1 → 4 Quellen); Nischenvorsprung (3 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 2 Regionen); eingeschränkt vertrauenswürdige Quellen",
+        "n_quellen": 4,
+        "n_main": 1,
+        "n_nische": 3,
+        "klassen": [
+          "alternativ",
+          "mainstream",
+          "osint"
+        ],
+        "regionen": [
+          "Asien-Pazifik",
+          "Nordamerika"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": true,
+        "luecke": true,
+        "konvergenz": true,
+        "neuheit_faktor": 4.38,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": {
+          "instrument": "us10y",
+          "name": "US-Rendite 10 Jahre",
+          "z_1t": 0.0,
+          "aenderung_1t_pct": 0.0,
+          "eingepreist": false
+        },
+        "laender": [
+          "IR",
+          "US"
+        ],
+        "quellen": [
+          "Australian Financial Review",
+          "Telegram: @clashreport",
+          "Telegram: @osint613",
+          "ZeroHedge"
+        ],
+        "klassen_name": [
+          "Alternativ",
+          "Mainstream",
+          "OSINT"
+        ],
+        "belege": [
+          {
+            "titel": "JD Vance and Scott Bessent sent Iran a written message dated Dec. 5 urging direct talks “within days” to avoid renewed war. Washington said it would no longer c",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/111956",
+            "zeit": "2026-12-27T18:13:12+00:00"
+          },
+          {
+            "titel": "Israeli Channel 12: U.S. Vice President JD Vance and Treasury Secretary Scott Bessent sent a secret letter to Iran around two weeks ago proposing direct negotia",
+            "quelle": "Telegram: @osint613",
+            "klasse": "osint",
+            "url": "https://t.me/osint613/19581",
+            "zeit": "2026-12-27T18:18:14+00:00",
+            "vertrauen": "eingeschraenkt",
+            "vertrauen_grund": "israelisch geprägt"
+          },
+          {
+            "titel": "Desperation? Vance & Bessent Send Secret Letter To Iran In Order To Negotiate Offramp",
+            "quelle": "ZeroHedge",
+            "klasse": "alternativ",
+            "url": "https://www.zerohedge.com/geopolitical/desperation-vance-bessent-send-secret-letter-iran-order-negotiate-offramp",
+            "zeit": "2026-12-27T22:30:00+00:00"
+          },
+          {
+            "titel": "Vance, Bessent wrote to Iran demanding direct talks: report",
+            "quelle": "Australian Financial Review",
+            "klasse": "mainstream",
+            "url": "https://www.afr.com/politics/federal/israel-kills-hezbollah-commander-as-middle-east-tensions-escalate-20261228-p61oy1?ref=rss&utm_medium=rss&utm_source=rss_feed",
+            "zeit": "2026-12-28T02:29:45+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1228-07",
+        "titel": "Sudan army reports gains in West Kordofan amid intensifying clashes",
+        "begriffe": [
+          "clashe",
+          "army"
+        ],
+        "score": 7,
+        "grund": "neu (an 0 von 21 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land SU auffällig (z 2,22); einseitig (nur staatsnahe/alternative Quellen)",
+        "n_quellen": 2,
+        "n_main": 0,
+        "n_nische": 2,
+        "klassen": [
+          "alternativ",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Asien-Pazifik",
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": true,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": true,
+        "konvergenz": true,
+        "neuheit_faktor": 3.0,
+        "mainstream": "nein",
+        "gdelt": {
+          "land": "SU",
+          "z": 2.22,
+          "ereignisse_24h": 22
+        },
+        "markt": null,
+        "laender": [
+          "SU"
+        ],
+        "quellen": [
+          "CGTN World",
+          "The Cradle"
+        ],
+        "klassen_name": [
+          "Alternativ",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Sudan army reports gains in West Kordofan amid intensifying clashes",
+            "quelle": "CGTN World",
+            "klasse": "staatsnah",
+            "url": "https://newsaf.cgtn.com/news/2026-12-27/Sudan-army-reports-gains-in-West-Kordofan-amid-intensifying-clashes-1Tdv8KW6ynS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+            "zeit": "2026-12-27T11:10:14+00:00"
+          },
+          {
+            "titel": "Yemeni army pushes deeper into Taiz governorate amid clashes with Saudi-backed forces",
+            "quelle": "The Cradle",
+            "klasse": "alternativ",
+            "url": "https://thecradle.co/articles-id/41787",
+            "zeit": "2026-12-27T13:13:53+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1228-08",
+        "titel": "Israeli Air Force reserve major charged over Polymarket bets using classified intelligence - JFeed",
+        "begriffe": [
+          "polymarket",
+          "bets",
+          "major",
+          "classified"
+        ],
+        "score": 7,
+        "grund": "Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 1 Regionen); GDELT: Konfliktereignisse im Land IS auffällig (z 3,19)",
+        "n_quellen": 3,
+        "n_main": 1,
+        "n_nische": 2,
+        "klassen": [
+          "community",
+          "mainstream",
+          "osint"
         ],
         "regionen": [
           "Nahost"
@@ -1467,12 +1846,88 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": true,
         "konvergenz": true,
-        "neuheit_faktor": 2.67,
-        "mainstream": "nein",
+        "neuheit_faktor": 1.58,
+        "mainstream": "teilweise",
+        "gdelt": {
+          "land": "IS",
+          "z": 3.19,
+          "ereignisse_24h": 226
+        },
+        "markt": null,
+        "laender": [
+          "IR",
+          "IS"
+        ],
+        "quellen": [
+          "Jerusalem Post",
+          "Polymarket Geopolitics & War",
+          "Telegram: @clashreport"
+        ],
+        "klassen_name": [
+          "Community",
+          "Mainstream",
+          "OSINT"
+        ],
+        "belege": [
+          {
+            "titel": "Israeli Air Force reserve major charged over Polymarket bets using classified intelligence - JFeed",
+            "quelle": "Polymarket Geopolitics & War",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaVlzTHE1bGxwSDhSMXpzRFE2SjkxdVFzSkQ3S0hTQ2cwdVEtTGY2MW5oQ3NYSGNtaVJWOTNKYTBCVGtvbWFJUFY5SnZzWWxGdjNLcU1TTnVYTTI4VEU1TUF2NldvU0RkM3lVcEV3RUVaV0MtR2hucWdHSjIxby04NEZmWXdFNkpaQ1JCY2xUY1dvVTdOTXdaVzQwS1l0a2xoN0NsVjYtZWllQUtwc0c5OGJEaGhNVjNPRW5ocA?oc=5",
+            "zeit": "2026-12-27T14:37:10+00:00"
+          },
+          {
+            "titel": "NEW: Israel has charged an Air Force reserve major over Polymarket bets that allegedly earned him more than $52,000. Prosecutors allege he used classified infor",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/111950",
+            "zeit": "2026-12-27T13:38:43+00:00"
+          },
+          {
+            "titel": "IAF reserve major indicted for using classified Iran operation intel to win $52,000 on Polymarket",
+            "quelle": "Jerusalem Post",
+            "klasse": "mainstream",
+            "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919507",
+            "zeit": "2026-12-27T15:53:10+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-1228-09",
+        "titel": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+        "begriffe": [
+          "ethiopia",
+          "sudan",
+          "border",
+          "gallabat"
+        ],
+        "score": 7,
+        "grund": "Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land ET auffällig (z 2,85)",
+        "n_quellen": 3,
+        "n_main": 1,
+        "n_nische": 2,
+        "klassen": [
+          "community",
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Europa",
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": true,
+        "konvergenz": true,
+        "neuheit_faktor": 1.75,
+        "mainstream": "teilweise",
         "gdelt": {
           "land": "ET",
-          "z": 5.41,
-          "ereignisse_24h": 12
+          "z": 2.85,
+          "ereignisse_24h": 14
         },
         "markt": null,
         "laender": [
@@ -1481,302 +1936,47 @@
         ],
         "quellen": [
           "Al Jazeera",
-          "Telegram: @clashreport",
+          "Reuters World (Google Search Feed)",
           "X / Twitter OSINT Live"
         ],
         "klassen_name": [
           "Community",
-          "OSINT",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-            "zeit": "2026-12-26T07:55:15+00:00"
-          },
-          {
-            "titel": "WATCH: Abiy Ahmed’s Nobel Peace Prize is dead. With over 100 UAE arms flights and secret RSF camps on Ethiopian soil, he just helped launch an invasion of Sudan",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/111871",
-            "zeit": "2026-12-26T09:05:46+00:00"
-          },
-          {
-            "titel": "Footage of the wreckage of a Turkish-Pakistani 🇹🇷🇵🇰 YIHA-III loitering munition found east of Dinder in Sudan’s Sennar State 🇸🇩, near the Ethiopian border. The drone was reportedly shot down by the SA",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XTVpCY1ctN3cwLTBfZFdIcS1FbVNteTlWa2xvOUJNN2NaYlVWbFJoMU56WkgxUjdnSi1XOGNFZ1E1ZmdTWW9wWTdFS2FxVW9fb3VpcE9lcUlPQzRGUzI1VHdR?oc=5",
-            "zeit": "2026-12-26T13:01:06+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1227-04",
-        "titel": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-        "begriffe": [
-          "iraq",
-          "embassy",
-          "kataib",
-          "resident"
-        ],
-        "score": 7,
-        "grund": "Neuheit 4,1-fach über dem Mittel der Vortage; steigt seit 72 h (1 → 2 → 6 Quellen); Konvergenz (2 Klassen, 4 Regionen)",
-        "n_quellen": 6,
-        "n_main": 4,
-        "n_nische": 2,
-        "klassen": [
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Asien-Pazifik",
-          "Europa",
-          "Nahost",
-          "Nordamerika"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 4.12,
-        "mainstream": "ja",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "IZ",
-          "LE"
-        ],
-        "quellen": [
-          "Al Jazeera",
-          "CGTN World",
-          "Jerusalem Post",
-          "New York Times World",
-          "Reuters World (Google Search Feed)",
-          "The Globe and Mail (Kanada)"
-        ],
-        "klassen_name": [
           "Mainstream",
           "Staatsnah"
         ],
         "belege": [
           {
-            "titel": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+            "titel": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
             "quelle": "Al Jazeera",
             "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-            "zeit": "2026-12-26T23:53:03+00:00"
+            "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+            "zeit": "2026-12-27T08:23:42+00:00"
           },
           {
-            "titel": "Iraq's Kata'ib Hezbollah warns residents near US embassy to move away",
-            "quelle": "CGTN World",
-            "klasse": "staatsnah",
-            "url": "https://news.cgtn.com/news/2026-12-26/news-1Tc1UNufBDO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-            "zeit": "2026-12-26T11:29:19+00:00"
+            "titel": "Satellite imagery from yesterday reveals extensive damage to homes and residential neighbourhoods on both sides of the Ethiopia–Sudan border 🇪🇹🇸🇩, with the damage appearing considerably worse in El Ga",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4azI1UWFnbVhBWWg3b05ESjUtemF5YVlOUU5ZTXlSUDJ3MmE1anpNbXFvNHZXVHNSaC03Qjl6blhMT0oybGEtSjBFdFJWVWpEd1IyLVdwMk1yVFgxLTFGMEN3?oc=5",
+            "zeit": "2026-12-27T15:58:05+00:00"
           },
           {
-            "titel": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
-            "quelle": "Jerusalem Post",
-            "klasse": "mainstream",
-            "url": "https://www.jpost.com/middle-east/article-919397",
-            "zeit": "2026-12-26T12:06:09+00:00"
-          },
-          {
-            "titel": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-            "quelle": "New York Times World",
-            "klasse": "mainstream",
-            "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-            "zeit": "2026-12-26T18:51:15+00:00"
-          },
-          {
-            "titel": "Iraq puts security forces on highest alert after militia issues warning to residents near U.S. embassy",
-            "quelle": "The Globe and Mail (Kanada)",
-            "klasse": "mainstream",
-            "url": "https://www.theglobeandmail.com/world/article-iraq-iran-kataib-hezbollah-warning-us-embassy-baghdad-security/",
-            "zeit": "2026-12-26T13:25:19+00:00"
-          },
-          {
-            "titel": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
+            "titel": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict - Reuters",
             "quelle": "Reuters World (Google Search Feed)",
             "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
-            "zeit": "2026-12-26T14:06:09+00:00"
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
+            "zeit": "2026-12-27T19:51:16+00:00"
           }
         ]
       },
       {
-        "id": "S-1227-05",
-        "titel": "Chad confirms 56 soldiers killed, 145 injured as military claims over 200 Boko Haram fighters eliminated The Chadian military has confirmed that 56 soldiers were killed and 145 others injured, includi",
+        "id": "S-1228-10",
+        "titel": "Hezbollah holds funeral for commander killed in Israeli strike",
         "begriffe": [
-          "haram",
-          "soldier",
-          "boko",
-          "chadian"
+          "funeral",
+          "commander"
         ],
         "score": 7,
-        "grund": "Neuheit 9,1-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 1 → 9 Quellen); Konvergenz (3 Klassen, 3 Regionen)",
-        "n_quellen": 9,
-        "n_main": 7,
-        "n_nische": 2,
-        "klassen": [
-          "community",
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Europa",
-          "Nahost",
-          "Nordamerika"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 9.09,
-        "mainstream": "ja",
-        "gdelt": null,
-        "markt": null,
-        "laender": [],
-        "quellen": [
-          "Al Jazeera",
-          "Associated Press (Google Search Feed)",
-          "BBC World News",
-          "CBC News World (Kanada)",
-          "France 24 English",
-          "Jerusalem Post",
-          "The Globe and Mail (Kanada)",
-          "The Guardian World",
-          "X / Twitter OSINT Live"
-        ],
-        "klassen_name": [
-          "Community",
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Chad confirms 56 soldiers killed, 145 injured as military claims over 200 Boko Haram fighters eliminated The Chadian military has confirmed that 56 soldiers were killed and 145 others injured, includi",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aNWFpMlQ5SUpXMkxxN3pmRUQxbzVXRGc3OUdsblJFZjI3NXdLZllWNGtZTHlJV0lIcDNTRlNJQ00xbmNINmJhM09TWFh4Qm1uUEttTTFLX0RqbEl3ODZ6VDlEQQ?oc=5",
-            "zeit": "2026-12-26T06:48:44+00:00"
-          },
-          {
-            "titel": "Chad says 56 soldiers killed in Boko Haram attack",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-            "zeit": "2026-12-26T09:08:28+00:00"
-          },
-          {
-            "titel": "A Boko Haram raid kills 56 Chadian soldiers - AP News",
-            "quelle": "Associated Press (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-            "zeit": "2026-12-26T12:45:00+00:00"
-          },
-          {
-            "titel": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
-            "quelle": "CBC News World (Kanada)",
-            "klasse": "mainstream",
-            "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss",
-            "zeit": "2026-12-26T10:49:05+00:00"
-          },
-          {
-            "titel": "Boko Haram attack kills more than 50 Chadian soldiers",
-            "quelle": "France 24 English",
-            "klasse": "mainstream",
-            "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-            "zeit": "2026-12-26T07:15:13+00:00"
-          },
-          {
-            "titel": "Boko Haram attack kills 56 Chadian soldiers, wounds 145 near Niger border",
-            "quelle": "Jerusalem Post",
-            "klasse": "mainstream",
-            "url": "https://www.jpost.com/international/article-919391",
-            "zeit": "2026-12-26T07:41:28+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1227-06",
-        "titel": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
-        "begriffe": [
-          "expire",
-          "ceasefire"
-        ],
-        "score": 7,
-        "grund": "neu (an 1 von 20 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 1,
-        "n_nische": 1,
-        "klassen": [
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Nordamerika",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.86,
-        "mainstream": "teilweise",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "RS",
-          "UP"
-        ],
-        "quellen": [
-          "MSNBC / NBC News",
-          "TASS World"
-        ],
-        "klassen_name": [
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/defense/2241477",
-            "zeit": "2026-12-26T07:06:42+00:00"
-          },
-          {
-            "titel": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
-            "quelle": "MSNBC / NBC News",
-            "klasse": "mainstream",
-            "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
-            "zeit": "2026-12-26T11:17:02+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1227-07",
-        "titel": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-        "begriffe": [
-          "driven",
-          "oversea",
-          "reality",
-          "owner"
-        ],
-        "score": 7,
-        "grund": "neu (an 1 von 20 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "grund": "neu (an 0 von 21 Vortagen genannt); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land IS auffällig (z 3,19)",
         "n_quellen": 2,
         "n_main": 1,
         "n_nische": 1,
@@ -1795,14 +1995,21 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": false,
         "konvergenz": true,
-        "neuheit_faktor": 2.86,
+        "neuheit_faktor": 3.0,
         "mainstream": "teilweise",
-        "gdelt": null,
+        "gdelt": {
+          "land": "IS",
+          "z": 3.19,
+          "ereignisse_24h": 226
+        },
         "markt": null,
-        "laender": [],
+        "laender": [
+          "IS",
+          "LE"
+        ],
         "quellen": [
           "Al Jazeera",
-          "Reuters World (Google Search Feed)"
+          "BBC World News"
         ],
         "klassen_name": [
           "Mainstream",
@@ -1810,231 +2017,132 @@
         ],
         "belege": [
           {
-            "titel": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+            "titel": "Hezbollah holds funeral for commander killed in Israeli strike",
             "quelle": "Al Jazeera",
             "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-            "zeit": "2026-12-26T11:50:13+00:00"
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+            "zeit": "2026-12-27T16:17:30+00:00"
           },
           {
-            "titel": "PSL's overseas splurge driven by market reality, says Multan franchise owner - Reuters",
-            "quelle": "Reuters World (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdklJejd6am82OGpjRVVXeWNCOXUwVHRoRmRFLTN1aVgwMzEyeG5WZG1uS0R6SzZHc2wxd2NrMTY3MzhFYzV4Q1pVYkp5TXhrd2x4SFd6TVZVSmRKQ0JmYm5zSlVxNEFwM1NNNFliUl9lSUc4WDJIUGFsY2p4UzR6OU52ZDRBbjBSSjZKSE1JMFVTVTRiRjFWLVA4S3Vxc19CWldnVmtVaF9EZUJFbFh5TGZzZzZWb2NuYXZHbnhBcHF6TVk?oc=5",
-            "zeit": "2026-12-26T10:55:45+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1227-08",
-        "titel": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-        "begriffe": [
-          "crowd",
-          "food"
-        ],
-        "score": 7,
-        "grund": "neu (an 1 von 20 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (1 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 2,
-        "n_nische": 0,
-        "klassen": [
-          "mainstream"
-        ],
-        "regionen": [
-          "Asien-Pazifik",
-          "Europa"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.86,
-        "mainstream": "teilweise",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "NI"
-        ],
-        "quellen": [
-          "BBC World News",
-          "South China Morning Post"
-        ],
-        "klassen_name": [
-          "Mainstream"
-        ],
-        "belege": [
-          {
-            "titel": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+            "titel": "Funeral held for Hezbollah commander killed in Israeli strike",
             "quelle": "BBC World News",
             "klasse": "mainstream",
-            "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-            "zeit": "2026-12-26T20:45:16+00:00"
-          },
-          {
-            "titel": "Hong Kong food fair draws Boxing Day crowds, but not all stall holders are smiling",
-            "quelle": "South China Morning Post",
-            "klasse": "mainstream",
-            "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379409/hong-kong-food-fair-draws-boxing-day-crowds-not-all-stall-holders-are-smiling",
-            "zeit": "2026-12-26T12:59:18+00:00"
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "zeit": "2026-12-27T17:51:10+00:00"
           }
         ]
-      },
-      {
-        "id": "S-1227-09",
-        "titel": "WATCH: Something big is building off Cuba. Tankers flooding Florida, a U.S. floating sea base 12 km off the coast, and the WSJ reporting Pentagon strike options",
-        "begriffe": [
-          "reporting",
-          "florida"
-        ],
-        "score": 6,
-        "grund": "neu (an 1 von 20 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "community",
-          "osint"
-        ],
-        "regionen": [],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": false,
-        "neuheit_faktor": 2.86,
-        "mainstream": "nein",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "US"
-        ],
-        "quellen": [
-          "Telegram: @clashreport",
-          "X / Twitter OSINT Live"
-        ],
-        "klassen_name": [
-          "Community",
-          "OSINT"
-        ],
-        "belege": [
-          {
-            "titel": "WATCH: Something big is building off Cuba. Tankers flooding Florida, a U.S. floating sea base 12 km off the coast, and the WSJ reporting Pentagon strike options",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/111888",
-            "zeit": "2026-12-26T12:23:58+00:00"
-          },
-          {
-            "titel": "✈️🇺🇸 U.S. STRATEGIC AIR MOBILITY ACTIVITY — FLORIDA Open-source reporting highlights increased U.S. military air-mobility activity involving KC-135R Stratotankers and KC-46A Pegasus aircraft associate",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Jd0pMYWhsQnJZSWkzQlRtek1KeWlIVWt4RkQ2MVh4TXpEbFFOcjVrR185TTExUzZLLXB4V2tFNDU1M1VNWkZDVDQwaG1JVDdCU3Q5bTVUVVBjdGpQS0l1aXk0R3RFUlU4RktfNWl3?oc=5",
-            "zeit": "2026-12-26T13:17:49+00:00"
-          }
-        ]
-      },
+      }
+    ],
+    "eingeholt": [
       {
         "id": "S-1227-10",
         "titel": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-        "begriffe": [
-          "factory",
-          "blast",
-          "serbia",
-          "deadly"
-        ],
-        "score": 5,
-        "grund": "Nischenvorsprung (3 Nischenquellen aus 3 Klassen, Mainstream 0); Konvergenz (3 Klassen, 2 Regionen)",
-        "n_quellen": 3,
-        "n_main": 0,
-        "n_nische": 3,
-        "klassen": [
-          "alternativ",
-          "osint",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Nahost",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 0.39,
-        "mainstream": "nein",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "RI",
-          "RS"
-        ],
+        "erstmals": "2026-12-27",
+        "eingeholt_am": "2026-12-28",
+        "vorlauf_tage": 1,
         "quellen": [
           "Al Jazeera",
           "SouthFront (Militär OSINT)",
           "Telegram: @clashreport"
         ],
-        "klassen_name": [
-          "Alternativ",
-          "OSINT",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
-            "zeit": "2026-12-27T03:55:34+00:00"
-          },
-          {
-            "titel": "Serbia’s presidential frontrunner Radomir Saicic warned against prematurely blaming Russia for a deadly December 12 factory blast that killed 20 people. “It is ",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/111887",
-            "zeit": "2026-12-26T12:19:13+00:00"
-          },
-          {
-            "titel": "The NYT’s Machiavellian Campaign to Blame Russia for Serbia’s Factory Blast",
-            "quelle": "SouthFront (Militär OSINT)",
-            "klasse": "alternativ",
-            "url": "https://southfront.press/the-nyts-machiavellian-campaign-to-blame-russia-for-serbias-factory-blast/",
-            "zeit": "2026-12-26T10:50:53+00:00"
-          }
-        ]
+        "mainstream_heute": 3
       }
     ],
-    "eingeholt": [],
     "quellenlage": {
-      "feedsMitMeldungen": 139,
+      "feedsMitMeldungen": 138,
       "nischeFeedsMitMeldungen": 89,
-      "meldungen24h": 2253,
-      "meldungenGesamt": 8449,
-      "geschichten": 233,
-      "verlaufTage": 20,
+      "meldungen24h": 2650,
+      "meldungenGesamt": 8694,
+      "geschichten": 290,
+      "verlaufTage": 21,
       "basis": "Archiv",
       "feedsGesamt": 161,
-      "feedsOk": 133,
-      "telegramBeitraege": 89,
+      "feedsOk": 131,
+      "telegramBeitraege": 93,
       "archiv": {
-        "tag": "2026-12-27",
-        "eintraege": 8449,
-        "neu": 8449,
+        "tag": "2026-12-28",
+        "eintraege": 8694,
+        "neu": 8694,
         "entfernt": []
       }
     },
     "modelle": [
       "qwen3:14b"
     ],
-    "szenarien_status": "OK (3 geprüft, 0 verworfen, 763.6 s)",
+    "szenarien_status": "OK (4 geprüft, 0 verworfen, 1051.0 s)",
     "szenarien": [
+      {
+        "id": "Z-261206-01",
+        "titel": "Militärische Zwischenfälle im Golf von Hormuz",
+        "kurz": "Militärische Zwischenfälle im Golf von Hormuz könnten zunehmen, da Iran sich entschlossen zeigt, den Blockade zu brechen und bereits mehrere Schiffe angegriffen wurden.",
+        "status": "stärker",
+        "wahrscheinlichkeit": "mittel",
+        "horizont": "Wochen",
+        "ausloeser": [
+          "S-1222-01",
+          "S-1222-05"
+        ],
+        "indikatoren": [
+          {
+            "text": "Zunahme von Zwischenfallsberichten im Golf von Hormuz",
+            "stand": "offen"
+          },
+          {
+            "text": "Erwähnungen von 'friendly fire'-Vorfällen in der Region",
+            "stand": "offen"
+          },
+          {
+            "text": "Erhöhte militärische Aktivitäten im Golf von Hormuz",
+            "stand": "offen"
+          },
+          {
+            "text": "Erwähnungen von Sanktionen gegen iranische Tanker",
+            "stand": "offen"
+          }
+        ],
+        "widerlegtWenn": "Es gibt keine weiteren Berichte über Angriffe auf Schiffe im Golf von Hormuz und Iran signalisiert Entspannung.",
+        "mainstream": "nein",
+        "belege": [
+          {
+            "titel": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the Blockade",
+            "quelle": "Naked Capitalism",
+            "klasse": "alternativ",
+            "url": "https://www.nakedcapitalism.com/2026/12/iran-war-peering-through-the-informational-fog-as-iran-resolves-to-break-the-blockade.html"
+          },
+          {
+            "titel": "Turkish President Erdogan: We primarily seek to resolve disagreements through dialogue and diplomacy. When that is insufficient, we do not hesitate to employ el",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/111337"
+          },
+          {
+            "titel": "Two more ships attacked in Hormuz as Iran remains defiant",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+          },
+          {
+            "titel": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+            "quelle": "gCaptain Maritime",
+            "klasse": "fach",
+            "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/"
+          },
+          {
+            "titel": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+            "quelle": "gCaptain Maritime",
+            "klasse": "fach",
+            "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+          },
+          {
+            "titel": "US Treasury lifts Iran-related sanctions on six companies, nine tankers",
+            "quelle": "Jerusalem Post",
+            "klasse": "mainstream",
+            "url": "https://www.jpost.com/middle-east/iran-news/article-918688"
+          }
+        ],
+        "seit": "2026-12-06",
+        "eingetretenVorschlag": false
+      },
       {
         "id": "Z-261206-02",
         "titel": "Erhöhte militärische Aktivitäten im Nahen Osten",
@@ -2098,163 +2206,109 @@
         "eingetretenVorschlag": false
       },
       {
-        "id": "Z-261211-01",
-        "titel": "Internationale politische Spannungen durch Gaza-Genozid-Bericht und Ukraine-Krieg",
-        "kurz": "Internationale politische Spannungen durch den Gaza-Genozid-Bericht und die Haltung Putins zum Ukraine-Krieg.",
+        "id": "Z-261221-01",
+        "titel": "Friedensverhandlungen zwischen Israel, Libanon und Syrien",
+        "kurz": "Ein dauerhafter Frieden zwischen Israel und dem Libanon sowie ein Deal mit Syrien wird im Zuge von Trumps Gesprächen mit Eisenkot diskutiert.",
         "status": "vorgeschlagen",
         "wahrscheinlichkeit": "mittel",
         "horizont": "Monate",
         "ausloeser": [
-          "S-1211-07",
-          "S-1211-10"
+          "S-1221-01"
         ],
         "indikatoren": [
           {
-            "text": "Erwähnungen von internationalen Reaktionen auf den Gaza-Genozid-Bericht",
+            "text": "Verhandlungen zwischen Trump und Eisenkot über einen dauerhaften Frieden zwischen Israel und dem Libanon",
             "stand": "offen"
           },
           {
-            "text": "Erwähnungen von Putin, der keine Frist für den Ukraine-Krieg nennt",
+            "text": "Fortschritte in Gesprächen über einen Deal mit Syrien",
             "stand": "offen"
           }
         ],
-        "widerlegtWenn": "Putin nennt eine Frist für den Ukraine-Krieg und der Gaza-Genozid-Bericht wird offiziell zurückgezogen.",
+        "widerlegtWenn": "Es gibt keine Fortschritte in den Friedensverhandlungen oder keine offiziellen Bestätigungen durch die Beteiligten.",
         "mainstream": "ja",
         "belege": [
           {
-            "titel": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
-          },
-          {
-            "titel": "South Africa's Navanathem Pillay wins 2026 Nobel Peace Prize",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/science/2233147"
-          },
-          {
-            "titel": "Finally, someone's speaking about the person receiving the Nobel Peace Prize rather than the person who went to see her receive it. No one can forget her contribution to raising the Sri Lankan Genocid",
+            "titel": "🔴 US Sec. of State Rubio: Trump-Eisenkot talks to go beyond Iran, will discuss lasting peace between Israel and Lebanon and a deal with Syria - X",
             "quelle": "X / Twitter OSINT Live",
             "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02NTlQZThSUnBrVGNwNnFsaGxPaEdUQkVKdlFBRzFpR1RlQV9UaXlYZXN3NVJlNWhYdUlNR1ZjVm9EUmlWLW1qekgxR0w1U2lQNENxWVlHTFZySkRWaDYydkVZNDJudw?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZWDhMVHp5cmYzRzYwTkNtenIycTBjNEpvQ3c2c0pOcE5Pb29TNlhGeEJYdkdrVXJwUXNLbDRUR0Y5SFFRUjUtX0dkb3NNN0kwME5MZ1A5bDJFcjdhVDVJMw?oc=5"
           },
           {
-            "titel": "Putin refuses to give timeline for ending Ukraine war",
+            "titel": "Marco Rubio: We have done a lot of work there to find permanent peace between Israel and Lebanon, and we have made real progress this year. There's a potential ",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/111226"
+          },
+          {
+            "titel": "Rubio eyes peace between Israel, Lebanon, and Syria ahead of Eisenkot's first meeting with Trump",
+            "quelle": "Jerusalem Post",
+            "klasse": "mainstream",
+            "url": "https://www.jpost.com/american-politics/article-918724"
+          },
+          {
+            "titel": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
             "quelle": "Al Jazeera",
             "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
+            "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss"
           },
           {
-            "titel": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-            "quelle": "France 24 English",
-            "klasse": "mainstream",
-            "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
-          },
-          {
-            "titel": "EXCLUSIVE: Greenland seeks NATO mission as US yet to give timeline for new bases - Reuters",
-            "quelle": "Reuters World (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVZd0ZxdjBjblQ0cXpycDV1d3RQcTcxbG12RVVYdTJXQklKZUE2aWxJYzZ2V25tcU41MTVqTjBxM1dTWlNPLWM5dWVZcmdUdzJpa2pFdzF6R2owdk1TS3A2N3Fya3VXTS1ITFFiN1ctYUExZk5HR2RhcmVqbnpLNGFROTkyNzZfaDBhMGFQd3RUazZ4UXJ5OHdyMjZTWnpFclVhT1lORXo3TXgwZ3NHa1liRkcweF9wVFVTMkRFZw?oc=5"
-          }
-        ],
-        "seit": "2026-12-11",
-        "eingetretenVorschlag": false
-      },
-      {
-        "id": "Z-261212-02",
-        "titel": "Zunahme von Angriffen auf Kyiv und Infrastruktur",
-        "kurz": "Erhöhte Angriffe auf Kyiv könnten zu weiteren militärischen Aktionen führen.",
-        "status": "stärker",
-        "wahrscheinlichkeit": "mittel",
-        "horizont": "Wochen",
-        "ausloeser": [
-          "S-1220-09"
-        ],
-        "indikatoren": [
-          {
-            "text": "Vier Tote durch vermuteten Autobombenanschlag in Kyiv",
-            "stand": "offen"
-          },
-          {
-            "text": "Russische Angriffe beschädigen Brücken und Metro-Infrastruktur in Kyiv",
-            "stand": "offen"
-          },
-          {
-            "text": "Erhöhte Angriffe auf Kyiv",
-            "stand": "offen"
-          },
-          {
-            "text": "Erwähnungen von Mobilisierungsmaßnahmen in der Ukraine",
-            "stand": "offen"
-          }
-        ],
-        "widerlegtWenn": "Die Ukraine verhindert weitere Angriffe durch militärische Verteidigung.",
-        "mainstream": "ja",
-        "belege": [
-          {
-            "titel": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general https://t.co/nQGGb56kCn - X",
-            "quelle": "X / Twitter OSINT Live",
+            "titel": "Senate confirms CFTC nominees amid prediction market overhaul - NEXTPredict",
+            "quelle": "Polymarket Geopolitics & War",
             "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PT1o3UDNyUWllNFIwRy1kZ3dWRDFtWUpLc1hXUDhCM3JpWlF4cWx4WFJvNERoZmh5WWdZRHNNMXZuZ01LMG1DdXpPV0ZDLV9jbnVnR29YNmY0UUZxREE?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ESW16RGFiMGE0Z0tfSU5vdFFHS0lOV2NQVGx6VU1JMWdWSTgyM1p2Q3lKNjVyWGx5dVdGRDQtNkhPb0dUaEJSclhVZGRkbWZaNUxWTXhFVFZqcl8zbkFRNDM3LWRRMlFVcnRUakJlV0s3dFkzOEFkRVRuWQ?oc=5"
           },
           {
-            "titel": "Kyiv Releases Footage of Blast That Killed Senior Ukrainian General",
-            "quelle": "SouthFront (Militär OSINT)",
-            "klasse": "alternativ",
-            "url": "https://southfront.press/kyiv-releases-footage-of-blast-that-killed-senior-ukrainian-general/"
-          },
-          {
-            "titel": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News",
+            "titel": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts - AP News",
             "quelle": "Associated Press (Google Search Feed)",
             "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5"
-          },
-          {
-            "titel": "Ukraine Turns Highway Checkpoints Into a New Tool for Forced Mobilization (Videos)",
-            "quelle": "SouthFront (Militär OSINT)",
-            "klasse": "alternativ",
-            "url": "https://southfront.press/ukraine-turns-highway-checkpoints-into-a-new-tool-for-forced-mobilization-videos/"
-          },
-          {
-            "titel": "Left turns on itself, slamming progressive ‘Bloc’ over Jeffries reversal and branding Mamdani ‘Zionist tool’",
-            "quelle": "Fox News Latest",
-            "klasse": "mainstream",
-            "url": "https://www.foxnews.com/politics/left-turns-itself-slamming-progressive-bloc-over-jeffries-reversal-branding-mamdani-zionist-tool"
-          },
-          {
-            "titel": "Four killed in suspected car bombing in central Kyiv",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss"
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5"
           }
         ],
-        "seit": "2026-12-12",
+        "seit": "2026-12-21",
         "eingetretenVorschlag": true
       },
       {
-        "id": "Z-261213-01",
-        "titel": "Explosionen in serbischer Munitionsfabrik führen zu Sicherheitsbedenken",
-        "kurz": "Explosionen in einer serbischen Munitionsfabrik könnten zu Sicherheitsbedenken und regionaler Instabilität führen.",
-        "status": "stärker",
+        "id": "Z-261227-01",
+        "titel": "Eskalation von militärischen Spannungen zwischen Sudan und Äthiopien",
+        "kurz": "Eskalation von militärischen Spannungen zwischen Sudan und Äthiopien, möglicherweise durch RSF-Operationen.",
+        "status": "vorgeschlagen",
         "wahrscheinlichkeit": "mittel",
-        "horizont": "Monate",
+        "horizont": "Wochen",
         "ausloeser": [
-          "S-1227-05"
+          "S-1227-03"
         ],
         "indikatoren": [
           {
-            "text": "Massive Explosionen in einer serbischen Munitionsfabrik",
+            "text": "Erwähnungen von militärischen Operationen im südlichen syrischen Golanhöhen",
             "stand": "offen"
           },
           {
-            "text": "Berichte über zahlreiche Verletzte und Tote",
+            "text": "Erwähnungen von 'friendly fire'-Vorfällen in der Region",
             "stand": "offen"
           }
         ],
-        "widerlegtWenn": "Es gibt keine weiteren Berichte über Explosionen in serbischen Munitionsfabriken.",
+        "widerlegtWenn": "Es gibt keine weiteren Berichte über militärische Operationen im südlichen syrischen Golanhöhen.",
         "mainstream": "ja",
         "belege": [
+          {
+            "titel": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+          },
+          {
+            "titel": "WATCH: Abiy Ahmed’s Nobel Peace Prize is dead. With over 100 UAE arms flights and secret RSF camps on Ethiopian soil, he just helped launch an invasion of Sudan",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/111871"
+          },
+          {
+            "titel": "Footage of the wreckage of a Turkish-Pakistani 🇹🇷🇵🇰 YIHA-III loitering munition found east of Dinder in Sudan’s Sennar State 🇸🇩, near the Ethiopian border. The drone was reportedly shot down by the SA",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XTVpCY1ctN3cwLTBfZFdIcS1FbVNteTlWa2xvOUJNN2NaYlVWbFJoMU56WkgxUjdnSi1XOGNFZ1E1ZmdTWW9wWTdFS2FxVW9fb3VpcE9lcUlPQzRGUzI1VHdR?oc=5"
+          },
           {
             "titel": "Chad confirms 56 soldiers killed, 145 injured as military claims over 200 Boko Haram fighters eliminated The Chadian military has confirmed that 56 soldiers were killed and 145 others injured, includi",
             "quelle": "X / Twitter OSINT Live",
@@ -2272,140 +2326,117 @@
             "quelle": "Associated Press (Google Search Feed)",
             "klasse": "mainstream",
             "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5"
-          },
-          {
-            "titel": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
-          },
-          {
-            "titel": "Serbia’s presidential frontrunner Radomir Saicic warned against prematurely blaming Russia for a deadly December 12 factory blast that killed 20 people. “It is ",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/111887"
-          },
-          {
-            "titel": "The NYT’s Machiavellian Campaign to Blame Russia for Serbia’s Factory Blast",
-            "quelle": "SouthFront (Militär OSINT)",
-            "klasse": "alternativ",
-            "url": "https://southfront.press/the-nyts-machiavellian-campaign-to-blame-russia-for-serbias-factory-blast/"
           }
         ],
-        "seit": "2026-12-13",
+        "seit": "2026-12-27",
         "eingetretenVorschlag": true
       },
       {
-        "id": "Z-261216-02",
-        "titel": "Militärische Drohungen und diplomatische Brüche",
-        "kurz": "Militärische Drohungen der USA gegen Kuba und diplomatische Brüche könnten zu regionalen Spannungen führen.",
-        "status": "stärker",
+        "id": "Z-261228-01",
+        "titel": "Eskalation im Libanon",
+        "kurz": "Eskalation der militärischen Konfrontation zwischen Israel und der Hisbollah im Libanon, begleitet von internationaler Unterstützung für Israel.",
+        "status": "vorgeschlagen",
         "wahrscheinlichkeit": "mittel",
-        "horizont": "Monate",
+        "horizont": "Wochen",
         "ausloeser": [
-          "S-1216-04",
-          "S-1216-08"
+          "S-1228-04",
+          "S-1228-05"
         ],
         "indikatoren": [
           {
-            "text": "USA drohen Kuba mit militärischen Aktionen",
+            "text": "Zunahme von israelischen Luftangriffen im Libanon",
             "stand": "offen"
           },
           {
-            "text": "Kolumbien bricht diplomatische Beziehungen zu Kuba ab",
+            "text": "Bestätigung von Todesopfern in der Hisbollah",
+            "stand": "offen"
+          },
+          {
+            "text": "Erwähnungen von US-Unterstützung für israelische Aktionen",
             "stand": "offen"
           }
         ],
-        "widerlegtWenn": "USA ziehen militärische Drohungen zurück und Kolumbien stellt diplomatische Beziehungen zu Kuba wieder her.",
+        "widerlegtWenn": "Ein offizielles Waffenstillstandsgespräch zwischen Israel und der Hisbollah wird bekannt.",
         "mainstream": "nein",
         "belege": [
           {
-            "titel": "After Six Decades of Economic Warfare, Washington Is Now Threatening Cuba With Military Action",
-            "quelle": "Scheerpost",
-            "klasse": "alternativ",
-            "url": "https://scheerpost.com/2026/12/15/after-six-decades-of-economic-warfare-washington-is-now-threatening-cuba-with-military-action/"
-          },
-          {
-            "titel": "GOOD NEWS Imagine the decades of waiting, the sacrifices made and the uncertainty these military veterans endured since 1979, waiting for recognition and the pensions they were entitled to. Their long",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tNGJNRVV3Q0c5NUVNYmFNc2NTQ2FrdXAtWnNlQWZSSDhzTXJ0Y2U1TVl4dV9mQUI2ZzRIdEVsWk5GdTBKNzBXWUdZbHQ1Ujd2ZnA2clVSb29sOFlmT21kS19CNA?oc=5"
-          },
-          {
-            "titel": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss"
-          },
-          {
-            "titel": "Colombia severs diplomatic ties with Cuba, Nicaragua — president",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/world/2235073"
-          },
-          {
-            "titel": "Colombia has severed diplomatic ties with Cuba and Nicaragua, with President Abelardo de la Espriella describing both countries as “authoritarian regimes” and g",
+            "titel": "Hezbollah confirmed that its chief of staff, Bilal Abou Issa, was killed in an Israeli strike in Mount Lebanon. Axios reported that the U.S. was notified ahead ",
             "quelle": "Telegram: @clashreport",
             "klasse": "osint",
-            "url": "https://t.me/ClashReport/110513"
+            "url": "https://t.me/ClashReport/111929"
+          },
+          {
+            "titel": "Hezbollah has published a memorial video for Bilal Abu Issa, its chief of staff, after his death. Archival footage shows him in combat fatigues, directing opera",
+            "quelle": "Telegram: @osint613",
+            "klasse": "osint",
+            "url": "https://t.me/osint613/19583",
+            "vertrauen": "eingeschraenkt",
+            "vertrauen_grund": "israelisch geprägt"
+          },
+          {
+            "titel": "Israel’s New Government Continues Targeted Assassinations, a Policy That Never Stopped Members of the Iranian Threat Network (Axis of Resistance) are mourning Hezbollah’s chief of staff, Bilal Abu Iss",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3N2o3WVJlSHRNMDFiOGFGcWppbjNuTXRmQUxVVkJhNnN6SmtlUUJiNWl5eEppNko3OFJMaWE4b2E2c2VUMURVRUFQV0VwbC1GZTNFVHE5eGhraTlUSldHdnNn?oc=5"
+          },
+          {
+            "titel": "A squadron of warplanes carried out more than ten airstrikes targeting the Al-Shaara heights in Lebanon's Bekaa Valley. https://lebanon.liveuamap.com/en/2026/27",
+            "quelle": "Telegram: @liveuamap",
+            "klasse": "osint",
+            "url": "https://t.me/liveuamap/12891",
+            "vertrauen": "hinweis",
+            "vertrauen_grund": "ukrainischer Ursprung"
+          },
+          {
+            "titel": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+          },
+          {
+            "titel": "IDF: A wave of airstrikes hit eastern Lebanon today. Hezbollah's subterranean missile manufacturing site near Janta was hit for at least the 9th time, most rece",
+            "quelle": "Telegram: @osint613",
+            "klasse": "osint",
+            "url": "https://t.me/osint613/19551",
+            "vertrauen": "eingeschraenkt",
+            "vertrauen_grund": "israelisch geprägt"
           }
         ],
-        "seit": "2026-12-16",
+        "seit": "2026-12-28",
         "eingetretenVorschlag": false
       }
     ],
     "gedaechtnis": [
       {
-        "id": "Z-261227-01",
-        "titel": "Eskalation von militärischen Spannungen zwischen Sudan und Äthiopien",
+        "id": "Z-261228-01",
+        "titel": "Eskalation im Libanon",
         "vorher": "–",
         "jetzt": "vorgeschlagen",
         "grund": "neu aus geprüften Frühsignalen"
       },
       {
-        "id": "Z-261227-02",
-        "titel": "Ein Brand in einer brasilianischen Pflegeeinrichtung führt zu regionalen Sicherheitsbedenken",
+        "id": "Z-261228-02",
+        "titel": "Direkte Gespräche zwischen USA und Iran",
         "vorher": "–",
         "jetzt": "vorgeschlagen",
         "grund": "neu aus geprüften Frühsignalen"
       },
       {
-        "id": "Z-261212-01",
-        "titel": "US-Druck auf Kuba und russische Verteidigungsumstellung",
-        "vorher": "vorgeschlagen",
-        "jetzt": "schwächer",
-        "grund": "7 Tage ohne stützendes Frühsignal"
+        "id": "Z-261228-03",
+        "titel": "Fluchtwellen aus Sudan",
+        "vorher": "–",
+        "jetzt": "vorgeschlagen",
+        "grund": "neu aus geprüften Frühsignalen"
       },
       {
-        "id": "Z-261216-02",
-        "titel": "Militärische Drohungen und diplomatische Brüche",
-        "vorher": "schwächer",
-        "jetzt": "stärker",
-        "grund": "wieder gestützt durch S-1227-09"
+        "id": "Z-261228-04",
+        "titel": "Internationale Sanktionen gegen Russland",
+        "vorher": "–",
+        "jetzt": "vorgeschlagen",
+        "grund": "neu aus geprüften Frühsignalen"
       }
     ],
-    "zurBestaetigung": [
-      {
-        "id": "Z-261212-02",
-        "titel": "Zunahme von Angriffen auf Kyiv und Infrastruktur",
-        "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
-      },
-      {
-        "id": "Z-261216-01",
-        "titel": "Politische Instabilität und G20-Unterschiede",
-        "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
-      },
-      {
-        "id": "Z-261227-01",
-        "titel": "Eskalation von militärischen Spannungen zwischen Sudan und Äthiopien",
-        "grund": "Mainstream berichtet breit (S-1227-05), GDELT auffällig"
-      },
-      {
-        "id": "Z-261227-02",
-        "titel": "Ein Brand in einer brasilianischen Pflegeeinrichtung führt zu regionalen Sicherheitsbedenken",
-        "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
-      }
-    ]
+    "zurBestaetigung": []
   },
   "defcon_level": null,
   "defcon": null,
@@ -2417,14 +2448,14 @@
     "top_5_buys": [],
     "flop_5_sells": []
   },
-  "timestamp": "2026-12-27T04:58:32.881017+00:00",
+  "timestamp": "2026-12-28T05:03:10.301825+00:00",
   "pipeline_health": {
-    "timestamp": "2026-12-27T04:40:36.344162+00:00",
+    "timestamp": "2026-12-28T04:39:50.298472+00:00",
     "feeds_total": 161,
-    "feeds_successful": 133,
-    "feeds_failed": 28,
+    "feeds_successful": 131,
+    "feeds_failed": 30,
     "gdelt_articles": 0,
-    "telegram_posts": 89,
+    "telegram_posts": 93,
     "bakers_active": [],
     "swarm_debate_status": "NICHT VERWENDET",
     "synthesizer_status": "EINORDNUNG",
@@ -2434,26 +2465,26 @@
     "llm_enabled": true,
     "llm_status": "AKTIV",
     "errors": [],
-    "lage_status": "GDELT: OK | Märkte: 10 OK | adsb.lol: OK (56 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
-    "gdelt_events_24h": 13652,
-    "llm_dauer_s": 236.3,
-    "szenarien_status": "OK (3 geprüft, 0 verworfen, 763.6 s)",
+    "lage_status": "GDELT: OK | Märkte: 10 OK | adsb.lol: OK (68 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+    "gdelt_events_24h": 15513,
+    "llm_dauer_s": 270.4,
+    "szenarien_status": "OK (4 geprüft, 0 verworfen, 1051.0 s)",
     "szenarien_verworfen": [],
-    "fruehwarnung_status": "10 Frühsignale | Szenarien: OK (3 geprüft, 0 verworfen, 763.6 s) | Gedächtnis: 36 gesamt, 4 Änderungen"
+    "fruehwarnung_status": "10 Frühsignale | Szenarien: OK (4 geprüft, 0 verworfen, 1051.0 s) | Gedächtnis: 40 gesamt, 4 Änderungen"
   },
   "delta": {
     "has_previous": true,
-    "ampel_prev": "ROT",
-    "ampel_now": "GELB",
+    "ampel_prev": "GELB",
+    "ampel_now": "ROT",
     "ampel_changed": true,
-    "geoscore_prev": 63,
-    "geoscore_now": 60,
-    "geoscore_delta": -3,
+    "geoscore_prev": 60,
+    "geoscore_now": 61,
+    "geoscore_delta": 1,
     "defcon_prev": null,
     "defcon_now": null,
     "nodes_prev": 0,
     "nodes_now": 0,
     "hotspots_now": 17,
-    "summary": "Ampel ROT → GELB · Geoscore 63 → 60 (-3)"
+    "summary": "Ampel GELB → ROT · Geoscore 60 → 61 (+1)"
   }
 }

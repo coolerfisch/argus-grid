@@ -3872,6 +3872,191 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-28",
+      "signale": [
+        {
+          "id": "S-1228-01",
+          "begriffe": [
+            "asking",
+            "agent"
+          ],
+          "titel": "Cuba’s State Security reportedly detained opposition activist Fernando Vázquez Guerra. The OCDH says plainclothes agents lured him outside by asking for beers, ",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1228-02",
+          "begriffe": [
+            "welfare",
+            "billion",
+            "looted",
+            "somali"
+          ],
+          "titel": "Trump: Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American ",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Fox News Latest",
+            "Telegram: @clashreport",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1228-03",
+          "begriffe": [
+            "frozen",
+            "asset"
+          ],
+          "titel": "Russia’s Frozen Assets by Holder: Belgium Leads With €180 Billion - ClashReport",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Polymarket Geopolitics & War",
+            "TASS World",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1228-04",
+          "begriffe": [
+            "bilal",
+            "issa",
+            "staff"
+          ],
+          "titel": "Hezbollah confirmed that its chief of staff, Bilal Abou Issa, was killed in an Israeli strike in Mount Lebanon. Axios reported that the U.S. was notified ahead ",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "Telegram: @clashreport",
+            "Telegram: @osint613",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1228-05",
+          "begriffe": [
+            "lebanon",
+            "bekaa",
+            "valley",
+            "airstrike"
+          ],
+          "titel": "A squadron of warplanes carried out more than ten airstrikes targeting the Al-Shaara heights in Lebanon's Bekaa Valley. https://lebanon.liveuamap.com/en/2026/27",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "Jerusalem Post",
+            "Telegram: @liveuamap",
+            "Telegram: @osint613"
+          ]
+        },
+        {
+          "id": "S-1228-06",
+          "begriffe": [
+            "bessent",
+            "vance",
+            "direct",
+            "scott"
+          ],
+          "titel": "JD Vance and Scott Bessent sent Iran a written message dated Dec. 5 urging direct talks “within days” to avoid renewed war. Washington said it would no longer c",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "Australian Financial Review",
+            "Telegram: @clashreport",
+            "Telegram: @osint613",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1228-07",
+          "begriffe": [
+            "clashe",
+            "army"
+          ],
+          "titel": "Sudan army reports gains in West Kordofan amid intensifying clashes",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "CGTN World",
+            "The Cradle"
+          ]
+        },
+        {
+          "id": "S-1228-08",
+          "begriffe": [
+            "polymarket",
+            "bets",
+            "major",
+            "classified"
+          ],
+          "titel": "Israeli Air Force reserve major charged over Polymarket bets using classified intelligence - JFeed",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Jerusalem Post",
+            "Polymarket Geopolitics & War",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1228-09",
+          "begriffe": [
+            "ethiopia",
+            "sudan",
+            "border",
+            "gallabat"
+          ],
+          "titel": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1228-10",
+          "begriffe": [
+            "funeral",
+            "commander"
+          ],
+          "titel": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "BBC World News"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
@@ -3940,17 +4125,31 @@
         "ZeroHedge"
       ],
       "mainstream_heute": 3
+    },
+    {
+      "id": "S-1227-10",
+      "titel": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "erstmals": "2026-12-27",
+      "eingeholt_am": "2026-12-28",
+      "vorlauf_tage": 1,
+      "quellen": [
+        "Al Jazeera",
+        "SouthFront (Militär OSINT)",
+        "Telegram: @clashreport"
+      ],
+      "mainstream_heute": 3
     }
   ],
   "quellenbilanz": {
     "TASS World": 4,
+    "Al Jazeera": 2,
+    "Telegram: @clashreport": 2,
     "X / Twitter OSINT Live": 2,
-    "Al Jazeera": 1,
     "CGTN World": 1,
     "EU-Kommission Press": 1,
     "Europäischer Rat": 1,
     "IRNA / Anadolu Agency": 1,
-    "Telegram: @clashreport": 1,
+    "SouthFront (Militär OSINT)": 1,
     "Telegram: @intelSlava": 1,
     "Telegram: @wartranslated": 1,
     "The Cradle": 1,

@@ -107,7 +107,7 @@
         "violating",
         "resolve"
       ],
-      "letzte_stuetze": "2026-12-23",
+      "letzte_stuetze": "2026-12-28",
       "modell_bestaetigt": "2026-12-22",
       "status": "stärker",
       "verlauf": [
@@ -133,7 +133,9 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1228-06"
+      ]
     },
     {
       "id": "Z-261206-02",
@@ -208,7 +210,7 @@
         "Land CH",
         "Land SY"
       ],
-      "letzte_stuetze": "2026-12-27",
+      "letzte_stuetze": "2026-12-28",
       "modell_bestaetigt": "2026-12-06",
       "status": "stärker",
       "verlauf": [
@@ -240,7 +242,9 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1227-04"
+        "S-1228-04",
+        "S-1228-05",
+        "S-1228-10"
       ]
     },
     {
@@ -773,9 +777,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1227-03"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261212-01",
@@ -985,9 +987,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1227-01"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
         "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
@@ -1672,9 +1672,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1227-01"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
         "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
@@ -1770,9 +1768,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1227-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261217-01",
@@ -1932,9 +1928,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1227-08"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-17",
         "grund": "Mainstream berichtet breit (S-1217-03), GDELT auffällig"
@@ -2184,7 +2178,7 @@
         "senate",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-26",
+      "letzte_stuetze": "2026-12-28",
       "modell_bestaetigt": "2026-12-21",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2195,7 +2189,10 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1228-04",
+        "S-1228-05"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-21",
         "grund": "Mainstream berichtet breit (S-1221-03), GDELT auffällig"
@@ -2539,9 +2536,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1227-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261223-03",
@@ -2791,9 +2786,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1227-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
         "grund": "Mainstream berichtet breit (S-1224-02), GDELT auffällig"
@@ -3211,7 +3204,7 @@
         "boko",
         "chadian"
       ],
-      "letzte_stuetze": "2026-12-27",
+      "letzte_stuetze": "2026-12-28",
       "modell_bestaetigt": "2026-12-27",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -3223,8 +3216,8 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1227-03",
-        "S-1227-05"
+        "S-1228-07",
+        "S-1228-09"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
@@ -3310,15 +3303,399 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1227-01",
-        "S-1227-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
         "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
       }
+    },
+    {
+      "id": "Z-261228-01",
+      "titel": "Eskalation im Libanon",
+      "kurz": "Eskalation der militärischen Konfrontation zwischen Israel und der Hisbollah im Libanon, begleitet von internationaler Unterstützung für Israel.",
+      "angelegt": "2026-12-28",
+      "ausloeser": [
+        "S-1228-04",
+        "S-1228-05"
+      ],
+      "indikatoren": [
+        {
+          "text": "Zunahme von israelischen Luftangriffen im Libanon",
+          "stand": "offen"
+        },
+        {
+          "text": "Bestätigung von Todesopfern in der Hisbollah",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von US-Unterstützung für israelische Aktionen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Ein offizielles Waffenstillstandsgespräch zwischen Israel und der Hisbollah wird bekannt.",
+      "signale": [
+        "S-1228-04",
+        "S-1228-05"
+      ],
+      "belege": [
+        {
+          "titel": "Hezbollah confirmed that its chief of staff, Bilal Abou Issa, was killed in an Israeli strike in Mount Lebanon. Axios reported that the U.S. was notified ahead ",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111929"
+        },
+        {
+          "titel": "Hezbollah has published a memorial video for Bilal Abu Issa, its chief of staff, after his death. Archival footage shows him in combat fatigues, directing opera",
+          "quelle": "Telegram: @osint613",
+          "klasse": "osint",
+          "url": "https://t.me/osint613/19583",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "israelisch geprägt"
+        },
+        {
+          "titel": "Israel’s New Government Continues Targeted Assassinations, a Policy That Never Stopped Members of the Iranian Threat Network (Axis of Resistance) are mourning Hezbollah’s chief of staff, Bilal Abu Iss",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3N2o3WVJlSHRNMDFiOGFGcWppbjNuTXRmQUxVVkJhNnN6SmtlUUJiNWl5eEppNko3OFJMaWE4b2E2c2VUMURVRUFQV0VwbC1GZTNFVHE5eGhraTlUSldHdnNn?oc=5"
+        },
+        {
+          "titel": "A squadron of warplanes carried out more than ten airstrikes targeting the Al-Shaara heights in Lebanon's Bekaa Valley. https://lebanon.liveuamap.com/en/2026/27",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12891",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+        },
+        {
+          "titel": "IDF: A wave of airstrikes hit eastern Lebanon today. Hezbollah's subterranean missile manufacturing site near Janta was hit for at least the 9th time, most rece",
+          "quelle": "Telegram: @osint613",
+          "klasse": "osint",
+          "url": "https://t.me/osint613/19551",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "israelisch geprägt"
+        }
+      ],
+      "begriffe": [
+        "bilal",
+        "issa",
+        "staff",
+        "Land IS",
+        "Land LE",
+        "lebanon",
+        "bekaa",
+        "valley",
+        "airstrike"
+      ],
+      "letzte_stuetze": "2026-12-28",
+      "modell_bestaetigt": "2026-12-28",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-28",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1228-04",
+        "S-1228-05"
+      ]
+    },
+    {
+      "id": "Z-261228-02",
+      "titel": "Direkte Gespräche zwischen USA und Iran",
+      "kurz": "Vorstellung von direkten Gesprächen zwischen den USA und Iran, um einen Konflikt im Nahen Osten zu vermeiden.",
+      "angelegt": "2026-12-28",
+      "ausloeser": [
+        "S-1228-06",
+        "S-1228-04"
+      ],
+      "indikatoren": [
+        {
+          "text": "Vorschläge für direkte Gespräche zwischen den USA und Iran",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von israelischen Sicherheitsbedenken",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von iranischen militärischen Vorbereitungen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Monate",
+      "widerlegtWenn": "Ein israelischer Angriff auf iranische Ziele wird gemeldet.",
+      "signale": [
+        "S-1228-06",
+        "S-1228-04"
+      ],
+      "belege": [
+        {
+          "titel": "JD Vance and Scott Bessent sent Iran a written message dated Dec. 5 urging direct talks “within days” to avoid renewed war. Washington said it would no longer c",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111956"
+        },
+        {
+          "titel": "Israeli Channel 12: U.S. Vice President JD Vance and Treasury Secretary Scott Bessent sent a secret letter to Iran around two weeks ago proposing direct negotia",
+          "quelle": "Telegram: @osint613",
+          "klasse": "osint",
+          "url": "https://t.me/osint613/19581",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "israelisch geprägt"
+        },
+        {
+          "titel": "Desperation? Vance & Bessent Send Secret Letter To Iran In Order To Negotiate Offramp",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/desperation-vance-bessent-send-secret-letter-iran-order-negotiate-offramp"
+        },
+        {
+          "titel": "Hezbollah confirmed that its chief of staff, Bilal Abou Issa, was killed in an Israeli strike in Mount Lebanon. Axios reported that the U.S. was notified ahead ",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111929"
+        },
+        {
+          "titel": "Hezbollah has published a memorial video for Bilal Abu Issa, its chief of staff, after his death. Archival footage shows him in combat fatigues, directing opera",
+          "quelle": "Telegram: @osint613",
+          "klasse": "osint",
+          "url": "https://t.me/osint613/19583",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "israelisch geprägt"
+        },
+        {
+          "titel": "Israel’s New Government Continues Targeted Assassinations, a Policy That Never Stopped Members of the Iranian Threat Network (Axis of Resistance) are mourning Hezbollah’s chief of staff, Bilal Abu Iss",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3N2o3WVJlSHRNMDFiOGFGcWppbjNuTXRmQUxVVkJhNnN6SmtlUUJiNWl5eEppNko3OFJMaWE4b2E2c2VUMURVRUFQV0VwbC1GZTNFVHE5eGhraTlUSldHdnNn?oc=5"
+        }
+      ],
+      "begriffe": [
+        "bessent",
+        "vance",
+        "direct",
+        "scott",
+        "Land IR",
+        "Land US",
+        "bilal",
+        "issa",
+        "staff",
+        "Land IS",
+        "Land LE"
+      ],
+      "letzte_stuetze": "2026-12-28",
+      "modell_bestaetigt": "2026-12-28",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-28",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1228-04",
+        "S-1228-06"
+      ]
+    },
+    {
+      "id": "Z-261228-03",
+      "titel": "Fluchtwellen aus Sudan",
+      "kurz": "Militärische Konflikte in Sudan führen zu Fluchtwellen und regionalen Spannungen.",
+      "angelegt": "2026-12-28",
+      "ausloeser": [
+        "S-1228-07",
+        "S-1228-09"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von militärischen Operationen in Sudan",
+          "stand": "offen"
+        },
+        {
+          "text": "Fluchtwellen aus Sudan in Richtung Äthiopien",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von regionalen Spannungen im Nahen Osten",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Ein offizielles Waffenstillstandsabkommen zwischen Sudan und Äthiopien wird bekannt.",
+      "signale": [
+        "S-1228-07",
+        "S-1228-09"
+      ],
+      "belege": [
+        {
+          "titel": "Sudan army reports gains in West Kordofan amid intensifying clashes",
+          "quelle": "CGTN World",
+          "klasse": "staatsnah",
+          "url": "https://newsaf.cgtn.com/news/2026-12-27/Sudan-army-reports-gains-in-West-Kordofan-amid-intensifying-clashes-1Tdv8KW6ynS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+        },
+        {
+          "titel": "Yemeni army pushes deeper into Taiz governorate amid clashes with Saudi-backed forces",
+          "quelle": "The Cradle",
+          "klasse": "alternativ",
+          "url": "https://thecradle.co/articles-id/41787"
+        },
+        {
+          "titel": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
+        },
+        {
+          "titel": "Satellite imagery from yesterday reveals extensive damage to homes and residential neighbourhoods on both sides of the Ethiopia–Sudan border 🇪🇹🇸🇩, with the damage appearing considerably worse in El Ga",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4azI1UWFnbVhBWWg3b05ESjUtemF5YVlOUU5ZTXlSUDJ3MmE1anpNbXFvNHZXVHNSaC03Qjl6blhMT0oybGEtSjBFdFJWVWpEd1IyLVdwMk1yVFgxLTFGMEN3?oc=5"
+        },
+        {
+          "titel": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5"
+        }
+      ],
+      "begriffe": [
+        "clashe",
+        "army",
+        "Land SU",
+        "ethiopia",
+        "sudan",
+        "border",
+        "gallabat",
+        "Land ET"
+      ],
+      "letzte_stuetze": "2026-12-28",
+      "modell_bestaetigt": "2026-12-28",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-28",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1228-07",
+        "S-1228-09"
+      ]
+    },
+    {
+      "id": "Z-261228-04",
+      "titel": "Internationale Sanktionen gegen Russland",
+      "kurz": "Internationale Sanktionen gegen Russland und diplomatische Bemühungen um einen Konflikt mit Iran.",
+      "angelegt": "2026-12-28",
+      "ausloeser": [
+        "S-1228-03",
+        "S-1228-06"
+      ],
+      "indikatoren": [
+        {
+          "text": "Erwähnungen von eingeschränkten russischen Vermögenswerten in Europa",
+          "stand": "offen"
+        },
+        {
+          "text": "Vorschläge für direkte Gespräche zwischen den USA und Iran",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von internationalen Sanktionen gegen Russland",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Monate",
+      "widerlegtWenn": "Russland kündigt eine militärische Offensive in Europa an.",
+      "signale": [
+        "S-1228-03",
+        "S-1228-06"
+      ],
+      "belege": [
+        {
+          "titel": "Russia’s Frozen Assets by Holder: Belgium Leads With €180 Billion - ClashReport",
+          "quelle": "Polymarket Geopolitics & War",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLTdMeGlEQnFmZEF0bUVhRmZaWUczaHhEQzlsRjV5SEVwVGZPLWp3U05TZnRZbHB1LUkwLXdoSmZLMWdkVUc3R0ZsM2Vzc0dRNVBneGRZblQtNzZQSW1oSWRRUE5oMGZraVJFSzZZbDlhREdMdFRlLUFjQ1RTOUxBOFUtNjBtUmdLLTZlQ3c5dW80a1lqbndsbFNuSEFXazlVSUctSW5zOVYyVlZjTjJsNHdMMzUyQTN1Mjg2SnZOeVc?oc=5"
+        },
+        {
+          "titel": "Russia warns that attempts to use its frozen assets will be prosecuted — Kremlin spokesman",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/politics/2241693"
+        },
+        {
+          "titel": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+          "quelle": "The Guardian World",
+          "klasse": "mainstream",
+          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+        },
+        {
+          "titel": "JD Vance and Scott Bessent sent Iran a written message dated Dec. 5 urging direct talks “within days” to avoid renewed war. Washington said it would no longer c",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/111956"
+        },
+        {
+          "titel": "Israeli Channel 12: U.S. Vice President JD Vance and Treasury Secretary Scott Bessent sent a secret letter to Iran around two weeks ago proposing direct negotia",
+          "quelle": "Telegram: @osint613",
+          "klasse": "osint",
+          "url": "https://t.me/osint613/19581",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "israelisch geprägt"
+        },
+        {
+          "titel": "Desperation? Vance & Bessent Send Secret Letter To Iran In Order To Negotiate Offramp",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/desperation-vance-bessent-send-secret-letter-iran-order-negotiate-offramp"
+        }
+      ],
+      "begriffe": [
+        "frozen",
+        "asset",
+        "Land RS",
+        "bessent",
+        "vance",
+        "direct",
+        "scott",
+        "Land IR",
+        "Land US"
+      ],
+      "letzte_stuetze": "2026-12-28",
+      "modell_bestaetigt": "2026-12-28",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-28",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1228-03",
+        "S-1228-06"
+      ]
     }
   ],
-  "stand": "2026-12-27"
+  "stand": "2026-12-28"
 }
