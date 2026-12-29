@@ -4057,6 +4057,180 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-29",
+      "signale": [
+        {
+          "id": "S-1229-01",
+          "begriffe": [
+            "shelter",
+            "citizen",
+            "place",
+            "heightened"
+          ],
+          "titel": "U.S. Embassy in Havana, Cuba: Given the heightened tensions in Cuba, all American citizens in the country should shelter in place and keep a low profile. The se",
+          "score": 10,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "Telegram: @liveuamap",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1229-02",
+          "begriffe": [
+            "warehouse",
+            "base"
+          ],
+          "titel": "In picture: Smoke billows from a warehouse on a Havana navy base",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "CGTN World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1229-03",
+          "begriffe": [
+            "justify",
+            "aggression"
+          ],
+          "titel": "US lies about offensive weapons on Cuba to justify aggression — minister",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1229-04",
+          "begriffe": [
+            "funding",
+            "protest"
+          ],
+          "titel": "Trump blames Cuba for funding Black Lives Matter protests",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "The Intercept"
+          ]
+        },
+        {
+          "id": "S-1229-05",
+          "begriffe": [
+            "confrontation",
+            "countrie"
+          ],
+          "titel": "US strike on Havana first direct confrontation between two countries in Cuba — media",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1229-06",
+          "begriffe": [
+            "condemnation",
+            "statement"
+          ],
+          "titel": "Slovakia did not support EU statement on Cuba without condemnation of US strikes",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1229-07",
+          "begriffe": [
+            "account",
+            "polymarket"
+          ],
+          "titel": "Dozens of New Polymarket Accounts Bet on Cuba Strike: WSJ - The Defiant",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Polymarket Geopolitics & War",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1229-08",
+          "begriffe": [
+            "remark",
+            "taiwan",
+            "erroneou"
+          ],
+          "titel": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "New York Times World",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1229-09",
+          "begriffe": [
+            "unprovoked",
+            "kremlin",
+            "aggression"
+          ],
+          "titel": "The Kremlin calls U.S. strikes on Cuba \"unprovoked aggression\" and says they \"could impact Russia-U.S. relations.\" https://caribbean.liveuamap.com/en/2026/28-de",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)",
+            "Telegram: @liveuamap",
+            "Telegram: @osint613"
+          ]
+        },
+        {
+          "id": "S-1229-10",
+          "begriffe": [
+            "haftar",
+            "saddam"
+          ],
+          "titel": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Der Spiegel",
+            "Telegram: @liveuamap"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [

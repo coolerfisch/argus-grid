@@ -133,9 +133,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1228-06"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261206-02",
@@ -241,11 +239,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1228-04",
-        "S-1228-05",
-        "S-1228-10"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261206-03",
@@ -420,7 +414,7 @@
       ],
       "letzte_stuetze": "2026-12-08",
       "modell_bestaetigt": "2026-12-08",
-      "status": "schwächer",
+      "status": "verworfen",
       "verlauf": [
         {
           "datum": "2026-12-08",
@@ -431,6 +425,11 @@
           "datum": "2026-12-15",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-29",
+          "status": "verworfen",
+          "grund": "21 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -1747,7 +1746,7 @@
         "ties",
         "Land CO"
       ],
-      "letzte_stuetze": "2026-12-27",
+      "letzte_stuetze": "2026-12-29",
       "modell_bestaetigt": "2026-12-16",
       "status": "stärker",
       "verlauf": [
@@ -1768,7 +1767,10 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1229-06",
+        "S-1229-07"
+      ]
     },
     {
       "id": "Z-261217-01",
@@ -1832,12 +1834,17 @@
       ],
       "letzte_stuetze": "2026-12-22",
       "modell_bestaetigt": "2026-12-17",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-17",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-29",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -2023,10 +2030,11 @@
     {
       "id": "Z-261220-01",
       "titel": "Militärische Spannungen zwischen USA und Kuba",
-      "kurz": "Erhöhte Spannungen zwischen den USA und Kuba könnten zu militärischen Aktionen führen.",
+      "kurz": "Militärische Spannungen zwischen den USA und Kuba eskalieren, was zu einer direkten Konfrontation führen könnte.",
       "angelegt": "2026-12-20",
       "ausloeser": [
-        "S-1220-03"
+        "S-1229-01",
+        "S-1229-05"
       ],
       "indikatoren": [
         {
@@ -2036,16 +2044,62 @@
         {
           "text": "Erwähnungen von Drohungen durch US-Präsidenten",
           "stand": "offen"
+        },
+        {
+          "text": "US-Botschaft in Havanna warnt US-Bürger vor Selbstschutz",
+          "stand": "offen"
+        },
+        {
+          "text": "Direkte militärische Konfrontation zwischen den USA und Kuba",
+          "stand": "offen"
+        },
+        {
+          "text": "Zunahme von militärischen Aktivitäten in Havanna",
+          "stand": "offen"
         }
       ],
       "wahrscheinlichkeit": "mittel",
-      "horizont": "Monate",
-      "widerlegtWenn": "Kuba und die USA beginnen mit diplomatischen Gesprächen zur Entspannung.",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Die US-Botschaft in Havanna veröffentlicht eine offizielle Erklärung, die keine militärischen Aktionen andeutet.",
       "signale": [
         "S-1220-03",
-        "S-1220-04"
+        "S-1220-04",
+        "S-1229-01",
+        "S-1229-05"
       ],
       "belege": [
+        {
+          "titel": "U.S. Embassy in Havana, Cuba: Given the heightened tensions in Cuba, all American citizens in the country should shelter in place and keep a low profile. The se",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12923",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "UPDATE: 🇺🇸🇨🇺 The US Embassy in Havana has issued a security alert urging all American citizens in Cuba to shelter in place and keep a low profile amid heightened tensions. The embassy advises US citiz",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yV0dXcTdkbXFZNTFCNThHTXBKYjN3LTZsU2hzVUVBd1IxVF9Oc3RtcGdTV1gwVjktVmkwc01wbVNjc0NzRVBTMmdISC1vTkFiVnZYT2hiTFFaemMwWGFGQQ?oc=5"
+        },
+        {
+          "titel": "US urges its citizens in Cuba to shelter in place, remain out of sight - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDBLRkxrdXBDZ1R1amZmX2dFb2Z5WVVSWk1wQ1pPMzZSZkV0SjFrLVlmT1VPSDJMU1RUM3N2N3psTGI1RjRUYmQ4ak83dDJBV0RHTEx1VXBxeDhNMkxoTWVaOFI1dTlZVzVmZ1NKblFsYWEtb3M1dkZObERKZ2xsUzM3YVVRUklZVnlKV295cW1JOUliMU9KU1F2dk91WmF1MUkwQ3BKN1JqVmpK?oc=5"
+        },
+        {
+          "titel": "US strike on Havana first direct confrontation between two countries in Cuba — media",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2242139"
+        },
+        {
+          "titel": "Cuban President Miguel Díaz-Canel: We have always advocated keeping the Cuban and American people away from confrontation. That is not what our countries or our",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112175"
+        },
         {
           "titel": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
           "quelle": "Al Jazeera",
@@ -2063,18 +2117,6 @@
           "quelle": "South China Morning Post",
           "klasse": "mainstream",
           "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning"
-        },
-        {
-          "titel": "Gerasimov Warns NATO Plans Arctic Kaliningrad Wars; Ukraine Chaos Zelensky UK Panic Zaluzhny Resigns",
-          "quelle": "The Duran",
-          "klasse": "alternativ",
-          "url": "https://theduran.com/gerasimov-warns-nato-plans-arctic-kaliningrad-wars-ukraine-chaos-zelensky-uk-panic-zaluzhny-resigns/"
-        },
-        {
-          "titel": "Zelensky tried to dissuade Zaluzhny from running for Ukraine’s president — Bloomberg",
-          "quelle": "TASS World",
-          "klasse": "staatsnah",
-          "url": "https://tass.com/world/2238339"
         }
       ],
       "begriffe": [
@@ -2087,20 +2129,34 @@
         "zelensky",
         "panic",
         "resign",
-        "Land UP"
+        "Land UP",
+        "shelter",
+        "citizen",
+        "place",
+        "heightened",
+        "confrontation",
+        "countrie"
       ],
-      "letzte_stuetze": "2026-12-22",
-      "modell_bestaetigt": "2026-12-20",
-      "status": "vorgeschlagen",
+      "letzte_stuetze": "2026-12-29",
+      "modell_bestaetigt": "2026-12-29",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-20",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-29",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-1229-01, S-1229-05)"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1229-01",
+        "S-1229-05"
+      ]
     },
     {
       "id": "Z-261221-01",
@@ -2189,10 +2245,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1228-04",
-        "S-1228-05"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-21",
         "grund": "Mainstream berichtet breit (S-1221-03), GDELT auffällig"
@@ -2872,7 +2925,7 @@
         "enforcement",
         "Land TW"
       ],
-      "letzte_stuetze": "2026-12-26",
+      "letzte_stuetze": "2026-12-29",
       "modell_bestaetigt": "2026-12-25",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2883,7 +2936,9 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1229-08"
+      ]
     },
     {
       "id": "Z-261226-01",
@@ -3215,10 +3270,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1228-07",
-        "S-1228-09"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
         "grund": "Mainstream berichtet breit (S-1227-05), GDELT auffällig"
@@ -3405,10 +3457,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1228-04",
-        "S-1228-05"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261228-02",
@@ -3506,10 +3555,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1228-04",
-        "S-1228-06"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261228-03",
@@ -3594,10 +3640,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1228-07",
-        "S-1228-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261228-04",
@@ -3691,11 +3734,181 @@
         }
       ],
       "mainstream": "nein",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261229-01",
+      "titel": "Diplomatische Spannungen zwischen Russland, der EU und den USA",
+      "kurz": "Russland und die EU könnten sich aufgrund von US-Angriffen auf Kuba in diplomatischen Spannungen befinden.",
+      "angelegt": "2026-12-29",
+      "ausloeser": [
+        "S-1229-09",
+        "S-1229-06"
+      ],
+      "indikatoren": [
+        {
+          "text": "Russland verurteilt US-Angriffe auf Kuba als unprovokiert",
+          "stand": "offen"
+        },
+        {
+          "text": "EU-Mitgliedsstaaten wie Slowakei verweigern Kritik an US-Angriffen",
+          "stand": "offen"
+        },
+        {
+          "text": "Zunahme von diplomatischen Spannungen zwischen Russland und den USA",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Monate",
+      "widerlegtWenn": "Russland und die USA erklären, dass sie keine diplomatischen Spannungen verursacht haben.",
+      "signale": [
+        "S-1229-09",
+        "S-1229-06"
+      ],
+      "belege": [
+        {
+          "titel": "The Kremlin calls U.S. strikes on Cuba \"unprovoked aggression\" and says they \"could impact Russia-U.S. relations.\" https://caribbean.liveuamap.com/en/2026/28-de",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12915",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Kremlin aide on the U.S. strike on Cuba: \"Unprovoked act of aggression.\"",
+          "quelle": "Telegram: @osint613",
+          "klasse": "osint",
+          "url": "https://t.me/osint613/19647",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "israelisch geprägt"
+        },
+        {
+          "titel": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss"
+        },
+        {
+          "titel": "Slovakia did not support EU statement on Cuba without condemnation of US strikes",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2242547"
+        },
+        {
+          "titel": "Could India's statement have been more strongly worded? Absolutely. I would have liked to see a more explicit condemnation of the US attack too. But governments have diplomatic and strategic compulsio",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tMjJ1NE16M2V5YWgya0Q0Ym9yNnRIRHBlSVNpcno0OG9yV3lZSmNMLUJxN1NROFJ2bVFfTWN1S3BILWZ5THFEaWpoX09SVEZEYS1ueUlBSDh5cFJjZkZvSTIyMjZGQQ?oc=5"
+        }
+      ],
+      "begriffe": [
+        "unprovoked",
+        "kremlin",
+        "aggression",
+        "Land CU",
+        "Land RS",
+        "Land US",
+        "condemnation",
+        "statement",
+        "Land IN"
+      ],
+      "letzte_stuetze": "2026-12-29",
+      "modell_bestaetigt": "2026-12-29",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-29",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1228-03",
-        "S-1228-06"
+        "S-1229-03",
+        "S-1229-06",
+        "S-1229-09"
+      ]
+    },
+    {
+      "id": "Z-261229-02",
+      "titel": "Weitere militärische Angriffe auf Kuba",
+      "kurz": "Militärische Aktivitäten in Kuba könnten zu weiteren Angriffen führen, was durch Wettaktivitäten auf Polymarket signalisiert wird.",
+      "angelegt": "2026-12-29",
+      "ausloeser": [
+        "S-1229-07",
+        "S-1229-05"
+      ],
+      "indikatoren": [
+        {
+          "text": "Zunahme von Wettaktivitäten auf Polymarket über US-Angriffe auf Kuba",
+          "stand": "offen"
+        },
+        {
+          "text": "Berichte über Schäden an militärischen Einrichtungen in Havanna",
+          "stand": "offen"
+        },
+        {
+          "text": "Zunahme von militärischen Vorbereitungen in der Region",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Die US-Regierung bestätigt, keine weiteren militärischen Angriffe auf Kuba zu planen.",
+      "signale": [
+        "S-1229-07",
+        "S-1229-05"
+      ],
+      "belege": [
+        {
+          "titel": "Dozens of New Polymarket Accounts Bet on Cuba Strike: WSJ - The Defiant",
+          "quelle": "Polymarket Geopolitics & War",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcDQwZHRCRFRya3dHUGlRVmI3dmJjOWZUX1F4cjFaUWhFUVFqNDl3ZjFNN1QyczdSYnEtS2EtLVdqenY0RjJnekZZanBaS1ZCbkNleEZ4LUF0ampwbml6VTkwVXhqYkpMWGNIb0c0RHVZdUdpclZwUHRJRTdrX1hIZTZ1Q0NwLUJ2VFpWS3JwUzNreVdFOUE?oc=5"
+        },
+        {
+          "titel": "AGAIN: 61 newly created Polymarket accounts bet on a U.S. strike on Cuba before Monday’s attack on a military facility in the Port of Havana. The $143,000 was a",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112188"
+        },
+        {
+          "titel": "US strike on Havana first direct confrontation between two countries in Cuba — media",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2242139"
+        },
+        {
+          "titel": "Cuban President Miguel Díaz-Canel: We have always advocated keeping the Cuban and American people away from confrontation. That is not what our countries or our",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112175"
+        }
+      ],
+      "begriffe": [
+        "account",
+        "polymarket",
+        "Land CU",
+        "confrontation",
+        "countrie"
+      ],
+      "letzte_stuetze": "2026-12-29",
+      "modell_bestaetigt": "2026-12-29",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-29",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-1229-05",
+        "S-1229-07"
       ]
     }
   ],
-  "stand": "2026-12-28"
+  "stand": "2026-12-29"
 }
