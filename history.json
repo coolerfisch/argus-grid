@@ -859,5 +859,42 @@
       },
       "signale": 8
     }
+  },
+  {
+    "datum": "2026-12-30",
+    "date": "30.12",
+    "score": 31,
+    "ampel": "ROT",
+    "lage": {
+      "konfliktanteil_pct": 7.12,
+      "laender": {
+        "US": 609,
+        "CU": 149,
+        "IS": 109,
+        "RS": 80,
+        "IN": 74,
+        "UK": 69,
+        "UP": 57,
+        "IR": 51,
+        "BG": 47,
+        "NI": 45,
+        "MZ": 40,
+        "CH": 37,
+        "CA": 29,
+        "SU": 29,
+        "AS": 28
+      },
+      "vix": 15.55,
+      "brent": 86.08,
+      "gold": 3557.8999,
+      "militaerfluege": {
+        "Schwarzes Meer / Osteuropa": 0,
+        "Ostsee / Baltikum": 0,
+        "Naher Osten / Rotes Meer / Golf": 6,
+        "Taiwan-Straße / Südchinesisches Meer": 0,
+        "Koreanische Halbinsel / Japan": 4
+      },
+      "signale": 2
+    }
   }
 ]

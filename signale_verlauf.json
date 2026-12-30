@@ -4231,6 +4231,183 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-30",
+      "signale": [
+        {
+          "id": "S-1230-01",
+          "begriffe": [
+            "massive",
+            "budget"
+          ],
+          "titel": "Russia overshoots its 2026 budget by 4.5 trillion rubles amid massive spending on the war in Ukraine",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1230-02",
+          "begriffe": [
+            "confrontation",
+            "minister"
+          ],
+          "titel": "Science minister describes US-Israeli confrontation with Iran as war against technology",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "Meduza English (Russland Exil)"
+          ]
+        },
+        {
+          "id": "S-1230-03",
+          "begriffe": [
+            "immediately",
+            "stop",
+            "operation"
+          ],
+          "titel": "China urges US to immediately stop its military operation against Cuba",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "CGTN World",
+            "Telegram: @clashreport"
+          ]
+        },
+        {
+          "id": "S-1230-04",
+          "begriffe": [
+            "middle",
+            "east",
+            "africa"
+          ],
+          "titel": "Ukraine has sent special forces to Africa and the Middle East since 2023 to weaken Russia beyond the front lines, The New York Times reports",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Meduza English (Russland Exil)",
+            "TASS World",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-1230-05",
+          "begriffe": [
+            "itself",
+            "defend",
+            "permission",
+            "seek"
+          ],
+          "titel": "Trump: The United States will never seek permission to defend itself. And we will never apologize for using force to defend American citizens. We'll use whateve",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Economic Times India",
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-1230-06",
+          "begriffe": [
+            "slovakia",
+            "statement"
+          ],
+          "titel": "Slovakia does not support EU statement on Cuba",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1230-07",
+          "begriffe": [
+            "milei",
+            "interview"
+          ],
+          "titel": "Interview mit dem argentinischen Präsidenten Javier Milei",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Buenos Aires Times (Argentinien)",
+            "Tichys Einblick"
+          ]
+        },
+        {
+          "id": "S-1230-08",
+          "begriffe": [
+            "entschuldigt",
+            "putin"
+          ],
+          "titel": "Putin entschuldigt sich beim finnischen Präsidenten für versehentlichen Raketenvorfall",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Anti-Spiegel",
+            "FAZ Politik"
+          ]
+        },
+        {
+          "id": "S-1230-09",
+          "begriffe": [
+            "raul",
+            "kill",
+            "castro",
+            "capture"
+          ],
+          "titel": "Raul Castro Reportedly Instructs Family To Kill Him Rather Than Face Maduro-Style Capture By Special Forces",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "Jerusalem Post",
+            "The Washington Times",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1230-10",
+          "begriffe": [
+            "monroe",
+            "doctrine",
+            "variety",
+            "give"
+          ],
+          "titel": "Why is Trump doubling down on the Monroe Doctrine now?",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "The Washington Times"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [

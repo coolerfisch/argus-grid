@@ -208,7 +208,7 @@
         "Land CH",
         "Land SY"
       ],
-      "letzte_stuetze": "2026-12-28",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-06",
       "status": "stärker",
       "verlauf": [
@@ -239,7 +239,10 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1230-04",
+        "S-1230-05"
+      ]
     },
     {
       "id": "Z-261206-03",
@@ -586,7 +589,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-26",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -597,7 +600,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1230-10"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
         "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
@@ -854,9 +859,9 @@
         "house",
         "Land RS"
       ],
-      "letzte_stuetze": "2026-12-20",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-12",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-12",
@@ -867,10 +872,17 @@
           "datum": "2026-12-27",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-30",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1230-05"
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1230-05"
+      ]
     },
     {
       "id": "Z-261212-02",
@@ -1192,7 +1204,7 @@
         "hundred",
         "iskra"
       ],
-      "letzte_stuetze": "2026-12-26",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-13",
       "status": "stärker",
       "verlauf": [
@@ -1213,7 +1225,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1230-01"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1280,9 +1294,9 @@
         "flee",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-13",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-13",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-13",
@@ -1293,10 +1307,17 @@
           "datum": "2026-12-20",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-30",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1230-10"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1230-10"
+      ]
     },
     {
       "id": "Z-261215-01",
@@ -1746,7 +1767,7 @@
         "ties",
         "Land CO"
       ],
-      "letzte_stuetze": "2026-12-29",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-16",
       "status": "stärker",
       "verlauf": [
@@ -1768,8 +1789,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1229-06",
-        "S-1229-07"
+        "S-1230-03"
       ]
     },
     {
@@ -2030,11 +2050,11 @@
     {
       "id": "Z-261220-01",
       "titel": "Militärische Spannungen zwischen USA und Kuba",
-      "kurz": "Militärische Spannungen zwischen den USA und Kuba eskalieren, was zu einer direkten Konfrontation führen könnte.",
+      "kurz": "Erhöhte militärische Spannungen zwischen den USA und Kuba, begleitet von chinesischen Protesten und Trumps Haltung zur Selbstverteidigung.",
       "angelegt": "2026-12-20",
       "ausloeser": [
-        "S-1229-01",
-        "S-1229-05"
+        "S-1230-03",
+        "S-1230-05"
       ],
       "indikatoren": [
         {
@@ -2056,18 +2076,54 @@
         {
           "text": "Zunahme von militärischen Aktivitäten in Havanna",
           "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Trumps Haltung zur Selbstverteidigung der USA",
+          "stand": "offen"
         }
       ],
       "wahrscheinlichkeit": "mittel",
-      "horizont": "Wochen",
-      "widerlegtWenn": "Die US-Botschaft in Havanna veröffentlicht eine offizielle Erklärung, die keine militärischen Aktionen andeutet.",
+      "horizont": "Monate",
+      "widerlegtWenn": "Die USA ziehen ihre militärischen Einheiten aus der Region um Kuba zurück und China verurteilt die US-Aktionen öffentlich.",
       "signale": [
         "S-1220-03",
         "S-1220-04",
         "S-1229-01",
-        "S-1229-05"
+        "S-1229-05",
+        "S-1230-03",
+        "S-1230-05"
       ],
       "belege": [
+        {
+          "titel": "China urges US to immediately stop its military operation against Cuba",
+          "quelle": "CGTN World",
+          "klasse": "staatsnah",
+          "url": "https://news.cgtn.com/news/2026-12-29/China-urges-US-to-immediately-stop-its-military-operation-against-Cuba-1TgJQ3x62WI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World"
+        },
+        {
+          "titel": "China's Foreign Ministry on Cuba: The U.S. should immediately stop its military operations and other forms of coercion and pressure against Cuba.",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112214"
+        },
+        {
+          "titel": "Trump: The United States will never seek permission to defend itself. And we will never apologize for using force to defend American citizens. We'll use whateve",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112292"
+        },
+        {
+          "titel": "Inside Britain's race to defend itself from a rising tide of cyber security attacks https://t.co/nKFJGVk2a1 via @ABCaustralia - X",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6cnA0Snpib2RYY0RzaERSNlF3ZjBFVUVUaWEtQXVQX0dGVFZhbGRBYWVDZTlqdWRlWmRmNURGa3Z3dkl0aHplUmlIam5Hb0N4NC1hT3B3ZFFJU0V1dnBpag?oc=5"
+        },
+        {
+          "titel": "Trump warns US patience with Cuba's 'dictatorship' is not unlimited; White House posts 'America will never seek permission to defend itself'",
+          "quelle": "Economic Times India",
+          "klasse": "mainstream",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-us-patience-with-cuba-is-not-unlimited/articleshow/137155154.cms"
+        },
         {
           "titel": "U.S. Embassy in Havana, Cuba: Given the heightened tensions in Cuba, all American citizens in the country should shelter in place and keep a low profile. The se",
           "quelle": "Telegram: @liveuamap",
@@ -2087,36 +2143,6 @@
           "quelle": "Reuters World (Google Search Feed)",
           "klasse": "mainstream",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDBLRkxrdXBDZ1R1amZmX2dFb2Z5WVVSWk1wQ1pPMzZSZkV0SjFrLVlmT1VPSDJMU1RUM3N2N3psTGI1RjRUYmQ4ak83dDJBV0RHTEx1VXBxeDhNMkxoTWVaOFI1dTlZVzVmZ1NKblFsYWEtb3M1dkZObERKZ2xsUzM3YVVRUklZVnlKV295cW1JOUliMU9KU1F2dk91WmF1MUkwQ3BKN1JqVmpK?oc=5"
-        },
-        {
-          "titel": "US strike on Havana first direct confrontation between two countries in Cuba — media",
-          "quelle": "TASS World",
-          "klasse": "staatsnah",
-          "url": "https://tass.com/world/2242139"
-        },
-        {
-          "titel": "Cuban President Miguel Díaz-Canel: We have always advocated keeping the Cuban and American people away from confrontation. That is not what our countries or our",
-          "quelle": "Telegram: @clashreport",
-          "klasse": "osint",
-          "url": "https://t.me/ClashReport/112175"
-        },
-        {
-          "titel": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-          "quelle": "Al Jazeera",
-          "klasse": "staatsnah",
-          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
-        },
-        {
-          "titel": "Cuba vows 'hell on Earth' if attacked as tensions with US mount - TRT World",
-          "quelle": "Polymarket Geopolitics & War",
-          "klasse": "community",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tRlhYZ29TWXpqRHdfUGp2MVdSZmhKTG1nRTNzTVN6dm0wOWlTUWdFTzhvQWQyVjBaNEVFa283eUJRc2FiRlNnVHh2ZnU5N3U5bTFGcTRhdng?oc=5"
-        },
-        {
-          "titel": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
-          "quelle": "South China Morning Post",
-          "klasse": "mainstream",
-          "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning"
         }
       ],
       "begriffe": [
@@ -2137,8 +2163,8 @@
         "confrontation",
         "countrie"
       ],
-      "letzte_stuetze": "2026-12-29",
-      "modell_bestaetigt": "2026-12-29",
+      "letzte_stuetze": "2026-12-30",
+      "modell_bestaetigt": "2026-12-30",
       "status": "stärker",
       "verlauf": [
         {
@@ -2150,13 +2176,15 @@
           "datum": "2026-12-29",
           "status": "stärker",
           "grund": "KI bestätigt mit neuen Belegen (S-1229-01, S-1229-05)"
+        },
+        {
+          "datum": "2026-12-30",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-1230-03, S-1230-05)"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1229-01",
-        "S-1229-05"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261221-01",
@@ -2499,12 +2527,17 @@
       ],
       "letzte_stuetze": "2026-12-23",
       "modell_bestaetigt": "2026-12-23",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-23",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-30",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -2737,12 +2770,17 @@
       ],
       "letzte_stuetze": "2026-12-23",
       "modell_bestaetigt": "2026-12-23",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-23",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-30",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -2925,7 +2963,7 @@
         "enforcement",
         "Land TW"
       ],
-      "letzte_stuetze": "2026-12-29",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-25",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2937,7 +2975,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1229-08"
+        "S-1230-03"
       ]
     },
     {
@@ -3723,7 +3761,7 @@
         "Land IR",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-28",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-28",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -3734,7 +3772,9 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-1230-01"
+      ]
     },
     {
       "id": "Z-261229-01",
@@ -3813,7 +3853,7 @@
         "statement",
         "Land IN"
       ],
-      "letzte_stuetze": "2026-12-29",
+      "letzte_stuetze": "2026-12-30",
       "modell_bestaetigt": "2026-12-29",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -3825,9 +3865,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1229-03",
-        "S-1229-06",
-        "S-1229-09"
+        "S-1230-06"
       ]
     },
     {
@@ -3904,11 +3942,106 @@
         }
       ],
       "mainstream": "nein",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261230-01",
+      "titel": "Ukrainische militärische Aktivitäten außerhalb des Frontbereichs",
+      "kurz": "Ukrainische Spezialeinheiten operieren in Afrika und Nahost, während Raul Castro sich vor US-Entführungsszenarien schützt.",
+      "angelegt": "2026-12-30",
+      "ausloeser": [
+        "S-1230-04",
+        "S-1230-09"
+      ],
+      "indikatoren": [
+        {
+          "text": "Ukrainische Spezialeinheiten operieren in Afrika und Nahost",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von Raul Castro, der sich vor US-Entführungsszenarien schützen will",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwähnungen von militärischen Aktivitäten der Ukraine außerhalb des Frontbereichs",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Die Ukraine bestätigt, keine militärischen Einheiten außerhalb des Frontbereichs zu stationieren, und Raul Castro bestätigt keine Entführungsszenarien.",
+      "signale": [
+        "S-1230-04",
+        "S-1230-09"
+      ],
+      "belege": [
+        {
+          "titel": "Ukraine has sent special forces to Africa and the Middle East since 2023 to weaken Russia beyond the front lines, The New York Times reports",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/feature/2026/12/29/ukraine-has-sent-special-forces-to-africa-and-the-middle-east-since-2023-to-weaken-russia-beyond-the-front-lines-the-new-york-times-reports"
+        },
+        {
+          "titel": "Segezha Group plans to boost exports to Middle East, North Africa in 2027",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/economy/2243107"
+        },
+        {
+          "titel": "Middle East allies face a choice on China as new U.S. chip law looms",
+          "quelle": "The Washington Times",
+          "klasse": "mainstream",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/middle-east-allies-face-choice-china-new-us-chip-law-looms/"
+        },
+        {
+          "titel": "Raul Castro Reportedly Instructs Family To Kill Him Rather Than Face Maduro-Style Capture By Special Forces",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/raul-castro-reportedly-instructs-family-kill-him-rather-face-maduro-style-capture"
+        },
+        {
+          "titel": "Raul Castro told family to kill him if U.S. tries to capture him: Report",
+          "quelle": "The Washington Times",
+          "klasse": "mainstream",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/raul-castro-told-family-kill-us-tries-capture-report/"
+        },
+        {
+          "titel": "Cuba's Raul Castro told inner circle to kill him if US troops invade - report",
+          "quelle": "Jerusalem Post",
+          "klasse": "mainstream",
+          "url": "https://www.jpost.com/international/article-919704"
+        }
+      ],
+      "begriffe": [
+        "middle",
+        "east",
+        "africa",
+        "Land CH",
+        "Land RS",
+        "Land UP",
+        "Land US",
+        "raul",
+        "kill",
+        "castro",
+        "capture",
+        "Land CU"
+      ],
+      "letzte_stuetze": "2026-12-30",
+      "modell_bestaetigt": "2026-12-30",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-30",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1229-05",
-        "S-1229-07"
+        "S-1230-04",
+        "S-1230-09"
       ]
     }
   ],
-  "stand": "2026-12-29"
+  "stand": "2026-12-30"
 }
