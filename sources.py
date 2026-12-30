@@ -309,4 +309,23 @@ SOURCES = [
     # 💡 31. THINK TANKS & QUALITÄTSPRESSE
     # ==========================================
     {"name": "Quincy Institute", "url": "https://quincyinst.org/feed/", "cat": "Think Tank", "weight": 0.90, "bias": "REALIST-DIPLOMACY", "klasse": "thinktank", "region": "Nordamerika", "land": "US", "sprache": "en"},
+    # Seit 30.12.2026 (Martin): mehr Deutschland/Europa, China, Indien und Russland.
+    {"name": "tagesschau Inland", "url": "https://www.tagesschau.de/inland/index~rss2.xml", "cat": "DE/Presse", "weight": 0.9, "bias": "REGIONAL-DE", "klasse": "mainstream", "region": "Europa", "land": "DE", "sprache": "de"},
+    {"name": "tagesschau Wirtschaft", "url": "https://www.tagesschau.de/wirtschaft/index~rss2.xml", "cat": "DE/Finanzen", "weight": 0.9, "bias": "REGIONAL-DE", "klasse": "mainstream", "region": "Europa", "land": "DE", "sprache": "de"},
+    {"name": "Deutsche Welle Deutsch", "url": "https://rss.dw.com/rdf/rss-de-all", "cat": "DE/Presse", "weight": 0.9, "bias": "REGIONAL-DE", "klasse": "mainstream", "region": "Europa", "land": "DE", "sprache": "de"},
+    {"name": "Handelsblatt Finanzen", "url": "https://www.handelsblatt.com/contentexport/feed/finanzen", "cat": "DE/Finanzen", "weight": 0.9, "bias": "REGIONAL-DE", "klasse": "fach", "region": "Europa", "land": "DE", "sprache": "de"},
+    {"name": "FAZ Wirtschaft", "url": "https://www.faz.net/rss/aktuell/wirtschaft/", "cat": "DE/Finanzen", "weight": 0.9, "bias": "REGIONAL-DE", "klasse": "mainstream", "region": "Europa", "land": "DE", "sprache": "de"},
+    {"name": "EUobserver", "url": "https://euobserver.com/rss", "cat": "EU/Presse", "weight": 0.9, "bias": "REGIONAL-EU", "klasse": "mainstream", "region": "Europa", "land": "EU", "sprache": "en"},
+    {"name": "Euronews Business", "url": "https://www.euronews.com/rss?format=mrss&level=theme&name=business", "cat": "EU/Finanzen", "weight": 0.9, "bias": "REGIONAL-EU", "klasse": "fach", "region": "Europa", "land": "EU", "sprache": "en"},
+    {"name": "Reuters Europe (Google Search Feed)", "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/world/europe", "cat": "EU/Agentur", "weight": 0.9, "bias": "REGIONAL-UK", "klasse": "mainstream", "region": "Europa", "land": "UK", "sprache": "en"},
+    {"name": "SCMP China", "url": "https://www.scmp.com/rss/4/feed", "cat": "CN/Presse", "weight": 0.9, "bias": "REGIONAL-HK", "klasse": "mainstream", "region": "Asien-Pazifik", "land": "HK", "sprache": "en"},
+    {"name": "SCMP Business", "url": "https://www.scmp.com/rss/92/feed", "cat": "CN/Finanzen", "weight": 0.9, "bias": "REGIONAL-HK", "klasse": "fach", "region": "Asien-Pazifik", "land": "HK", "sprache": "en"},
+    {"name": "Caixin Global (Google Search Feed)", "url": "https://news.google.com/rss/search?q=when:24h+site:caixinglobal.com&hl=en-US&gl=US&ceid=US:en", "cat": "CN/Finanzen", "weight": 0.9, "bias": "REGIONAL-CN", "klasse": "mainstream", "region": "Asien-Pazifik", "land": "CN", "sprache": "en"},
+    {"name": "Hong Kong Free Press", "url": "https://hongkongfp.com/feed/", "cat": "CN/Presse", "weight": 0.85, "bias": "REGIONAL-HK", "klasse": "investigativ", "region": "Asien-Pazifik", "land": "HK", "sprache": "en"},
+    {"name": "The Hindu National", "url": "https://www.thehindu.com/news/national/feeder/default.rss", "cat": "IN/Presse", "weight": 0.9, "bias": "REGIONAL-IN", "klasse": "mainstream", "region": "Asien-Pazifik", "land": "IN", "sprache": "en"},
+    {"name": "Economic Times India National", "url": "https://economictimes.indiatimes.com/news/india/rssfeeds/81582957.cms", "cat": "IN/Presse", "weight": 0.9, "bias": "REGIONAL-IN", "klasse": "mainstream", "region": "Asien-Pazifik", "land": "IN", "sprache": "en"},
+    {"name": "Mint Markets", "url": "https://www.livemint.com/rss/markets", "cat": "IN/Finanzen", "weight": 0.9, "bias": "REGIONAL-IN", "klasse": "fach", "region": "Asien-Pazifik", "land": "IN", "sprache": "en"},
+    {"name": "The Moscow Times", "url": "https://www.themoscowtimes.com/rss/news", "cat": "RU/Exil", "weight": 0.85, "bias": "REGIONAL-RU", "klasse": "investigativ", "region": "Russland/Eurasien", "land": "RU", "sprache": "en"},
+    {"name": "Interfax Russia", "url": "https://www.interfax.ru/rss.asp", "cat": "RU/Agentur", "weight": 0.9, "bias": "REGIONAL-RU", "klasse": "mainstream", "region": "Russland/Eurasien", "land": "RU", "sprache": "ru"},
+    {"name": "Kommersant News", "url": "https://www.kommersant.ru/RSS/news.xml", "cat": "RU/Finanzen", "weight": 0.9, "bias": "REGIONAL-RU", "klasse": "mainstream", "region": "Russland/Eurasien", "land": "RU", "sprache": "ru"},
 ]

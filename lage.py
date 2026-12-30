@@ -3,7 +3,7 @@
 
 Quellen (alle kostenlos, ohne Schlüssel):
   * GDELT 2.0 Event-Rohexporte (15-Minuten-Dateien, data.gdeltproject.org)
-  * Yahoo Finance Chart-API (Brent, Gold, VIX, EUR/USD, US-Renditen)
+  * Yahoo Finance Chart-API (Brent, Gold, VIX, EUR/USD, US-Renditen, internationale Aktienindizes, EUR/RUB)
   * EZB-Referenzkurse (eurofxref-hist-90d.xml)
   * adsb.lol /v2/mil (als militärisch markierte Luftfahrzeuge)
 
@@ -70,6 +70,17 @@ MAERKTE = [
     ("weizen", "ZW=F", "Weizen (CBOT, US-Cent/Bushel)", "US-Cent"),
     ("erdgas", "NG=F", "Erdgas Henry Hub (USD/MMBtu)", "USD"),
     ("kupfer", "HG=F", "Kupfer (USD/lb)", "USD"),
+    # Seit 30.12.2026: internationale Aktienindizes, nur Information (nicht im Lage-Index)
+    ('dax', '^GDAXI', 'DAX (Deutschland)', 'Punkte'),
+    ('eurostoxx50', '^STOXX50E', 'Euro Stoxx 50 (Euroraum)', 'Punkte'),
+    ('ftse100', '^FTSE', 'FTSE 100 (Großbritannien)', 'Punkte'),
+    ('cac40', '^FCHI', 'CAC 40 (Frankreich)', 'Punkte'),
+    ('hangseng', '^HSI', 'Hang Seng (Hongkong)', 'Punkte'),
+    ('shanghai', '000001.SS', 'Shanghai Composite (China & Hongkong)', 'Punkte'),
+    ('nifty50', '^NSEI', 'Nifty 50 (Indien)', 'Punkte'),
+    ('sensex', '^BSESN', 'Sensex (Indien)', 'Punkte'),
+    ('eurrub', 'EURRUB=X', 'EUR/RUB (Russland, Währung)', 'RUB'),
+    ('sp500', '^GSPC', 'S&P 500 (USA zum Vergleich)', 'Punkte'),
 ]
 
 FLUG_REGIONEN = [
