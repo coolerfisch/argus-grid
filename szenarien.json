@@ -138,11 +138,11 @@
     {
       "id": "Z-261206-02",
       "titel": "Erhöhte militärische Aktivitäten im Nahen Osten",
-      "kurz": "Erhöhte militärische Aktivitäten im Nahen Osten, möglicherweise als Reaktion auf israelische Aktionen.",
+      "kurz": "Sudan und Russland könnten militärische Auseinandersetzungen im Nahen Osten verursachen, da die RSF in Sudan und die S-400-Systeme in der Türkei als kritische Punkte dienen.",
       "angelegt": "2026-12-06",
       "ausloeser": [
-        "S-1206-07",
-        "S-1206-08"
+        "S-1231-01",
+        "S-1231-04"
       ],
       "indikatoren": [
         {
@@ -152,16 +152,58 @@
         {
           "text": "Berichte über militärische Operationen im südlichen syrischen Golanhöhen",
           "stand": "offen"
+        },
+        {
+          "text": "Sudanese Army Chief Abdel Fattah al-Burhan betont, dass die RSF besiegt werden wird",
+          "stand": "offen"
+        },
+        {
+          "text": "Russische S-400-Systeme verlassen das türkische Territorium",
+          "stand": "offen"
         }
       ],
       "wahrscheinlichkeit": "mittel",
-      "horizont": "Wochen",
-      "widerlegtWenn": "Keine weiteren Mobilisierungsankündigungen von Hezbollah und keine militärischen Operationen im südlichen syrischen Golanhöhen.",
+      "horizont": "Monate",
+      "widerlegtWenn": "Es gibt keine weiteren militärischen Auseinandersetzungen im Sudan oder in der Türkei.",
       "signale": [
         "S-1206-07",
-        "S-1206-08"
+        "S-1206-08",
+        "S-1231-01",
+        "S-1231-04"
       ],
       "belege": [
+        {
+          "titel": "Sudanese Army Chief Abdel Fattah al-Burhan on the RSF: Every time and every day we repeat it: by God, this enemy is defeated. By God, this enemy will vanish. Wh",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112325"
+        },
+        {
+          "titel": "Germany Is Becoming A Welfare State Without Factories, As 15,000 Industrial Jobs Vanish Every Month",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/geopolitical/germany-becoming-welfare-state-without-factories-15000-industrial-jobs-vanish-every"
+        },
+        {
+          "titel": "Turkey's Defense Ministry announced today that its Russian-made S-400 air defense systems have left the country and that a letter regarding the matter has been ",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12960",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "BIG: Türkiye confirms its Russian-made S-400 air defense systems have left the country, without disclosing their destination. The move brings Ankara closer to l",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112321"
+        },
+        {
+          "titel": "Turkiye says Russian-made S-400 missile systems leave the country",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
+        },
         {
           "titel": "Hezbollah chief announces start of mobilization to defend group's 'existence'",
           "quelle": "The Cradle",
@@ -181,20 +223,6 @@
           "url": "https://t.me/liveuamap/12774",
           "vertrauen": "hinweis",
           "vertrauen_grund": "ukrainischer Ursprung"
-        },
-        {
-          "titel": "Arab media reports: IDF forces are operating at the site of the clash in the southern Syrian Golan in an effort to recover the bodies of the militants killed ye",
-          "quelle": "Telegram: @liveuamap",
-          "klasse": "osint",
-          "url": "https://t.me/liveuamap/12775",
-          "vertrauen": "hinweis",
-          "vertrauen_grund": "ukrainischer Ursprung"
-        },
-        {
-          "titel": "Rare Insight Into Special Forces Valor : Ex Para SF 7 Veteran Col Shivendra Pratap Singh Kanwar reveals details about the Elite Team that conducted a Covert Operation against the Chinese Army followin",
-          "quelle": "X / Twitter OSINT Live",
-          "klasse": "community",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9udlRTT2pXVU1YdXlVbG1kWUNKUVYwVFhCMS04YXBqbmJaV1AwVndscW5YcXlOUzBleDl5elVVTkJzWm15YlJOQzZXeGpiWGRlR2tSM0dwdTFnZmx6cnNEdzdHbDY?oc=5"
         }
       ],
       "begriffe": [
@@ -206,10 +234,17 @@
         "clash",
         "force",
         "Land CH",
-        "Land SY"
+        "Land SY",
+        "vanish",
+        "every",
+        "Land GM",
+        "Land SU",
+        "s-400",
+        "country",
+        "left"
       ],
-      "letzte_stuetze": "2026-12-30",
-      "modell_bestaetigt": "2026-12-06",
+      "letzte_stuetze": "2026-12-31",
+      "modell_bestaetigt": "2026-12-31",
       "status": "stärker",
       "verlauf": [
         {
@@ -236,13 +271,22 @@
           "datum": "2026-12-25",
           "status": "stärker",
           "grund": "wieder gestützt durch S-1225-02"
+        },
+        {
+          "datum": "2026-12-31",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-1231-01, S-1231-04)"
         }
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1230-04",
-        "S-1230-05"
-      ]
+        "S-1231-01",
+        "S-1231-04"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-31",
+        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261206-03",
@@ -589,7 +633,7 @@
         "Land IR",
         "Land YM"
       ],
-      "letzte_stuetze": "2026-12-30",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-10",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -601,11 +645,12 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1230-10"
+        "S-1231-04",
+        "S-1231-05"
       ],
       "eingetreten_vorschlag": {
-        "datum": "2026-12-24",
-        "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
+        "datum": "2026-12-31",
+        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
       }
     },
     {
@@ -678,9 +723,9 @@
         "closer",
         "bring"
       ],
-      "letzte_stuetze": "2026-12-15",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-10",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-10",
@@ -691,10 +736,21 @@
           "datum": "2026-12-22",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-31",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1231-04"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1231-04"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-31",
+        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261211-01",
@@ -880,9 +936,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1230-05"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261212-02",
@@ -982,7 +1036,7 @@
         "tool",
         "turns"
       ],
-      "letzte_stuetze": "2026-12-27",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-20",
       "status": "stärker",
       "verlauf": [
@@ -998,7 +1052,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1231-06"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
         "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
@@ -1225,9 +1281,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1230-01"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-14",
         "grund": "Mainstream berichtet breit (S-1214-01), GDELT auffällig"
@@ -1315,9 +1369,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1230-10"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261215-01",
@@ -1387,7 +1439,7 @@
         "talks",
         "Land GM"
       ],
-      "letzte_stuetze": "2026-12-24",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-15",
       "status": "stärker",
       "verlauf": [
@@ -1408,7 +1460,10 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1231-05",
+        "S-1231-06"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
         "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
@@ -1488,7 +1543,7 @@
         "tambov",
         "Land RS"
       ],
-      "letzte_stuetze": "2026-12-24",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-15",
       "status": "stärker",
       "verlauf": [
@@ -1509,7 +1564,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1231-05"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
         "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
@@ -1767,7 +1824,7 @@
         "ties",
         "Land CO"
       ],
-      "letzte_stuetze": "2026-12-30",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-16",
       "status": "stärker",
       "verlauf": [
@@ -1789,7 +1846,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1230-03"
+        "S-1231-09"
       ]
     },
     {
@@ -1852,9 +1909,9 @@
         "final",
         "Land UP"
       ],
-      "letzte_stuetze": "2026-12-22",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-17",
-      "status": "schwächer",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-17",
@@ -1865,10 +1922,21 @@
           "datum": "2026-12-29",
           "status": "schwächer",
           "grund": "7 Tage ohne stützendes Frühsignal"
+        },
+        {
+          "datum": "2026-12-31",
+          "status": "stärker",
+          "grund": "wieder gestützt durch S-1231-04"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1231-04"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2026-12-31",
+        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261217-02",
@@ -2349,12 +2417,17 @@
       ],
       "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-21",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-21",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-31",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -2439,12 +2512,17 @@
       ],
       "letzte_stuetze": "2026-12-24",
       "modell_bestaetigt": "2026-12-21",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-21",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2026-12-31",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -2866,7 +2944,7 @@
         "effect",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-27",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-24",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2877,10 +2955,12 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-1231-04"
+      ],
       "eingetreten_vorschlag": {
-        "datum": "2026-12-24",
-        "grund": "Mainstream berichtet breit (S-1224-02), GDELT auffällig"
+        "datum": "2026-12-31",
+        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
       }
     },
     {
@@ -2974,9 +3054,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1230-03"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261226-01",
@@ -3772,9 +3850,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1230-01"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261229-01",
@@ -3853,7 +3929,7 @@
         "statement",
         "Land IN"
       ],
-      "letzte_stuetze": "2026-12-30",
+      "letzte_stuetze": "2026-12-31",
       "modell_bestaetigt": "2026-12-29",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -3865,7 +3941,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1230-06"
+        "S-1231-09"
       ]
     },
     {
@@ -4037,11 +4113,175 @@
         }
       ],
       "mainstream": "nein",
+      "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-261231-01",
+      "titel": "Zunahme von Cyberangriffen und kriminellen Drohnenoperationen",
+      "kurz": "Kriminelle Gruppen in Lateinamerika und Cyberangriffe auf Technologieunternehmen könnten zu einer globalen Sicherheitskrise führen.",
+      "angelegt": "2026-12-31",
+      "ausloeser": [
+        "S-1231-05",
+        "S-1231-10"
+      ],
+      "indikatoren": [
+        {
+          "text": "Kriminelle Gruppen in Lateinamerika nutzen Drohnen effektiv",
+          "stand": "offen"
+        },
+        {
+          "text": "Cyberangriffe auf Google und andere Technologieunternehmen steigen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Monate",
+      "widerlegtWenn": "Es gibt keine weiteren Cyberangriffe oder kriminellen Drohnenoperationen.",
+      "signale": [
+        "S-1231-05",
+        "S-1231-10"
+      ],
+      "belege": [
+        {
+          "titel": "GameChangers 2026: Criminal Groups Stay a Step Ahead in Latin America’s Drone War",
+          "quelle": "InSight Crime (LATAM OSINT)",
+          "klasse": "osint",
+          "url": "https://insightcrime.org/news/gamechangers-2026-criminal-groups-drone-war/"
+        },
+        {
+          "titel": "NATO aims to always ‘stay one step ahead’ of Russia — secretary general",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2243243"
+        },
+        {
+          "titel": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+          "quelle": "ZeroHedge",
+          "klasse": "alternativ",
+          "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
+        },
+        {
+          "titel": "Google says cutting-edge AI code stolen in Christmas hack",
+          "quelle": "BBC World News",
+          "klasse": "mainstream",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "titel": "What we know about the hack that hit Google's AI models - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5"
+        }
+      ],
+      "begriffe": [
+        "step",
+        "stay",
+        "ahead",
+        "Land RS",
+        "hack",
+        "google"
+      ],
+      "letzte_stuetze": "2026-12-31",
+      "modell_bestaetigt": "2026-12-31",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-31",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-1230-04",
-        "S-1230-09"
+        "S-1231-05",
+        "S-1231-10"
+      ]
+    },
+    {
+      "id": "Z-261231-02",
+      "titel": "Explosionen und politische Unruhen in Europa",
+      "kurz": "Explosionen in Deutschland und politische Maßnahmen in Russland könnten zu regionalen Unruhen führen.",
+      "angelegt": "2026-12-31",
+      "ausloeser": [
+        "S-1231-06",
+        "S-1231-07"
+      ],
+      "indikatoren": [
+        {
+          "text": "Explosion in Leverkusen wird als vorsätzlich betrachtet",
+          "stand": "offen"
+        },
+        {
+          "text": "Kremlin unterstützte Jugendbewegung verlangt 'Slavic appearance' bei Schulexperten",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "niedrig",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Es gibt keine weiteren Explosionen oder politischen Unruhen in Europa.",
+      "signale": [
+        "S-1231-06",
+        "S-1231-07"
+      ],
+      "belege": [
+        {
+          "titel": "German police suspect Leverkusen explosion that killed eight was deliberate",
+          "quelle": "Al Jazeera",
+          "klasse": "staatsnah",
+          "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss"
+        },
+        {
+          "titel": "Explosion near nuclear safety agency office in Kyiv partially collapses building, injures four",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/30/explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses-building-injures-four"
+        },
+        {
+          "titel": "German police seek to question hospitalized man over explosion at building collapse that killed 8 - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXFKZ1I3aEc0aUpzZFpIem9aXzIyQ19zOWVsWmFfZ1dNVmFwOWx4dXJYNjctQzdCTjJaRVg2MjNvNWVUWU05V1BIakNXeXk4ajV0ZTVyRWlhUUhlQ2NmdTc2bFV3QlNwaVNXNXY1WjlvRDh3eHZpaUxuandRVDVRUlR0Q0hDcXlyQkxvSDF3eTBod0pqckJtTlVTWlBicVJ2VEFIMi1leTB5Zw?oc=5"
+        },
+        {
+          "titel": "Kremlin-backed youth movement told contractor to find school speakers with a ‘Slavic appearance,’ BBC News Russian reports",
+          "quelle": "Meduza English (Russland Exil)",
+          "klasse": "investigativ",
+          "url": "https://meduza.io/en/news/2026/12/30/kremlin-backed-youth-movement-told-contractor-to-find-school-speakers-with-a-slavic-appearance-bbc-news-russian-reports"
+        },
+        {
+          "titel": "What next for India’s ‘cockroach’ youth movement",
+          "quelle": "Financial Times",
+          "klasse": "mainstream",
+          "url": "https://www.ft.com/content/b5c1d1d2-7450-458d-aa72-41bcde38517c?syn-25a6b1a6=1"
+        }
+      ],
+      "begriffe": [
+        "collapse",
+        "german",
+        "building",
+        "police",
+        "Land GM",
+        "movement",
+        "youth",
+        "Land IN",
+        "Land RS"
+      ],
+      "letzte_stuetze": "2026-12-31",
+      "modell_bestaetigt": "2026-12-31",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2026-12-31",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-1231-06",
+        "S-1231-07"
       ]
     }
   ],
-  "stand": "2026-12-30"
+  "stand": "2026-12-31"
 }

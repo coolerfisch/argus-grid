@@ -4408,6 +4408,188 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2026-12-31",
+      "signale": [
+        {
+          "id": "S-1231-01",
+          "begriffe": [
+            "vanish",
+            "every"
+          ],
+          "titel": "Sudanese Army Chief Abdel Fattah al-Burhan on the RSF: Every time and every day we repeat it: by God, this enemy is defeated. By God, this enemy will vanish. Wh",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1231-02",
+          "begriffe": [
+            "expected",
+            "record"
+          ],
+          "titel": "2026 Expected to Be Russia’s Hottest Year on Record, Meteorologist Says",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "The Moscow Times",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1231-03",
+          "begriffe": [
+            "businesse",
+            "keep"
+          ],
+          "titel": "Oregon Psilocybin Businesses Say New Rules Would Muzzle Their Free Speech and Keep the Industry From Growing",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Reason Magazine",
+            "SCMP Business"
+          ]
+        },
+        {
+          "id": "S-1231-04",
+          "begriffe": [
+            "s-400",
+            "country",
+            "left",
+            "turkey"
+          ],
+          "titel": "Turkey's Defense Ministry announced today that its Russian-made S-400 air defense systems have left the country and that a letter regarding the matter has been ",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 5,
+          "n_nische": 4,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "Jerusalem Post",
+            "Reuters World (Google Search Feed)",
+            "South China Morning Post",
+            "Telegram: @clashreport",
+            "Telegram: @liveuamap",
+            "The Washington Times",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-1231-05",
+          "begriffe": [
+            "step",
+            "stay",
+            "ahead"
+          ],
+          "titel": "GameChangers 2026: Criminal Groups Stay a Step Ahead in Latin America’s Drone War",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "InSight Crime (LATAM OSINT)",
+            "TASS World"
+          ]
+        },
+        {
+          "id": "S-1231-06",
+          "begriffe": [
+            "collapse",
+            "german",
+            "building",
+            "police"
+          ],
+          "titel": "German police suspect Leverkusen explosion that killed eight was deliberate",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 4,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Associated Press (Google Search Feed)",
+            "BBC World News",
+            "France 24 English",
+            "Jerusalem Post",
+            "Meduza English (Russland Exil)"
+          ]
+        },
+        {
+          "id": "S-1231-07",
+          "begriffe": [
+            "movement",
+            "youth"
+          ],
+          "titel": "Kremlin-backed youth movement told contractor to find school speakers with a ‘Slavic appearance,’ BBC News Russian reports",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Financial Times",
+            "Meduza English (Russland Exil)"
+          ]
+        },
+        {
+          "id": "S-1231-08",
+          "begriffe": [
+            "draws",
+            "criticism"
+          ],
+          "titel": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-1231-09",
+          "begriffe": [
+            "charter",
+            "military"
+          ],
+          "titel": "Group of Friends in Defense of UN Charter condemns US military aggression against Cuba",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "IRNA / Anadolu Agency",
+            "Reuters World (Google Search Feed)"
+          ]
+        },
+        {
+          "id": "S-1231-10",
+          "begriffe": [
+            "hack",
+            "google"
+          ],
+          "titel": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "BBC World News",
+            "Reuters World (Google Search Feed)",
+            "ZeroHedge"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
@@ -4489,10 +4671,22 @@
         "Telegram: @clashreport"
       ],
       "mainstream_heute": 3
+    },
+    {
+      "id": "S-1211-05",
+      "titel": "Iraq emerges as potential buyer of Turkey's S-400 systems — Trump",
+      "erstmals": "2026-12-11",
+      "eingeholt_am": "2026-12-31",
+      "vorlauf_tage": 20,
+      "quellen": [
+        "TASS World",
+        "Telegram: @liveuamap"
+      ],
+      "mainstream_heute": 6
     }
   ],
   "quellenbilanz": {
-    "TASS World": 4,
+    "TASS World": 5,
     "Al Jazeera": 2,
     "Telegram: @clashreport": 2,
     "X / Twitter OSINT Live": 2,
@@ -4502,6 +4696,7 @@
     "IRNA / Anadolu Agency": 1,
     "SouthFront (Militär OSINT)": 1,
     "Telegram: @intelSlava": 1,
+    "Telegram: @liveuamap": 1,
     "Telegram: @wartranslated": 1,
     "The Cradle": 1,
     "ZeroHedge": 1
