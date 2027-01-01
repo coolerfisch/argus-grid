@@ -107,7 +107,7 @@
         "violating",
         "resolve"
       ],
-      "letzte_stuetze": "2026-12-28",
+      "letzte_stuetze": "2027-01-01",
       "modell_bestaetigt": "2026-12-22",
       "status": "stärker",
       "verlauf": [
@@ -132,8 +132,14 @@
           "grund": "KI bestätigt mit neuen Belegen (S-1222-01, S-1222-05)"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-0101-02"
+      ],
+      "eingetreten_vorschlag": {
+        "datum": "2027-01-01",
+        "grund": "Mainstream berichtet breit (S-0101-02), GDELT auffällig"
+      }
     },
     {
       "id": "Z-261206-02",
@@ -279,10 +285,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1231-01",
-        "S-1231-04"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-31",
         "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
@@ -367,7 +370,7 @@
       ],
       "letzte_stuetze": "2026-12-25",
       "modell_bestaetigt": "2026-12-06",
-      "status": "stärker",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-06",
@@ -383,6 +386,11 @@
           "datum": "2026-12-22",
           "status": "stärker",
           "grund": "wieder gestützt durch S-1222-04"
+        },
+        {
+          "datum": "2027-01-01",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -644,10 +652,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1231-04",
-        "S-1231-05"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-31",
         "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
@@ -744,9 +749,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1231-04"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-31",
         "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
@@ -1052,9 +1055,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1231-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
         "grund": "Mainstream berichtet breit (S-1227-01), GDELT auffällig"
@@ -1460,10 +1461,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1231-05",
-        "S-1231-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
         "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
@@ -1564,9 +1562,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1231-05"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-24",
         "grund": "Mainstream berichtet breit (S-1224-02, S-1224-05), GDELT auffällig"
@@ -1845,9 +1841,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1231-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261217-01",
@@ -1930,9 +1924,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1231-04"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-31",
         "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
@@ -2007,7 +1999,7 @@
         "street",
         "Land LE"
       ],
-      "letzte_stuetze": "2026-12-27",
+      "letzte_stuetze": "2027-01-01",
       "modell_bestaetigt": "2026-12-17",
       "status": "stärker",
       "verlauf": [
@@ -2023,7 +2015,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-0101-04"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-17",
         "grund": "Mainstream berichtet breit (S-1217-03), GDELT auffällig"
@@ -2118,11 +2112,11 @@
     {
       "id": "Z-261220-01",
       "titel": "Militärische Spannungen zwischen USA und Kuba",
-      "kurz": "Erhöhte militärische Spannungen zwischen den USA und Kuba, begleitet von chinesischen Protesten und Trumps Haltung zur Selbstverteidigung.",
+      "kurz": "Erhöhte militärische Spannungen zwischen USA und Kuba sowie Iran aufgrund von Trumps Äußerungen und wirtschaftlicher Turbulenzen.",
       "angelegt": "2026-12-20",
       "ausloeser": [
-        "S-1230-03",
-        "S-1230-05"
+        "S-0101-10",
+        "S-0101-02"
       ],
       "indikatoren": [
         {
@@ -2152,16 +2146,54 @@
       ],
       "wahrscheinlichkeit": "mittel",
       "horizont": "Monate",
-      "widerlegtWenn": "Die USA ziehen ihre militärischen Einheiten aus der Region um Kuba zurück und China verurteilt die US-Aktionen öffentlich.",
+      "widerlegtWenn": "USA und Kuba/Iran erreichen eine militärische Einigung",
       "signale": [
         "S-1220-03",
         "S-1220-04",
         "S-1229-01",
         "S-1229-05",
         "S-1230-03",
-        "S-1230-05"
+        "S-1230-05",
+        "S-0101-10",
+        "S-0101-02"
       ],
       "belege": [
+        {
+          "titel": "U.S. intelligence does not support Trump’s claim that Cuba is developing missiles capable of striking the United States. Independent experts found no evidence o",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112425"
+        },
+        {
+          "titel": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+          "quelle": "Reuters World (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
+        },
+        {
+          "titel": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
+          "quelle": "The Japan Times (Japan)",
+          "klasse": "mainstream",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/"
+        },
+        {
+          "titel": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
+          "quelle": "Associated Press (Google Search Feed)",
+          "klasse": "mainstream",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5"
+        },
+        {
+          "titel": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+          "quelle": "The Washington Times",
+          "klasse": "mainstream",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/markets-dip-oil-prices-soar-treasury-yields-rise-close-turbulent-year/"
+        },
+        {
+          "titel": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+          "quelle": "Financial Times",
+          "klasse": "mainstream",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+        },
         {
           "titel": "China urges US to immediately stop its military operation against Cuba",
           "quelle": "CGTN World",
@@ -2173,44 +2205,6 @@
           "quelle": "Telegram: @clashreport",
           "klasse": "osint",
           "url": "https://t.me/ClashReport/112214"
-        },
-        {
-          "titel": "Trump: The United States will never seek permission to defend itself. And we will never apologize for using force to defend American citizens. We'll use whateve",
-          "quelle": "Telegram: @clashreport",
-          "klasse": "osint",
-          "url": "https://t.me/ClashReport/112292"
-        },
-        {
-          "titel": "Inside Britain's race to defend itself from a rising tide of cyber security attacks https://t.co/nKFJGVk2a1 via @ABCaustralia - X",
-          "quelle": "X / Twitter OSINT Live",
-          "klasse": "community",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6cnA0Snpib2RYY0RzaERSNlF3ZjBFVUVUaWEtQXVQX0dGVFZhbGRBYWVDZTlqdWRlWmRmNURGa3Z3dkl0aHplUmlIam5Hb0N4NC1hT3B3ZFFJU0V1dnBpag?oc=5"
-        },
-        {
-          "titel": "Trump warns US patience with Cuba's 'dictatorship' is not unlimited; White House posts 'America will never seek permission to defend itself'",
-          "quelle": "Economic Times India",
-          "klasse": "mainstream",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-us-patience-with-cuba-is-not-unlimited/articleshow/137155154.cms"
-        },
-        {
-          "titel": "U.S. Embassy in Havana, Cuba: Given the heightened tensions in Cuba, all American citizens in the country should shelter in place and keep a low profile. The se",
-          "quelle": "Telegram: @liveuamap",
-          "klasse": "osint",
-          "url": "https://t.me/liveuamap/12923",
-          "vertrauen": "hinweis",
-          "vertrauen_grund": "ukrainischer Ursprung"
-        },
-        {
-          "titel": "UPDATE: 🇺🇸🇨🇺 The US Embassy in Havana has issued a security alert urging all American citizens in Cuba to shelter in place and keep a low profile amid heightened tensions. The embassy advises US citiz",
-          "quelle": "X / Twitter OSINT Live",
-          "klasse": "community",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yV0dXcTdkbXFZNTFCNThHTXBKYjN3LTZsU2hzVUVBd1IxVF9Oc3RtcGdTV1gwVjktVmkwc01wbVNjc0NzRVBTMmdISC1vTkFiVnZYT2hiTFFaemMwWGFGQQ?oc=5"
-        },
-        {
-          "titel": "US urges its citizens in Cuba to shelter in place, remain out of sight - Reuters",
-          "quelle": "Reuters World (Google Search Feed)",
-          "klasse": "mainstream",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDBLRkxrdXBDZ1R1amZmX2dFb2Z5WVVSWk1wQ1pPMzZSZkV0SjFrLVlmT1VPSDJMU1RUM3N2N3psTGI1RjRUYmQ4ak83dDJBV0RHTEx1VXBxeDhNMkxoTWVaOFI1dTlZVzVmZ1NKblFsYWEtb3M1dkZObERKZ2xsUzM3YVVRUklZVnlKV295cW1JOUliMU9KU1F2dk91WmF1MUkwQ3BKN1JqVmpK?oc=5"
         }
       ],
       "begriffe": [
@@ -2231,8 +2225,8 @@
         "confrontation",
         "countrie"
       ],
-      "letzte_stuetze": "2026-12-30",
-      "modell_bestaetigt": "2026-12-30",
+      "letzte_stuetze": "2027-01-01",
+      "modell_bestaetigt": "2027-01-01",
       "status": "stärker",
       "verlauf": [
         {
@@ -2249,6 +2243,11 @@
           "datum": "2026-12-30",
           "status": "stärker",
           "grund": "KI bestätigt mit neuen Belegen (S-1230-03, S-1230-05)"
+        },
+        {
+          "datum": "2027-01-01",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-0101-10, S-0101-02)"
         }
       ],
       "mainstream": "nein",
@@ -2689,7 +2688,7 @@
         "pentagon",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-27",
+      "letzte_stuetze": "2027-01-01",
       "modell_bestaetigt": "2026-12-23",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2700,7 +2699,9 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-0101-08"
+      ]
     },
     {
       "id": "Z-261223-03",
@@ -2775,12 +2776,17 @@
       ],
       "letzte_stuetze": "2026-12-25",
       "modell_bestaetigt": "2026-12-23",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-23",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2027-01-01",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -2944,7 +2950,7 @@
         "effect",
         "Land US"
       ],
-      "letzte_stuetze": "2026-12-31",
+      "letzte_stuetze": "2027-01-01",
       "modell_bestaetigt": "2026-12-24",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2956,7 +2962,7 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-1231-04"
+        "S-0101-10"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-31",
@@ -3375,7 +3381,7 @@
         "boko",
         "chadian"
       ],
-      "letzte_stuetze": "2026-12-28",
+      "letzte_stuetze": "2027-01-01",
       "modell_bestaetigt": "2026-12-27",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -3386,7 +3392,9 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [],
+      "stuetzende_signale_heute": [
+        "S-0101-06"
+      ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
         "grund": "Mainstream berichtet breit (S-1227-05), GDELT auffällig"
@@ -3745,7 +3753,7 @@
         "gallabat",
         "Land ET"
       ],
-      "letzte_stuetze": "2026-12-28",
+      "letzte_stuetze": "2027-01-01",
       "modell_bestaetigt": "2026-12-28",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -3755,8 +3763,10 @@
           "grund": "neu aus geprüften Frühsignalen"
         }
       ],
-      "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "mainstream": "ja",
+      "stuetzende_signale_heute": [
+        "S-0101-06"
+      ]
     },
     {
       "id": "Z-261228-04",
@@ -3940,9 +3950,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1231-09"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261229-02",
@@ -4192,10 +4200,7 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": [
-        "S-1231-05",
-        "S-1231-10"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261231-02",
@@ -4277,11 +4282,8 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-1231-06",
-        "S-1231-07"
-      ]
+      "stuetzende_signale_heute": []
     }
   ],
-  "stand": "2026-12-31"
+  "stand": "2027-01-01"
 }

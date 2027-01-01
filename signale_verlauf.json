@@ -4590,6 +4590,200 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2027-01-01",
+      "signale": [
+        {
+          "id": "S-0101-01",
+          "begriffe": [
+            "weekend",
+            "public"
+          ],
+          "titel": "Ramat Gan, Herzliya open public bomb shelters for weekend despite unchanged IDF directives",
+          "score": 9,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 0,
+          "quellen": [
+            "Jerusalem Post",
+            "The Japan Times (Japan)"
+          ]
+        },
+        {
+          "id": "S-0101-02",
+          "begriffe": [
+            "yield",
+            "treasury",
+            "soar",
+            "turbulent"
+          ],
+          "titel": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 0,
+          "quellen": [
+            "Associated Press (Google Search Feed)",
+            "Financial Times",
+            "The Washington Times"
+          ]
+        },
+        {
+          "id": "S-0101-03",
+          "begriffe": [
+            "tariff",
+            "canadian",
+            "auto",
+            "cars"
+          ],
+          "titel": "Trump announces 35% tariff on Canadian cars and auto parts",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 6,
+          "n_nische": 0,
+          "quellen": [
+            "Economic Times India",
+            "Financial Times",
+            "MSNBC / NBC News",
+            "New York Times World",
+            "The Globe and Mail (Kanada)",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-0101-04",
+          "begriffe": [
+            "recall",
+            "remark",
+            "ambassador"
+          ],
+          "titel": "Nigeria recalls UN ambassador over Cuba remarks",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0101-05",
+          "begriffe": [
+            "copper",
+            "tariff",
+            "import",
+            "refined"
+          ],
+          "titel": "Trump announces 15 percent tariff on copper imports to US",
+          "score": 8,
+          "mainstream": "ja",
+          "n_main": 4,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "Reuters World (Google Search Feed)",
+            "South China Morning Post",
+            "The Hindu National",
+            "The Japan Times (Japan)"
+          ]
+        },
+        {
+          "id": "S-0101-06",
+          "begriffe": [
+            "killed",
+            "jazeera",
+            "sudan",
+            "cameraman"
+          ],
+          "titel": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+          "score": 7,
+          "mainstream": "ja",
+          "n_main": 4,
+          "n_nische": 3,
+          "quellen": [
+            "Al Jazeera",
+            "BBC World News",
+            "New York Times World",
+            "Reuters World (Google Search Feed)",
+            "Telegram: @clashreport",
+            "The Globe and Mail (Kanada)",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0101-07",
+          "begriffe": [
+            "plunge",
+            "tour"
+          ],
+          "titel": "Dozens killed after tour bus plunges down slope in Turkiye",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Al Jazeera",
+            "South China Morning Post"
+          ]
+        },
+        {
+          "id": "S-0101-08",
+          "begriffe": [
+            "crypto",
+            "nearly",
+            "iranian"
+          ],
+          "titel": "Pentagon Distributes Nearly $500M In Seized Iranian Crypto To US Troops & Families",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "Jerusalem Post",
+            "ZeroHedge"
+          ]
+        },
+        {
+          "id": "S-0101-09",
+          "begriffe": [
+            "conductor",
+            "philharmonic",
+            "vienna",
+            "concert"
+          ],
+          "titel": "Ukrainian and Baltic broadcasters drop Vienna Philharmonic’s New Year’s concert over Russian conductor",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 1,
+          "quellen": [
+            "LRT English (Litauen)",
+            "Meduza English (Russland Exil)"
+          ]
+        },
+        {
+          "id": "S-0101-10",
+          "begriffe": [
+            "developing",
+            "found",
+            "intelligence",
+            "missile"
+          ],
+          "titel": "U.S. intelligence does not support Trump’s claim that Cuba is developing missiles capable of striking the United States. Independent experts found no evidence o",
+          "score": 7,
+          "mainstream": "teilweise",
+          "n_main": 2,
+          "n_nische": 1,
+          "quellen": [
+            "Reuters World (Google Search Feed)",
+            "Telegram: @clashreport",
+            "The Japan Times (Japan)"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
@@ -4683,17 +4877,30 @@
         "Telegram: @liveuamap"
       ],
       "mainstream_heute": 6
+    },
+    {
+      "id": "S-1223-02",
+      "titel": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy",
+      "erstmals": "2026-12-23",
+      "eingeholt_am": "2027-01-01",
+      "vorlauf_tage": 9,
+      "quellen": [
+        "IRNA / Anadolu Agency",
+        "TASS World",
+        "X / Twitter OSINT Live"
+      ],
+      "mainstream_heute": 4
     }
   ],
   "quellenbilanz": {
-    "TASS World": 5,
+    "TASS World": 6,
+    "X / Twitter OSINT Live": 3,
     "Al Jazeera": 2,
+    "IRNA / Anadolu Agency": 2,
     "Telegram: @clashreport": 2,
-    "X / Twitter OSINT Live": 2,
     "CGTN World": 1,
     "EU-Kommission Press": 1,
     "Europäischer Rat": 1,
-    "IRNA / Anadolu Agency": 1,
     "SouthFront (Militär OSINT)": 1,
     "Telegram: @intelSlava": 1,
     "Telegram: @liveuamap": 1,

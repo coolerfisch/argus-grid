@@ -1,57 +1,41 @@
 {
-  "ampel_status": "GELB",
-  "ampel_reason_simple": "Regelbasiert: Lage-Index 16/100, 1 Signal(e) 'hoch', 0 'erhöht'.",
-  "daily_executive_summary": "Lage 31.12.2026 (regelbasiert, ohne KI): Lage-Index 16/100, Ampel GELB.\nBrennpunkte nach GDELT: USA (577, Faktor 1,44), Sudan (45, Faktor 2,48), Indien (94, Faktor 1,21), Kuba (125, Faktor 1,84), Vereinigtes Königreich (65, Faktor 1,23).\nSignale: Sudan: 45 Konfliktereignisse in 24 h, 2,48-fach über dem 7-Tage-Mittel (18,1), z 3,94.\n\nRegelbasierter Überblick (ohne KI) vom 31.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Trump imposes 15% tariff on refined copper imports from January 1 - Reuters – 2 Quellen.\n2. Second 48-hour ceasefire between Ukraine and Russia takes effect – 2 Quellen.\n3. My late brother left 70% of his estate to his favorite charities. How can I undo this? – 2 Quellen.\n4. CISA Adds Eight Known Exploited Vulnerabilities to Catalog – 1 Quellen.\n5. Yemen Houthis Seek to Build Advanced Ballistic Missiles With China - Linked Parts : Research Group – 1 Quellen.",
-  "daily_executive_summary_simple": "Lage 31.12.2026 (regelbasiert, ohne KI): Lage-Index 16/100, Ampel GELB.\nBrennpunkte nach GDELT: USA (577, Faktor 1,44), Sudan (45, Faktor 2,48), Indien (94, Faktor 1,21), Kuba (125, Faktor 1,84), Vereinigtes Königreich (65, Faktor 1,23).\nSignale: Sudan: 45 Konfliktereignisse in 24 h, 2,48-fach über dem 7-Tage-Mittel (18,1), z 3,94.\n\nRegelbasierter Überblick (ohne KI) vom 31.12.2026. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Trump imposes 15% tariff on refined copper imports from January 1 - Reuters – 2 Quellen.\n2. Second 48-hour ceasefire between Ukraine and Russia takes effect – 2 Quellen.\n3. My late brother left 70% of his estate to his favorite charities. How can I undo this? – 2 Quellen.\n4. CISA Adds Eight Known Exploited Vulnerabilities to Catalog – 1 Quellen.\n5. Yemen Houthis Seek to Build Advanced Ballistic Missiles With China - Linked Parts : Research Group – 1 Quellen.",
+  "ampel_status": "ROT",
+  "ampel_reason_simple": "Regelbasiert: Lage-Index 27/100, 2 Signal(e) 'hoch', 3 'erhöht'.",
+  "daily_executive_summary": "Lage 01.01.2027 (regelbasiert, ohne KI): Lage-Index 27/100, Ampel ROT.\nBrennpunkte nach GDELT: Iran (104, Faktor 2,30), USA (407, Faktor 1,00), Kanada (36, Faktor 2,38), Sudan (42, Faktor 1,79), Mosambik (36, Faktor 2,47).\nSignale: Iran: 104 Konfliktereignisse in 24 h, 2,30-fach über dem 7-Tage-Mittel (45,1), z 3,49; Kanada: 36 Konfliktereignisse in 24 h, 2,38-fach über dem 7-Tage-Mittel (15,1), z 2,15; Israel: Ton -7,32 gegenüber -5,79 im 7-Tage-Mittel; Sudan: 42 Konfliktereignisse in 24 h, 1,79-fach über dem 7-Tage-Mittel (23,4), z 1,80.\n\nRegelbasierter Überblick (ohne KI) vom 01.01.2027. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Trump to hit Canadian cars with 35% tariff in escalation of trade war – 2 Quellen.\n2. Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? – 2 Quellen.\n3. Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT – 2 Quellen.\n4. Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks – 2 Quellen.\n5. California top court rejects Newsom bid to commute hundreds of death sentences – 2 Quellen.",
+  "daily_executive_summary_simple": "Lage 01.01.2027 (regelbasiert, ohne KI): Lage-Index 27/100, Ampel ROT.\nBrennpunkte nach GDELT: Iran (104, Faktor 2,30), USA (407, Faktor 1,00), Kanada (36, Faktor 2,38), Sudan (42, Faktor 1,79), Mosambik (36, Faktor 2,47).\nSignale: Iran: 104 Konfliktereignisse in 24 h, 2,30-fach über dem 7-Tage-Mittel (45,1), z 3,49; Kanada: 36 Konfliktereignisse in 24 h, 2,38-fach über dem 7-Tage-Mittel (15,1), z 2,15; Israel: Ton -7,32 gegenüber -5,79 im 7-Tage-Mittel; Sudan: 42 Konfliktereignisse in 24 h, 1,79-fach über dem 7-Tage-Mittel (23,4), z 1,80.\n\nRegelbasierter Überblick (ohne KI) vom 01.01.2027. Auswahl: die fünf Meldungen mit der höchsten Häufung über unabhängige Quellen.\n1. Trump to hit Canadian cars with 35% tariff in escalation of trade war – 2 Quellen.\n2. Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? – 2 Quellen.\n3. Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT – 2 Quellen.\n4. Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks – 2 Quellen.\n5. California top court rejects Newsom bid to commute hundreds of death sentences – 2 Quellen.",
   "key_takeaways": [
-    "Trump imposes 15% tariff on refined copper imports from January 1 - Reuters (2 Quellen: Financial Times, Reuters World (Google Search Feed))",
-    "Second 48-hour ceasefire between Ukraine and Russia takes effect (2 Quellen: BBC World News, Meduza English (Russland Exil))",
-    "My late brother left 70% of his estate to his favorite charities. How can I undo this? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "CISA Adds Eight Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)",
-    "Yemen Houthis Seek to Build Advanced Ballistic Missiles With China - Linked Parts : Research Group (1 Quellen: GDELT (theepochtimes.com))"
+    "Trump to hit Canadian cars with 35% tariff in escalation of trade war (2 Quellen: Financial Times, BBC World News)",
+    "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT (2 Quellen: IOM News, ReliefWeb UN OCHA)",
+    "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks (2 Quellen: The Japan Times (Japan), Financial Times)",
+    "California top court rejects Newsom bid to commute hundreds of death sentences (2 Quellen: Fox News Latest, South China Morning Post)"
   ],
   "simple_key_takeaways": [
-    "Trump imposes 15% tariff on refined copper imports from January 1 - Reuters (2 Quellen: Financial Times, Reuters World (Google Search Feed))",
-    "Second 48-hour ceasefire between Ukraine and Russia takes effect (2 Quellen: BBC World News, Meduza English (Russland Exil))",
-    "My late brother left 70% of his estate to his favorite charities. How can I undo this? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
-    "CISA Adds Eight Known Exploited Vulnerabilities to Catalog (1 Quellen: CISA Cyber Alerts)",
-    "Yemen Houthis Seek to Build Advanced Ballistic Missiles With China - Linked Parts : Research Group (1 Quellen: GDELT (theepochtimes.com))"
+    "Trump to hit Canadian cars with 35% tariff in escalation of trade war (2 Quellen: Financial Times, BBC World News)",
+    "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? (2 Quellen: Wall Street Journal (MarketWatch Alt), MOVE Index / Bonds (MarketWatch))",
+    "Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT (2 Quellen: IOM News, ReliefWeb UN OCHA)",
+    "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks (2 Quellen: The Japan Times (Japan), Financial Times)",
+    "California top court rejects Newsom bid to commute hundreds of death sentences (2 Quellen: Fox News Latest, South China Morning Post)"
   ],
   "top5": [
     {
-      "title": "Trump imposes 15% tariff on refined copper imports from January 1 - Reuters",
+      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
       "source_count": 2,
       "article_count": 2,
       "sources": [
         "Financial Times",
-        "Reuters World (Google Search Feed)"
+        "BBC World News"
       ],
       "categories": [
         "UK/Finanzen",
-        "Agentur"
+        "UK/Medien"
       ],
-      "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+      "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
       "methode": "regelbasiert, ohne KI",
       "rank": 1
     },
     {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World News",
-        "Meduza English (Russland Exil)"
-      ],
-      "categories": [
-        "UK/Medien",
-        "RU/Exil-Investigativ"
-      ],
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "methode": "regelbasiert, ohne KI",
-      "rank": 2
-    },
-    {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -62,204 +46,184 @@
         "US/Finanzen",
         "Bond Stress"
       ],
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "methode": "regelbasiert, ohne KI",
+      "rank": 2
+    },
+    {
+      "title": "Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "IOM News",
+        "ReliefWeb UN OCHA"
+      ],
+      "categories": [
+        "IOM",
+        "Humanitär"
+      ],
+      "link": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
       "methode": "regelbasiert, ohne KI",
       "rank": 3
     },
     {
-      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-      "source_count": 1,
+      "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+      "source_count": 2,
       "article_count": 2,
       "sources": [
-        "CISA Cyber Alerts"
+        "The Japan Times (Japan)",
+        "Financial Times"
       ],
       "categories": [
-        "Cyber / Infrastruktur"
+        "JP/Presse",
+        "UK/Finanzen"
       ],
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "link": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
       "methode": "regelbasiert, ohne KI",
       "rank": 4
     },
     {
-      "title": "Yemen Houthis Seek to Build Advanced Ballistic Missiles With China - Linked Parts : Research Group",
-      "source_count": 1,
-      "article_count": 1,
+      "title": "California top court rejects Newsom bid to commute hundreds of death sentences",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "GDELT (theepochtimes.com)"
+        "Fox News Latest",
+        "South China Morning Post"
       ],
       "categories": [
-        "GDELT/OSINT"
+        "US/Politik",
+        "BRICS / HK"
       ],
-      "link": "https://www.theepochtimes.com/world/yemens-houthis-seek-to-build-advanced-ballistic-missiles-with-china-linked-parts-report-6104285",
+      "link": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
       "methode": "regelbasiert, ohne KI",
       "rank": 5
     }
   ],
   "synthesis_method": "regelbasiert, ohne KI (lage.py + Top 5 der Schlagzeilen)",
-  "market_regime": "normal (regelbasiert: VIX 16,8)",
-  "top_risk": "Sudan: 45 Konfliktereignisse in 24 h, 2,48-fach über dem 7-Tage-Mittel (18,1), z 3,94",
+  "market_regime": "normal (regelbasiert: VIX 17,7)",
+  "top_risk": "Iran: 104 Konfliktereignisse in 24 h, 2,30-fach über dem 7-Tage-Mittel (45,1), z 3,49",
   "game_theory_analysis": "Keine Spieltheorie-Debatte: Der Überblick ist regelbasiert, ohne KI.",
   "predictive_horizon": {
     "base_case_probability_pct": null,
     "base_case_summary": "keine Prognose (regelbasiert, ohne KI).",
     "leading_indicators_to_watch": [
-      "Sudan: 45 Konfliktereignisse in 24 h, 2,48-fach über dem 7-Tage-Mittel (18,1), z 3,94"
+      "Iran: 104 Konfliktereignisse in 24 h, 2,30-fach über dem 7-Tage-Mittel (45,1), z 3,49",
+      "Israel: Ton -7,32 gegenüber -5,79 im 7-Tage-Mittel",
+      "Sudan: 42 Konfliktereignisse in 24 h, 1,79-fach über dem 7-Tage-Mittel (23,4), z 1,80",
+      "Sudan: Ton -7,42 gegenüber -5,65 im 7-Tage-Mittel",
+      "Kanada: 36 Konfliktereignisse in 24 h, 2,38-fach über dem 7-Tage-Mittel (15,1), z 2,15"
     ],
     "horizon_list": []
   },
   "conflict_hotspots": [
     {
+      "name": "Iran",
+      "region": "Iran",
+      "lat": 33.058,
+      "lon": 51.927,
+      "lng": 51.927,
+      "type": "conflict",
+      "intensity": "ROT",
+      "description": "104 Konfliktereignisse in 24 h (7-Tage-Mittel 45,1, Faktor 2,30, z 3,49)",
+      "impact": "GDELT, regelbasiert; Ton -4,85 gegenüber -4,99"
+    },
+    {
       "name": "USA",
       "region": "USA",
-      "lat": 38.895,
-      "lon": -84.56,
-      "lng": -84.56,
+      "lat": 39.114,
+      "lon": -90.075,
+      "lng": -90.075,
       "type": "conflict",
       "intensity": "GRAU",
-      "description": "577 Konfliktereignisse in 24 h (7-Tage-Mittel 399,4, Faktor 1,44, z 0,99)",
-      "impact": "GDELT, regelbasiert; Ton -4,89 gegenüber -5,20"
+      "description": "407 Konfliktereignisse in 24 h (7-Tage-Mittel 405,6, Faktor 1,00, z 0,01)",
+      "impact": "GDELT, regelbasiert; Ton -4,69 gegenüber -5,00"
+    },
+    {
+      "name": "Kanada",
+      "region": "Kanada",
+      "lat": 51.083,
+      "lon": -96.0,
+      "lng": -96.0,
+      "type": "conflict",
+      "intensity": "ROT",
+      "description": "36 Konfliktereignisse in 24 h (7-Tage-Mittel 15,1, Faktor 2,38, z 2,15)",
+      "impact": "GDELT, regelbasiert; Ton -3,08 gegenüber -3,04"
     },
     {
       "name": "Sudan",
       "region": "Sudan",
-      "lat": 14.033,
-      "lon": 35.4,
-      "lng": 35.4,
+      "lat": 14.25,
+      "lon": 35.325,
+      "lng": 35.325,
       "type": "conflict",
-      "intensity": "ROT",
-      "description": "45 Konfliktereignisse in 24 h (7-Tage-Mittel 18,1, Faktor 2,48, z 3,94)",
-      "impact": "GDELT, regelbasiert; Ton -5,85 gegenüber -5,67"
+      "intensity": "GELB",
+      "description": "42 Konfliktereignisse in 24 h (7-Tage-Mittel 23,4, Faktor 1,79, z 1,80)",
+      "impact": "GDELT, regelbasiert; Ton -7,42 gegenüber -5,65"
     },
     {
-      "name": "Indien",
-      "region": "Indien",
-      "lat": 20.0,
-      "lon": 77.2,
-      "lng": 77.2,
+      "name": "Mosambik",
+      "region": "Mosambik",
+      "lat": -14.199,
+      "lon": 37.915,
+      "lng": 37.915,
       "type": "conflict",
       "intensity": "GRAU",
-      "description": "94 Konfliktereignisse in 24 h (7-Tage-Mittel 77,7, Faktor 1,21, z 0,85)",
-      "impact": "GDELT, regelbasiert; Ton -4,82 gegenüber -5,91"
+      "description": "36 Konfliktereignisse in 24 h (7-Tage-Mittel 14,6, Faktor 2,47, z 1,21)",
+      "impact": "GDELT, regelbasiert; Ton -8,90 gegenüber -8,15"
     },
     {
-      "name": "Kuba",
-      "region": "Kuba",
-      "lat": 23.132,
-      "lon": -82.364,
-      "lng": -82.364,
+      "name": "Pakistan",
+      "region": "Pakistan",
+      "lat": 30.0,
+      "lon": 69.682,
+      "lng": 69.682,
       "type": "conflict",
       "intensity": "GRAU",
-      "description": "125 Konfliktereignisse in 24 h (7-Tage-Mittel 68,0, Faktor 1,84, z 0,56)",
-      "impact": "GDELT, regelbasiert; Ton -4,74 gegenüber -4,85"
-    },
-    {
-      "name": "Vereinigtes Königreich",
-      "region": "Vereinigtes Königreich",
-      "lat": 53.4,
-      "lon": -3.083,
-      "lng": -3.083,
-      "type": "conflict",
-      "intensity": "GRAU",
-      "description": "65 Konfliktereignisse in 24 h (7-Tage-Mittel 52,7, Faktor 1,23, z 1,16)",
-      "impact": "GDELT, regelbasiert; Ton -3,75 gegenüber -3,75"
-    },
-    {
-      "name": "Nigeria",
-      "region": "Nigeria",
-      "lat": 8.017,
-      "lon": 6.999,
-      "lng": 6.999,
-      "type": "conflict",
-      "intensity": "GRAU",
-      "description": "49 Konfliktereignisse in 24 h (7-Tage-Mittel 36,0, Faktor 1,36, z 1,07)",
-      "impact": "GDELT, regelbasiert; Ton -5,60 gegenüber -6,37"
+      "description": "50 Konfliktereignisse in 24 h (7-Tage-Mittel 39,4, Faktor 1,27, z 0,54)",
+      "impact": "GDELT, regelbasiert; Ton -7,54 gegenüber -7,72"
     },
     {
       "name": "Äthiopien",
       "region": "Äthiopien",
-      "lat": 12.967,
-      "lon": 38.583,
-      "lng": 38.583,
+      "lat": 11.167,
+      "lon": 38.0,
+      "lng": 38.0,
       "type": "conflict",
       "intensity": "GRAU",
-      "description": "20 Konfliktereignisse in 24 h (7-Tage-Mittel 9,9, Faktor 2,03, z 1,90)",
-      "impact": "GDELT, regelbasiert; Ton -6,35 gegenüber -6,69"
+      "description": "20 Konfliktereignisse in 24 h (7-Tage-Mittel 12,0, Faktor 1,67, z 1,35)",
+      "impact": "GDELT, regelbasiert; Ton -7,43 gegenüber -6,54"
     },
     {
-      "name": "Israel",
-      "region": "Israel",
-      "lat": 31.5,
-      "lon": 34.75,
-      "lng": 34.75,
+      "name": "Afghanistan",
+      "region": "Afghanistan",
+      "lat": 33.0,
+      "lon": 66.0,
+      "lng": 66.0,
       "type": "conflict",
       "intensity": "GRAU",
-      "description": "80 Konfliktereignisse in 24 h (7-Tage-Mittel 111,7, Faktor 0,72, z -0,53)",
-      "impact": "GDELT, regelbasiert; Ton -5,36 gegenüber -5,75"
-    },
-    {
-      "name": "Flug NATO06",
-      "region": "Schwarzes Meer / Osteuropa",
-      "lat": 50.904,
-      "lon": 22.414,
-      "lng": 22.414,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: NATO06 | Typ: E3TF | Höhe: 31075 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug LAFAN12",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 24.566,
-      "lon": 54.266,
-      "lng": 54.266,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: LAFAN12 | Typ: PC24 | Höhe: 27000 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug FHD50",
-      "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 24.434,
-      "lon": 54.429,
-      "lng": 54.429,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: FHD50 | Typ: – | Höhe: 875 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
+      "description": "21 Konfliktereignisse in 24 h (7-Tage-Mittel 11,7, Faktor 1,79, z 1,04)",
+      "impact": "GDELT, regelbasiert; Ton -6,74 gegenüber -7,35"
     },
     {
       "name": "Flug STAR02",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 24.443,
-      "lon": 56.236,
-      "lng": 56.236,
+      "lat": 24.936,
+      "lon": 54.985,
+      "lng": 54.985,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: STAR02 | Typ: A332 | Höhe: 23000 ft",
+      "description": "Callsign: STAR02 | Typ: – | Höhe: 21000 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     },
     {
-      "name": "Flug UAF312",
+      "name": "Militärflug B762",
       "region": "Naher Osten / Rotes Meer / Golf",
-      "lat": 25.227,
-      "lon": 56.795,
-      "lng": 56.795,
+      "lat": 25.174,
+      "lon": 55.825,
+      "lng": 55.825,
       "type": "flight",
       "intensity": "INFO",
-      "description": "Callsign: UAF312 | Typ: C130 | Höhe: 19200 ft",
-      "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
-    },
-    {
-      "name": "Flug RMF176",
-      "region": "Taiwan-Straße / Südchinesisches Meer",
-      "lat": 5.861,
-      "lon": 116.019,
-      "lng": 116.019,
-      "type": "flight",
-      "intensity": "INFO",
-      "description": "Callsign: RMF176 | Typ: A400 | Höhe: 1225 ft",
+      "description": "Callsign: unbekannt | Typ: B762 | Höhe: 27500 ft",
       "impact": "adsb.lol, militärisch markiert; Flugbewegung, kein Lagebefund"
     }
   ],
@@ -276,7 +240,7 @@
   },
   "lage": {
     "methode": "regelbasiert, ohne KI (lage.py)",
-    "stand_utc": "2026-12-31T04:48:38.384879+00:00",
+    "stand_utc": "2027-01-01T04:40:30.023902+00:00",
     "regeln": {
       "konflikt_hoch": "Land mit ≥ 30 Konfliktereignissen (CAMEO 18–20) in den letzten 24 h, mindestens 2,0-fach über dem 7-Tage-Mittel und z ≥ 2,0",
       "konflikt_erhoeht": "Land mit ≥ 30 Konfliktereignissen, mindestens 1,5-fach über dem 7-Tage-Mittel und z ≥ 1,5",
@@ -291,7 +255,7 @@
     "gdelt": {
       "status": "OK",
       "stichprobe": "24 von 96 Viertelstunden-Exporten je Tag (jeweils zur vollen Stunde), Werte auf diese Stichprobe bezogen",
-      "zeitraum_ende_utc": "2026-12-31T04:00:00+00:00",
+      "zeitraum_ende_utc": "2027-01-01T04:00:00+00:00",
       "dateien_je_tag": [
         24,
         24,
@@ -302,617 +266,557 @@
         24,
         24
       ],
-      "ereignisse_24h_gesamt": 26028,
-      "konfliktanteil_24h_pct": 6.79,
-      "konfliktanteil_7t_pct": 7.92,
-      "konfliktanteil_z": -1.11,
+      "ereignisse_24h_gesamt": 19522,
+      "konfliktanteil_24h_pct": 6.99,
+      "konfliktanteil_7t_pct": 7.89,
+      "konfliktanteil_z": -0.87,
       "laender": [
         {
           "code": "US",
           "land": "USA",
-          "ereignisse_24h": 577,
-          "mittel_7t": 399.4,
-          "faktor": 1.44,
-          "z": 0.99,
+          "ereignisse_24h": 407,
+          "mittel_7t": 405.6,
+          "faktor": 1.0,
+          "z": 0.01,
           "massengewalt_24h": 0,
-          "ton_24h": -4.89,
-          "ton_7t": -5.2,
-          "goldstein_24h": -9.84,
-          "lat": 38.895,
-          "lon": -84.56
-        },
-        {
-          "code": "CU",
-          "land": "Kuba",
-          "ereignisse_24h": 125,
-          "mittel_7t": 68.0,
-          "faktor": 1.84,
-          "z": 0.56,
-          "massengewalt_24h": 0,
-          "ton_24h": -4.74,
-          "ton_7t": -4.85,
-          "goldstein_24h": -9.8,
-          "lat": 23.132,
-          "lon": -82.364
-        },
-        {
-          "code": "IN",
-          "land": "Indien",
-          "ereignisse_24h": 94,
-          "mittel_7t": 77.7,
-          "faktor": 1.21,
-          "z": 0.85,
-          "massengewalt_24h": 0,
-          "ton_24h": -4.82,
-          "ton_7t": -5.91,
-          "goldstein_24h": -9.72,
-          "lat": 20.0,
-          "lon": 77.2
-        },
-        {
-          "code": "IS",
-          "land": "Israel",
-          "ereignisse_24h": 80,
-          "mittel_7t": 111.7,
-          "faktor": 0.72,
-          "z": -0.53,
-          "massengewalt_24h": 2,
-          "ton_24h": -5.36,
-          "ton_7t": -5.75,
-          "goldstein_24h": -9.89,
-          "lat": 31.5,
-          "lon": 34.75
-        },
-        {
-          "code": "UK",
-          "land": "Vereinigtes Königreich",
-          "ereignisse_24h": 65,
-          "mittel_7t": 52.7,
-          "faktor": 1.23,
-          "z": 1.16,
-          "massengewalt_24h": 0,
-          "ton_24h": -3.75,
-          "ton_7t": -3.75,
-          "goldstein_24h": -9.82,
-          "lat": 53.4,
-          "lon": -3.083
-        },
-        {
-          "code": "UP",
-          "land": "Ukraine",
-          "ereignisse_24h": 61,
-          "mittel_7t": 71.1,
-          "faktor": 0.86,
-          "z": -0.55,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.49,
-          "ton_7t": -5.89,
-          "goldstein_24h": -9.77,
-          "lat": 50.433,
-          "lon": 30.517
-        },
-        {
-          "code": "RS",
-          "land": "Russland",
-          "ereignisse_24h": 53,
-          "mittel_7t": 88.9,
-          "faktor": 0.6,
-          "z": -1.8,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.15,
-          "ton_7t": -5.55,
-          "goldstein_24h": -9.86,
-          "lat": 55.752,
-          "lon": 37.616
-        },
-        {
-          "code": "NI",
-          "land": "Nigeria",
-          "ereignisse_24h": 49,
-          "mittel_7t": 36.0,
-          "faktor": 1.36,
-          "z": 1.07,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.6,
-          "ton_7t": -6.37,
-          "goldstein_24h": -9.68,
-          "lat": 8.017,
-          "lon": 6.999
+          "ton_24h": -4.69,
+          "ton_7t": -5.0,
+          "goldstein_24h": -9.76,
+          "lat": 39.114,
+          "lon": -90.075
         },
         {
           "code": "IR",
           "land": "Iran",
-          "ereignisse_24h": 47,
-          "mittel_7t": 46.3,
-          "faktor": 1.02,
-          "z": 0.04,
+          "ereignisse_24h": 104,
+          "mittel_7t": 45.1,
+          "faktor": 2.3,
+          "z": 3.49,
           "massengewalt_24h": 0,
-          "ton_24h": -4.97,
-          "ton_7t": -5.16,
-          "goldstein_24h": -9.87,
-          "lat": 32.0,
-          "lon": 52.23
+          "ton_24h": -4.85,
+          "ton_7t": -4.99,
+          "goldstein_24h": -9.88,
+          "lat": 33.058,
+          "lon": 51.927
         },
         {
-          "code": "SU",
-          "land": "Sudan",
-          "ereignisse_24h": 45,
-          "mittel_7t": 18.1,
-          "faktor": 2.48,
-          "z": 3.94,
-          "massengewalt_24h": 0,
-          "ton_24h": -5.85,
-          "ton_7t": -5.67,
-          "goldstein_24h": -9.86,
-          "lat": 14.033,
-          "lon": 35.4
+          "code": "IS",
+          "land": "Israel",
+          "ereignisse_24h": 87,
+          "mittel_7t": 112.1,
+          "faktor": 0.78,
+          "z": -0.42,
+          "massengewalt_24h": 1,
+          "ton_24h": -7.32,
+          "ton_7t": -5.79,
+          "goldstein_24h": -9.82,
+          "lat": 31.5,
+          "lon": 34.75
         },
         {
-          "code": "BG",
-          "land": "Bangladesch",
-          "ereignisse_24h": 40,
-          "mittel_7t": 39.4,
-          "faktor": 1.01,
-          "z": 0.02,
+          "code": "CU",
+          "land": "Kuba",
+          "ereignisse_24h": 59,
+          "mittel_7t": 84.6,
+          "faktor": 0.7,
+          "z": -0.25,
           "massengewalt_24h": 0,
-          "ton_24h": -6.58,
-          "ton_7t": -6.72,
-          "goldstein_24h": -9.89,
-          "lat": 23.723,
-          "lon": 90.229
+          "ton_24h": -3.9,
+          "ton_7t": -4.86,
+          "goldstein_24h": -9.91,
+          "lat": 23.132,
+          "lon": -82.364
         },
         {
           "code": "PK",
           "land": "Pakistan",
-          "ereignisse_24h": 31,
-          "mittel_7t": 49.1,
-          "faktor": 0.63,
-          "z": -0.65,
+          "ereignisse_24h": 50,
+          "mittel_7t": 39.4,
+          "faktor": 1.27,
+          "z": 0.54,
           "massengewalt_24h": 0,
-          "ton_24h": -4.99,
-          "ton_7t": -7.67,
-          "goldstein_24h": -9.76,
-          "lat": 31.417,
-          "lon": 72.046
+          "ton_24h": -7.54,
+          "ton_7t": -7.72,
+          "goldstein_24h": -9.81,
+          "lat": 30.0,
+          "lon": 69.682
+        },
+        {
+          "code": "IN",
+          "land": "Indien",
+          "ereignisse_24h": 47,
+          "mittel_7t": 79.0,
+          "faktor": 0.59,
+          "z": -1.61,
+          "massengewalt_24h": 1,
+          "ton_24h": -5.09,
+          "ton_7t": -5.68,
+          "goldstein_24h": -9.77,
+          "lat": 26.8,
+          "lon": 77.217
+        },
+        {
+          "code": "UP",
+          "land": "Ukraine",
+          "ereignisse_24h": 47,
+          "mittel_7t": 68.3,
+          "faktor": 0.69,
+          "z": -1.17,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.82,
+          "ton_7t": -5.88,
+          "goldstein_24h": -9.82,
+          "lat": 50.433,
+          "lon": 31.145
+        },
+        {
+          "code": "SU",
+          "land": "Sudan",
+          "ereignisse_24h": 42,
+          "mittel_7t": 23.4,
+          "faktor": 1.79,
+          "z": 1.8,
+          "massengewalt_24h": 0,
+          "ton_24h": -7.42,
+          "ton_7t": -5.65,
+          "goldstein_24h": -9.92,
+          "lat": 14.25,
+          "lon": 35.325
+        },
+        {
+          "code": "RS",
+          "land": "Russland",
+          "ereignisse_24h": 37,
+          "mittel_7t": 82.0,
+          "faktor": 0.45,
+          "z": -1.98,
+          "massengewalt_24h": 0,
+          "ton_24h": -4.71,
+          "ton_7t": -5.44,
+          "goldstein_24h": -9.97,
+          "lat": 55.752,
+          "lon": 37.616
         },
         {
           "code": "CA",
           "land": "Kanada",
-          "ereignisse_24h": 23,
-          "mittel_7t": 16.9,
-          "faktor": 1.36,
-          "z": 0.52,
+          "ereignisse_24h": 36,
+          "mittel_7t": 15.1,
+          "faktor": 2.38,
+          "z": 2.15,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.08,
+          "ton_7t": -3.04,
+          "goldstein_24h": -9.89,
+          "lat": 51.083,
+          "lon": -96.0
+        },
+        {
+          "code": "MZ",
+          "land": "Mosambik",
+          "ereignisse_24h": 36,
+          "mittel_7t": 14.6,
+          "faktor": 2.47,
+          "z": 1.21,
+          "massengewalt_24h": 0,
+          "ton_24h": -8.9,
+          "ton_7t": -8.15,
+          "goldstein_24h": -9.69,
+          "lat": -14.199,
+          "lon": 37.915
+        },
+        {
+          "code": "UK",
+          "land": "Vereinigtes Königreich",
+          "ereignisse_24h": 27,
+          "mittel_7t": 55.7,
+          "faktor": 0.48,
+          "z": -2.69,
           "massengewalt_24h": 1,
-          "ton_24h": -3.29,
-          "ton_7t": -3.69,
+          "ton_24h": -5.26,
+          "ton_7t": -3.72,
           "goldstein_24h": -9.78,
-          "lat": 45.417,
-          "lon": -77.25
+          "lat": 54.0,
+          "lon": -2.617
         },
         {
-          "code": "SA",
-          "land": "Saudi-Arabien",
+          "code": "SF",
+          "land": "Südafrika",
           "ereignisse_24h": 22,
-          "mittel_7t": 16.6,
-          "faktor": 1.33,
-          "z": 0.7,
+          "mittel_7t": 12.9,
+          "faktor": 1.71,
+          "z": 0.83,
           "massengewalt_24h": 0,
-          "ton_24h": -6.15,
-          "ton_7t": -5.82,
-          "goldstein_24h": -9.98,
-          "lat": 24.641,
-          "lon": 46.773
+          "ton_24h": -5.25,
+          "ton_7t": -5.8,
+          "goldstein_24h": -9.84,
+          "lat": -30.0,
+          "lon": 26.0
         },
         {
-          "code": "YM",
-          "land": "Jemen",
+          "code": "AF",
+          "land": "Afghanistan",
           "ereignisse_24h": 21,
-          "mittel_7t": 16.9,
-          "faktor": 1.25,
-          "z": 0.36,
+          "mittel_7t": 11.7,
+          "faktor": 1.79,
+          "z": 1.04,
           "massengewalt_24h": 0,
-          "ton_24h": -5.11,
-          "ton_7t": -6.04,
-          "goldstein_24h": -10.0,
-          "lat": 15.355,
-          "lon": 44.207
-        },
-        {
-          "code": "CH",
-          "land": "China",
-          "ereignisse_24h": 20,
-          "mittel_7t": 19.7,
-          "faktor": 1.01,
-          "z": 0.03,
-          "massengewalt_24h": 0,
-          "ton_24h": -2.91,
-          "ton_7t": -4.04,
-          "goldstein_24h": -9.85,
-          "lat": 39.929,
-          "lon": 116.388
+          "ton_24h": -6.74,
+          "ton_7t": -7.35,
+          "goldstein_24h": -9.86,
+          "lat": 33.0,
+          "lon": 66.0
         },
         {
           "code": "ET",
           "land": "Äthiopien",
           "ereignisse_24h": 20,
-          "mittel_7t": 9.9,
-          "faktor": 2.03,
-          "z": 1.9,
+          "mittel_7t": 12.0,
+          "faktor": 1.67,
+          "z": 1.35,
           "massengewalt_24h": 0,
-          "ton_24h": -6.35,
-          "ton_7t": -6.69,
-          "goldstein_24h": -9.9,
-          "lat": 12.967,
-          "lon": 38.583
+          "ton_24h": -7.43,
+          "ton_7t": -6.54,
+          "goldstein_24h": -9.93,
+          "lat": 11.167,
+          "lon": 38.0
         },
         {
-          "code": "LE",
-          "land": "Libanon",
-          "ereignisse_24h": 20,
-          "mittel_7t": 23.6,
-          "faktor": 0.85,
-          "z": -0.19,
+          "code": "CH",
+          "land": "China",
+          "ereignisse_24h": 18,
+          "mittel_7t": 19.0,
+          "faktor": 0.95,
+          "z": -0.1,
           "massengewalt_24h": 0,
-          "ton_24h": -7.84,
-          "ton_7t": -5.92,
-          "goldstein_24h": -9.72,
-          "lat": 33.872,
-          "lon": 35.51
-        },
-        {
-          "code": "SY",
-          "land": "Syrien",
-          "ereignisse_24h": 19,
-          "mittel_7t": 11.1,
-          "faktor": 1.71,
-          "z": 1.62,
-          "massengewalt_24h": 0,
-          "ton_24h": -4.71,
-          "ton_7t": -5.6,
-          "goldstein_24h": -9.92,
+          "ton_24h": -4.21,
+          "ton_7t": -3.87,
+          "goldstein_24h": -9.81,
           "lat": 35.0,
-          "lon": 37.159
+          "lon": 109.0
         },
         {
-          "code": "AS",
-          "land": "Australien",
-          "ereignisse_24h": 16,
-          "mittel_7t": 16.1,
-          "faktor": 0.99,
-          "z": -0.02,
-          "massengewalt_24h": 0,
-          "ton_24h": -3.49,
-          "ton_7t": -4.62,
-          "goldstein_24h": -9.75,
-          "lat": -33.883,
-          "lon": 143.791
-        },
-        {
-          "code": "IT",
-          "land": "Italien",
-          "ereignisse_24h": 16,
-          "mittel_7t": 4.3,
-          "faktor": 3.73,
-          "z": 4.94,
-          "massengewalt_24h": 0,
-          "ton_24h": -3.7,
-          "ton_7t": -5.4,
-          "goldstein_24h": -9.78,
-          "lat": 41.9,
-          "lon": 12.483
-        },
-        {
-          "code": "MZ",
-          "land": "Mosambik",
+          "code": "JA",
+          "land": "Japan",
           "ereignisse_24h": 15,
-          "mittel_7t": 14.0,
-          "faktor": 1.07,
-          "z": 0.06,
+          "mittel_7t": 6.4,
+          "faktor": 2.33,
+          "z": 3.38,
           "massengewalt_24h": 0,
-          "ton_24h": -7.79,
-          "ton_7t": -8.12,
-          "goldstein_24h": -9.8,
-          "lat": -14.199,
-          "lon": 37.497
+          "ton_24h": -6.49,
+          "ton_7t": -5.13,
+          "goldstein_24h": -9.93,
+          "lat": 35.685,
+          "lon": 139.751
         },
         {
           "code": "TU",
           "land": "Türkei",
-          "ereignisse_24h": 14,
-          "mittel_7t": 3.1,
-          "faktor": 4.45,
-          "z": 5.54,
+          "ereignisse_24h": 15,
+          "mittel_7t": 4.9,
+          "faktor": 3.09,
+          "z": 2.42,
           "massengewalt_24h": 0,
-          "ton_24h": -5.44,
-          "ton_7t": -1.67,
-          "goldstein_24h": -9.75,
-          "lat": 39.059,
-          "lon": 34.912
+          "ton_24h": -7.53,
+          "ton_7t": -3.25,
+          "goldstein_24h": -9.87,
+          "lat": 39.909,
+          "lon": 36.192
         },
         {
-          "code": "ID",
-          "land": "Indonesien",
-          "ereignisse_24h": 11,
-          "mittel_7t": 0.3,
-          "faktor": null,
-          "z": 10.71,
+          "code": "UG",
+          "land": "Uganda",
+          "ereignisse_24h": 15,
+          "mittel_7t": 1.6,
+          "faktor": 9.55,
+          "z": 6.52,
           "massengewalt_24h": 0,
-          "ton_24h": 1.11,
-          "ton_7t": -1.91,
+          "ton_24h": -9.45,
+          "ton_7t": -7.09,
           "goldstein_24h": -9.73,
-          "lat": -1.8,
-          "lon": 106.829
+          "lat": 0.316,
+          "lon": 32.566
         },
         {
-          "code": "SZ",
-          "land": "Schweiz",
-          "ereignisse_24h": 11,
-          "mittel_7t": 1.1,
-          "faktor": 9.62,
-          "z": 7.91,
+          "code": "FR",
+          "land": "Frankreich",
+          "ereignisse_24h": 14,
+          "mittel_7t": 9.0,
+          "faktor": 1.56,
+          "z": 1.67,
           "massengewalt_24h": 0,
-          "ton_24h": -6.47,
-          "ton_7t": -2.62,
-          "goldstein_24h": -9.64,
-          "lat": 46.417,
-          "lon": 7.467
+          "ton_24h": -2.82,
+          "ton_7t": -4.43,
+          "goldstein_24h": -9.93,
+          "lat": 46.064,
+          "lon": 2.167
+        },
+        {
+          "code": "AS",
+          "land": "Australien",
+          "ereignisse_24h": 13,
+          "mittel_7t": 15.4,
+          "faktor": 0.84,
+          "z": -0.39,
+          "massengewalt_24h": 0,
+          "ton_24h": -1.35,
+          "ton_7t": -4.35,
+          "goldstein_24h": -9.92,
+          "lat": -33.89,
+          "lon": 146.806
+        },
+        {
+          "code": "NI",
+          "land": "Nigeria",
+          "ereignisse_24h": 11,
+          "mittel_7t": 35.1,
+          "faktor": 0.31,
+          "z": -2.21,
+          "massengewalt_24h": 0,
+          "ton_24h": -1.64,
+          "ton_7t": -5.92,
+          "goldstein_24h": -9.68,
+          "lat": 13.061,
+          "lon": 5.239
+        },
+        {
+          "code": "BG",
+          "land": "Bangladesch",
+          "ereignisse_24h": 9,
+          "mittel_7t": 42.3,
+          "faktor": 0.21,
+          "z": -1.42,
+          "massengewalt_24h": 1,
+          "ton_24h": -10.04,
+          "ton_7t": -6.73,
+          "goldstein_24h": -10.0,
+          "lat": 23.834,
+          "lon": 89.75
+        },
+        {
+          "code": "VE",
+          "land": "Venezuela",
+          "ereignisse_24h": 9,
+          "mittel_7t": 10.1,
+          "faktor": 0.89,
+          "z": -0.15,
+          "massengewalt_24h": 0,
+          "ton_24h": -5.75,
+          "ton_7t": -5.68,
+          "goldstein_24h": -9.44,
+          "lat": 8.0,
+          "lon": -66.0
+        },
+        {
+          "code": "GR",
+          "land": "Griechenland",
+          "ereignisse_24h": 9,
+          "mittel_7t": 2.0,
+          "faktor": 4.5,
+          "z": 1.89,
+          "massengewalt_24h": 0,
+          "ton_24h": -3.33,
+          "ton_7t": -5.65,
+          "goldstein_24h": -10.0,
+          "lat": 39.0,
+          "lon": 22.0
         }
       ],
       "laender_kompakt": {
         "US": {
-          "n": 577,
-          "mittel": 399.4,
-          "z": 0.99
-        },
-        "CU": {
-          "n": 125,
-          "mittel": 68.0,
-          "z": 0.56
-        },
-        "IN": {
-          "n": 94,
-          "mittel": 77.7,
-          "z": 0.85
-        },
-        "IS": {
-          "n": 80,
-          "mittel": 111.7,
-          "z": -0.53
-        },
-        "UK": {
-          "n": 65,
-          "mittel": 52.7,
-          "z": 1.16
-        },
-        "UP": {
-          "n": 61,
-          "mittel": 71.1,
-          "z": -0.55
-        },
-        "RS": {
-          "n": 53,
-          "mittel": 88.9,
-          "z": -1.8
-        },
-        "NI": {
-          "n": 49,
-          "mittel": 36.0,
-          "z": 1.07
+          "n": 407,
+          "mittel": 405.6,
+          "z": 0.01
         },
         "IR": {
-          "n": 47,
-          "mittel": 46.3,
-          "z": 0.04
+          "n": 104,
+          "mittel": 45.1,
+          "z": 3.49
         },
-        "SU": {
-          "n": 45,
-          "mittel": 18.1,
-          "z": 3.94
+        "IS": {
+          "n": 87,
+          "mittel": 112.1,
+          "z": -0.42
         },
-        "BG": {
-          "n": 40,
-          "mittel": 39.4,
-          "z": 0.02
+        "CU": {
+          "n": 59,
+          "mittel": 84.6,
+          "z": -0.25
         },
         "PK": {
-          "n": 31,
-          "mittel": 49.1,
-          "z": -0.65
+          "n": 50,
+          "mittel": 39.4,
+          "z": 0.54
+        },
+        "IN": {
+          "n": 47,
+          "mittel": 79.0,
+          "z": -1.61
+        },
+        "UP": {
+          "n": 47,
+          "mittel": 68.3,
+          "z": -1.17
+        },
+        "SU": {
+          "n": 42,
+          "mittel": 23.4,
+          "z": 1.8
+        },
+        "RS": {
+          "n": 37,
+          "mittel": 82.0,
+          "z": -1.98
         },
         "CA": {
-          "n": 23,
-          "mittel": 16.9,
-          "z": 0.52
+          "n": 36,
+          "mittel": 15.1,
+          "z": 2.15
         },
-        "SA": {
+        "MZ": {
+          "n": 36,
+          "mittel": 14.6,
+          "z": 1.21
+        },
+        "UK": {
+          "n": 27,
+          "mittel": 55.7,
+          "z": -2.69
+        },
+        "SF": {
           "n": 22,
-          "mittel": 16.6,
-          "z": 0.7
+          "mittel": 12.9,
+          "z": 0.83
         },
-        "YM": {
+        "AF": {
           "n": 21,
-          "mittel": 16.9,
-          "z": 0.36
-        },
-        "CH": {
-          "n": 20,
-          "mittel": 19.7,
-          "z": 0.03
+          "mittel": 11.7,
+          "z": 1.04
         },
         "ET": {
           "n": 20,
-          "mittel": 9.9,
-          "z": 1.9
+          "mittel": 12.0,
+          "z": 1.35
         },
-        "LE": {
-          "n": 20,
-          "mittel": 23.6,
-          "z": -0.19
+        "CH": {
+          "n": 18,
+          "mittel": 19.0,
+          "z": -0.1
         },
-        "SY": {
-          "n": 19,
-          "mittel": 11.1,
-          "z": 1.62
-        },
-        "AS": {
-          "n": 16,
-          "mittel": 16.1,
-          "z": -0.02
-        },
-        "IT": {
-          "n": 16,
-          "mittel": 4.3,
-          "z": 4.94
-        },
-        "MZ": {
+        "JA": {
           "n": 15,
-          "mittel": 14.0,
-          "z": 0.06
+          "mittel": 6.4,
+          "z": 3.38
         },
         "TU": {
-          "n": 14,
-          "mittel": 3.1,
-          "z": 5.54
+          "n": 15,
+          "mittel": 4.9,
+          "z": 2.42
         },
-        "ID": {
-          "n": 11,
-          "mittel": 0.3,
-          "z": 10.71
-        },
-        "SZ": {
-          "n": 11,
-          "mittel": 1.1,
-          "z": 7.91
-        },
-        "GR": {
-          "n": 11,
-          "mittel": 0.9,
-          "z": 10.14
-        },
-        "SF": {
-          "n": 11,
-          "mittel": 14.7,
-          "z": -0.32
-        },
-        "VE": {
-          "n": 10,
-          "mittel": 9.0,
-          "z": 0.12
-        },
-        "SP": {
-          "n": 10,
-          "mittel": 2.4,
-          "z": 4.76
-        },
-        "KE": {
-          "n": 10,
-          "mittel": 11.1,
-          "z": -0.19
-        },
-        "MX": {
-          "n": 9,
-          "mittel": 10.3,
-          "z": -0.17
-        },
-        "JM": {
-          "n": 8,
-          "mittel": 0.9,
-          "z": 5.27
-        },
-        "BR": {
-          "n": 8,
-          "mittel": 3.6,
-          "z": 1.0
+        "UG": {
+          "n": 15,
+          "mittel": 1.6,
+          "z": 6.52
         },
         "FR": {
-          "n": 8,
-          "mittel": 8.4,
-          "z": -0.13
+          "n": 14,
+          "mittel": 9.0,
+          "z": 1.67
         },
-        "RP": {
-          "n": 8,
-          "mittel": 6.7,
-          "z": 0.23
+        "AS": {
+          "n": 13,
+          "mittel": 15.4,
+          "z": -0.39
         },
-        "KS": {
-          "n": 7,
-          "mittel": 5.4,
-          "z": 0.67
+        "NI": {
+          "n": 11,
+          "mittel": 35.1,
+          "z": -2.21
+        },
+        "BG": {
+          "n": 9,
+          "mittel": 42.3,
+          "z": -1.42
+        },
+        "VE": {
+          "n": 9,
+          "mittel": 10.1,
+          "z": -0.15
+        },
+        "GR": {
+          "n": 9,
+          "mittel": 2.0,
+          "z": 1.89
+        },
+        "SY": {
+          "n": 9,
+          "mittel": 12.7,
+          "z": -0.7
+        },
+        "YM": {
+          "n": 8,
+          "mittel": 19.7,
+          "z": -1.25
+        },
+        "SO": {
+          "n": 8,
+          "mittel": 3.4,
+          "z": 1.19
+        },
+        "RW": {
+          "n": 8,
+          "mittel": 0.4,
+          "z": 7.21
         },
         "GH": {
           "n": 7,
-          "mittel": 7.3,
-          "z": -0.09
-        },
-        "MU": {
-          "n": 7,
-          "mittel": 3.0,
-          "z": 1.32
-        },
-        "AF": {
-          "n": 6,
-          "mittel": 17.0,
-          "z": -0.8
-        },
-        "MY": {
-          "n": 6,
-          "mittel": 2.0,
-          "z": 1.5
+          "mittel": 7.1,
+          "z": -0.05
         },
         "IZ": {
+          "n": 7,
+          "mittel": 9.6,
+          "z": -0.44
+        },
+        "WE": {
+          "n": 7,
+          "mittel": 4.1,
+          "z": 0.58
+        },
+        "ID": {
           "n": 6,
-          "mittel": 10.3,
-          "z": -0.76
+          "mittel": 1.9,
+          "z": 1.1
         },
-        "NO": {
+        "SP": {
           "n": 6,
-          "mittel": 1.1,
-          "z": 2.96
+          "mittel": 3.7,
+          "z": 0.77
         },
-        "CY": {
+        "RP": {
           "n": 6,
-          "mittel": 1.6,
-          "z": 1.28
+          "mittel": 6.0,
+          "z": 0.0
         },
-        "GM": {
-          "n": 5,
-          "mittel": 7.3,
-          "z": -0.54
+        "KE": {
+          "n": 6,
+          "mittel": 11.7,
+          "z": -1.03
         },
-        "EG": {
-          "n": 5,
-          "mittel": 5.7,
-          "z": -0.13
+        "EI": {
+          "n": 6,
+          "mittel": 9.1,
+          "z": -0.34
         },
-        "FI": {
+        "SA": {
           "n": 5,
-          "mittel": 23.0,
-          "z": -0.88
+          "mittel": 17.0,
+          "z": -1.51
         },
-        "JA": {
+        "IT": {
           "n": 5,
-          "mittel": 6.3,
-          "z": -0.5
-        },
-        "SW": {
-          "n": 5,
-          "mittel": 0.7,
-          "z": 4.29
-        },
-        "BO": {
-          "n": 5,
-          "mittel": 0.6,
-          "z": 4.43
-        },
-        "HA": {
-          "n": 5,
-          "mittel": 3.0,
-          "z": 0.84
-        },
-        "CE": {
-          "n": 5,
-          "mittel": 7.1,
-          "z": -0.19
+          "mittel": 6.0,
+          "z": -0.21
         }
       }
     },
@@ -923,10 +827,10 @@
         "einheit": "USD",
         "status": "OK",
         "stand": "2026-12-31",
-        "wert": 87.32,
-        "aenderung_1t_pct": 0.33,
-        "aenderung_5t_pct": -3.67,
-        "z_1t": 0.12
+        "wert": 90.26,
+        "aenderung_1t_pct": 3.71,
+        "aenderung_5t_pct": -0.43,
+        "z_1t": 1.32
       },
       "gold": {
         "name": "Gold (USD/Unze)",
@@ -934,56 +838,56 @@
         "einheit": "USD",
         "status": "OK",
         "stand": "2026-12-31",
-        "wert": 3587.8,
-        "aenderung_1t_pct": 1.53,
-        "aenderung_5t_pct": -0.85,
-        "z_1t": 0.96
+        "wert": 3588.8999,
+        "aenderung_1t_pct": 1.56,
+        "aenderung_5t_pct": -0.82,
+        "z_1t": 0.98
       },
       "vix": {
         "name": "VIX (Volatilität S&P 500)",
         "symbol": "^VIX",
         "einheit": "Punkte",
         "status": "OK",
-        "stand": "2026-12-30",
-        "wert": 16.82,
-        "aenderung_1t_pct": 8.17,
-        "aenderung_5t_pct": -3.05,
-        "z_1t": 0.6
+        "stand": "2026-12-31",
+        "wert": 17.69,
+        "aenderung_1t_pct": 5.17,
+        "aenderung_5t_pct": 12.82,
+        "z_1t": 0.38
       },
       "eurusd": {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
         "einheit": "USD",
         "status": "OK",
-        "stand": "2026-12-31",
-        "wert": 1.0597,
-        "aenderung_1t_pct": -0.31,
-        "aenderung_5t_pct": -0.99,
-        "z_1t": -0.87
+        "stand": "2027-01-01",
+        "wert": 1.0552,
+        "aenderung_1t_pct": -0.43,
+        "aenderung_5t_pct": -1.15,
+        "z_1t": -1.21
       },
       "us10y": {
         "name": "US-Rendite 10 Jahre",
         "symbol": "^TNX",
         "einheit": "%",
         "status": "OK",
-        "stand": "2026-12-30",
-        "wert": 5.056,
-        "aenderung_1t_pct": -0.16,
-        "aenderung_5t_pct": 0.9,
-        "z_1t": -0.15,
-        "aenderung_1t_pp": -0.008
+        "stand": "2026-12-31",
+        "wert": 5.2,
+        "aenderung_1t_pct": 2.85,
+        "aenderung_5t_pct": 3.42,
+        "z_1t": 2.64,
+        "aenderung_1t_pp": 0.144
       },
       "us3m": {
         "name": "US-Rendite 3 Monate",
         "symbol": "^IRX",
         "einheit": "%",
         "status": "OK",
-        "stand": "2026-12-30",
-        "wert": 4.303,
-        "aenderung_1t_pct": -0.51,
-        "aenderung_5t_pct": -0.62,
-        "z_1t": -0.97,
-        "aenderung_1t_pp": -0.022
+        "stand": "2026-12-31",
+        "wert": 4.307,
+        "aenderung_1t_pct": 0.09,
+        "aenderung_5t_pct": -0.65,
+        "z_1t": 0.18,
+        "aenderung_1t_pp": 0.004
       },
       "weizen": {
         "name": "Weizen (CBOT, US-Cent/Bushel)",
@@ -991,10 +895,10 @@
         "einheit": "US-Cent",
         "status": "OK",
         "stand": "2026-12-31",
-        "wert": 552.5,
-        "aenderung_1t_pct": 0.27,
-        "aenderung_5t_pct": -0.14,
-        "z_1t": 0.18
+        "wert": 547.75,
+        "aenderung_1t_pct": -0.59,
+        "aenderung_5t_pct": -0.99,
+        "z_1t": -0.38
       },
       "erdgas": {
         "name": "Erdgas Henry Hub (USD/MMBtu)",
@@ -1002,10 +906,10 @@
         "einheit": "USD",
         "status": "OK",
         "stand": "2026-12-31",
-        "wert": 2.767,
-        "aenderung_1t_pct": 0.69,
-        "aenderung_5t_pct": -21.9,
-        "z_1t": 0.17
+        "wert": 2.697,
+        "aenderung_1t_pct": -1.86,
+        "aenderung_5t_pct": -23.88,
+        "z_1t": -0.46
       },
       "kupfer": {
         "name": "Kupfer (USD/lb)",
@@ -1013,10 +917,10 @@
         "einheit": "USD",
         "status": "OK",
         "stand": "2026-12-31",
-        "wert": 6.4095,
-        "aenderung_1t_pct": 17.98,
-        "aenderung_5t_pct": 18.45,
-        "z_1t": 10.82
+        "wert": 6.026,
+        "aenderung_1t_pct": 10.92,
+        "aenderung_5t_pct": 11.37,
+        "z_1t": 6.58
       },
       "dax": {
         "name": "DAX (Deutschland)",
@@ -1034,33 +938,33 @@
         "symbol": "^STOXX50E",
         "einheit": "Punkte",
         "status": "OK",
-        "stand": "2026-12-30",
-        "wert": 6311.3198,
-        "aenderung_1t_pct": 0.23,
-        "aenderung_5t_pct": 2.45,
-        "z_1t": 0.21
+        "stand": "2026-12-31",
+        "wert": 6300.8101,
+        "aenderung_1t_pct": -0.17,
+        "aenderung_5t_pct": 2.07,
+        "z_1t": -0.15
       },
       "ftse100": {
         "name": "FTSE 100 (Großbritannien)",
         "symbol": "^FTSE",
         "einheit": "Punkte",
         "status": "OK",
-        "stand": "2026-12-30",
-        "wert": 10948.5996,
-        "aenderung_1t_pct": 0.03,
-        "aenderung_5t_pct": 1.81,
-        "z_1t": 0.03
+        "stand": "2026-12-31",
+        "wert": 10960.2998,
+        "aenderung_1t_pct": 0.11,
+        "aenderung_5t_pct": 1.46,
+        "z_1t": 0.13
       },
       "cac40": {
         "name": "CAC 40 (Frankreich)",
         "symbol": "^FCHI",
         "einheit": "Punkte",
         "status": "OK",
-        "stand": "2026-12-30",
-        "wert": 8405.0098,
-        "aenderung_1t_pct": 0.11,
-        "aenderung_5t_pct": 1.67,
-        "z_1t": 0.12
+        "stand": "2026-12-31",
+        "wert": 8377.9199,
+        "aenderung_1t_pct": -0.32,
+        "aenderung_5t_pct": 0.27,
+        "z_1t": -0.37
       },
       "hangseng": {
         "name": "Hang Seng (Hongkong)",
@@ -1079,32 +983,32 @@
         "einheit": "Punkte",
         "status": "OK",
         "stand": "2026-12-31",
-        "wert": 3589.0906,
-        "aenderung_1t_pct": 0.15,
-        "aenderung_5t_pct": 0.15,
-        "z_1t": 0.17
+        "wert": 3610.9719,
+        "aenderung_1t_pct": 0.76,
+        "aenderung_5t_pct": 0.76,
+        "z_1t": 0.83
       },
       "nifty50": {
         "name": "Nifty 50 (Indien)",
         "symbol": "^NSEI",
         "einheit": "Punkte",
         "status": "OK",
-        "stand": "2026-12-31",
-        "wert": 25112.1504,
-        "aenderung_1t_pct": 0.13,
-        "aenderung_5t_pct": -1.62,
-        "z_1t": 0.14
+        "stand": "2027-01-01",
+        "wert": 25277.5996,
+        "aenderung_1t_pct": -0.13,
+        "aenderung_5t_pct": -0.01,
+        "z_1t": -0.13
       },
       "sensex": {
         "name": "Sensex (Indien)",
         "symbol": "^BSESN",
         "einheit": "Punkte",
         "status": "OK",
-        "stand": "2026-12-31",
-        "wert": 81597.0625,
-        "aenderung_1t_pct": 0.06,
-        "aenderung_5t_pct": -1.65,
-        "z_1t": 0.06
+        "stand": "2027-01-01",
+        "wert": 82121.0312,
+        "aenderung_1t_pct": -0.16,
+        "aenderung_5t_pct": -0.07,
+        "z_1t": -0.16
       },
       "eurrub": {
         "name": "EUR/RUB (Russland, Währung)",
@@ -1112,95 +1016,59 @@
         "einheit": "RUB",
         "status": "OK",
         "stand": "2026-12-31",
-        "wert": 88.265,
-        "aenderung_1t_pct": 1.29,
-        "aenderung_5t_pct": -0.24,
-        "z_1t": 0.71
+        "wert": 87.9515,
+        "aenderung_1t_pct": 0.93,
+        "aenderung_5t_pct": -0.59,
+        "z_1t": 0.51
       },
       "sp500": {
         "name": "S&P 500 (USA zum Vergleich)",
         "symbol": "^GSPC",
         "einheit": "Punkte",
         "status": "OK",
-        "stand": "2026-12-30",
-        "wert": 7331.4399,
-        "aenderung_1t_pct": -0.84,
-        "aenderung_5t_pct": 0.18,
-        "z_1t": -0.6
+        "stand": "2026-12-31",
+        "wert": 7265.6099,
+        "aenderung_1t_pct": -0.9,
+        "aenderung_5t_pct": -1.53,
+        "z_1t": -0.64
       },
       "ezb_eurusd": {
         "name": "EZB-Referenzkurs EUR/USD",
         "status": "OK",
-        "stand": "2026-12-30",
-        "wert": 1.0597,
-        "aenderung_1t_pct": -0.61
+        "stand": "2026-12-31",
+        "wert": 1.0585,
+        "aenderung_1t_pct": -0.11
       },
-      "zinskurve_10j_3m_pp": 0.753
+      "zinskurve_10j_3m_pp": 0.893
     },
     "militaerfluege": {
-      "status": "OK (68 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
-      "weltweit": 68,
+      "status": "OK (39 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+      "weltweit": 39,
       "regionen": {
-        "Schwarzes Meer / Osteuropa": 1,
+        "Schwarzes Meer / Osteuropa": 0,
         "Ostsee / Baltikum": 0,
-        "Naher Osten / Rotes Meer / Golf": 4,
-        "Taiwan-Straße / Südchinesisches Meer": 1,
+        "Naher Osten / Rotes Meer / Golf": 2,
+        "Taiwan-Straße / Südchinesisches Meer": 0,
         "Koreanische Halbinsel / Japan": 0
       },
       "fluege": [
         {
-          "callsign": "NATO06",
-          "typ": "E3TF",
-          "kennzeichen": "LX-N90444",
-          "region": "Schwarzes Meer / Osteuropa",
-          "lat": 50.904,
-          "lon": 22.414,
-          "hoehe_ft": 31075
-        },
-        {
-          "callsign": "LAFAN12",
-          "typ": "PC24",
-          "kennzeichen": "QA397",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 24.566,
-          "lon": 54.266,
-          "hoehe_ft": 27000
-        },
-        {
-          "callsign": "FHD50",
+          "callsign": "STAR02",
           "typ": null,
           "kennzeichen": null,
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 24.434,
-          "lon": 54.429,
-          "hoehe_ft": 875
+          "lat": 24.936,
+          "lon": 54.985,
+          "hoehe_ft": 21000
         },
         {
-          "callsign": "STAR02",
-          "typ": "A332",
-          "kennzeichen": "1302",
+          "callsign": null,
+          "typ": "B762",
+          "kennzeichen": "19-46069",
           "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 24.443,
-          "lon": 56.236,
-          "hoehe_ft": 23000
-        },
-        {
-          "callsign": "UAF312",
-          "typ": "C130",
-          "kennzeichen": "312",
-          "region": "Naher Osten / Rotes Meer / Golf",
-          "lat": 25.227,
-          "lon": 56.795,
-          "hoehe_ft": 19200
-        },
-        {
-          "callsign": "RMF176",
-          "typ": "A400",
-          "kennzeichen": "M54-02",
-          "region": "Taiwan-Straße / Südchinesisches Meer",
-          "lat": 5.861,
-          "lon": 116.019,
-          "hoehe_ft": 1225
+          "lat": 25.174,
+          "lon": 55.825,
+          "hoehe_ft": 27500
         }
       ]
     },
@@ -1208,164 +1076,184 @@
       {
         "regel": "konflikt_hoch",
         "stufe": "hoch",
-        "text": "Sudan: 45 Konfliktereignisse in 24 h, 2,48-fach über dem 7-Tage-Mittel (18,1), z 3,94"
+        "text": "Iran: 104 Konfliktereignisse in 24 h, 2,30-fach über dem 7-Tage-Mittel (45,1), z 3,49"
+      },
+      {
+        "regel": "ton_einbruch",
+        "stufe": "erhöht",
+        "text": "Israel: Ton -7,32 gegenüber -5,79 im 7-Tage-Mittel"
+      },
+      {
+        "regel": "konflikt_erhoeht",
+        "stufe": "erhöht",
+        "text": "Sudan: 42 Konfliktereignisse in 24 h, 1,79-fach über dem 7-Tage-Mittel (23,4), z 1,80"
+      },
+      {
+        "regel": "ton_einbruch",
+        "stufe": "erhöht",
+        "text": "Sudan: Ton -7,42 gegenüber -5,65 im 7-Tage-Mittel"
+      },
+      {
+        "regel": "konflikt_hoch",
+        "stufe": "hoch",
+        "text": "Kanada: 36 Konfliktereignisse in 24 h, 2,38-fach über dem 7-Tage-Mittel (15,1), z 2,15"
       }
     ],
     "brennpunkte": [
       {
+        "code": "IR",
+        "land": "Iran",
+        "ereignisse_24h": 104,
+        "mittel_7t": 45.1,
+        "faktor": 2.3,
+        "z": 3.49,
+        "massengewalt_24h": 0,
+        "ton_24h": -4.85,
+        "ton_7t": -4.99,
+        "goldstein_24h": -9.88,
+        "lat": 33.058,
+        "lon": 51.927
+      },
+      {
         "code": "US",
         "land": "USA",
-        "ereignisse_24h": 577,
-        "mittel_7t": 399.4,
-        "faktor": 1.44,
-        "z": 0.99,
+        "ereignisse_24h": 407,
+        "mittel_7t": 405.6,
+        "faktor": 1.0,
+        "z": 0.01,
         "massengewalt_24h": 0,
-        "ton_24h": -4.89,
-        "ton_7t": -5.2,
-        "goldstein_24h": -9.84,
-        "lat": 38.895,
-        "lon": -84.56
+        "ton_24h": -4.69,
+        "ton_7t": -5.0,
+        "goldstein_24h": -9.76,
+        "lat": 39.114,
+        "lon": -90.075
+      },
+      {
+        "code": "CA",
+        "land": "Kanada",
+        "ereignisse_24h": 36,
+        "mittel_7t": 15.1,
+        "faktor": 2.38,
+        "z": 2.15,
+        "massengewalt_24h": 0,
+        "ton_24h": -3.08,
+        "ton_7t": -3.04,
+        "goldstein_24h": -9.89,
+        "lat": 51.083,
+        "lon": -96.0
       },
       {
         "code": "SU",
         "land": "Sudan",
-        "ereignisse_24h": 45,
-        "mittel_7t": 18.1,
-        "faktor": 2.48,
-        "z": 3.94,
+        "ereignisse_24h": 42,
+        "mittel_7t": 23.4,
+        "faktor": 1.79,
+        "z": 1.8,
         "massengewalt_24h": 0,
-        "ton_24h": -5.85,
-        "ton_7t": -5.67,
-        "goldstein_24h": -9.86,
-        "lat": 14.033,
-        "lon": 35.4
+        "ton_24h": -7.42,
+        "ton_7t": -5.65,
+        "goldstein_24h": -9.92,
+        "lat": 14.25,
+        "lon": 35.325
       },
       {
-        "code": "IN",
-        "land": "Indien",
-        "ereignisse_24h": 94,
-        "mittel_7t": 77.7,
-        "faktor": 1.21,
-        "z": 0.85,
+        "code": "MZ",
+        "land": "Mosambik",
+        "ereignisse_24h": 36,
+        "mittel_7t": 14.6,
+        "faktor": 2.47,
+        "z": 1.21,
         "massengewalt_24h": 0,
-        "ton_24h": -4.82,
-        "ton_7t": -5.91,
-        "goldstein_24h": -9.72,
-        "lat": 20.0,
-        "lon": 77.2
+        "ton_24h": -8.9,
+        "ton_7t": -8.15,
+        "goldstein_24h": -9.69,
+        "lat": -14.199,
+        "lon": 37.915
       },
       {
-        "code": "CU",
-        "land": "Kuba",
-        "ereignisse_24h": 125,
-        "mittel_7t": 68.0,
-        "faktor": 1.84,
-        "z": 0.56,
+        "code": "PK",
+        "land": "Pakistan",
+        "ereignisse_24h": 50,
+        "mittel_7t": 39.4,
+        "faktor": 1.27,
+        "z": 0.54,
         "massengewalt_24h": 0,
-        "ton_24h": -4.74,
-        "ton_7t": -4.85,
-        "goldstein_24h": -9.8,
-        "lat": 23.132,
-        "lon": -82.364
-      },
-      {
-        "code": "UK",
-        "land": "Vereinigtes Königreich",
-        "ereignisse_24h": 65,
-        "mittel_7t": 52.7,
-        "faktor": 1.23,
-        "z": 1.16,
-        "massengewalt_24h": 0,
-        "ton_24h": -3.75,
-        "ton_7t": -3.75,
-        "goldstein_24h": -9.82,
-        "lat": 53.4,
-        "lon": -3.083
-      },
-      {
-        "code": "NI",
-        "land": "Nigeria",
-        "ereignisse_24h": 49,
-        "mittel_7t": 36.0,
-        "faktor": 1.36,
-        "z": 1.07,
-        "massengewalt_24h": 0,
-        "ton_24h": -5.6,
-        "ton_7t": -6.37,
-        "goldstein_24h": -9.68,
-        "lat": 8.017,
-        "lon": 6.999
+        "ton_24h": -7.54,
+        "ton_7t": -7.72,
+        "goldstein_24h": -9.81,
+        "lat": 30.0,
+        "lon": 69.682
       },
       {
         "code": "ET",
         "land": "Äthiopien",
         "ereignisse_24h": 20,
-        "mittel_7t": 9.9,
-        "faktor": 2.03,
-        "z": 1.9,
+        "mittel_7t": 12.0,
+        "faktor": 1.67,
+        "z": 1.35,
         "massengewalt_24h": 0,
-        "ton_24h": -6.35,
-        "ton_7t": -6.69,
-        "goldstein_24h": -9.9,
-        "lat": 12.967,
-        "lon": 38.583
+        "ton_24h": -7.43,
+        "ton_7t": -6.54,
+        "goldstein_24h": -9.93,
+        "lat": 11.167,
+        "lon": 38.0
       },
       {
-        "code": "IS",
-        "land": "Israel",
-        "ereignisse_24h": 80,
-        "mittel_7t": 111.7,
-        "faktor": 0.72,
-        "z": -0.53,
-        "massengewalt_24h": 2,
-        "ton_24h": -5.36,
-        "ton_7t": -5.75,
-        "goldstein_24h": -9.89,
-        "lat": 31.5,
-        "lon": 34.75
+        "code": "AF",
+        "land": "Afghanistan",
+        "ereignisse_24h": 21,
+        "mittel_7t": 11.7,
+        "faktor": 1.79,
+        "z": 1.04,
+        "massengewalt_24h": 0,
+        "ton_24h": -6.74,
+        "ton_7t": -7.35,
+        "goldstein_24h": -9.86,
+        "lat": 33.0,
+        "lon": 66.0
       }
     ],
     "index": {
-      "wert": 16,
+      "wert": 27,
       "komponenten": {
         "konflikt": {
-          "punkte": 0.0,
+          "punkte": 1.3,
           "max": 40
         },
         "brennpunkte": {
-          "punkte": 8,
+          "punkte": 20.0,
           "max": 20
         },
         "vix": {
-          "punkte": 4.3,
+          "punkte": 5.1,
           "max": 25
         },
         "brent": {
-          "punkte": 3.7,
+          "punkte": 0.4,
           "max": 15
         }
       },
       "regel": "Lage-Index 0–100 (höher = angespannter), Summe aus: Konfliktanteil weltweit gegenüber 7 Tagen (0–40 Punkte: 10 + 10 × z, begrenzt), Konflikt-Signale (je 'hoch' 8, je 'erhöht' 4, max. 20), VIX (0–25 Punkte: linear von 12 bis 40), Brent-5-Tage-Änderung (0–15 Punkte: |Änderung| / 15 % × 15). Fehlt eine Komponente, wird auf die vorhandenen hochgerechnet; ohne GDELT kein Index. Ampel: GRÜN < 40, GELB 40–64, ROT ≥ 65; mindestens GELB bei einem 'hoch'-Signal, ROT ab zwei."
     },
-    "ampel": "GELB",
-    "ampel_grund": "Regelbasiert: Lage-Index 16/100, 1 Signal(e) 'hoch', 0 'erhöht'.",
-    "markt_regime": "normal (regelbasiert: VIX 16,8)",
+    "ampel": "ROT",
+    "ampel_grund": "Regelbasiert: Lage-Index 27/100, 2 Signal(e) 'hoch', 3 'erhöht'.",
+    "markt_regime": "normal (regelbasiert: VIX 17,7)",
     "einordnung": {
-      "text": "Die aktuelle Lage zeigt, dass Konfliktereignisse im globalen Durchschnitt leicht unter dem 7-Tage-Mittel liegen, mit einem Anteil von 6,79 % an allen Ereignissen. Sudan weist mit 45 Konfliktereignissen in den letzten 24 Stunden ein deutlich erhöhtes Niveau auf, 2,48-fach über dem 7-Tage-Mittel, was als hoch eingestuft wird. In den anderen Ländern wie USA, Indien, Kuba und Nigeria liegen die Ereignisse zwar über dem 7-Tage-Mittel, aber nicht so stark wie in Sudan. Der mittlere Ton der Ereignisse in Sudan ist leicht negativer als im 7-Tage-Mittel, während in Indien und Nigeria der Ton etwas weniger negativ ist. In Israel sinkt die Anzahl der Ereignisse unter das 7-Tage-Mittel. Auf den Märkten verzeichnet Brent Rohöl einen leichten Tagesgewinn, Gold steigt ebenfalls leicht, während der VIX leicht ansteigt. Die Zinskurve bleibt stabil mit +0,75 Prozentpunkten. Militärisch markierte Luftfahrzeuge sind in der Region Naher Osten / Rotes Meer / Golf am höchsten. Der Lage-Index liegt bei 16 von 100, was als Gelb einstufen wird. Das Markt-Regime bleibt normal. Sudan und die Veränderungen im Konfliktgeschehen sowie die Volatilität im VIX sollten im Blick behalten werden.",
+      "text": "Die aktuellen Kennzahlen zeigen, dass die Konflikte in den letzten 24 Stunden mit 6,99 % der Gesamtevents leicht unter dem 7-Tage-Mittel von 7,89 % liegen. Auffällig sind die hohen Ereigniszahlen in Iran (104) und Kanada (36), jeweils deutlich über deren 7-Tage-Mittel. In Iran ist der Faktor 2,30 und der z-Wert 3,49, was auf eine statistisch signifikante Abweichung hinweist. In Kanada ist der Faktor 2,38 und der z-Wert 2,15. Sudan und Mosambik weisen ebenfalls erhöhte Ereigniszahlen auf, wobei Sudan mit 42 Ereignissen und Mosambik mit 36 Ereignissen jeweils über ihrem 7-Tage-Mittel liegen. Der Ton in Sudan und Mosambik ist deutlich negativer als im 7-Tage-Mittel. In den USA ist die Ereigniszahl mit 407 zwar nahe am 7-Tage-Mittel, der Ton ist jedoch leicht weniger negativ. Die Märkte zeigen eine gemischte Entwicklung: Rohöl und Gold steigen leicht, während der VIX deutlich ansteigt. Die Zinskurve bleibt stabil. Militärisch markierte Luftfahrzeuge sind in der Region Naher Osten / Rotes Meer / Golf mit 2 vorhanden, andernorts nicht. Der Lage-Index mit 27 von 100 und der Ampel ROT signalisiert ein erhöhtes Risiko. Im Blick zu behalten sind die Entwicklungen in Iran, Sudan und Mosambik sowie die Volatilität auf den Märkten.",
       "modell": "qwen3:14b",
       "label": "Einordnung (Modell qwen3:14b, automatisch)",
       "status": "OK",
-      "dauer_s": 230.0,
-      "woerter": 178
+      "dauer_s": 262.5,
+      "woerter": 193
     }
   },
-  "overall_geoscore": 16,
+  "overall_geoscore": 27,
   "geoscore": {
-    "current_score": 16,
+    "current_score": 27,
     "status": "regelbasiert (lage.py)"
   },
   "fruehwarnung": {
-    "stand": "31.12.2026, 05:52 Uhr",
+    "stand": "01.01.2027, 05:44 Uhr",
     "methode": "regelbasiert, ohne KI (signale.py)",
     "regeln": {
       "geschichte": "Meldungen mit mindestens 2 gemeinsamen seltenen Wörtern bilden eine Geschichte; mindestens 2 unabhängige Quellen",
@@ -1381,146 +1269,262 @@
     },
     "fruehsignale": [
       {
-        "id": "S-1231-01",
-        "titel": "Sudanese Army Chief Abdel Fattah al-Burhan on the RSF: Every time and every day we repeat it: by God, this enemy is defeated. By God, this enemy will vanish. Wh",
+        "id": "S-0101-01",
+        "titel": "Ramat Gan, Herzliya open public bomb shelters for weekend despite unchanged IDF directives",
         "begriffe": [
-          "vanish",
-          "every"
+          "weekend",
+          "public"
         ],
-        "score": 8,
-        "grund": "neu (an 0 von 24 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); GDELT: Konfliktereignisse im Land SU auffällig (z 3,94)",
+        "score": 9,
+        "grund": "neu (an 1 von 25 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (1 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land JA auffällig (z 3,38)",
         "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
+        "n_main": 2,
+        "n_nische": 0,
         "klassen": [
-          "alternativ",
-          "osint"
-        ],
-        "regionen": [
-          "Nordamerika"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": false,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": {
-          "land": "SU",
-          "z": 3.94,
-          "ereignisse_24h": 45
-        },
-        "markt": null,
-        "laender": [
-          "GM",
-          "SU"
-        ],
-        "quellen": [
-          "Telegram: @clashreport",
-          "ZeroHedge"
-        ],
-        "klassen_name": [
-          "Alternativ",
-          "OSINT"
-        ],
-        "belege": [
-          {
-            "titel": "Sudanese Army Chief Abdel Fattah al-Burhan on the RSF: Every time and every day we repeat it: by God, this enemy is defeated. By God, this enemy will vanish. Wh",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/112325",
-            "zeit": "2026-12-30T11:32:28+00:00"
-          },
-          {
-            "titel": "Germany Is Becoming A Welfare State Without Factories, As 15,000 Industrial Jobs Vanish Every Month",
-            "quelle": "ZeroHedge",
-            "klasse": "alternativ",
-            "url": "https://www.zerohedge.com/geopolitical/germany-becoming-welfare-state-without-factories-15000-industrial-jobs-vanish-every",
-            "zeit": "2026-12-30T07:00:00+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1231-02",
-        "titel": "2026 Expected to Be Russia’s Hottest Year on Record, Meteorologist Says",
-        "begriffe": [
-          "expected",
-          "record"
-        ],
-        "score": 8,
-        "grund": "neu (an 0 von 24 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "alternativ",
-          "investigativ"
-        ],
-        "regionen": [
-          "Nordamerika",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "RS"
-        ],
-        "quellen": [
-          "The Moscow Times",
-          "ZeroHedge"
-        ],
-        "klassen_name": [
-          "Alternativ",
-          "Investigativ"
-        ],
-        "belege": [
-          {
-            "titel": "2026 Expected to Be Russia’s Hottest Year on Record, Meteorologist Says",
-            "quelle": "The Moscow Times",
-            "klasse": "investigativ",
-            "url": "https://www.themoscowtimes.com/2026/12/30/2026-expected-to-be-russias-hottest-year-on-record-meteorologist-says-a812640",
-            "zeit": "2026-12-30T09:53:58+00:00"
-          },
-          {
-            "titel": "Record Holiday Binge, Meet The Hangover: 18.6% Of It Is Expected Back",
-            "quelle": "ZeroHedge",
-            "klasse": "alternativ",
-            "url": "https://www.zerohedge.com/personal-finance/record-holiday-binge-meet-hangover-186-it-expected-back",
-            "zeit": "2026-12-30T19:55:00+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1231-03",
-        "titel": "Oregon Psilocybin Businesses Say New Rules Would Muzzle Their Free Speech and Keep the Industry From Growing",
-        "begriffe": [
-          "businesse",
-          "keep"
-        ],
-        "score": 8,
-        "grund": "neu (an 0 von 24 Vortagen genannt); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "alternativ",
-          "fach"
+          "mainstream"
         ],
         "regionen": [
           "Asien-Pazifik",
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 2.88,
+        "mainstream": "teilweise",
+        "gdelt": {
+          "land": "JA",
+          "z": 3.38,
+          "ereignisse_24h": 15
+        },
+        "markt": null,
+        "laender": [
+          "JA"
+        ],
+        "quellen": [
+          "Jerusalem Post",
+          "The Japan Times (Japan)"
+        ],
+        "klassen_name": [
+          "Mainstream"
+        ],
+        "belege": [
+          {
+            "titel": "Ramat Gan, Herzliya open public bomb shelters for weekend despite unchanged IDF directives",
+            "quelle": "Jerusalem Post",
+            "klasse": "mainstream",
+            "url": "https://www.jpost.com/israel-news/defense-news/article-919929",
+            "zeit": "2026-12-31T09:43:25+00:00"
+          },
+          {
+            "titel": "When are Japan’s public holidays, long weekends and festivals in 2027?",
+            "quelle": "The Japan Times (Japan)",
+            "klasse": "mainstream",
+            "url": "https://www.japantimes.co.jp/life/2027/01/01/lifestyle/japan-public-holidays-2027/",
+            "zeit": "2026-12-31T16:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-0101-02",
+        "titel": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
+        "begriffe": [
+          "yield",
+          "treasury",
+          "soar",
+          "turbulent"
+        ],
+        "score": 9,
+        "grund": "Neuheit 3,1-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 1 → 3 Quellen); Konvergenz (1 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land IR auffällig (z 3,49)",
+        "n_quellen": 3,
+        "n_main": 3,
+        "n_nische": 0,
+        "klassen": [
+          "mainstream"
+        ],
+        "regionen": [
+          "Europa",
           "Nordamerika"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 3.12,
+        "mainstream": "ja",
+        "gdelt": {
+          "land": "IR",
+          "z": 3.49,
+          "ereignisse_24h": 104
+        },
+        "markt": {
+          "instrument": "brent",
+          "name": "Brent (Rohöl, USD/Barrel)",
+          "z_1t": 1.32,
+          "aenderung_1t_pct": 3.71,
+          "eingepreist": false
+        },
+        "laender": [
+          "IR",
+          "US"
+        ],
+        "quellen": [
+          "Associated Press (Google Search Feed)",
+          "Financial Times",
+          "The Washington Times"
+        ],
+        "klassen_name": [
+          "Mainstream"
+        ],
+        "belege": [
+          {
+            "titel": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
+            "quelle": "Associated Press (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
+            "zeit": "2026-12-31T22:44:00+00:00"
+          },
+          {
+            "titel": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+            "quelle": "The Washington Times",
+            "klasse": "mainstream",
+            "url": "https://www.washingtontimes.com/news/2026/dec/31/markets-dip-oil-prices-soar-treasury-yields-rise-close-turbulent-year/",
+            "zeit": "2026-12-31T16:30:35+00:00"
+          },
+          {
+            "titel": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+            "quelle": "Financial Times",
+            "klasse": "mainstream",
+            "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+            "zeit": "2026-12-31T23:03:47+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-0101-03",
+        "titel": "Trump announces 35% tariff on Canadian cars and auto parts",
+        "begriffe": [
+          "tariff",
+          "canadian",
+          "auto",
+          "cars"
+        ],
+        "score": 9,
+        "grund": "Neuheit 5,0-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 1 → 6 Quellen); Konvergenz (1 Klassen, 3 Regionen); GDELT: Konfliktereignisse im Land CA auffällig (z 2,15)",
+        "n_quellen": 6,
+        "n_main": 6,
+        "n_nische": 0,
+        "klassen": [
+          "mainstream"
+        ],
+        "regionen": [
+          "Asien-Pazifik",
+          "Europa",
+          "Nordamerika"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 5.0,
+        "mainstream": "ja",
+        "gdelt": {
+          "land": "CA",
+          "z": 2.15,
+          "ereignisse_24h": 36
+        },
+        "markt": null,
+        "laender": [
+          "CA",
+          "US"
+        ],
+        "quellen": [
+          "Economic Times India",
+          "Financial Times",
+          "MSNBC / NBC News",
+          "New York Times World",
+          "The Globe and Mail (Kanada)",
+          "The Guardian World"
+        ],
+        "klassen_name": [
+          "Mainstream"
+        ],
+        "belege": [
+          {
+            "titel": "Trump announces 35% tariff on Canadian cars and auto parts",
+            "quelle": "MSNBC / NBC News",
+            "klasse": "mainstream",
+            "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768",
+            "zeit": "2026-12-31T22:21:36+00:00"
+          },
+          {
+            "titel": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+            "quelle": "The Guardian World",
+            "klasse": "mainstream",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+            "zeit": "2026-12-31T23:20:27+00:00"
+          },
+          {
+            "titel": "New year, new tariffs: Trump raises duties on Canadian cars to 35% as trade tensions escalate",
+            "quelle": "Economic Times India",
+            "klasse": "mainstream",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/articleshow/137213803.cms",
+            "zeit": "2027-01-01T01:53:55+00:00"
+          },
+          {
+            "titel": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+            "quelle": "Financial Times",
+            "klasse": "mainstream",
+            "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+            "zeit": "2027-01-01T03:19:36+00:00"
+          },
+          {
+            "titel": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+            "quelle": "New York Times World",
+            "klasse": "mainstream",
+            "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+            "zeit": "2027-01-01T00:21:33+00:00"
+          },
+          {
+            "titel": "U.S. plans to hike tariffs on Canadian-made passenger vehicles and auto parts to 35%",
+            "quelle": "The Globe and Mail (Kanada)",
+            "klasse": "mainstream",
+            "url": "https://www.theglobeandmail.com/world/us-politics/article-trump-imposes-15-per-cent-tariff-on-another-copper-category/",
+            "zeit": "2026-12-31T19:24:14+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-0101-04",
+        "titel": "Nigeria recalls UN ambassador over Cuba remarks",
+        "begriffe": [
+          "recall",
+          "remark",
+          "ambassador"
+        ],
+        "score": 8,
+        "grund": "Neuheit 3,3-fach über dem Mittel der Vortage; Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 1); Konvergenz (3 Klassen, 2 Regionen)",
+        "n_quellen": 3,
+        "n_main": 1,
+        "n_nische": 2,
+        "klassen": [
+          "community",
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Europa",
+          "Nahost"
         ],
         "sprachen": [
           "en"
@@ -1529,60 +1533,161 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": true,
         "konvergenz": true,
-        "neuheit_faktor": 3.0,
-        "mainstream": "nein",
+        "neuheit_faktor": 3.33,
+        "mainstream": "teilweise",
         "gdelt": null,
         "markt": null,
         "laender": [
-          "CH"
+          "CU",
+          "NI"
         ],
         "quellen": [
-          "Reason Magazine",
-          "SCMP Business"
+          "Al Jazeera",
+          "Reuters World (Google Search Feed)",
+          "X / Twitter OSINT Live"
         ],
         "klassen_name": [
-          "Alternativ",
-          "Fachquelle"
+          "Community",
+          "Mainstream",
+          "Staatsnah"
         ],
         "belege": [
           {
-            "titel": "Oregon Psilocybin Businesses Say New Rules Would Muzzle Their Free Speech and Keep the Industry From Growing",
-            "quelle": "Reason Magazine",
-            "klasse": "alternativ",
-            "url": "https://reason.com/2026/12/30/oregon-psilocybin-businesses-say-new-rules-would-muzzle-their-free-speech-and-keep-the-industry-from-growing/",
-            "zeit": "2026-12-30T17:15:00+00:00"
+            "titel": "Nigeria recalls UN ambassador over Cuba remarks",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+            "zeit": "2027-01-01T01:34:18+00:00"
           },
           {
-            "titel": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
-            "quelle": "SCMP Business",
-            "klasse": "fach",
-            "url": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
-            "zeit": "2026-12-30T07:00:07+00:00"
+            "titel": "BREAKING: President Tinubu has ordered the immediate recall to Abuja of Nigeria’s UN representative, Jimoh Ibrahim, over his remarks on Cuba, as the Federal Government distances itself from the UN env",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FOF9qcE1oWGxCT3FqTUdXVlduOWRycVZFWll4M25sOEtfdGRLVVY3OUNjZTlCUzRNOThvZS0zNE82a1J5VWFUaG4yaktDSDNPZkYwdVV5ZzhpQWprNHFsQkppTQ?oc=5",
+            "zeit": "2026-12-31T21:10:44+00:00"
+          },
+          {
+            "titel": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5",
+            "zeit": "2026-12-31T21:43:44+00:00"
           }
         ]
       },
       {
-        "id": "S-1231-04",
-        "titel": "Turkey's Defense Ministry announced today that its Russian-made S-400 air defense systems have left the country and that a letter regarding the matter has been ",
+        "id": "S-0101-05",
+        "titel": "Trump announces 15 percent tariff on copper imports to US",
         "begriffe": [
-          "s-400",
-          "country",
-          "left",
-          "turkey"
+          "copper",
+          "tariff",
+          "import",
+          "refined"
+        ],
+        "score": 8,
+        "grund": "Neuheit 3,9-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 3 → 5 Quellen); Konvergenz (2 Klassen, 3 Regionen); Markt reagiert (Kupfer (USD/lb), z 6,58)",
+        "n_quellen": 5,
+        "n_main": 4,
+        "n_nische": 1,
+        "klassen": [
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Asien-Pazifik",
+          "Europa",
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 3.85,
+        "mainstream": "ja",
+        "gdelt": null,
+        "markt": {
+          "instrument": "kupfer",
+          "name": "Kupfer (USD/lb)",
+          "z_1t": 6.58,
+          "aenderung_1t_pct": 10.92,
+          "eingepreist": true
+        },
+        "laender": [
+          "US"
+        ],
+        "quellen": [
+          "Al Jazeera",
+          "Reuters World (Google Search Feed)",
+          "South China Morning Post",
+          "The Hindu National",
+          "The Japan Times (Japan)"
+        ],
+        "klassen_name": [
+          "Mainstream",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Trump announces 15 percent tariff on copper imports to US",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+            "zeit": "2027-01-01T01:41:26+00:00"
+          },
+          {
+            "titel": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+            "zeit": "2026-12-31T15:52:36+00:00"
+          },
+          {
+            "titel": "Trump hits refined copper imports with 15% import tariff",
+            "quelle": "The Japan Times (Japan)",
+            "klasse": "mainstream",
+            "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+            "zeit": "2026-12-31T10:13:00+00:00"
+          },
+          {
+            "titel": "Trump slaps 15% tariff on copper imports",
+            "quelle": "South China Morning Post",
+            "klasse": "mainstream",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+            "zeit": "2026-12-31T10:31:51+00:00"
+          },
+          {
+            "titel": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+            "quelle": "The Hindu National",
+            "klasse": "mainstream",
+            "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+            "zeit": "2026-12-31T10:35:44+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-0101-06",
+        "titel": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+        "begriffe": [
+          "killed",
+          "jazeera",
+          "sudan",
+          "cameraman"
         ],
         "score": 7,
-        "grund": "Neuheit 3,5-fach über dem Mittel der Vortage; Konvergenz (4 Klassen, 4 Regionen); GDELT: Konfliktereignisse im Land TU auffällig (z 5,54)",
-        "n_quellen": 9,
-        "n_main": 5,
-        "n_nische": 4,
+        "grund": "Neuheit 5,7-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 3 → 7 Quellen); Konvergenz (4 Klassen, 3 Regionen)",
+        "n_quellen": 7,
+        "n_main": 4,
+        "n_nische": 3,
         "klassen": [
-          "alternativ",
+          "community",
           "mainstream",
           "osint",
           "staatsnah"
         ],
         "regionen": [
-          "Asien-Pazifik",
           "Europa",
           "Nahost",
           "Nordamerika"
@@ -1594,433 +1699,155 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": false,
         "konvergenz": true,
-        "neuheit_faktor": 3.48,
+        "neuheit_faktor": 5.71,
         "mainstream": "ja",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "SU"
+        ],
+        "quellen": [
+          "Al Jazeera",
+          "BBC World News",
+          "New York Times World",
+          "Reuters World (Google Search Feed)",
+          "Telegram: @clashreport",
+          "The Globe and Mail (Kanada)",
+          "X / Twitter OSINT Live"
+        ],
+        "klassen_name": [
+          "Community",
+          "Mainstream",
+          "OSINT",
+          "Staatsnah"
+        ],
+        "belege": [
+          {
+            "titel": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+            "zeit": "2026-12-31T08:06:57+00:00"
+          },
+          {
+            "titel": "NEW: UAE-made drones killed an Al Jazeera cameraman and two other civilians at a hotel in Gedaref, Sudan. They carried MODAMER warheads made by EDGE Group’s HAL",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/112426",
+            "zeit": "2026-12-31T13:56:47+00:00"
+          },
+          {
+            "titel": "Confirmed: UAE-made 🇦🇪 one-way attack (OWA) drones were used in today’s strike on the Al-Rabwa Hotel in Gedaref, Sudan 🇸🇩, which killed an @AJEnglish cameraman. The use of Emirati-made MODAMER warhead",
+            "quelle": "X / Twitter OSINT Live",
+            "klasse": "community",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Xa0VHczhrVU1kWkRMWDJPOGJFTUxBdElmUDlUTVVsU01qd0hyM0FfNFR0bl80SDEySUpmTFppLVlmRFpLVEltbGJTUElCRWFPUDFMTFJYNmRUZ0ZaNEo2MktB?oc=5",
+            "zeit": "2026-12-31T11:07:49+00:00"
+          },
+          {
+            "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+            "quelle": "BBC World News",
+            "klasse": "mainstream",
+            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+            "zeit": "2026-12-31T10:52:37+00:00"
+          },
+          {
+            "titel": "Sudan says drone launched from Ethiopia killed Al Jazeera cameraman - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+            "zeit": "2026-12-31T14:58:26+00:00"
+          },
+          {
+            "titel": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+            "quelle": "New York Times World",
+            "klasse": "mainstream",
+            "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+            "zeit": "2026-12-31T19:18:08+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-0101-07",
+        "titel": "Dozens killed after tour bus plunges down slope in Turkiye",
+        "begriffe": [
+          "plunge",
+          "tour"
+        ],
+        "score": 7,
+        "grund": "neu (an 0 von 25 Vortagen genannt); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land TU auffällig (z 2,42)",
+        "n_quellen": 2,
+        "n_main": 1,
+        "n_nische": 1,
+        "klassen": [
+          "mainstream",
+          "staatsnah"
+        ],
+        "regionen": [
+          "Asien-Pazifik",
+          "Nahost"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 3.0,
+        "mainstream": "teilweise",
         "gdelt": {
           "land": "TU",
-          "z": 5.54,
-          "ereignisse_24h": 14
+          "z": 2.42,
+          "ereignisse_24h": 15
         },
         "markt": null,
         "laender": [
-          "RS",
           "TU"
         ],
         "quellen": [
           "Al Jazeera",
-          "Associated Press (Google Search Feed)",
-          "Jerusalem Post",
-          "Reuters World (Google Search Feed)",
-          "South China Morning Post",
-          "Telegram: @clashreport",
-          "Telegram: @liveuamap",
-          "The Washington Times",
-          "ZeroHedge"
+          "South China Morning Post"
         ],
         "klassen_name": [
-          "Alternativ",
           "Mainstream",
-          "OSINT",
           "Staatsnah"
         ],
         "belege": [
           {
-            "titel": "Turkey's Defense Ministry announced today that its Russian-made S-400 air defense systems have left the country and that a letter regarding the matter has been ",
-            "quelle": "Telegram: @liveuamap",
-            "klasse": "osint",
-            "url": "https://t.me/liveuamap/12960",
-            "zeit": "2026-12-30T12:54:29+00:00",
-            "vertrauen": "hinweis",
-            "vertrauen_grund": "ukrainischer Ursprung"
-          },
-          {
-            "titel": "BIG: Türkiye confirms its Russian-made S-400 air defense systems have left the country, without disclosing their destination. The move brings Ankara closer to l",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/112321",
-            "zeit": "2026-12-30T08:37:09+00:00"
-          },
-          {
-            "titel": "Turkiye says Russian-made S-400 missile systems leave the country",
+            "titel": "Dozens killed after tour bus plunges down slope in Turkiye",
             "quelle": "Al Jazeera",
             "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-            "zeit": "2026-12-30T08:06:36+00:00"
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+            "zeit": "2026-12-31T08:30:17+00:00"
           },
           {
-            "titel": "Standoff Over: Russian S-400 Missile Systems Finally Shipped Out Of Turkey After Years Of US Pressure",
-            "quelle": "ZeroHedge",
-            "klasse": "alternativ",
-            "url": "https://www.zerohedge.com/geopolitical/standoff-over-russian-s-400-missile-systems-finally-shipped-out-turkey-after-years-us",
-            "zeit": "2026-12-30T13:55:00+00:00"
-          },
-          {
-            "titel": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets - AP News",
-            "quelle": "Associated Press (Google Search Feed)",
+            "titel": "Tour bus plunges off icy highway in Turkey, killing 23",
+            "quelle": "South China Morning Post",
             "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGN3RGdldU1CZnV6NG92eWdUZ29kNkpIa2lBeEhIbXlvVk1Ra05VZ2xtejdWR3pDV1ZtZDA4QkZseUliUG92MGJQUG5CbURxenZPZTc3RWNDNloyc3p3SHNRSjlKRFI1bWZpb2d5S2t6Q05lX05TbFlpTHJwcTkwcG44T0xEdDhZRy1oUXZGNVhzWWVXMWNzU1Zrcjk1NGxybTNaelJ4WGs?oc=5",
-            "zeit": "2026-12-30T12:20:00+00:00"
-          },
-          {
-            "titel": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
-            "quelle": "Reuters World (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
-            "zeit": "2026-12-30T11:19:29+00:00"
+            "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
+            "zeit": "2026-12-31T07:21:10+00:00"
           }
         ]
       },
       {
-        "id": "S-1231-05",
-        "titel": "GameChangers 2026: Criminal Groups Stay a Step Ahead in Latin America’s Drone War",
+        "id": "S-0101-08",
+        "titel": "Pentagon Distributes Nearly $500M In Seized Iranian Crypto To US Troops & Families",
         "begriffe": [
-          "step",
-          "stay",
-          "ahead"
+          "crypto",
+          "nearly",
+          "iranian"
         ],
         "score": 7,
-        "grund": "steigt seit 72 h (0 → 1 → 2 Quellen); Nischenvorsprung (2 Nischenquellen aus 2 Klassen, Mainstream 0); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 0,
-        "n_nische": 2,
-        "klassen": [
-          "osint",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Lateinamerika",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": true,
-        "konvergenz": true,
-        "neuheit_faktor": 1.64,
-        "mainstream": "nein",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "RS"
-        ],
-        "quellen": [
-          "InSight Crime (LATAM OSINT)",
-          "TASS World"
-        ],
-        "klassen_name": [
-          "OSINT",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "GameChangers 2026: Criminal Groups Stay a Step Ahead in Latin America’s Drone War",
-            "quelle": "InSight Crime (LATAM OSINT)",
-            "klasse": "osint",
-            "url": "https://insightcrime.org/news/gamechangers-2026-criminal-groups-drone-war/",
-            "zeit": "2026-12-30T09:00:00+00:00"
-          },
-          {
-            "titel": "NATO aims to always ‘stay one step ahead’ of Russia — secretary general",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/world/2243243",
-            "zeit": "2026-12-30T08:47:22+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1231-06",
-        "titel": "German police suspect Leverkusen explosion that killed eight was deliberate",
-        "begriffe": [
-          "collapse",
-          "german",
-          "building",
-          "police"
-        ],
-        "score": 7,
-        "grund": "Neuheit 3,7-fach über dem Mittel der Vortage; steigt seit 72 h (2 → 5 → 6 Quellen); Konvergenz (3 Klassen, 4 Regionen)",
-        "n_quellen": 6,
-        "n_main": 4,
-        "n_nische": 2,
-        "klassen": [
-          "investigativ",
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Europa",
-          "Nahost",
-          "Nordamerika",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 3.73,
-        "mainstream": "ja",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "GM"
-        ],
-        "quellen": [
-          "Al Jazeera",
-          "Associated Press (Google Search Feed)",
-          "BBC World News",
-          "France 24 English",
-          "Jerusalem Post",
-          "Meduza English (Russland Exil)"
-        ],
-        "klassen_name": [
-          "Investigativ",
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "German police suspect Leverkusen explosion that killed eight was deliberate",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-            "zeit": "2026-12-30T12:49:36+00:00"
-          },
-          {
-            "titel": "Explosion near nuclear safety agency office in Kyiv partially collapses building, injures four",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/30/explosion-near-nuclear-safety-agency-office-in-kyiv-partially-collapses-building-injures-four",
-            "zeit": "2026-12-30T15:20:47+00:00"
-          },
-          {
-            "titel": "German police seek to question hospitalized man over explosion at building collapse that killed 8 - AP News",
-            "quelle": "Associated Press (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXFKZ1I3aEc0aUpzZFpIem9aXzIyQ19zOWVsWmFfZ1dNVmFwOWx4dXJYNjctQzdCTjJaRVg2MjNvNWVUWU05V1BIakNXeXk4ajV0ZTVyRWlhUUhlQ2NmdTc2bFV3QlNwaVNXNXY1WjlvRDh3eHZpaUxuandRVDVRUlR0Q0hDcXlyQkxvSDF3eTBod0pqckJtTlVTWlBicVJ2VEFIMi1leTB5Zw?oc=5",
-            "zeit": "2026-12-30T14:52:00+00:00"
-          },
-          {
-            "titel": "German police suspect deliberate blast after building collapse kills eight, launch investigation",
-            "quelle": "Jerusalem Post",
-            "klasse": "mainstream",
-            "url": "https://www.jpost.com/international/article-919771",
-            "zeit": "2026-12-30T07:07:59+00:00"
-          },
-          {
-            "titel": "Resident investigated after eight killed in German building collapse",
-            "quelle": "BBC World News",
-            "klasse": "mainstream",
-            "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-            "zeit": "2026-12-30T11:30:30+00:00"
-          },
-          {
-            "titel": "German police charge man with murder after fire triggers apartment collapse",
-            "quelle": "France 24 English",
-            "klasse": "mainstream",
-            "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
-            "zeit": "2026-12-30T17:56:06+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1231-07",
-        "titel": "Kremlin-backed youth movement told contractor to find school speakers with a ‘Slavic appearance,’ BBC News Russian reports",
-        "begriffe": [
-          "movement",
-          "youth"
-        ],
-        "score": 7,
-        "grund": "neu (an 1 von 24 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "grund": "neu (an 1 von 25 Vortagen genannt); Konvergenz (2 Klassen, 2 Regionen); GDELT: Konfliktereignisse im Land IR auffällig (z 3,49)",
         "n_quellen": 2,
         "n_main": 1,
-        "n_nische": 1,
-        "klassen": [
-          "investigativ",
-          "mainstream"
-        ],
-        "regionen": [
-          "Europa",
-          "Russland/Eurasien"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.88,
-        "mainstream": "teilweise",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "IN",
-          "RS"
-        ],
-        "quellen": [
-          "Financial Times",
-          "Meduza English (Russland Exil)"
-        ],
-        "klassen_name": [
-          "Investigativ",
-          "Mainstream"
-        ],
-        "belege": [
-          {
-            "titel": "Kremlin-backed youth movement told contractor to find school speakers with a ‘Slavic appearance,’ BBC News Russian reports",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/30/kremlin-backed-youth-movement-told-contractor-to-find-school-speakers-with-a-slavic-appearance-bbc-news-russian-reports",
-            "zeit": "2026-12-30T17:43:54+00:00"
-          },
-          {
-            "titel": "What next for India’s ‘cockroach’ youth movement",
-            "quelle": "Financial Times",
-            "klasse": "mainstream",
-            "url": "https://www.ft.com/content/b5c1d1d2-7450-458d-aa72-41bcde38517c?syn-25a6b1a6=1",
-            "zeit": "2026-12-31T00:11:17+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1231-08",
-        "titel": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
-        "begriffe": [
-          "draws",
-          "criticism"
-        ],
-        "score": 7,
-        "grund": "neu (an 1 von 24 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 1,
-        "n_nische": 1,
-        "klassen": [
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Europa",
-          "Nahost"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.88,
-        "mainstream": "teilweise",
-        "gdelt": null,
-        "markt": null,
-        "laender": [],
-        "quellen": [
-          "Al Jazeera",
-          "The Guardian World"
-        ],
-        "klassen_name": [
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
-            "zeit": "2026-12-30T13:59:10+00:00"
-          },
-          {
-            "titel": "DSA statement praising Cuban regime draws criticism from some Democrats",
-            "quelle": "The Guardian World",
-            "klasse": "mainstream",
-            "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
-            "zeit": "2026-12-30T15:37:27+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1231-09",
-        "titel": "Group of Friends in Defense of UN Charter condemns US military aggression against Cuba",
-        "begriffe": [
-          "charter",
-          "military"
-        ],
-        "score": 7,
-        "grund": "neu (an 1 von 24 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 2,
-        "n_main": 1,
-        "n_nische": 1,
-        "klassen": [
-          "mainstream",
-          "staatsnah"
-        ],
-        "regionen": [
-          "Europa",
-          "Nahost"
-        ],
-        "sprachen": [
-          "en"
-        ],
-        "einseitig": false,
-        "vertrauen_eingeschraenkt": false,
-        "luecke": false,
-        "konvergenz": true,
-        "neuheit_faktor": 2.88,
-        "mainstream": "teilweise",
-        "gdelt": null,
-        "markt": null,
-        "laender": [
-          "CU"
-        ],
-        "quellen": [
-          "IRNA / Anadolu Agency",
-          "Reuters World (Google Search Feed)"
-        ],
-        "klassen_name": [
-          "Mainstream",
-          "Staatsnah"
-        ],
-        "belege": [
-          {
-            "titel": "Group of Friends in Defense of UN Charter condemns US military aggression against Cuba",
-            "quelle": "IRNA / Anadolu Agency",
-            "klasse": "staatsnah",
-            "url": "https://en.irna.ir/news/86363541/Group-of-Friends-in-Defense-of-UN-Charter-condemns-US-military",
-            "zeit": "2026-12-30T08:57:36+00:00"
-          },
-          {
-            "titel": "Some cargo, charter flights return to Havana after US military strikes - Reuters",
-            "quelle": "Reuters World (Google Search Feed)",
-            "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
-            "zeit": "2026-12-30T23:57:08+00:00"
-          }
-        ]
-      },
-      {
-        "id": "S-1231-10",
-        "titel": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
-        "begriffe": [
-          "hack",
-          "google"
-        ],
-        "score": 7,
-        "grund": "neu (an 1 von 24 Vortagen genannt); steigt seit 72 h (0 → 2 → 3 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
-        "n_quellen": 3,
-        "n_main": 2,
         "n_nische": 1,
         "klassen": [
           "alternativ",
           "mainstream"
         ],
         "regionen": [
-          "Europa",
+          "Nahost",
           "Nordamerika"
         ],
         "sprachen": [
@@ -2030,20 +1857,19 @@
         "vertrauen_eingeschraenkt": false,
         "luecke": false,
         "konvergenz": true,
-        "neuheit_faktor": 3.69,
+        "neuheit_faktor": 2.88,
         "mainstream": "teilweise",
-        "gdelt": null,
-        "markt": {
-          "instrument": "brent",
-          "name": "Brent (Rohöl, USD/Barrel)",
-          "z_1t": 0.12,
-          "aenderung_1t_pct": 0.33,
-          "eingepreist": false
+        "gdelt": {
+          "land": "IR",
+          "z": 3.49,
+          "ereignisse_24h": 104
         },
-        "laender": [],
+        "markt": null,
+        "laender": [
+          "IR"
+        ],
         "quellen": [
-          "BBC World News",
-          "Reuters World (Google Search Feed)",
+          "Jerusalem Post",
           "ZeroHedge"
         ],
         "klassen_name": [
@@ -2052,429 +1878,542 @@
         ],
         "belege": [
           {
-            "titel": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+            "titel": "Pentagon Distributes Nearly $500M In Seized Iranian Crypto To US Troops & Families",
             "quelle": "ZeroHedge",
             "klasse": "alternativ",
-            "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
-            "zeit": "2026-12-30T13:28:38+00:00"
+            "url": "https://www.zerohedge.com/military/pentagon-distributes-nearly-500m-seized-iranian-crypto-us-troops-families",
+            "zeit": "2027-01-01T00:45:00+00:00"
           },
           {
-            "titel": "Google says cutting-edge AI code stolen in Christmas hack",
-            "quelle": "BBC World News",
+            "titel": "US seizes nearly $475m. in Iranian crypto, pays it out to victims of Iran-backed terrorism",
+            "quelle": "Jerusalem Post",
             "klasse": "mainstream",
-            "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-            "zeit": "2026-12-30T10:47:35+00:00"
+            "url": "https://www.jpost.com/international/article-920016",
+            "zeit": "2026-12-31T22:43:25+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-0101-09",
+        "titel": "Ukrainian and Baltic broadcasters drop Vienna Philharmonic’s New Year’s concert over Russian conductor",
+        "begriffe": [
+          "conductor",
+          "philharmonic",
+          "vienna",
+          "concert"
+        ],
+        "score": 7,
+        "grund": "neu (an 1 von 25 Vortagen genannt); steigt seit 72 h (0 → 1 → 2 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 2,
+        "n_main": 1,
+        "n_nische": 1,
+        "klassen": [
+          "investigativ",
+          "mainstream"
+        ],
+        "regionen": [
+          "Europa",
+          "Russland/Eurasien"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 2.88,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "RS"
+        ],
+        "quellen": [
+          "LRT English (Litauen)",
+          "Meduza English (Russland Exil)"
+        ],
+        "klassen_name": [
+          "Investigativ",
+          "Mainstream"
+        ],
+        "belege": [
+          {
+            "titel": "Ukrainian and Baltic broadcasters drop Vienna Philharmonic’s New Year’s concert over Russian conductor",
+            "quelle": "Meduza English (Russland Exil)",
+            "klasse": "investigativ",
+            "url": "https://meduza.io/en/news/2026/12/31/ukrainian-and-baltic-broadcasters-drop-vienna-philharmonic-s-new-year-s-concert-over-russian-conductor",
+            "zeit": "2026-12-31T16:04:15+00:00"
           },
           {
-            "titel": "What we know about the hack that hit Google's AI models - Reuters",
+            "titel": "LRT drops Vienna Philharmonic’s New Year’s concert over Russian conductor",
+            "quelle": "LRT English (Litauen)",
+            "klasse": "mainstream",
+            "url": "https://www.lrt.lt/en/news-in-english/19/3160248/lrt-drops-vienna-philharmonic-s-new-year-s-concert-over-russian-conductor",
+            "zeit": "2026-12-31T07:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "id": "S-0101-10",
+        "titel": "U.S. intelligence does not support Trump’s claim that Cuba is developing missiles capable of striking the United States. Independent experts found no evidence o",
+        "begriffe": [
+          "developing",
+          "found",
+          "intelligence",
+          "missile"
+        ],
+        "score": 7,
+        "grund": "Neuheit 3,0-fach über dem Mittel der Vortage; steigt seit 72 h (0 → 1 → 3 Quellen); Konvergenz (2 Klassen, 2 Regionen)",
+        "n_quellen": 3,
+        "n_main": 2,
+        "n_nische": 1,
+        "klassen": [
+          "mainstream",
+          "osint"
+        ],
+        "regionen": [
+          "Asien-Pazifik",
+          "Europa"
+        ],
+        "sprachen": [
+          "en"
+        ],
+        "einseitig": false,
+        "vertrauen_eingeschraenkt": false,
+        "luecke": false,
+        "konvergenz": true,
+        "neuheit_faktor": 3.03,
+        "mainstream": "teilweise",
+        "gdelt": null,
+        "markt": null,
+        "laender": [
+          "CU",
+          "US"
+        ],
+        "quellen": [
+          "Reuters World (Google Search Feed)",
+          "Telegram: @clashreport",
+          "The Japan Times (Japan)"
+        ],
+        "klassen_name": [
+          "Mainstream",
+          "OSINT"
+        ],
+        "belege": [
+          {
+            "titel": "U.S. intelligence does not support Trump’s claim that Cuba is developing missiles capable of striking the United States. Independent experts found no evidence o",
+            "quelle": "Telegram: @clashreport",
+            "klasse": "osint",
+            "url": "https://t.me/ClashReport/112425",
+            "zeit": "2026-12-31T13:48:21+00:00"
+          },
+          {
+            "titel": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
             "quelle": "Reuters World (Google Search Feed)",
             "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
-            "zeit": "2026-12-30T15:27:29+00:00"
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+            "zeit": "2026-12-31T22:09:32+00:00"
+          },
+          {
+            "titel": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
+            "quelle": "The Japan Times (Japan)",
+            "klasse": "mainstream",
+            "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
+            "zeit": "2026-12-31T08:10:00+00:00"
           }
         ]
       }
     ],
     "eingeholt": [
       {
-        "id": "S-1211-05",
-        "titel": "Iraq emerges as potential buyer of Turkey's S-400 systems — Trump",
-        "erstmals": "2026-12-11",
-        "eingeholt_am": "2026-12-31",
-        "vorlauf_tage": 20,
+        "id": "S-1223-02",
+        "titel": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy",
+        "erstmals": "2026-12-23",
+        "eingeholt_am": "2027-01-01",
+        "vorlauf_tage": 9,
         "quellen": [
+          "IRNA / Anadolu Agency",
           "TASS World",
-          "Telegram: @liveuamap"
+          "X / Twitter OSINT Live"
         ],
-        "mainstream_heute": 6
+        "mainstream_heute": 4
       }
     ],
     "quellenlage": {
-      "feedsMitMeldungen": 190,
-      "nischeFeedsMitMeldungen": 95,
-      "meldungen24h": 4234,
-      "meldungenGesamt": 11235,
-      "geschichten": 464,
-      "verlaufTage": 24,
+      "feedsMitMeldungen": 155,
+      "nischeFeedsMitMeldungen": 94,
+      "meldungen24h": 3553,
+      "meldungenGesamt": 10490,
+      "geschichten": 367,
+      "verlaufTage": 25,
       "basis": "Archiv",
       "feedsGesamt": 179,
-      "feedsOk": 151,
+      "feedsOk": 150,
       "telegramBeitraege": 92,
       "archiv": {
-        "tag": "2026-12-31",
-        "eintraege": 11235,
-        "neu": 11235,
+        "tag": "2027-01-01",
+        "eintraege": 10490,
+        "neu": 10490,
         "entfernt": []
       }
     },
     "modelle": [
       "qwen3:14b"
     ],
-    "szenarien_status": "OK (3 geprüft, 0 verworfen, 878.7 s)",
+    "szenarien_status": "OK (1 geprüft, 2 verworfen, 868.6 s)",
     "szenarien": [
       {
-        "id": "Z-261206-02",
-        "titel": "Erhöhte militärische Aktivitäten im Nahen Osten",
-        "kurz": "Sudan und Russland könnten militärische Auseinandersetzungen im Nahen Osten verursachen, da die RSF in Sudan und die S-400-Systeme in der Türkei als kritische Punkte dienen.",
+        "id": "Z-261206-01",
+        "titel": "Militärische Zwischenfälle im Golf von Hormuz",
+        "kurz": "Militärische Zwischenfälle im Golf von Hormuz könnten zunehmen, da Iran sich entschlossen zeigt, den Blockade zu brechen und bereits mehrere Schiffe angegriffen wurden.",
         "status": "stärker",
         "wahrscheinlichkeit": "mittel",
-        "horizont": "Monate",
+        "horizont": "Wochen",
         "ausloeser": [
-          "S-1231-01",
-          "S-1231-04"
+          "S-1222-01",
+          "S-1222-05"
         ],
         "indikatoren": [
           {
-            "text": "Mobilisierungsankündigungen von Hezbollah",
+            "text": "Zunahme von Zwischenfallsberichten im Golf von Hormuz",
             "stand": "offen"
           },
           {
-            "text": "Berichte über militärische Operationen im südlichen syrischen Golanhöhen",
+            "text": "Erwähnungen von 'friendly fire'-Vorfällen in der Region",
             "stand": "offen"
           },
           {
-            "text": "Sudanese Army Chief Abdel Fattah al-Burhan betont, dass die RSF besiegt werden wird",
+            "text": "Erhöhte militärische Aktivitäten im Golf von Hormuz",
             "stand": "offen"
           },
           {
-            "text": "Russische S-400-Systeme verlassen das türkische Territorium",
+            "text": "Erwähnungen von Sanktionen gegen iranische Tanker",
             "stand": "offen"
           }
         ],
-        "widerlegtWenn": "Es gibt keine weiteren militärischen Auseinandersetzungen im Sudan oder in der Türkei.",
+        "widerlegtWenn": "Es gibt keine weiteren Berichte über Angriffe auf Schiffe im Golf von Hormuz und Iran signalisiert Entspannung.",
         "mainstream": "ja",
         "belege": [
           {
-            "titel": "Sudanese Army Chief Abdel Fattah al-Burhan on the RSF: Every time and every day we repeat it: by God, this enemy is defeated. By God, this enemy will vanish. Wh",
-            "quelle": "Telegram: @clashreport",
-            "klasse": "osint",
-            "url": "https://t.me/ClashReport/112325"
-          },
-          {
-            "titel": "Germany Is Becoming A Welfare State Without Factories, As 15,000 Industrial Jobs Vanish Every Month",
-            "quelle": "ZeroHedge",
+            "titel": "Iran War: Peering Through the Informational Fog as Iran Resolves to Break the Blockade",
+            "quelle": "Naked Capitalism",
             "klasse": "alternativ",
-            "url": "https://www.zerohedge.com/geopolitical/germany-becoming-welfare-state-without-factories-15000-industrial-jobs-vanish-every"
+            "url": "https://www.nakedcapitalism.com/2026/12/iran-war-peering-through-the-informational-fog-as-iran-resolves-to-break-the-blockade.html"
           },
           {
-            "titel": "Turkey's Defense Ministry announced today that its Russian-made S-400 air defense systems have left the country and that a letter regarding the matter has been ",
-            "quelle": "Telegram: @liveuamap",
-            "klasse": "osint",
-            "url": "https://t.me/liveuamap/12960",
-            "vertrauen": "hinweis",
-            "vertrauen_grund": "ukrainischer Ursprung"
-          },
-          {
-            "titel": "BIG: Türkiye confirms its Russian-made S-400 air defense systems have left the country, without disclosing their destination. The move brings Ankara closer to l",
+            "titel": "Turkish President Erdogan: We primarily seek to resolve disagreements through dialogue and diplomacy. When that is insufficient, we do not hesitate to employ el",
             "quelle": "Telegram: @clashreport",
             "klasse": "osint",
-            "url": "https://t.me/ClashReport/112321"
+            "url": "https://t.me/ClashReport/111337"
           },
           {
-            "titel": "Turkiye says Russian-made S-400 missile systems leave the country",
+            "titel": "Two more ships attacked in Hormuz as Iran remains defiant",
             "quelle": "Al Jazeera",
             "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
+            "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
           },
           {
-            "titel": "Hezbollah chief announces start of mobilization to defend group's 'existence'",
-            "quelle": "The Cradle",
-            "klasse": "alternativ",
-            "url": "https://thecradle.co/articles-id/41458"
+            "titel": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+            "quelle": "gCaptain Maritime",
+            "klasse": "fach",
+            "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/"
+          },
+          {
+            "titel": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+            "quelle": "gCaptain Maritime",
+            "klasse": "fach",
+            "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+          },
+          {
+            "titel": "US Treasury lifts Iran-related sanctions on six companies, nine tankers",
+            "quelle": "Jerusalem Post",
+            "klasse": "mainstream",
+            "url": "https://www.jpost.com/middle-east/iran-news/article-918688"
           }
         ],
         "seit": "2026-12-06",
         "eingetretenVorschlag": true
       },
       {
-        "id": "Z-261210-02",
-        "titel": "Ausbau der russischen militärischen Technologie im Krieg gegen die Ukraine",
-        "kurz": "Russland könnte seine militärische Technologie und Verteidigungsfähigkeiten weiter ausbauen, um den Krieg im Osten zu verlängern.",
-        "status": "vorgeschlagen",
+        "id": "Z-261217-02",
+        "titel": "Regionale Flüchtlingskrise durch politische Spannungen",
+        "kurz": "Militärische oder politische Spannungen in Niger und im Nahen Osten könnten zu regionalen Flüchtlingskrise führen.",
+        "status": "stärker",
+        "wahrscheinlichkeit": "mittel",
+        "horizont": "Wochen",
+        "ausloeser": [
+          "S-1217-03"
+        ],
+        "indikatoren": [
+          {
+            "text": "Erwähnungen von Flüchtlingsströmen aus Niger nach Nigeria",
+            "stand": "eingetroffen (Vorschlag)"
+          },
+          {
+            "text": "Erwähnungen von Protesten in Beirut, die zu Blockaden führen",
+            "stand": "offen"
+          }
+        ],
+        "widerlegtWenn": "Stabilisierung der Situation in Niger und Lösung der Proteste in Beirut.",
+        "mainstream": "ja",
+        "belege": [
+          {
+            "titel": "Thousands of Arab nomads expelled by Niger seek refuge in northeastern Nigeria - AP News",
+            "quelle": "Associated Press (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3M3VDN4ZnZpd2RrZkgtVGtyZ0IwREU2S01xRUtYY2FqVnkzTUNPOFVOQy1adkZObWhvMldyb0Z5MWRPVDBlM2hPMFdyb3ctWERxblRiRldPQ0I2WEwxQk92a3pRTWJGaWc5SjdneTJ6OEZrWXUwS1FCdWtVZHVHZU5ydzlfamFVZ2xrNmdn?oc=5"
+          },
+          {
+            "titel": "Thousands of Arab nomads expelled by Niger seek refuge in northeastern Nigeria",
+            "quelle": "The Washington Times",
+            "klasse": "mainstream",
+            "url": "https://www.washingtontimes.com/news/2026/dec/16/thousands-arab-nomads-expelled-niger-seeking-refuge-northeastern/"
+          },
+          {
+            "titel": "Nigeria: Shettima Visit - Nami Urges Niger PDP Supporters to Respect Presidency - allAfrica.com",
+            "quelle": "AllAfrica (Google News Aggregator)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxLTlFdG5zMjhVNnlwLWJDSkVVd3ZoY0g4LVN6OTZnR3p3MDZ6UnlwM2w5V1lHaXhraEJHYXdETmlvc3RpcFV5QXFRWms3dUs3SVFiWmstN0ZDWDg?oc=5"
+          },
+          {
+            "titel": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+            "quelle": "Al Jazeera",
+            "klasse": "staatsnah",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss"
+          },
+          {
+            "titel": "Clearing Albania’s Streets of Protesters Won’t Clear Away Their Grievances",
+            "quelle": "Balkan Insight (BIRN)",
+            "klasse": "investigativ",
+            "url": "https://balkaninsight.com/2026/12/16/clearing-albanias-streets-of-protesters-wont-clear-away-their-grievances/bi/"
+          }
+        ],
+        "seit": "2026-12-17",
+        "eingetretenVorschlag": true
+      },
+      {
+        "id": "Z-261220-01",
+        "titel": "Militärische Spannungen zwischen USA und Kuba",
+        "kurz": "Erhöhte militärische Spannungen zwischen USA und Kuba sowie Iran aufgrund von Trumps Äußerungen und wirtschaftlicher Turbulenzen.",
+        "status": "stärker",
         "wahrscheinlichkeit": "mittel",
         "horizont": "Monate",
         "ausloeser": [
-          "S-1210-01",
-          "S-1210-06"
+          "S-0101-10",
+          "S-0101-02"
         ],
         "indikatoren": [
           {
-            "text": "Erwähnungen von militärischen Angriffen auf die ukrainische Verteidigungsindustrie",
+            "text": "Erhöhte militärische Rüstung in der Region um Kuba",
             "stand": "offen"
           },
           {
-            "text": "Entwicklung von Software zur Steuerung von Drohnen durch russische Unternehmen",
+            "text": "Erwähnungen von Drohungen durch US-Präsidenten",
+            "stand": "offen"
+          },
+          {
+            "text": "US-Botschaft in Havanna warnt US-Bürger vor Selbstschutz",
+            "stand": "offen"
+          },
+          {
+            "text": "Direkte militärische Konfrontation zwischen den USA und Kuba",
+            "stand": "offen"
+          },
+          {
+            "text": "Zunahme von militärischen Aktivitäten in Havanna",
+            "stand": "offen"
+          },
+          {
+            "text": "Erwähnungen von Trumps Haltung zur Selbstverteidigung der USA",
             "stand": "offen"
           }
         ],
-        "widerlegtWenn": "Russland reduziert seine militärischen Angriffe auf die Ukraine oder gibt den Krieg auf.",
-        "mainstream": "ja",
+        "widerlegtWenn": "USA und Kuba/Iran erreichen eine militärische Einigung",
+        "mainstream": "nein",
         "belege": [
           {
-            "titel": "Putin addresses winter provisions for Russian army, strikes on Ukraine’s defense industry",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/defense/2231957"
-          },
-          {
-            "titel": "Congress has dropped Trump’s plan to permanently rename the Pentagon the Department of War, omitting the provision from both House and Senate defense bills. The",
+            "titel": "U.S. intelligence does not support Trump’s claim that Cuba is developing missiles capable of striking the United States. Independent experts found no evidence o",
             "quelle": "Telegram: @clashreport",
             "klasse": "osint",
-            "url": "https://t.me/ClashReport/109668"
+            "url": "https://t.me/ClashReport/112425"
           },
           {
-            "titel": "US–Israel military integration provisions reportedly repackaged and buried within 2027 defense bill",
-            "quelle": "The Cradle",
-            "klasse": "alternativ",
-            "url": "https://thecradle.co/articles-id/41514"
+            "titel": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+            "quelle": "Reuters World (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5"
           },
           {
-            "titel": "Kalashnikov develops software to control Goliath, Karakurt drones",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/defense/2232001"
+            "titel": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
+            "quelle": "The Japan Times (Japan)",
+            "klasse": "mainstream",
+            "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/"
           },
           {
-            "titel": "My press comments publised by @CNNI's @hcregan @Amro_AlHalabi: “If it wasn’t for Iran, the Houthis will not be able to develop the arsenal” of ballistic missiles and drones, Yemen analyst Mohammed al-",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NcEpjd2ZTeDdWcVdIeEFOY3NtUzlPZU94elBKblN4UlM1R0p4c0dVU3RLYjJBdHlMVVc1Z201ZVBwcEZ5dUs5UzZleFBNaEdPNVhiZEFpNkpxeVpnTkc1WHJ3?oc=5"
-          }
-        ],
-        "seit": "2026-12-10",
-        "eingetretenVorschlag": true
-      },
-      {
-        "id": "Z-261212-02",
-        "titel": "Zunahme von Angriffen auf Kyiv und Infrastruktur",
-        "kurz": "Erhöhte Angriffe auf Kyiv könnten zu weiteren militärischen Aktionen führen.",
-        "status": "stärker",
-        "wahrscheinlichkeit": "mittel",
-        "horizont": "Wochen",
-        "ausloeser": [
-          "S-1220-09"
-        ],
-        "indikatoren": [
-          {
-            "text": "Vier Tote durch vermuteten Autobombenanschlag in Kyiv",
-            "stand": "offen"
-          },
-          {
-            "text": "Russische Angriffe beschädigen Brücken und Metro-Infrastruktur in Kyiv",
-            "stand": "offen"
-          },
-          {
-            "text": "Erhöhte Angriffe auf Kyiv",
-            "stand": "offen"
-          },
-          {
-            "text": "Erwähnungen von Mobilisierungsmaßnahmen in der Ukraine",
-            "stand": "offen"
-          }
-        ],
-        "widerlegtWenn": "Die Ukraine verhindert weitere Angriffe durch militärische Verteidigung.",
-        "mainstream": "ja",
-        "belege": [
-          {
-            "titel": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general https://t.co/nQGGb56kCn - X",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PT1o3UDNyUWllNFIwRy1kZ3dWRDFtWUpLc1hXUDhCM3JpWlF4cWx4WFJvNERoZmh5WWdZRHNNMXZuZ01LMG1DdXpPV0ZDLV9jbnVnR29YNmY0UUZxREE?oc=5"
-          },
-          {
-            "titel": "Kyiv Releases Footage of Blast That Killed Senior Ukrainian General",
-            "quelle": "SouthFront (Militär OSINT)",
-            "klasse": "alternativ",
-            "url": "https://southfront.press/kyiv-releases-footage-of-blast-that-killed-senior-ukrainian-general/"
-          },
-          {
-            "titel": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News",
+            "titel": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
             "quelle": "Associated Press (Google Search Feed)",
             "klasse": "mainstream",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5"
           },
           {
-            "titel": "Ukraine Turns Highway Checkpoints Into a New Tool for Forced Mobilization (Videos)",
-            "quelle": "SouthFront (Militär OSINT)",
+            "titel": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+            "quelle": "The Washington Times",
+            "klasse": "mainstream",
+            "url": "https://www.washingtontimes.com/news/2026/dec/31/markets-dip-oil-prices-soar-treasury-yields-rise-close-turbulent-year/"
+          },
+          {
+            "titel": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+            "quelle": "Financial Times",
+            "klasse": "mainstream",
+            "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+          }
+        ],
+        "seit": "2026-12-20",
+        "eingetretenVorschlag": false
+      },
+      {
+        "id": "Z-261223-02",
+        "titel": "US-Kongress intensiviert Untersuchungen zur Iran-Politik",
+        "kurz": "Der US-Kongress könnte intensivere Untersuchungen zur Iran-Politik einleiten.",
+        "status": "vorgeschlagen",
+        "wahrscheinlichkeit": "mittel",
+        "horizont": "Wochen",
+        "ausloeser": [
+          "S-1223-03",
+          "S-1223-06"
+        ],
+        "indikatoren": [
+          {
+            "text": "Testimonien von US-Militärs vor dem Senat über den Iran-Konflikt",
+            "stand": "offen"
+          },
+          {
+            "text": "Erwähnungen von Kritik an der US-Politik gegenüber dem Iran",
+            "stand": "offen"
+          }
+        ],
+        "widerlegtWenn": "Es gibt keine weiteren Anfragen von US-Militärs vor dem Senat und keine Kritik an der US-Politik gegenüber dem Iran.",
+        "mainstream": "nein",
+        "belege": [
+          {
+            "titel": "The Senate Armed Services Committee has called U.S. War Secretary Hegseth to testify about Iran on January 12.",
+            "quelle": "Telegram: @osint613",
+            "klasse": "osint",
+            "url": "https://t.me/osint613/19289",
+            "vertrauen": "eingeschraenkt",
+            "vertrauen_grund": "israelisch geprägt"
+          },
+          {
+            "titel": "Hegseth summoned to testify before Senate over illegal war on Iran",
+            "quelle": "The Cradle",
             "klasse": "alternativ",
-            "url": "https://southfront.press/ukraine-turns-highway-checkpoints-into-a-new-tool-for-forced-mobilization-videos/"
+            "url": "https://thecradle.co/articles-id/41726"
           },
           {
-            "titel": "Left turns on itself, slamming progressive ‘Bloc’ over Jeffries reversal and branding Mamdani ‘Zionist tool’",
+            "titel": "US Senate summons Pete Hegseth to testify on handling of Iran war, costs of conflict",
+            "quelle": "Jerusalem Post",
+            "klasse": "mainstream",
+            "url": "https://www.jpost.com/international/article-919030"
+          },
+          {
+            "titel": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT",
+            "quelle": "TASS World",
+            "klasse": "staatsnah",
+            "url": "https://tass.com/world/2239643"
+          },
+          {
+            "titel": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war - AP News",
+            "quelle": "Associated Press (Google Search Feed)",
+            "klasse": "mainstream",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFZUeFBsQ2gzX091eTB0MEFtLUpJVFBqRF9IMDVDWlB6Vm5fRUNYVGpWZlI2RlVXcFdFYWhnTVhFTHhWVjhuRG52ZGF5M1J1RE9fSFc3alBsN0ZHaGpGTnhPbUJNeFNGbkMwZG9CekF3UENpckd6Mm1TQXN0ODIwOExfb2dzSGJvYTFKN1NRcnlaSE9VRjNNRWpZSzE5TndxZmVZU0I0bw?oc=5"
+          }
+        ],
+        "seit": "2026-12-23",
+        "eingetretenVorschlag": false
+      },
+      {
+        "id": "Z-261224-01",
+        "titel": "Eskalation trotz Weihnachtsfriedensversuchs",
+        "kurz": "Ein Weihnachtsfriedensversuch wird durch intensivere Angriffe auf Kyiv untergraben, was zu einem Mangel an Vertrauen und möglicherweise einer Eskalation führen könnte.",
+        "status": "vorgeschlagen",
+        "wahrscheinlichkeit": "mittel",
+        "horizont": "Wochen",
+        "ausloeser": [
+          "S-1224-02",
+          "S-1224-10"
+        ],
+        "indikatoren": [
+          {
+            "text": "Erhöhte Angriffe auf Kyiv vor dem Weihnachtsfriedensversuch",
+            "stand": "offen"
+          },
+          {
+            "text": "Bestätigung des Weihnachtsfriedens durch Putin, aber gleichzeitig intensivere Angriffe",
+            "stand": "offen"
+          },
+          {
+            "text": "Berichte über Zivilopfer in Kyiv vor dem Friedensbeginn",
+            "stand": "offen"
+          }
+        ],
+        "widerlegtWenn": "Die Angriffe auf Kyiv stoppen und der Friedensversuch wird vollständig umgesetzt.",
+        "mainstream": "ja",
+        "belege": [
+          {
+            "titel": "Russia pounds Ukraine with missiles and drones all day long — right before Christmas ceasefire begins. Seven killed in Kyiv alone.",
+            "quelle": "Meduza English (Russland Exil)",
+            "klasse": "investigativ",
+            "url": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone"
+          },
+          {
+            "titel": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
             "quelle": "Fox News Latest",
             "klasse": "mainstream",
-            "url": "https://www.foxnews.com/politics/left-turns-itself-slamming-progressive-bloc-over-jeffries-reversal-branding-mamdani-zionist-tool"
+            "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire"
           },
           {
-            "titel": "Four killed in suspected car bombing in central Kyiv",
-            "quelle": "Al Jazeera",
-            "klasse": "staatsnah",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss"
-          }
-        ],
-        "seit": "2026-12-12",
-        "eingetretenVorschlag": true
-      },
-      {
-        "id": "Z-261215-01",
-        "titel": "Zunahme von Drohnenangriffen auf Russland",
-        "kurz": "Zunahme von Drohnenangriffen auf Russland führt zu regionalen Unruhen und Brandereignissen.",
-        "status": "stärker",
-        "wahrscheinlichkeit": "mittel",
-        "horizont": "Wochen",
-        "ausloeser": [
-          "S-1215-05"
-        ],
-        "indikatoren": [
-          {
-            "text": "Zunahme von Drohnenangriffen auf russische Städte",
-            "stand": "offen"
+            "titel": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+            "quelle": "France 24 English",
+            "klasse": "mainstream",
+            "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
           },
           {
-            "text": "Erwähnungen von Bränden in Taganrog und Tambov",
-            "stand": "offen"
-          }
-        ],
-        "widerlegtWenn": "Keine weiteren Drohnenangriffe in Russland und keine Berichte über Brände in der Region.",
-        "mainstream": "ja",
-        "belege": [
-          {
-            "titel": "Woman injured in Tambov Region, fires break out in Taganrog following drone attacks",
+            "titel": "Ceasefire announced by Putin for Christmas takes effect",
             "quelle": "TASS World",
             "klasse": "staatsnah",
-            "url": "https://tass.com/politics/2234417"
+            "url": "https://tass.com/politics/2240311"
           },
           {
-            "titel": "⚡️ Fires broke out at industrial and military-linked sites in Russia’s Rostov and Tambov regions following drone attacks. OSINT analysts geolocated the blaze in Taganrog near the Beriev Aviation Plant",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rRHB3VnhXeWxaUUJFWjBIV2ctejY0VFBpWTdGY3BqY05LajhCbExHOFlkOUlxMURVZElPUTNMa1VNX2dJT0k2Z0NSQTBSTWQ4S1JpUjkwdWU3UFV2ZmVuUUUzZVg?oc=5"
+            "titel": "And while the ceasefire has not yet taken effect, the Russians unleashed near-hell on the capital. Dozens of cars burned out on one of the bridges following a m",
+            "quelle": "Telegram: @wartranslated",
+            "klasse": "osint",
+            "url": "https://t.me/wartranslated/21309",
+            "vertrauen": "eingeschraenkt",
+            "vertrauen_grund": "ukrainebezogen, Quellen unregelmäßig"
           },
           {
-            "titel": "Ukrainian drones strike Russia’s Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh"
-          },
-          {
-            "titel": "‘He doesn’t listen, he talks.’ German Chancellor Friedrich Merz says Russian President Vladimir Putin logged off right after addressing the G20 by video.",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/15/he-doesn-t-listen-he-talks-german-chancellor-friedrich-merz-says-russian-president-vladimir-putin-logged-off-right-after-addressing-the-g20-by-video"
-          },
-          {
-            "titel": "West ready for Ukraine peace talks with Russia on neutral ground — German chancellor",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/world/2235037"
+            "titel": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+            "quelle": "Fox News Latest",
+            "klasse": "mainstream",
+            "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
           }
         ],
-        "seit": "2026-12-15",
-        "eingetretenVorschlag": true
-      },
-      {
-        "id": "Z-261215-02",
-        "titel": "Militärische Aktionen im Nahen Osten und Drohnenangriffe auf Russland",
-        "kurz": "Militärische Aktionen im Nahen Osten und Drohnenangriffe auf Russland führen zu regionalen Spannungen.",
-        "status": "stärker",
-        "wahrscheinlichkeit": "mittel",
-        "horizont": "Wochen",
-        "ausloeser": [
-          "S-1215-06"
-        ],
-        "indikatoren": [
-          {
-            "text": "Zunahme von militärischen Aktionen im Nahen Osten",
-            "stand": "offen"
-          },
-          {
-            "text": "Drohnenangriffe auf russische und iranische Ziele",
-            "stand": "offen"
-          }
-        ],
-        "widerlegtWenn": "Keine weiteren militärischen Aktionen im Nahen Osten und keine Drohnenangriffe auf Russland.",
-        "mainstream": "ja",
-        "belege": [
-          {
-            "titel": "IRGC destroys US drone communications center in Kuwait",
-            "quelle": "IRNA / Anadolu Agency",
-            "klasse": "staatsnah",
-            "url": "https://en.irna.ir/news/86349110/IRGC-destroys-US-drone-communications-center-in-Kuwait"
-          },
-          {
-            "titel": "Iran Strikes U.S. Drone Center in Kuwait as Gulf Tensions Escalate (Video)",
-            "quelle": "SouthFront (Militär OSINT)",
-            "klasse": "alternativ",
-            "url": "https://southfront.press/iran-strikes-u-s-drone-center-in-kuwait-as-gulf-tensions-escalate-video/"
-          },
-          {
-            "titel": "IRGC reports strike on communications center at US base in Kuwait",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/world/2234401"
-          },
-          {
-            "titel": "Woman injured in Tambov Region, fires break out in Taganrog following drone attacks",
-            "quelle": "TASS World",
-            "klasse": "staatsnah",
-            "url": "https://tass.com/politics/2234417"
-          },
-          {
-            "titel": "⚡️ Fires broke out at industrial and military-linked sites in Russia’s Rostov and Tambov regions following drone attacks. OSINT analysts geolocated the blaze in Taganrog near the Beriev Aviation Plant",
-            "quelle": "X / Twitter OSINT Live",
-            "klasse": "community",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rRHB3VnhXeWxaUUJFWjBIV2ctejY0VFBpWTdGY3BqY05LajhCbExHOFlkOUlxMURVZElPUTNMa1VNX2dJT0k2Z0NSQTBSTWQ4S1JpUjkwdWU3UFV2ZmVuUUUzZVg?oc=5"
-          },
-          {
-            "titel": "Ukrainian drones strike Russia’s Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.",
-            "quelle": "Meduza English (Russland Exil)",
-            "klasse": "investigativ",
-            "url": "https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh"
-          }
-        ],
-        "seit": "2026-12-15",
+        "seit": "2026-12-24",
         "eingetretenVorschlag": true
       }
     ],
     "gedaechtnis": [
       {
-        "id": "Z-261231-01",
-        "titel": "Zunahme von Cyberangriffen und kriminellen Drohnenoperationen",
-        "vorher": "–",
-        "jetzt": "vorgeschlagen",
-        "grund": "neu aus geprüften Frühsignalen"
-      },
-      {
-        "id": "Z-261231-02",
-        "titel": "Explosionen und politische Unruhen in Europa",
-        "vorher": "–",
-        "jetzt": "vorgeschlagen",
-        "grund": "neu aus geprüften Frühsignalen"
-      },
-      {
-        "id": "Z-261210-03",
-        "titel": "Zunehmende Gewalt in Russland und Albanien",
-        "vorher": "schwächer",
-        "jetzt": "stärker",
-        "grund": "wieder gestützt durch S-1231-04"
-      },
-      {
-        "id": "Z-261217-01",
-        "titel": "Erhöhte militärische Zusammenarbeit zwischen Türkei und Russland",
-        "vorher": "schwächer",
-        "jetzt": "stärker",
-        "grund": "wieder gestützt durch S-1231-04"
-      },
-      {
-        "id": "Z-261221-02",
-        "titel": "Weitere Angriffe auf die Kerch-Brücke",
-        "vorher": "vorgeschlagen",
+        "id": "Z-261206-03",
+        "titel": "Öffentliche Aufmerksamkeit für chinesische Einflüsse und militärische Aktionen in den USA",
+        "vorher": "stärker",
         "jetzt": "schwächer",
         "grund": "7 Tage ohne stützendes Frühsignal"
       },
       {
-        "id": "Z-261221-03",
-        "titel": "Rechtliche Streitigkeiten um die Umbenennung von Lake Ontario",
+        "id": "Z-261223-03",
+        "titel": "Huthi-Angriffe auf Saudi-Arabien und US-Strategieunsicherheit",
         "vorher": "vorgeschlagen",
         "jetzt": "schwächer",
         "grund": "7 Tage ohne stützendes Frühsignal"
@@ -2482,29 +2421,9 @@
     ],
     "zurBestaetigung": [
       {
-        "id": "Z-261206-02",
-        "titel": "Erhöhte militärische Aktivitäten im Nahen Osten",
-        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
-      },
-      {
-        "id": "Z-261210-02",
-        "titel": "Ausbau der russischen militärischen Technologie im Krieg gegen die Ukraine",
-        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
-      },
-      {
-        "id": "Z-261210-03",
-        "titel": "Zunehmende Gewalt in Russland und Albanien",
-        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
-      },
-      {
-        "id": "Z-261217-01",
-        "titel": "Erhöhte militärische Zusammenarbeit zwischen Türkei und Russland",
-        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
-      },
-      {
-        "id": "Z-261224-01",
-        "titel": "Eskalation trotz Weihnachtsfriedensversuchs",
-        "grund": "Mainstream berichtet breit (S-1231-04), GDELT auffällig"
+        "id": "Z-261206-01",
+        "titel": "Militärische Zwischenfälle im Golf von Hormuz",
+        "grund": "Mainstream berichtet breit (S-0101-02), GDELT auffällig"
       }
     ]
   },
@@ -2518,13 +2437,13 @@
     "top_5_buys": [],
     "flop_5_sells": []
   },
-  "timestamp": "2026-12-31T05:07:37.107624+00:00",
+  "timestamp": "2027-01-01T04:59:43.764163+00:00",
   "pipeline_health": {
-    "timestamp": "2026-12-31T04:47:11.074463+00:00",
+    "timestamp": "2027-01-01T04:38:42.281115+00:00",
     "feeds_total": 179,
-    "feeds_successful": 151,
-    "feeds_failed": 28,
-    "gdelt_articles": 35,
+    "feeds_successful": 150,
+    "feeds_failed": 29,
+    "gdelt_articles": 0,
     "telegram_posts": 92,
     "bakers_active": [],
     "swarm_debate_status": "NICHT VERWENDET",
@@ -2535,26 +2454,35 @@
     "llm_enabled": true,
     "llm_status": "AKTIV",
     "errors": [],
-    "lage_status": "GDELT: OK | Märkte: 20 OK | adsb.lol: OK (68 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
-    "gdelt_events_24h": 26028,
-    "llm_dauer_s": 230.0,
-    "szenarien_status": "OK (3 geprüft, 0 verworfen, 878.7 s)",
-    "szenarien_verworfen": [],
-    "fruehwarnung_status": "10 Frühsignale | Szenarien: OK (3 geprüft, 0 verworfen, 878.7 s) | Gedächtnis: 45 gesamt, 6 Änderungen"
+    "lage_status": "GDELT: OK | Märkte: 20 OK | adsb.lol: OK (39 militärisch markierte Luftfahrzeuge weltweit, Momentaufnahme)",
+    "gdelt_events_24h": 19522,
+    "llm_dauer_s": 262.5,
+    "szenarien_status": "OK (1 geprüft, 2 verworfen, 868.6 s)",
+    "szenarien_verworfen": [
+      {
+        "titel": "Erhöhte Handelskriege zwischen USA und Kanada sowie Mexiko",
+        "grund": "Länder ohne Beleg: MX"
+      },
+      {
+        "titel": "Erhöhte diplomatische Spannungen zwischen Nigeria und Kuba sowie USA",
+        "grund": "Länder ohne Beleg: US"
+      }
+    ],
+    "fruehwarnung_status": "10 Frühsignale | Szenarien: OK (1 geprüft, 2 verworfen, 868.6 s) | Gedächtnis: 45 gesamt, 2 Änderungen"
   },
   "delta": {
     "has_previous": true,
-    "ampel_prev": "ROT",
-    "ampel_now": "GELB",
+    "ampel_prev": "GELB",
+    "ampel_now": "ROT",
     "ampel_changed": true,
-    "geoscore_prev": 31,
-    "geoscore_now": 16,
-    "geoscore_delta": -15,
+    "geoscore_prev": 16,
+    "geoscore_now": 27,
+    "geoscore_delta": 11,
     "defcon_prev": null,
     "defcon_now": null,
     "nodes_prev": 0,
     "nodes_now": 0,
-    "hotspots_now": 14,
-    "summary": "Ampel ROT → GELB · Geoscore 31 → 16 (-15)"
+    "hotspots_now": 10,
+    "summary": "Ampel GELB → ROT · Geoscore 16 → 27 (+11)"
   }
 }

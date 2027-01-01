@@ -933,5 +933,42 @@
       },
       "signale": 1
     }
+  },
+  {
+    "datum": "2027-01-01",
+    "date": "01.01",
+    "score": 27,
+    "ampel": "ROT",
+    "lage": {
+      "konfliktanteil_pct": 6.99,
+      "laender": {
+        "US": 407,
+        "IR": 104,
+        "IS": 87,
+        "CU": 59,
+        "PK": 50,
+        "IN": 47,
+        "UP": 47,
+        "SU": 42,
+        "RS": 37,
+        "CA": 36,
+        "MZ": 36,
+        "UK": 27,
+        "SF": 22,
+        "AF": 21,
+        "ET": 20
+      },
+      "vix": 17.69,
+      "brent": 90.26,
+      "gold": 3588.8999,
+      "militaerfluege": {
+        "Schwarzes Meer / Osteuropa": 0,
+        "Ostsee / Baltikum": 0,
+        "Naher Osten / Rotes Meer / Golf": 2,
+        "Taiwan-Straße / Südchinesisches Meer": 0,
+        "Koreanische Halbinsel / Japan": 0
+      },
+      "signale": 5
+    }
   }
 ]
