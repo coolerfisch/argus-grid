@@ -133,9 +133,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-0101-02"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2027-01-01",
         "grund": "Mainstream berichtet breit (S-0101-02), GDELT auffällig"
@@ -1999,7 +1997,7 @@
         "street",
         "Land LE"
       ],
-      "letzte_stuetze": "2027-01-01",
+      "letzte_stuetze": "2027-01-02",
       "modell_bestaetigt": "2026-12-17",
       "status": "stärker",
       "verlauf": [
@@ -2016,7 +2014,7 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-0101-04"
+        "S-0102-08"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-17",
@@ -2688,7 +2686,7 @@
         "pentagon",
         "Land US"
       ],
-      "letzte_stuetze": "2027-01-01",
+      "letzte_stuetze": "2027-01-02",
       "modell_bestaetigt": "2026-12-23",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2700,7 +2698,7 @@
       ],
       "mainstream": "nein",
       "stuetzende_signale_heute": [
-        "S-0101-08"
+        "S-0102-05"
       ]
     },
     {
@@ -2950,7 +2948,7 @@
         "effect",
         "Land US"
       ],
-      "letzte_stuetze": "2027-01-01",
+      "letzte_stuetze": "2027-01-02",
       "modell_bestaetigt": "2026-12-24",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -2962,7 +2960,7 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": [
-        "S-0101-10"
+        "S-0102-06"
       ],
       "eingetreten_vorschlag": {
         "datum": "2026-12-31",
@@ -2972,11 +2970,11 @@
     {
       "id": "Z-261225-01",
       "titel": "Eskalation durch militärische Aktivitäten im Asien-Pazifik-Raum",
-      "kurz": "Erhöhte militärische Aktivitäten und Verträge im Asien-Pazifik-Raum könnten zu einer regionalen Eskalation führen.",
+      "kurz": "Iranische Bestätigung eines Angriffs auf das Fordow-Atomkraftwerk und militärische Aktivitäten deuten auf eine Eskalation hin.",
       "angelegt": "2026-12-25",
       "ausloeser": [
-        "S-1225-02",
-        "S-1225-04"
+        "S-0102-09",
+        "S-0102-07"
       ],
       "indikatoren": [
         {
@@ -2990,16 +2988,58 @@
         {
           "text": "Erhöhte militärische Aktivitäten im Golf von Taiwan",
           "stand": "offen"
+        },
+        {
+          "text": "Iran bestätigt Angriff auf Fordow-Atomkraftwerk",
+          "stand": "offen"
+        },
+        {
+          "text": "Iranische Streitkräfte beginnen mit Angriffen",
+          "stand": "offen"
         }
       ],
       "wahrscheinlichkeit": "mittel",
-      "horizont": "Monate",
-      "widerlegtWenn": "Es gibt keine weiteren Berichte über militärische Aktivitäten oder Verträge im Asien-Pazifik-Raum.",
+      "horizont": "Tage",
+      "widerlegtWenn": "Keine weiteren Angriffe auf Atomkraftwerke und keine militärischen Aktivitäten",
       "signale": [
         "S-1225-02",
-        "S-1225-04"
+        "S-1225-04",
+        "S-0102-09",
+        "S-0102-07"
       ],
       "belege": [
+        {
+          "titel": "NEW: Iran’s Atomic Energy Organization confirmed that the Fordow nuclear facility was hit by U.S.-Israeli strikes, adding that there is no risk of radioactive c",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112650"
+        },
+        {
+          "titel": "Iranian state media says the Fordow nuclear facility in Qom province was targeted in U.S.-Israeli strikes, with no risk of radioactive contamination reported.",
+          "quelle": "Telegram: @osint613",
+          "klasse": "osint",
+          "url": "https://t.me/osint613/20086",
+          "vertrauen": "eingeschraenkt",
+          "vertrauen_grund": "israelisch geprägt"
+        },
+        {
+          "titel": "US and Israel strike nuclear facility in Fordow — Iran",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2244233"
+        },
+        {
+          "titel": "BREAKING: Iranian armed forces \"have begun firing at targets,\" Iranian state TV reports. READ MORE",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112542"
+        },
+        {
+          "titel": "🇮🇷 Iran has begun its retaliatory strikes, with several ballistic missiles launched towards targets in the region in response to the ongoing US-Israeli attacks. 🇮🇱🇺🇸 - X",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQQk1GQ0FWcGhXV2szcDlmQVpZVVJiOUVPdEptay1MbEZyRTltM0laY0U3Zm5ZYVBfNXc0Z3BYT255OUZyU2Y2S0syRWZzcUREX19OeXNoSUlGbFV6eFBjNw?oc=5"
+        },
         {
           "titel": "Likely final news report before Christmas: 🎄 Bangladesh signs a contract for J-10CE fighters https://t.co/Sl0twePCu2 - X",
           "quelle": "X / Twitter OSINT Live",
@@ -3017,24 +3057,6 @@
           "quelle": "South China Morning Post",
           "klasse": "mainstream",
           "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports"
-        },
-        {
-          "titel": "China conducts its second special law enforcement operation east of Taiwan",
-          "quelle": "TASS World",
-          "klasse": "staatsnah",
-          "url": "https://tass.com/world/2240397"
-        },
-        {
-          "titel": "\"China's Ministry of ​Transport launched a ‌second special law enforcement ​operation and ​rescue drills in the ⁠waters east ​of Taiwan on ​Wednesday, state broadcaster CCTV reported on ​Thursday. The",
-          "quelle": "X / Twitter OSINT Live",
-          "klasse": "community",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5USUNlYjY5eEhjcTFDbVV3NXVWekNrTnFlTWVPY1JOdjRkVzR3QTgtSkU1emlaQnBzV2pUcTJYb3pwMktnZV9NYXdDMTB5enVFR05jVms2cm9SeEhIdy1R?oc=5"
-        },
-        {
-          "titel": "Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks",
-          "quelle": "South China Morning Post",
-          "klasse": "mainstream",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks"
         }
       ],
       "begriffe": [
@@ -3047,20 +3069,34 @@
         "operation",
         "east",
         "enforcement",
-        "Land TW"
+        "Land TW",
+        "fordow",
+        "nuclear",
+        "facility",
+        "radioactive",
+        "Land IR",
+        "Land IS"
       ],
-      "letzte_stuetze": "2026-12-30",
-      "modell_bestaetigt": "2026-12-25",
-      "status": "vorgeschlagen",
+      "letzte_stuetze": "2027-01-02",
+      "modell_bestaetigt": "2027-01-02",
+      "status": "stärker",
       "verlauf": [
         {
           "datum": "2026-12-25",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2027-01-02",
+          "status": "stärker",
+          "grund": "KI bestätigt mit neuen Belegen (S-0102-09, S-0102-07)"
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-0102-09",
+        "S-0102-10"
+      ]
     },
     {
       "id": "Z-261226-01",
@@ -3134,12 +3170,17 @@
       ],
       "letzte_stuetze": "2026-12-26",
       "modell_bestaetigt": "2026-12-26",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-26",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2027-01-02",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -3219,12 +3260,17 @@
       ],
       "letzte_stuetze": "2026-12-26",
       "modell_bestaetigt": "2026-12-26",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-26",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2027-01-02",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "ja",
@@ -3297,12 +3343,17 @@
       ],
       "letzte_stuetze": "2026-12-26",
       "modell_bestaetigt": "2026-12-26",
-      "status": "vorgeschlagen",
+      "status": "schwächer",
       "verlauf": [
         {
           "datum": "2026-12-26",
           "status": "vorgeschlagen",
           "grund": "neu aus geprüften Frühsignalen"
+        },
+        {
+          "datum": "2027-01-02",
+          "status": "schwächer",
+          "grund": "7 Tage ohne stützendes Frühsignal"
         }
       ],
       "mainstream": "nein",
@@ -3392,9 +3443,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-0101-06"
-      ],
+      "stuetzende_signale_heute": [],
       "eingetreten_vorschlag": {
         "datum": "2026-12-27",
         "grund": "Mainstream berichtet breit (S-1227-05), GDELT auffällig"
@@ -3570,7 +3619,7 @@
         "valley",
         "airstrike"
       ],
-      "letzte_stuetze": "2026-12-28",
+      "letzte_stuetze": "2027-01-02",
       "modell_bestaetigt": "2026-12-28",
       "status": "vorgeschlagen",
       "verlauf": [
@@ -3581,7 +3630,9 @@
         }
       ],
       "mainstream": "nein",
-      "stuetzende_signale_heute": []
+      "stuetzende_signale_heute": [
+        "S-0102-09"
+      ]
     },
     {
       "id": "Z-261228-02",
@@ -3764,9 +3815,7 @@
         }
       ],
       "mainstream": "ja",
-      "stuetzende_signale_heute": [
-        "S-0101-06"
-      ]
+      "stuetzende_signale_heute": []
     },
     {
       "id": "Z-261228-04",
@@ -4283,7 +4332,255 @@
       ],
       "mainstream": "ja",
       "stuetzende_signale_heute": []
+    },
+    {
+      "id": "Z-270102-01",
+      "titel": "Eskalation in Iran nach Explosionen und militärischen Aktivitäten",
+      "kurz": "Explosionsereignisse in Mashhad und iranische militärische Aktivitäten deuten auf eine Eskalation im Iran hin.",
+      "angelegt": "2027-01-02",
+      "ausloeser": [
+        "S-0102-01",
+        "S-0102-07"
+      ],
+      "indikatoren": [
+        {
+          "text": "Explosionen in Mashhad",
+          "stand": "offen"
+        },
+        {
+          "text": "Iranische Streitkräfte beginnen mit Angriffen",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Tage",
+      "widerlegtWenn": "Keine weiteren Explosionen oder militärische Angriffe in Iran",
+      "signale": [
+        "S-0102-01",
+        "S-0102-07"
+      ],
+      "belege": [
+        {
+          "titel": "BREAKING: Explosions were heard in the city of Mashhad in northeastern Iran. READ MORE",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112520"
+        },
+        {
+          "titel": "#BREAKING: Three explosions heard in Iran's northeastern city of Mashhad — Reuters cites Iranian media - X",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wdG1XYnRrQ3ZuT0pvMnNnSm52NGxDWUQ1eEVDemZYSWhvWGZaVXlJalhYQlRYMjZIS0djQUpQNXZ6RU9lYkRoaUlkTFBPeGRiT05EUWY4OW4wOVI4T3QwWGZB?oc=5"
+        },
+        {
+          "titel": "Explosions heard in Iranian city of Mashhad — agency",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2244151"
+        },
+        {
+          "titel": "BREAKING: Iranian armed forces \"have begun firing at targets,\" Iranian state TV reports. READ MORE",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112542"
+        },
+        {
+          "titel": "🇮🇷 Iran has begun its retaliatory strikes, with several ballistic missiles launched towards targets in the region in response to the ongoing US-Israeli attacks. 🇮🇱🇺🇸 - X",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQQk1GQ0FWcGhXV2szcDlmQVpZVVJiOUVPdEptay1MbEZyRTltM0laY0U3Zm5ZYVBfNXc0Z3BYT255OUZyU2Y2S0syRWZzcUREX19OeXNoSUlGbFV6eFBjNw?oc=5"
+        }
+      ],
+      "begriffe": [
+        "mashhad",
+        "city",
+        "northeastern",
+        "heard",
+        "Land IR",
+        "begun",
+        "target"
+      ],
+      "letzte_stuetze": "2027-01-02",
+      "modell_bestaetigt": "2027-01-02",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2027-01-02",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-0102-01",
+        "S-0102-07"
+      ]
+    },
+    {
+      "id": "Z-270102-02",
+      "titel": "Militärische Eskalation zwischen Israel und Iran",
+      "kurz": "Israelische Luftalarme und Berichte über Raketenangriffe aus dem Iran deuten auf eine mögliche militärische Eskalation hin.",
+      "angelegt": "2027-01-02",
+      "ausloeser": [
+        "S-0102-06",
+        "S-0102-04"
+      ],
+      "indikatoren": [
+        {
+          "text": "Israelische Luftalarme",
+          "stand": "offen"
+        },
+        {
+          "text": "Erwartung von Raketenangriffen aus dem Iran",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Tage",
+      "widerlegtWenn": "Keine Raketenangriffe auf Israel und keine weiteren Luftalarme",
+      "signale": [
+        "S-0102-06",
+        "S-0102-04"
+      ],
+      "belege": [
+        {
+          "titel": "The IDF has detected the launch of ballistic missiles from Iran. Sirens are expected to sound across central Israel and the Jerusalem area in the coming minutes",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12983",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "UPDATE: Shelters are beginning to open in Israel following the reported strikes across Iran, amid concerns over a possible Iranian retaliatory attack in the coming hours. - X",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HLTZSa3cwSUZlblhqUmJrNGlUUlZKRlkwa0ZKUldxaE9fMThEQWRoNlIzT01IRzQzbm1GWElnSTZaMDhQR0JUcEZrd0s1VkdqVlVQVkZtZTFiVXV5UWdoSQ?oc=5"
+        },
+        {
+          "titel": "Air raid alert issued throughout Israel, people advised to seek shelter",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/emergencies/2244179"
+        },
+        {
+          "titel": "IDF spokesperson: In the past few minutes, sirens have sounded throughout the country, and the Home Front Command has sent an alert directly to mobile phones. T",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12981",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        }
+      ],
+      "begriffe": [
+        "coming",
+        "across",
+        "Land IS",
+        "throughout",
+        "alert"
+      ],
+      "letzte_stuetze": "2027-01-02",
+      "modell_bestaetigt": "2027-01-02",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2027-01-02",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-0102-04",
+        "S-0102-06"
+      ]
+    },
+    {
+      "id": "Z-270102-03",
+      "titel": "Langfristige US-Israeli-Militäraktion gegen den Iran",
+      "kurz": "Geheime US-Militärmissionen und eine gemeinsame US-Israeli-Operation gegen den Iran deuten auf eine langfristige militärische Auseinandersetzung hin.",
+      "angelegt": "2027-01-02",
+      "ausloeser": [
+        "S-0102-03",
+        "S-0102-10"
+      ],
+      "indikatoren": [
+        {
+          "text": "US-B-1-Bomber fliegen geheime Missionen",
+          "stand": "offen"
+        },
+        {
+          "text": "US-Israeli-Operation gegen den Iran startet",
+          "stand": "offen"
+        }
+      ],
+      "wahrscheinlichkeit": "mittel",
+      "horizont": "Wochen",
+      "widerlegtWenn": "Keine weiteren geheimen US-Militärmissionen und keine Operationen gegen den Iran",
+      "signale": [
+        "S-0102-03",
+        "S-0102-10"
+      ],
+      "belege": [
+        {
+          "titel": "U.S. B-1 bombers flew a secret mission from American bases with a large payload, Fox News reports. Hundreds of U.S. and Israeli warplanes are operating from lan",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112561"
+        },
+        {
+          "titel": "B-1 bombers flew a secret mission from US bases with a large payload, a US official said. \"They left many hours ago,\" a senior US official said. This is a \"larg",
+          "quelle": "Telegram: @liveuamap",
+          "klasse": "osint",
+          "url": "https://t.me/liveuamap/12985",
+          "vertrauen": "hinweis",
+          "vertrauen_grund": "ukrainischer Ursprung"
+        },
+        {
+          "titel": "Early New Year's Day, a flight of four USAF B-1 Lancer heavy bombers lifted off from Ellsworth Air Force Base with tracking off, heading for a presumed 15,000-mile round-trip strike mission targeting ",
+          "quelle": "X / Twitter OSINT Live",
+          "klasse": "community",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XdnEzM1Fsb3FVekVtSWdwSnhEbmpDWldsMy1XY1pIam1SVWI2Z18zYkt6MHpRNVNNd2t6empWQlF0TXBCei1YYkM0QTB2TDdlLW9nSjBDbEg1V040V1cwODRheUVVZw?oc=5"
+        },
+        {
+          "titel": "Israel and US launch joint operation called True Alliance against Iran — IDF",
+          "quelle": "TASS World",
+          "klasse": "staatsnah",
+          "url": "https://tass.com/world/2244185"
+        },
+        {
+          "titel": "The new U.S.-Israeli campaign against Iran is dubbed Operation “True Alliance”.",
+          "quelle": "Telegram: @clashreport",
+          "klasse": "osint",
+          "url": "https://t.me/ClashReport/112540"
+        }
+      ],
+      "begriffe": [
+        "bomber",
+        "flew",
+        "secret",
+        "mission",
+        "alliance",
+        "true",
+        "operation",
+        "Land IR"
+      ],
+      "letzte_stuetze": "2027-01-02",
+      "modell_bestaetigt": "2027-01-02",
+      "status": "vorgeschlagen",
+      "verlauf": [
+        {
+          "datum": "2027-01-02",
+          "status": "vorgeschlagen",
+          "grund": "neu aus geprüften Frühsignalen"
+        }
+      ],
+      "mainstream": "nein",
+      "stuetzende_signale_heute": [
+        "S-0102-03",
+        "S-0102-10"
+      ]
     }
   ],
-  "stand": "2027-01-01"
+  "stand": "2027-01-02"
 }

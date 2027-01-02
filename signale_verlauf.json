@@ -4784,6 +4784,190 @@
           ]
         }
       ]
+    },
+    {
+      "datum": "2027-01-02",
+      "signale": [
+        {
+          "id": "S-0102-01",
+          "begriffe": [
+            "mashhad",
+            "city",
+            "northeastern",
+            "heard"
+          ],
+          "titel": "BREAKING: Explosions were heard in the city of Mashhad in northeastern Iran. READ MORE",
+          "score": 10,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 3,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0102-02",
+          "begriffe": [
+            "rebel",
+            "congo",
+            "agree",
+            "month-long"
+          ],
+          "titel": "DR Congo government, FRN rebels agree to month-long humanitarian pause",
+          "score": 9,
+          "mainstream": "ja",
+          "n_main": 3,
+          "n_nische": 1,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "CGTN World",
+            "France 24 English",
+            "The Guardian World"
+          ]
+        },
+        {
+          "id": "S-0102-03",
+          "begriffe": [
+            "bomber",
+            "flew",
+            "secret",
+            "mission"
+          ],
+          "titel": "U.S. B-1 bombers flew a secret mission from American bases with a large payload, Fox News reports. Hundreds of U.S. and Israeli warplanes are operating from lan",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 3,
+          "quellen": [
+            "Jerusalem Post",
+            "Telegram: @clashreport",
+            "Telegram: @liveuamap",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0102-04",
+          "begriffe": [
+            "throughout",
+            "alert"
+          ],
+          "titel": "Air raid alert issued throughout Israel, people advised to seek shelter",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @liveuamap"
+          ]
+        },
+        {
+          "id": "S-0102-05",
+          "begriffe": [
+            "recent",
+            "citie"
+          ],
+          "titel": "Hegseth on Iran: Recent intelligence shows Iran’s insatiable appetite for terror—plots for assassination, chemical weapons in American cities, attacks on the St",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0102-06",
+          "begriffe": [
+            "coming",
+            "across"
+          ],
+          "titel": "The IDF has detected the launch of ballistic missiles from Iran. Sirens are expected to sound across central Israel and the Jerusalem area in the coming minutes",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @liveuamap",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0102-07",
+          "begriffe": [
+            "begun",
+            "target"
+          ],
+          "titel": "BREAKING: Iranian armed forces \"have begun firing at targets,\" Iranian state TV reports. READ MORE",
+          "score": 8,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "Telegram: @clashreport",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0102-08",
+          "begriffe": [
+            "recall",
+            "nigeria",
+            "ibrahim",
+            "jimoh"
+          ],
+          "titel": "Listen to the remarks that reportedly led to Senator Jimoh Ibrahim being recalled from the United Nations to Abuja. Incase you missed it; President Bola Tinubu has ordered the immediate recall of Nige",
+          "score": 8,
+          "mainstream": "teilweise",
+          "n_main": 1,
+          "n_nische": 2,
+          "quellen": [
+            "AllAfrica (Google News Aggregator)",
+            "CGTN World",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0102-09",
+          "begriffe": [
+            "fordow",
+            "nuclear",
+            "facility",
+            "radioactive"
+          ],
+          "titel": "NEW: Iran’s Atomic Energy Organization confirmed that the Fordow nuclear facility was hit by U.S.-Israeli strikes, adding that there is no risk of radioactive c",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 4,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport",
+            "Telegram: @osint613",
+            "X / Twitter OSINT Live"
+          ]
+        },
+        {
+          "id": "S-0102-10",
+          "begriffe": [
+            "alliance",
+            "true",
+            "operation"
+          ],
+          "titel": "Israel and US launch joint operation called True Alliance against Iran — IDF",
+          "score": 7,
+          "mainstream": "nein",
+          "n_main": 0,
+          "n_nische": 2,
+          "quellen": [
+            "TASS World",
+            "Telegram: @clashreport"
+          ]
+        }
+      ]
     }
   ],
   "eingeholt": [
